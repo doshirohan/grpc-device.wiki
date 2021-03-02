@@ -88,8 +88,8 @@ channel = grpc.insecure_channel(serverAddress)
 2. To establish a connection to a server configured for server-side TLS then call the `secure_channel(..)` method and set `root_certificates` to point to the server's self-signed certificate:
 
 ```python
-ca_cert = open('server_self_signed_crt.pem', 'rb').read()
-creds = grpc.ssl_channel_credentials(root_certificates=ca_cert)
+root_cert = open('server_self_signed_crt.pem', 'rb').read()
+creds = grpc.ssl_channel_credentials(root_certificates=root_cert)
 channel = grpc.secure_channel(serverAddress, creds)
 ```
 
@@ -99,10 +99,10 @@ channel = grpc.secure_channel(serverAddress, creds)
    c. `private_key` to point to the client's private key
    
 ```python
-ca_cert = open('server_self_signed_crt.pem', 'rb').read()
+root_cert = open('server_self_signed_crt.pem', 'rb').read()
 client_cert = open('client_self_signed_crt.pem', 'rb').read()
 client_key = open('client_privatekey.pem', 'rb').read()
-creds = grpc.ssl_channel_credentials(root_certificates=ca_cert, private_key=client_key, certificate_chain=client_cert)
+creds = grpc.ssl_channel_credentials(root_certificates=root_cert , private_key=client_key, certificate_chain=client_cert)
 channel = grpc.secure_channel(serverAddress, creds)
 ```
 
