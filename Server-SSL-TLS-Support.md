@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 The gRPC server supports both server-side TLS and mutual TLS. Security configuration is accomplished by setting the `server_cert`, `server_key` and `root_cert` values in the server's configuration file. The server expects the certificate files specified in the configuration file to exist in a `certs` folder that is located in the same directory as the configuration file being used by the server.
 
@@ -56,7 +56,7 @@ config_file_folder/
 
 **Note: ** The server's configuration (insecure, server-side TLS or mutual TLS) will always be printed to the terminal when the server starts.
 
-# Creating Certificates
+## Creating Certificates
 
 A detailed explanation of security considerations is outside of the scope of this document. To read more about SSL/TLS in gRPC refer to [this document](https://grpc.io/docs/guides/auth/).
 
@@ -75,7 +75,7 @@ openssl x509 -passin pass:1111 -req -days 3650 -in client_csr.pem -CA ca.crt -CA
 openssl rsa -passin pass:1111 -in client_privatekey.pem -out client_privatekey.pem
 ```
 
-# Configuring the Client (Python Example)
+## Configuring the Client (Python Example)
 
 The examples in this section make use of the certificates generated in the [Creating Certificates section](#creating-certificates). Your specific configuration (i.e. the certificate files you use) will be dependent on how you generate the certificate files.
 
@@ -106,7 +106,7 @@ creds = grpc.ssl_channel_credentials(root_certificates=ca_cert, private_key=clie
 channel = grpc.secure_channel(serverAddress, creds)
 ```
 
-# Troubleshooting Security Configuration
+## Troubleshooting Security Configuration
 
 1. If the server can't find the certificate file at the expected location then the server will fail to start and an error message will be printed to the terminal. In this case verify that the certificate file exists at the correct location and that the user has read permissions for the file.
 2. If a client fails to connect to the server the cause can be one of many reasons. To determine if the failure is related to the security configuration review the server's terminal output. SSL/TLS error messages will be printed to the terminal where the server is running. Below is an example error message on the server side when the server expects a client certificate but does not receive it:
