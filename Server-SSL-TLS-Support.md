@@ -54,7 +54,7 @@ config_file_folder/
 }
 ```
 
-**Note: ** The server's configuration (insecure, server-side TLS or mutual TLS) will always be printed to the terminal when the server starts.
+**Note:** The server's configuration (insecure, server-side TLS or mutual TLS) will always be printed to the terminal when the server starts.
 
 ## Creating Certificates
 
