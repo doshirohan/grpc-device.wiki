@@ -21,4 +21,20 @@ The information in the remainder of this document applies to creating a gRPC cli
    ```
    > conda install grpcio-tools
    ```
+2. Determine whether to use the the standard proto compiler or the Better Protobuf compiler to generate the supporting files from each `.proto` file. The latter produces a more idiomatic version of the gRPC API. For more information refer to the Better Protobuf repository [here](https://github.com/danielgtaylor/python-betterproto). If using the Better Protobuf compiler then install the `betterproto` tools, otherwise skip to the next step:
 
+   ```
+   > pip install "betterproto[compiler]"
+   ```
+
+3. Generate the supporting files for each API required by the client:
+
+   a. Standard compiler:
+   ```
+   > python -m grpc_tools.protoc -I. --python_out=. --grpc_python_out=. ./niscope.proto
+   ```
+   b. Better Protobuf Compiler
+   ```
+   > python -m grpc_tools.protoc -I. --python_betterproto_out=. --grpc_python_out=. ./niscope.proto
+   ```
+   Each command is executed from the folder containing the reference `.proto` file.
