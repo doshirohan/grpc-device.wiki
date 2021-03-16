@@ -12,13 +12,13 @@ The information in the remainder of this document below applies to creating a gR
 
 1. Install the `grpcio-tools` using your preferred Python package manager. Two options are outlined below:
 
-**PIP**
-```
-pip install grpcio-tools
-```
+   **PIP**
+   ```
+   > pip install grpcio-tools
+   ```
 
-**Anaconda**
-```
-conda install grpcio-tools
-```
+   **Anaconda**
+   ```
+   > conda install grpcio-tools
+   ```
 
