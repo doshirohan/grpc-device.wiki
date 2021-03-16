@@ -1,4 +1,4 @@
-# NI Device gRPC Server and Client API Wiki
+## NI Device gRPC Server and Client API Wiki
 
 This wiki contains detailed information on using the NI Device gRPC Server and its corresponding client APIs beyond what is described in the [readme](https://github.com/ni/grpc-device/blob/main/README.md).
 
