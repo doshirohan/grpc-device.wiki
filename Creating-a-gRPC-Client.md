@@ -46,3 +46,22 @@ The information in the remainder of this document applies to creating a gRPC cli
    In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
    used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrate generation on Windows but you can adjust 
    the path delimiters as needed for the platform being used.
+
+4. Copy the output files (and folder) from the Step 3 to the folder containing the python client.
+
+5. Add module imports:
+   a. Standard compiler:
+   ```
+   import grpc
+   import niScope_pb2 as scopeTypes
+   import niScope_pb2_grpc as gRPCScope
+   ```
+
+   b. Better ProtoBuf compiler:
+   ```
+   import niScope
+   ```
+
+6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
+
+7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/users/kreimnit/ScopeExamples/examples).
