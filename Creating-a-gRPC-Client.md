@@ -31,10 +31,11 @@ The information in the remainder of this document applies to creating a gRPC cli
 
    a. Standard compiler:
    ```
-   > python -m grpc_tools.protoc -I. --python_out=. --grpc_python_out=. ./niscope.proto
+   > python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_out=. --grpc_python_out=. ./niscope.proto
    ```
    b. Better Protobuf Compiler
    ```
    > python -m grpc_tools.protoc -I. --python_betterproto_out=. --grpc_python_out=. ./niscope.proto
    ```
-   Each command is executed from the folder containing the reference `.proto` file.
+   In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
+   used as well as path(s) to any imports must be specified using the `-I` flag.
