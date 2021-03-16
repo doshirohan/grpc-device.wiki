@@ -33,12 +33,16 @@ The information in the remainder of this document applies to creating a gRPC cli
    ```
    > python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_out=. --grpc_python_out=. .\niscope.proto
    ```
+
+   Output for NI-Scope example are `niscope_pb2.py` and `niscope_pb2_grpc.py`.
+
    b. Better Protobuf Compiler
    ```
    > python -m grpc_tools.protoc -I. --python_betterproto_out=. --grpc_python_out=. ./niscope.proto
    ```
    
+   Output for NI-Scope example are `__init__.py`, `niscope_pb2_grpc.py`, and an `ni` folder.
+
    In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
-   used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrated generation on Windows but you can adjust 
-   the path delimiters as needed for the platform being used. The commands will above will both generate two output files. For NI-Scope those files are 
-   `niscope_pb2.py` and `niscope_pb2_grpc.py`
+   used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrate generation on Windows but you can adjust 
+   the path delimiters as needed for the platform being used.
