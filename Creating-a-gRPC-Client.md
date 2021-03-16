@@ -36,7 +36,7 @@ The information in the remainder of this document applies to creating a gRPC cli
 
    Output for NI-Scope example are `niscope_pb2.py` and `niscope_pb2_grpc.py`.
 
-   b. Better Protobuf Compiler
+   b. Better Protobuf compiler
    ```
    >  python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_betterproto_out=. --grpc_python_out=. .\niscope.proto
    ```
@@ -50,6 +50,7 @@ The information in the remainder of this document applies to creating a gRPC cli
 4. Copy the output files (and folder) from the Step 3 to the folder containing the python client.
 
 5. Add module imports:
+
    a. Standard compiler:
    ```
    import grpc
@@ -57,7 +58,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    import niScope_pb2_grpc as gRPCScope
    ```
 
-   b. Better ProtoBuf compiler:
+   b. Better Protobuf compiler:
    ```
    import niScope
    ```
