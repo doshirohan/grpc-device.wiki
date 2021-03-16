@@ -38,7 +38,7 @@ The information in the remainder of this document applies to creating a gRPC cli
 
    b. Better Protobuf Compiler
    ```
-   > python -m grpc_tools.protoc -I. --python_betterproto_out=. --grpc_python_out=. ./niscope.proto
+   >  python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_betterproto_out=. --grpc_python_out=. .\niscope.proto
    ```
    
    Output for NI-Scope example are `__init__.py`, `niscope_pb2_grpc.py`, and an `ni` folder.
