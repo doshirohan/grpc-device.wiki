@@ -7,3 +7,10 @@ This repo provides software capability that allows NI’s instrumentation to be 
 * The client can be used on any OS and users can use the API in their preferred programming language. As a result the client side is no longer bound by the OS and language support offered by the instrument drivers.
 
 The underlying technology used for network communication is the Google-invented, open-source, remote procedure technology called gRPC. Read more about gRPC [here](https://grpc.io/docs/what-is-grpc/introduction/).
+
+Additional benefits of this client/server architecture are:
+
+* Flexibility when integrating NI solutions into existing test infrastructure
+* Enables control of test system from client machines where NI driver stack is not available
+* Avoids driver installation on client machines
+* Minimizes time to first measurement
