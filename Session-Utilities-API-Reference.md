@@ -4,16 +4,16 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ## Reserve(ReserveRequest)
 
-   _Reserves a set of client defined resources for exclusive use. If the requested reservation is held by a different client then this call will block until the reservation is released._
+   _Reserves a set of client-defined resources for exclusive use. If the requested reservation is held by a different client then this call will block until the reservation is released._
 
-   * **ReserveRequest** : _The request message to reserve a set of client defined resources._
+   * **ReserveRequest** : _The request message to reserve a set of client-defined resources._
 
-      * **reservation_id**: _A client defined string representing a set of reservable resources._
-      * **client_id**: _A client defined identifier for a specific client._
+      * **reservation_id**: _A client-defined string representing a set of reservable resources._
+      * **client_id**: _A client-defined identifier for a specific client._
 
    * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_reserved** : _`true` if the set of client defined resources was reserved and `false` otherwise._
+      * **is_reserved** : _`true` if the set of client-defined resources was reserved and `false` otherwise._
 
 ***
 
@@ -21,29 +21,29 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Unreserves a previously reserved resource._
 
-   * **UnreserveRequest** : _The request message to unreserve a set of client defined resources._
+   * **UnreserveRequest** : _The request message to unreserve a set of client-defined resources._
 
-      * **reservation_id**: _A client defined string representing a set of reservable resources._
-      * **client_id**: _A client defined identifier for a specific client._
+      * **reservation_id**: _A client-defined string representing a set of reservable resources._
+      * **client_id**: _A client-defined identifier for a specific client._
 
    * **UnreserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_unreserved** : _`true` if the set of client defined resources were released and `false` otherwise._
+      * **is_unreserved** : _`true` if the set of client-defined resources were released and `false` otherwise._
 
 ***
 
 ## IsReservedByClient(IsReservedByClientRequest)
 
-   _Determines if a set of client defined resources is currently reserved by a specific client._
+   _Determines if a set of client-defined resources is currently reserved by a specific client._
 
    * **IsReservedByClientRequest** : _The request message for a reservation._
 
-      * **reservation_id**: _A client defined string representing a set of reservable resources._
-      * **client_id**: _A client defined identifier for a specific client._
+      * **reservation_id**: _A client-defined string representing a set of reservable resources._
+      * **client_id**: _A client-defined identifier for a specific client._
 
    * **IsReservedByClientResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_reserved** : _`true` if the set of client defined resources is reserved by the specified client and `false` otherwise._
+      * **is_reserved** : _`true` if the set of client-defined resources is reserved by the specified client and `false` otherwise._
 
 ***
 
