@@ -9,9 +9,11 @@ The purpose of this page is to document the API functions defined for the `Sessi
    * **EnumerateDevicesRequest**: 
    _the request message has no parameters_
 
-   * **EnumerateDevicesResponse**: 
+   * **EnumerateDevicesResponse**:
+   _the response message_ 
 
       * **DeviceProperties**: 
+         A list of device properties
 
 
 
