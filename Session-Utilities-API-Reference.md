@@ -49,7 +49,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ## ResetServer(ResetServerRequest)
 
-   _Resets the server to a default state with no open sessions._
+   _Resets the server to a default state with no reservations and no open sessions._
 
    * **ResetServerRequest** : _An empty request message._
 
