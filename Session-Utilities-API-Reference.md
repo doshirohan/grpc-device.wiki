@@ -2,6 +2,21 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ***
 
+## Reserve(ReserveRequest)
+
+   _Reserves a set of client defined resources for exclusive use._
+
+   * **ReserveRequest** : _The request message for a reservation_
+
+      * **reservation_id**: _A client defined string representing a set of reservable resources_
+      * **client_id**: _A client defined identifier for a specific client_
+
+   * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
+
+      * **is_reserved**: _True if the reservation request succeeded. False otherwise._
+
+***
+
 ## EnumerateDevices(EnumerateDevicesRequest)
 
    _Provides a list of devices or chassis connected locally to the server._
@@ -17,18 +32,5 @@ The purpose of this page is to document the API functions defined for the `Sessi
          * **serial_number**: _The device serial number._
 
 
-***
 
-## Reserve(ReserveRequest)
-
-   _Reserves a set of client defined resources for exclusive use._
-
-   * **ReserveRequest** : _The request message for a reservation_
-
-      * **reservation_id**: _A client defined string representing a set of reservable resources_
-      * **client_id**: _A client defined identifier for a specific client_
-
-   * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
-
-      * **is_reserved**: _True if the reservation request succeeded. False otherwise._
 
