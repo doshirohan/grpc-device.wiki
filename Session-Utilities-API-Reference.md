@@ -4,7 +4,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ## Reserve(ReserveRequest)
 
-   _Reserves a set of client defined resources for exclusive use._
+   _Reserves a set of client defined resources for exclusive use. If the requested reservation is held by a different client then this call will block until the reservation is released._
 
    * **ReserveRequest** : _The request message for a reservation_
 
@@ -14,6 +14,21 @@ The purpose of this page is to document the API functions defined for the `Sessi
    * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
       * **is_reserved**: _True if the reservation request succeeded. False otherwise._
+
+***
+
+## Unreserve(UnreserveRequest)
+
+   _Unreserves a previously reserved resource._
+
+   * **UnreserveRequest** : _The request message for a reservation_
+
+      * **reservation_id**: _A client defined string representing a set of reservable resources_
+      * **client_id**: _A client defined identifier for a specific client_
+
+   * **UnreserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
+
+      * **is_unreserved **: _True if the reservation was released. False otherwise._
 
 ***
 
