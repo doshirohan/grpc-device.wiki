@@ -13,7 +13,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_reserved**: _True if the reservation request succeeded. False otherwise._
+      * **is_reserved**: _`true` if the set of client defined resources was reserved and `false` otherwise._
 
 ***
 
@@ -28,7 +28,22 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **UnreserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_unreserved ** : _True if the reservation was released. False otherwise._
+      * **is_unreserved ** : _`true` if the set of client defined resources was released and `false` otherwise._
+
+***
+
+## IsReservedByClient(IsReservedByClientRequest)
+
+   _Determines if a set of client defined resources is currently reserved by a specific client._
+
+   * **IsReservedByClientRequest** : _The request message for a reservation_
+
+      * **reservation_id**: _A client defined string representing a set of reservable resources_
+      * **client_id**: _A client defined identifier for a specific client_
+
+   * **IsReservedByClientResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
+
+      * **is_reserved ** : _`true` if the set of client defined resources is reserved by the specified client and `false` otherwise._
 
 ***
 
