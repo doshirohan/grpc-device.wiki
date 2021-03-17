@@ -2,7 +2,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ***
 
-** EnumerateDevices(EnumerateDevicesRequest)
+## EnumerateDevices(EnumerateDevicesRequest)
 
    _Provides a list of devices or chassis connected locally to the server._
 
