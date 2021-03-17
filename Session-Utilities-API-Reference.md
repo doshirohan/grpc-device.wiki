@@ -36,7 +36,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Determines if a set of client-defined resources is currently reserved by a specific client._
 
-   * **IsReservedByClientRequest** : _The request message for a reservation._
+   * **IsReservedByClientRequest** : _The request message to check whether a set of client-defined resources is currently reserved by a specific client._
 
       * **reservation_id**: _A client-defined string representing a set of reservable resources._
       * **client_id**: _A client-defined identifier for a specific client._
