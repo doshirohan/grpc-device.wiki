@@ -13,7 +13,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_reserved**: _`true` if the set of client defined resources was reserved and `false` otherwise._
+      * **is_reserved** : _`true` if the set of client defined resources was reserved and `false` otherwise._
 
 ***
 
