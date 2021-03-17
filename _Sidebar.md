@@ -6,6 +6,8 @@
   
 **[Server SSL TLS Support](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support)**
 
+**[Session Utilities API Reference](https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference)**
+
 <details>
   <summary>C API Docs</summary>
   <blockquote>
