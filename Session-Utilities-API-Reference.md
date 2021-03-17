@@ -6,10 +6,10 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Reserves a set of client defined resources for exclusive use. If the requested reservation is held by a different client then this call will block until the reservation is released._
 
-   * **ReserveRequest** : _The request message to reserve set of client defined resources_
+   * **ReserveRequest** : _The request message to reserve a set of client defined resources._
 
-      * **reservation_id**: _A client defined string representing a set of reservable resources_
-      * **client_id**: _A client defined identifier for a specific client_
+      * **reservation_id**: _A client defined string representing a set of reservable resources._
+      * **client_id**: _A client defined identifier for a specific client._
 
    * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
@@ -23,8 +23,8 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **UnreserveRequest** : _The request message to unreserve a set of client defined resources._
 
-      * **reservation_id**: _A client defined string representing a set of reservable resources_
-      * **client_id**: _A client defined identifier for a specific client_
+      * **reservation_id**: _A client defined string representing a set of reservable resources._
+      * **client_id**: _A client defined identifier for a specific client._
 
    * **UnreserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
@@ -36,10 +36,10 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Determines if a set of client defined resources is currently reserved by a specific client._
 
-   * **IsReservedByClientRequest** : _The request message for a reservation_
+   * **IsReservedByClientRequest** : _The request message for a reservation._
 
-      * **reservation_id**: _A client defined string representing a set of reservable resources_
-      * **client_id**: _A client defined identifier for a specific client_
+      * **reservation_id**: _A client defined string representing a set of reservable resources._
+      * **client_id**: _A client defined identifier for a specific client._
 
    * **IsReservedByClientResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
@@ -51,11 +51,11 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Provides a list of devices or chassis connected locally to the server._
 
-   * **EnumerateDevicesRequest** : _An empty request message_
+   * **EnumerateDevicesRequest** : _An empty request message._
 
-   * **EnumerateDevicesResponse** : _A response message containing the list of devices_ 
+   * **EnumerateDevicesResponse** : _A response message containing the list of devices._ 
 
-      * **DeviceProperties**: _Properties that describe the enumerated device_
+      * **DeviceProperties**: _Properties that describe the enumerated device._
          * **name**: _The device name._
          * **model**: _The device model._
          * **vendor**: _The device vendor._
