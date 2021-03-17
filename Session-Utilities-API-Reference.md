@@ -19,17 +19,16 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ***
 
-## EnumerateDevices(EnumerateDevicesRequest)
+## Reserve(ReserveRequest)
 
-   _Provides a list of devices or chassis connected locally to the server._
+   _Reserve a set of client defined resources for exclusive use._
 
-   * **EnumerateDevicesRequest** : _An empty request message_
+   * **ReserveRequest** : _An empty request message_
 
-   * **EnumerateDevicesResponse** : _A response message containing the list of devices_ 
+      * **reservation_id**: _A client defined string representing a set of reservable resources_
+      * **client_id**: _A client defined identifier for a specific client_
 
-      * **DeviceProperties**: _Properties that describe the enumerated device_
-         * **name**: _The device name._
-         * **model**: _The device model._
-         * **vendor**: _The device vendor._
-         * **serial_number**: _The device serial number._
+   * **ReserveResponse** : _A response message containing the list of devices_ 
+
+      * **is_reserved**: _True if the `client_id` was able to reserve the `reservation_id`_
 
