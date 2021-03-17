@@ -2,14 +2,10 @@
 
 ## [Home](https://github.com/ni/grpc-device/wiki)
 
-<details>
-  <summary>Workflow pages</summary>
-  <blockquote>
-    <a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Creating a gRPC Client</a>
-    <br/>
-    <a href="https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support">Server SSL TLS Support</a>
-  </blockquote>
-</details>
+**[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
+  
+**[Server SSL TLS Support](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support)**
+
 <details>
   <summary>C API Docs</summary>
   <blockquote>
