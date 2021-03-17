@@ -21,7 +21,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ## Reserve(ReserveRequest)
 
-   _Reserve a set of client defined resources for exclusive use._
+   _Reserves a set of client defined resources for exclusive use._
 
    * **ReserveRequest** : _The request message for a reservation_
 
