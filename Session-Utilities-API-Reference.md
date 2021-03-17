@@ -28,7 +28,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **UnreserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_unreserved ** : _`true` if the set of client defined resources was released and `false` otherwise._
+      * **is_unreserved** : _`true` if the set of client defined resources was released and `false` otherwise._
 
 ***
 
@@ -43,7 +43,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **IsReservedByClientResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_reserved ** : _`true` if the set of client defined resources is reserved by the specified client and `false` otherwise._
+      * **is_reserved** : _`true` if the set of client defined resources is reserved by the specified client and `false` otherwise._
 
 ***
 
