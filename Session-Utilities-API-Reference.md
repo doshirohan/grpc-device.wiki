@@ -1,4 +1,4 @@
-The purpose of this page is to document the API functions defined for the `SessionUtilities` service via the `session.proto` file. The functions defined by the `SessionUtilities` service allow a client to manage reservations, reset the server state and enumerate devices. [See the `examples` folder]() for Python examples demonstrating the use of this API.
+The purpose of this page is to document the API functions defined for the `SessionUtilities` service via the `session.proto` file. The functions defined by the `SessionUtilities` service allow a client to manage reservations, reset the server state and enumerate devices. [See the `examples` folder](https://github.com/ni/grpc-device/tree/main/examples) for Python examples demonstrating the use of this API.
 
 ***
 
@@ -72,7 +72,3 @@ The purpose of this page is to document the API functions defined for the `Sessi
          * **model**: _The device model._
          * **vendor**: _The device vendor._
          * **serial_number**: _The device serial number._
-
-
-
-
