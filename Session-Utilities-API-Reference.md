@@ -28,7 +28,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **UnreserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_unreserved **: _True if the reservation was released. False otherwise._
+      * **is_unreserved ** : _True if the reservation was released. False otherwise._
 
 ***
 
