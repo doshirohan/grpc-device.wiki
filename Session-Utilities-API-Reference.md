@@ -23,12 +23,12 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Reserve a set of client defined resources for exclusive use._
 
-   * **ReserveRequest** : _An empty request message_
+   * **ReserveRequest** : _The request message for a reservation_
 
       * **reservation_id**: _A client defined string representing a set of reservable resources_
       * **client_id**: _A client defined identifier for a specific client_
 
-   * **ReserveResponse** : _A response message containing the list of devices_ 
+   * **ReserveResponse** : _A response message containing boolean indicating whether the reservation request succeeded._ 
 
-      * **is_reserved**: _True if the `client_id` was able to reserve the `reservation_id`_
+      * **is_reserved**: _True if the reservation request succeeded. False otherwise._
 
