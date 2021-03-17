@@ -10,7 +10,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    * **EnumerateDevicesResponse** : _A response message containing the list of devices_ 
 
-      * **DeviceProperties**: _A list of device properties_
+      * **DeviceProperties**: _Properties that describe the enumerated device_
          * **name**: _The device name._
          * **model**: _The device model._
 
