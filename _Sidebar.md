@@ -7,9 +7,9 @@
 
   >[Creating a client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)
 
-><details>
+<details>
   <summary>
-    Client pages
+    >Client pages
   </summary>
 
   >[Creating a client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)
