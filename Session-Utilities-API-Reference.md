@@ -6,17 +6,11 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
    _Provides a list of devices or chassis connected locally to the server._
 
-   * **EnumerateDevicesRequest**
+   * **EnumerateDevicesRequest** : _the request message has no parameters_
 
-   _the request message has no parameters_
+   * **EnumerateDevicesResponse** : _the response message_ 
 
-   * **EnumerateDevicesResponse**
-
-   _the response message_ 
-
-      * **DeviceProperties**:
-
-      _A list of device properties_
+      * **DeviceProperties**: _A list of device properties_
 
 
 
