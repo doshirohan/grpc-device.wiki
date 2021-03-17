@@ -1,31 +1,30 @@
 # Table of Contents
 
-<details>
-  <summary>
-    Client pages
-  </summary>
-
-  <blockquote>[Creating a client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)
-</details>
-
 ## [Home](https://github.com/ni/grpc-device/wiki)
 
 <details>
   <summary>Client pages</summary>
   <blockquote>
+    <a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Creating a gRPC Client</a>
+  </blockquote>
+</details>
+<details>
+  <summary>C API Docs</summary>
+  <blockquote>
     <details>
-      <summary> bin </summary>
+      <summary> NI-SCOPE</summary>
       <blockquote>
-        <details>
-          <summary> nest1 </summary>
-          <blockquote>
-~~~
-a
-b
-c
-~~~
-          </blockquote>
-        </details>
+        <a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Functions</a>
+        <br/>
+        <a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Attributes</a>
+      </blockquote>
+    </details>
+    <details>
+      <summary> NI-SWITCH</summary>
+      <blockquote>
+        <a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Functions</a>
+        <br/>
+        <a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Attributes</a>
       </blockquote>
     </details>
   </blockquote>
