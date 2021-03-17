@@ -1,10 +1,6 @@
-# A collapsible section with markdown
+# Table of Contents
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Client pages</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  [Creating a client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)
 </details>
