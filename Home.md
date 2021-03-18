@@ -2,7 +2,7 @@
 
 This wiki contains detailed information on using the NI Device gRPC Server and its corresponding client APIs beyond what is described in the [readme](https://github.com/ni/grpc-device/blob/main/README.md).
 
-This repo provides software capability that allows NI’s instrumentation to be accessed and controlled through a remote interface via pre-defined APIs from multiple platforms using a client/server architecture. It contains both the NI Device gRPC Server and `.proto` files that can be used to generate the interfaces necessary for a client to interact with the server and supported devices connected to the server. It provides the following benefits:
+This repo provides software capability that allows NI’s instrumentation to be accessed and controlled through a remote interface via pre-defined APIs on multiple platforms using a client/server architecture. It contains both the NI Device gRPC Server and `.proto` files that can be used to generate the interfaces necessary for a client to interact with the server and supported devices connected to the server. It provides the following benefits:
 
 * Allows users to remotely control NI instrumentation through an API that mirrors NI's existing C driver API
 * The API is not built into each instrument driver and instead is a layer on top of the driver. As a result no driver install is needed on the client machine.
