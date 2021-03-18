@@ -5,7 +5,7 @@ Each supported driver API has a corresponding `.proto` file in a sub-folder cont
 The information in the remainder of this document applies to creating a gRPC client in Python but gRPC also supports writing clients in additional languages. In order to create a client in languages other than Python:
 
 1. See the [gRPC documentation](https://grpc.io/docs/languages/) for a full list of supported languages.
-2. Refer to [this section](https://developers.google.com/protocol-buffers/docs/proto3#generating) of the Protocol Buffers documentation to learn how to generate the code needed to work with the desired API's messages as defined in each `proto` file.  
+2. Refer to [this section](https://developers.google.com/protocol-buffers/docs/proto3#generating) of the Protocol Buffers documentation to learn how to generate the code needed to work with the desired API's messages as defined in each `.proto` file.  
 3. Navigate to the client section of the relevant Basics Tutorial for more details on writing client code in a given language. An example in C++ can be found [here](https://grpc.io/docs/languages/cpp/basics/#client)
 
 # Creating a Python gRPC Client
@@ -27,7 +27,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    > pip install "betterproto[compiler]"
    ```
 
-   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof`s. Only the last field in the `oneof` can be properly set without wrapper modification
+   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof`s. Only the last field in the `oneof` can be properly set without wrapper modification.
 
 3. Generate the supporting files for each API required by the client:
 
@@ -43,11 +43,12 @@ The information in the remainder of this document applies to creating a gRPC cli
    >  python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_betterproto_out=. --grpc_python_out=. .\niscope.proto
    ```
    
-   Output for NI-Scope example are `__init__.py`, `niscope_pb2_grpc.py`, and an `ni` folder.
+   Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, and a `grpc` folder.
 
    In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
    used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrate generation on Windows but you can adjust 
-   the path delimiters as needed for the platform being used.
+   the path delimiters as needed for the platform being used. The driver `.proto` files reference the `session.proto` file and therefore the path to that 
+  file must also be specified.
 
 4. Copy the output files (and folder) from the Step 3 to the folder containing the python client.
 
@@ -56,15 +57,17 @@ The information in the remainder of this document applies to creating a gRPC cli
    a. Standard compiler:
    ```
    import grpc
-   import niScope_pb2 as scopeTypes
-   import niScope_pb2_grpc as gRPCScope
+   import niscope_pb2 as scope_types
+   import niscope_pb2_grpc as grpc_scope
    ```
 
    b. Better Protobuf compiler:
    ```
-   import niScope
+   from grpc import niscope as scope_types
+   import asyncio
+   from grpclib.client import Channel
    ```
 
 6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
 
-7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/users/kreimnit/ScopeExamples/examples).
+7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
