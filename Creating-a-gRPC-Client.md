@@ -36,7 +36,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    > python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_out=. --grpc_python_out=. .\niscope.proto
    ```
 
-   Output for NI-Scope example are `niscope_pb2.py` and `niscope_pb2_grpc.py`.
+   Output for NI-SCOPE will be `niscope_pb2.py` and `niscope_pb2_grpc.py`.
 
    b. Better Protobuf compiler
    ```
