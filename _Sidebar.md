@@ -15,7 +15,7 @@
       <summary>NI-SCOPE</summary>
       <blockquote>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/setup_functions">Setup Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_setup_functions">Setup Functions</a></summary>
           <ul>
             <li>niScope_init</li>
             <li>niScope_InitWithOptions</li>
@@ -25,7 +25,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/configure_functions">Configure Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_configure_functions">Configure Functions</a></summary>
           <ul>
             <li>niScope_AutoSetup</li>
             <li>niScope_ConfigureAcquisition</li>
@@ -61,7 +61,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/attribute_functions">Attribute Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_attribute_functions">Attribute Functions</a></summary>
           <ul>
             <li>niScope_SetAttributeViInt32</li>
             <li>niScope_SetAttributeViInt64</li>
@@ -84,7 +84,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/acquisition_functions">Acquisition Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_acquisition_functions">Acquisition Functions</a></summary>
           <ul>
             <li>niScope_Abort</li>
             <li>niScope_AcquisitionStatus</li>
@@ -102,7 +102,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/measurement_functions">Measurement Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_measurement_functions">Measurement Functions</a></summary>
           <ul>
             <li>niScope_AddWaveformProcessing</li>
             <li>niScope_ClearWaveformMeasurementStats</li>
@@ -114,7 +114,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/calibrate_functions">Calibrate Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_calibrate_functions">Calibrate Functions</a></summary>
           <ul>
             <li>niScope_CalSelfCalibrate</li>
             <li>niScope_CalAdjustAccessoryGainAndOffset</li>
@@ -137,7 +137,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/utility_funcitons">Utility Funcitons</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_utility_funcitons">Utility Funcitons</a></summary>
           <ul>
             <li>niScope_ResetDevice</li>
             <li>niScope_Disable</li>
@@ -154,7 +154,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/error_handling_functions">Error Handling Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_error_handling_functions">Error Handling Functions</a></summary>
           <ul>
             <li>niScope_errorHandler</li>
             <li>niScope_GetError</li>
@@ -162,7 +162,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/ivi_compliance_or_obsolete_functions">Ivi Compliance Or Obsolete Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_ivi_compliance_or_obsolete_functions">Ivi Compliance Or Obsolete Functions</a></summary>
           <ul>
             <li>niScope_ClearError</li>
             <li>niScope_ClearInterchangeWarnings</li>
@@ -190,7 +190,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/vertical_attributes">Vertical Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_vertical_attributes">Vertical Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_CHANNEL_ENABLED</li>
             <li>NISCOPE_ATTR_VERTICAL_RANGE</li>
@@ -210,7 +210,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/horizontal_attributes">Horizontal Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_horizontal_attributes">Horizontal Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_MIN_SAMPLE_RATE</li>
             <li>NISCOPE_ATTR_HORZ_MIN_NUM_PTS</li>
@@ -230,7 +230,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/trigger_attributes">Trigger Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_trigger_attributes">Trigger Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_TRIGGER_TYPE</li>
             <li>NISCOPE_ATTR_TRIGGER_SOURCE</li>
@@ -273,7 +273,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/clocking_attributes">Clocking Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_clocking_attributes">Clocking Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_INPUT_CLOCK_SOURCE</li>
             <li>NISCOPE_ATTR_REF_CLK_RATE</li>
@@ -289,7 +289,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/synchronization_attributes">Synchronization Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_synchronization_attributes">Synchronization Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_5V_OUT_OUTPUT_TERMINAL</li>
             <li>NISCOPE_ATTR_MASTER_ENABLE</li>
@@ -313,7 +313,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/acquisition_attributes">Acquisition Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_acquisition_attributes">Acquisition Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_BINARY_SAMPLE_WIDTH</li>
             <li>NISCOPE_ATTR_RESOLUTION</li>
@@ -335,7 +335,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/waveform_measurements_attributes">Waveform Measurements Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_waveform_measurements_attributes">Waveform Measurements Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_MEAS_OTHER_CHANNEL</li>
             <li>NISCOPE_ATTR_MEAS_ARRAY_GAIN</li>
@@ -367,7 +367,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/onboard_signal_processing_attributes">Onboard Signal Processing Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_onboard_signal_processing_attributes">Onboard Signal Processing Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_DDC_ENABLED</li>
             <li>NISCOPE_ATTR_DDC_DATA_PROCESSING_MODE</li>
@@ -384,7 +384,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/peer_to_peer_streaming_attributes">Peer To Peer Streaming Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_peer_to_peer_streaming_attributes">Peer To Peer Streaming Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_P2P_ENABLED</li>
             <li>NISCOPE_ATTR_P2P_CHANNELS_TO_STREAM</li>
@@ -410,7 +410,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/device_attributes">Device Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_device_attributes">Device Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_DEVICE_TEMPERATURE</li>
             <li>NISCOPE_ATTR_SERIAL_NUMBER</li>
@@ -421,7 +421,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/ivi_or_obsolete_attributes">Ivi Or Obsolete Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_ivi_or_obsolete_attributes">Ivi Or Obsolete Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_BANDWIDTH</li>
             <li>NISCOPE_ATTR_CACHE</li>
@@ -454,7 +454,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/instrument_capabilities_attributes">Instrument Capabilities Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_instrument_capabilities_attributes">Instrument Capabilities Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_MAX_RIS_RATE</li>
             <li>NISCOPE_ATTR_MAX_REAL_TIME_SAMPLING_RATE</li>
@@ -462,7 +462,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/if_digitizer_attributes">If Digitizer Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_if_digitizer_attributes">If Digitizer Attributes</a></summary>
           <ul>
             <li>NISCOPE_ATTR_DEVICE_NUMBER</li>
             <li>NISCOPE_ATTR_FETCH_INTERLEAVED_DATA</li>
