@@ -12,7 +12,7 @@
   <summary>C API Docs</summary>
   <blockquote>
     <details>
-      <summary>NI-SCOPE</summary>
+      <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_header">NI-SCOPE</a></summary>
       <blockquote>
         <details>
           <summary><a href="https://github.com/ni/grpc-device/wiki/niScope_setup_functions">Setup Functions</a></summary>
