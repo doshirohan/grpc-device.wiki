@@ -95,11 +95,9 @@ channel = grpc.secure_channel(serverAddress, creds)
 
 3. To establish a connection to a server configured for mutual TLS then call the `secure_channel(..)` method and set:
 
-   a. `root_certificates` to point to the server's self-signed certificate
-
-   b. `certificate_chain` to point to the client's self-signed certificate
-
-   c. `private_key` to point to the client's private key
+   - `root_certificates` to point to the server's self-signed certificate
+   - `certificate_chain` to point to the client's self-signed certificate
+   - `private_key` to point to the client's private key
    
 ```python
 root_cert = open('server_self_signed_crt.pem', 'rb').read()
