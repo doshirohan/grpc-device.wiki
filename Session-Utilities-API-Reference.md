@@ -14,6 +14,13 @@ The purpose of this page is to document the API functions defined for the `Sessi
    * **ReserveResponse** : _A response message containing a boolean indicating whether the reservation request succeeded._ 
 
       * **is_reserved** : _`true` if the set of client-defined resources was reserved and `false` otherwise._
+   
+   * **Status** : 
+      * **INVALID_ARGUMENT** : The `reservation_id` or `client_id` is empty.
+      * **ABORTED** : Another server operation call like `ResetServer` changed the server state while waiting to acquire the reservation.
+      * **CANCELLED** : The client requested cancellation.
+      * **FAILED_PRECONDITION** : The provided `client_id` already holds the reservation.
+      * **OK** : No errors occurred.
 
 ***
 
