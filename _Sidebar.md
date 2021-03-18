@@ -471,7 +471,7 @@
       </blockquote>
     </details>
     <details>
-      <summary>NI-SWITCH</summary>
+      <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_header">NI-SWITCH</a></summary>
       <blockquote>
         <details>
           <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_setup_functions">Setup Functions</a></summary>
