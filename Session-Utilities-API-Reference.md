@@ -49,13 +49,13 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ## ResetServer(ResetServerRequest)
 
-   _Resets the server to a default state with no reservations and no open sessions. Any clients waiting for a reservation will return and with the reservation request aborted._
+   _Resets the server to a default state with no reservations and no open sessions. Any clients waiting for a reservation will return with the reservation request aborted._
 
    * **ResetServerRequest** : _An empty request message._
 
    * **ResetServerResponse** : _A response message containing a boolean indicating whether the all of the server's reservations were released and all of the server's sessions were closed._ 
 
-      * **is_server_reset ** : _`true` all of the server's reservations were released and all of the server's sessions were closed. Otherwise,`false`._
+      * **is_server_reset** : _`true` all of the server's reservations were released and all of the server's sessions were closed. Otherwise,`false`._
 
 ***
 
