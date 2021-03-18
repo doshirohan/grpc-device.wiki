@@ -37,6 +37,10 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
       * **is_unreserved** : _`true` if the set of client-defined resources were released and `false` otherwise._
 
+   * **Status** : 
+      * **CANCELLED** : The client requested cancellation.
+      * **OK** : No errors occurred.
+
 ***
 
 ## IsReservedByClient(IsReservedByClientRequest)
@@ -51,6 +55,10 @@ The purpose of this page is to document the API functions defined for the `Sessi
    * **IsReservedByClientResponse** : _A response message containing a boolean indicating whether the set of client-defined resources is reserved by the specified client._ 
 
       * **is_reserved** : _`true` if the set of client-defined resources is reserved by the specified client and `false` otherwise._
+   
+   * **Status** : 
+      * **CANCELLED** : The client requested cancellation.
+      * **OK** : No errors occurred.
 
 ***
 
@@ -63,6 +71,10 @@ The purpose of this page is to document the API functions defined for the `Sessi
    * **ResetServerResponse** : _A response message containing a boolean indicating whether the all of the server's reservations were released and all of the server's sessions were closed._ 
 
       * **is_server_reset** : _`true` all of the server's reservations were released and all of the server's sessions were closed. Otherwise,`false`._
+
+   * **Status** : 
+      * **CANCELLED** : The client requested cancellation.
+      * **OK** : No errors occurred.
 
 ***
 
