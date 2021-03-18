@@ -55,15 +55,15 @@ The information in the remainder of this document applies to creating a gRPC cli
 5. Add module imports:
 
    a. Standard compiler:
-   ```
+   ```python
    import grpc
-   import niscope_pb2 as scope_types
-   import niscope_pb2_grpc as grpc_scope
+   import niscope_pb2 as niscope_types
+   import niscope_pb2_grpc as grpc_niscope
    ```
 
    b. Better Protobuf compiler:
-   ```
-   from grpc import niscope as scope_types
+   ```python
+   from grpc import niscope as niscope_types
    import asyncio
    from grpclib.client import Channel
    ```
