@@ -10,7 +10,7 @@ server_installation_folder/
 │   ├── client_self_signed_crt.pem
 │   ├── server_privatekey.pem
 │   └── server_self_signed_crt.pem
-├── core_server
+├── ni_grpc_device_server
 └── server_config.json
 ```
 
@@ -18,7 +18,7 @@ If a path to the configuration file is specified when starting the server then t
 
 ```
 server_installation_folder/
-└── core_server
+└── ni_grpc_device_server
 
 config_file_folder/
 ├── certs/
