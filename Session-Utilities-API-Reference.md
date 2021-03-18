@@ -10,7 +10,7 @@ The purpose of this page is to document the API functions defined for the `Sessi
 
 ## EnumerateDevices(EnumerateDevicesRequest)
 
-   _Provides a list of devices or chassis connected locally to the server._
+   _Provides a list of devices or chassis connected locally to the server. The [NI System Configuration API](https://www.ni.com/en-in/support/downloads/drivers/download.system-configuration.html) must be installed on the server machine to use this function. _
 
    * **EnumerateDevicesRequest** : _An empty request message._
 
