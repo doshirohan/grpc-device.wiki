@@ -1,6 +1,6 @@
 # Introduction
 
-Each supported driver API has a corresponding `.proto` file in a sub-folder containing the driver name. All driver sub-folders are located under the `generated` folder [here](https://github.com/ni/grpc-device/tree/main/generated).  The `.proto` file describes the API used by clients to interact with the `ni_grpc_device_server` and the NI device(s) connected to the server. See the NI-SCOPE example ([here](https://github.com/ni/grpc-device/tree/main/generated/niscope)). There is an additional `.proto` file that describes the Session Management API in the `source/protobuf`directory [here](https://github.com/ni/grpc-device/tree/main/source/protobuf). 
+Each supported driver API has a corresponding `.proto` file in a sub-folder containing the driver name. All driver sub-folders are located under the `generated` folder [here](https://github.com/ni/grpc-device/tree/main/generated).  The `.proto` file describes the API used by clients to interact with the `ni_grpc_device_server` and the NI device(s) connected to the server. For example, the `.proto` file for NI-SCOPE can be found ([here](https://github.com/ni/grpc-device/tree/main/generated/niscope)). There is an additional `.proto` file that describes the Session Management API in the `source/protobuf`directory [here](https://github.com/ni/grpc-device/tree/main/source/protobuf). 
 
 The information in the remainder of this document applies to creating a gRPC client in Python but gRPC also supports writing clients in additional languages. In order to create a client in languages other than Python:
 
@@ -21,11 +21,13 @@ The information in the remainder of this document applies to creating a gRPC cli
    ```
    > conda install grpcio-tools
    ```
-2. Determine whether to use the the standard proto compiler or the Better Protobuf compiler to generate the supporting files from each `.proto` file. The latter produces a more idiomatic version of the gRPC API. For more information refer to the Better Protobuf repository [here](https://github.com/danielgtaylor/python-betterproto). If using the Better Protobuf compiler then install the `betterproto` tools, otherwise skip to the next step:
+2. Determine whether to use the standard proto compiler or the Better Protobuf compiler to generate the supporting files from each `.proto` file. The latter produces a more idiomatic version of the gRPC API. For more information refer to the Better Protobuf repository [here](https://github.com/danielgtaylor/python-betterproto). If using the Better Protobuf compiler then install the `betterproto` tools, otherwise skip to the next step:
 
    ```
    > pip install "betterproto[compiler]"
    ```
+
+   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with oneofs. Only the last field in the oneof can be properly set without wrapper modification
 
 3. Generate the supporting files for each API required by the client:
 
