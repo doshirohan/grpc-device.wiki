@@ -105,7 +105,7 @@ client_key = open('client_privatekey.pem', 'rb').read()
 creds = grpc.ssl_channel_credentials(root_certificates=root_cert , private_key=client_key, certificate_chain=client_cert)
 channel = grpc.secure_channel(serverAddress, creds)
 ```
-**Note: ** When using the `grpclib.client` API with an API generated using `betterproto` the security configuration on the client side is different than the examples above. The `grpclib.client` API uses `SSLContext` from the Python `ssl` module. Below is an example configured for mutual TLS:
+**Note:** When using the `grpclib.client` API with an API generated using `betterproto` the security configuration on the client side is different than the examples above. The `grpclib.client` API uses `SSLContext` from the Python `ssl` module. Below is an example configured for mutual TLS:
 
 ```python
 ctx = ssl.SSLContext(ssl.PROTOCOL_TLS)
