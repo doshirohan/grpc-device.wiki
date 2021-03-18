@@ -91,3 +91,8 @@ The purpose of this page is to document the API functions defined for the `Sessi
          * **model**: _The device model._
          * **vendor**: _The device vendor._
          * **serial_number**: _The device serial number._
+
+   * **Status** : 
+      * **NOT_FOUND** : The System Configuration library was not found.
+      * **INTERNAL** : A System Configuration API operation failed.
+      * **OK** : No errors occurred.
