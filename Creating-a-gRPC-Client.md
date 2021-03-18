@@ -27,7 +27,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    > pip install "betterproto[compiler]"
    ```
 
-   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof`s. Only the last field in the `oneof` can be properly set without wrapper modification.
+   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof` types. The problem is that zero-value messages in a `oneof` group take priority based on order and overwrite other set values. Therefore, only the last field, the field that has '_raw` append to the name, can be properly set without wrapper modification.
 
 3. Generate the supporting files for each API required by the client:
 
