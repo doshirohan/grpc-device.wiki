@@ -6,7 +6,7 @@ This repo provides software capability that allows NI’s instrumentation to be 
 
 * Allows users to remotely control NI instrumentation through an API that mirrors NI's existing C driver API
 * The API is not built into each instrument driver and instead is a layer on top of the driver. As a result no driver install is needed on the client machine.
-* The client can be used on multiple platforms and users can use the API in their preferred programming language ([see list of gRPC language support](https://grpc.io/docs/languages/)).
+* The client can be used on multiple platforms and users can use the API in their preferred programming language ([see list of supported languages](https://grpc.io/docs/languages/)).
 
 The underlying technology used for network communication is the Google-invented, open-source, remote procedure technology called gRPC. Read more about gRPC [here](https://grpc.io/docs/what-is-grpc/introduction/).
 
