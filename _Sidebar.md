@@ -2,6 +2,8 @@
 
 ## [Home](https://github.com/ni/grpc-device/wiki)
 
+**[Creating and setting up a gRPC Server]**(https://github.com/ni/grpc-device#ni-device-grpc-server-and-client-apis)
+
 **[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
   
 **[Server SSL TLS Support](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support)**
