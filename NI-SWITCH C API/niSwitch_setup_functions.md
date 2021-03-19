@@ -202,7 +202,7 @@ Enable simulation by specifying the topology and setting the **simulate** parame
 |![](clipboard.png)|**Note**  To determine the names of the supported topologies for your switch device, expand the **Devices** book, and select the switch module you are using from the **Contents** tab of this help file. In the device overview, the Operation Modes table(s) lists all supported topology and software names for the switch module. |
 | :- | :- |
 
-| Constant Name | String Value |
+| Topology Constant Name | Topology String Value |
 | :- | :-|
 | NISWITCH_TOPOLOGY_CONFIGURED_TOPOLOGY | "Configured Topology" |
 | NISWITCH_TOPOLOGY_1127_1_WIRE_64X1_MUX | "1127/1-Wire 64x1 Mux" |
