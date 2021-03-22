@@ -10,7 +10,7 @@ server_installation_folder/
 │   ├── client_self_signed_crt.pem
 │   ├── server_privatekey.pem
 │   └── server_self_signed_crt.pem
-├── core_server
+├── ni_grpc_device_server
 └── server_config.json
 ```
 
@@ -18,7 +18,7 @@ If a path to the configuration file is specified when starting the server then t
 
 ```
 server_installation_folder/
-└── core_server
+└── ni_grpc_device_server
 
 config_file_folder/
 ├── certs/
@@ -94,9 +94,10 @@ channel = grpc.secure_channel(serverAddress, creds)
 ```
 
 3. To establish a connection to a server configured for mutual TLS then call the `secure_channel(..)` method and set:
-   a. `root_certificates` to point to the server's self-signed certificate
-   b. `certificate_chain` to point to the client's self-signed certificate
-   c. `private_key` to point to the client's private key
+
+   - `root_certificates` to point to the server's self-signed certificate
+   - `certificate_chain` to point to the client's self-signed certificate
+   - `private_key` to point to the client's private key
    
 ```python
 root_cert = open('server_self_signed_crt.pem', 'rb').read()
@@ -125,7 +126,7 @@ channel = Channel(host="localhost", port=31763, ssl=ctx)
 E0301 12:10:55.011000000  1136 ssl_transport_security.cc:1455] Handshake failed with fatal error SSL_ERROR_SSL: error:100000c0:SSL routines:OPENSSL_internal:PEER_DID_NOT_RETURN_A_CERTIFICATE.
 ```
 
-3. One common error state occurs when a client creates a channel for a configuration different from the server. For example, the server might be configured for mutual TLS and the client configures an insecure channel (no security) or server-side TLS (no client certificate specified). In this case the client will typically see an `UNAVAILABLE` error status on the first RPC call. The gRPC conneciton utilizes lazy intialization and therefore the connection isn't established until the first RPC called is made. Below is an example call stack from a Python client:
+3. One common error state occurs when a client creates a channel for a configuration different from the server. For example, the server might be configured for mutual TLS and the client configures an insecure channel (no security) or server-side TLS (no client certificate specified). In this case the client will typically see an `UNAVAILABLE` error status on the first RPC call. The gRPC connection utilizes lazy intialization and therefore the connection isn't established until the first RPC called is made. Below is an example call stack from a Python client:
 
 ```
 <class 'grpc._channel._InactiveRpcError'>

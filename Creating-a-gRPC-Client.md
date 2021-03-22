@@ -1,6 +1,6 @@
 # Introduction
 
-Each supported driver API has a corresponding `.proto` file in a sub-folder containing the driver name. All driver sub-folders are located under the `generated` folder [here](https://github.com/ni/grpc-device/tree/main/generated).  The `.proto` file describes the API used by clients to interact with the `ni_grpc_device_server` and the NI device(s) connected to the server. For example, the `.proto` file for NI-SCOPE can be found ([here](https://github.com/ni/grpc-device/tree/main/generated/niscope)). There is an additional `.proto` file that describes the Session Management API in the `source/protobuf`directory [here](https://github.com/ni/grpc-device/tree/main/source/protobuf). 
+Each supported driver API has a corresponding `.proto` file in a sub-folder containing the driver name. All driver sub-folders are located under the `generated` folder [here](https://github.com/ni/grpc-device/tree/main/generated).  The `.proto` file describes the API used by clients to interact with the `ni_grpc_device_server` and the NI device(s) connected to the server. For example, the `.proto` file for NI-SCOPE can be found ([here](https://github.com/ni/grpc-device/tree/main/generated/niscope)). There is [an additional `.proto` file](https://github.com/ni/grpc-device/blob/main/source/protobuf/session.proto) that describes the [Session Utilities API](https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference).
 
 The information in the remainder of this document applies to creating a gRPC client in Python but gRPC also supports writing clients in additional languages. In order to create a client in languages other than Python:
 
@@ -27,7 +27,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    > pip install "betterproto[compiler]"
    ```
 
-   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof`s. Only the last field in the `oneof` can be properly set without wrapper modification.
+   **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof` types. The problem is that zero-value messages in a `oneof` group take priority based on order and overwrite other set values. Therefore, only the last field, the field that has '_raw` appended to the name, can be properly set without wrapper modification.
 
 3. Generate the supporting files for each API required by the client:
 
@@ -36,7 +36,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    > python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_out=. --grpc_python_out=. .\niscope.proto
    ```
 
-   Output for NI-Scope example are `niscope_pb2.py` and `niscope_pb2_grpc.py`.
+   Output for NI-SCOPE will be `niscope_pb2.py` and `niscope_pb2_grpc.py`.
 
    b. Better Protobuf compiler
    ```
@@ -55,15 +55,15 @@ The information in the remainder of this document applies to creating a gRPC cli
 5. Add module imports:
 
    a. Standard compiler:
-   ```
+   ```python
    import grpc
-   import niscope_pb2 as scope_types
-   import niscope_pb2_grpc as grpc_scope
+   import niscope_pb2 as niscope_types
+   import niscope_pb2_grpc as grpc_niscope
    ```
 
    b. Better Protobuf compiler:
-   ```
-   from grpc import niscope as scope_types
+   ```python
+   from grpc import niscope as niscope_types
    import asyncio
    from grpclib.client import Channel
    ```
