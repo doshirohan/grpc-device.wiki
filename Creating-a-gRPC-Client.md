@@ -31,14 +31,14 @@ The information in the remainder of this document applies to creating a gRPC cli
 
 3. Generate the supporting files for each API required by the client:
 
-   a. Standard compiler:
+   a. **Standard compiler:**
    ```
    > python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_out=. --grpc_python_out=. .\niscope.proto
    ```
 
    Output for NI-SCOPE will be `niscope_pb2.py` and `niscope_pb2_grpc.py`.
 
-   b. Better Protobuf compiler
+   b. **Better Protobuf compiler:**
    ```
    >  python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_betterproto_out=. --grpc_python_out=. .\niscope.proto
    ```
@@ -71,3 +71,15 @@ The information in the remainder of this document applies to creating a gRPC cli
 6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
 
 7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
+
+# Converting C API Clients to gRPC Clients
+The gRPC API is based on the C APIs for each supported driver. Applications developed against the C APIs can be converted to use the gRPC API
+taking into account the following considerations:
+1. Each of the functions in the C header have a corresponding RPC service method in the `.proto` file.<br>
+   Example: the `niScope_InitWithOptions` function defined in `niScope.h` corresponds to the `InitWithOptions` method on the `NiScope` service in `niscope.proto`.
+2. Each RPC method accepts a `Request` and `Response` protobuf message where the fields of the `Request` correspond to the input parameters of the C function and the fields of the `Response` message correspond to the return value and output parameters in the C function.
+   - Input parameters related to the size of output arrays may be omitted from the request message.
+   - Initialization functions can accept an additional session name which can be used to enable multiple clients to share a single session to a device.
+3. Many of the constants defined in the C header are grouped into to enums in the `.proto` file. These enum types are used in the request message fields to which those values apply.
+   - The request messages that use enum types will also have a `_raw` field that can be set to the raw numeric or string value. This allows a client to specify values other than those included in the enum.
+   - The `value` fields in the request messages for variations of `GetAttribute` and `SetAttribute` do not use enum types. For integer attributes, clients such as C++ and Python can set the `value` field of the request message directly to the enum value that applies.
