@@ -78,7 +78,7 @@ taking into account the following considerations:
 1. Each of the functions in the C header have a corresponding RPC service method in the `.proto` file.<br>
    Example: the `niScope_InitWithOptions` function defined in `niScope.h` corresponds to the `InitWithOptions` method on the `NiScope` service in `niscope.proto`.
 2. Each RPC method accepts a `Request` and `Response` protobuf message where the fields of the `Request` correspond to the input parameters of the C function and the fields of the `Response` message correspond to the return value and output parameters in the C function.
-   - Input parameters related to the size of output arrays may be omitted from the request message.
+   - Input parameters related to the size of output arrays and strings may be omitted from the request message.
    - Initialization functions can accept an additional session name which can be used to enable multiple clients to share a single session to a device.
 3. Many of the constants defined in the C header are grouped into to enums in the `.proto` file. These enum types are used in the request message fields to which those values apply.
    - The request messages that use enum types will also have a `_raw` field that can be set to the raw numeric or string value. This allows a client to specify values other than those included in the enum.
