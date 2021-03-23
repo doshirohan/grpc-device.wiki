@@ -68,7 +68,7 @@ Example commands ran from directory containing example file as organized in the 
 
    b. Better Protobuf compiler:
    ```python
-   from grpc import niscope as niscope_types
+   from nidevice import niscope_grpc
    import asyncio
    from grpclib.client import Channel
    ```
