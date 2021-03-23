@@ -51,7 +51,7 @@ Example commands ran from directory containing example file as organized in the 
    In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
    used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrate generation on Windows but you can adjust 
    the path delimiters as needed for the platform being used. The driver `.proto` files reference the `session.proto` file and therefore the path to that 
-  file must also be specified.
+  file must also be specified, if in separate directory.
 
 4. Copy the output files (and folder) from the Step 3 to the folder containing the python client.
 
