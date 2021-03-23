@@ -24,26 +24,29 @@ The information in the remainder of this document applies to creating a gRPC cli
 2. Determine whether to use the standard proto compiler or the Better Protobuf compiler to generate the supporting files from each `.proto` file. The latter produces a more idiomatic version of the gRPC API. For more information refer to the Better Protobuf repository [here](https://github.com/danielgtaylor/python-betterproto). If using the Better Protobuf compiler then install the `betterproto` tools, otherwise skip to the next step:
 
    ```
-   > pip install "betterproto[compiler]"
+   > pip install --pre "betterproto[compiler]"
    ```
 
    **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof` types. The problem is that zero-value messages in a `oneof` group take priority based on order and overwrite other set values. Therefore, only the last field, the field that has '_raw` appended to the name, can be properly set without wrapper modification.
 
 3. Generate the supporting files for each API required by the client:
+Example commands ran from directory containing example file as organized in the client release
 
    a. **Standard compiler:**
    ```
-   > python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_out=. --grpc_python_out=. .\niscope.proto
+   > python -m grpc_tools.protoc -I="..\..\proto" --python_out=. --grpc_python_out=. session.proto
+   > python -m grpc_tools.protoc -I="..\..\proto" --python_out=. --grpc_python_out=. niscope.proto
    ```
 
-   Output for NI-SCOPE will be `niscope_pb2.py` and `niscope_pb2_grpc.py`.
+   Output for NI-SCOPE will be `session_pb2.py`, `session_pb2_grpc.py`, `niscope_pb2.py`, and `niscope_pb2_grpc.py`.
 
    b. **Better Protobuf compiler:**
    ```
-   >  python -m grpc_tools.protoc -I="..\..\source\protobuf" -I. --python_betterproto_out=. --grpc_python_out=. .\niscope.proto
+   >  python -m grpc_tools.protoc -I="..\..\proto" --python_betterproto_out=. --grpc_python_out=. session.proto
+   >  python -m grpc_tools.protoc -I="..\..\proto" --python_betterproto_out=. --grpc_python_out=. niscope.proto
    ```
    
-   Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, and a `grpc` folder.
+   Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, `session_pb2_grpc.py`, and a `grpc` folder.
 
    In the example above each command is executed from the folder containing the referenced `.proto` file. The directory containing the proto file being 
    used as well as path(s) to any imports must be specified using the `-I` flag. The examples above demonstrate generation on Windows but you can adjust 
