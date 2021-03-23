@@ -42,8 +42,10 @@ Example commands ran from directory containing example file as organized in the 
 
    b. **Better Protobuf compiler:**
    ```
-   >  python -m grpc_tools.protoc -I="..\..\proto" --python_betterproto_out=. --grpc_python_out=. session.proto
-   >  python -m grpc_tools.protoc -I="..\..\proto" --python_betterproto_out=. --grpc_python_out=. niscope.proto
+   >  mkdir nidevice
+   >  cd nidevice
+   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. --grpc_python_out=. session.proto
+   >  python -m grpc_tools.protoc -I="..\..\..\proto" --python_betterproto_out=. --grpc_python_out=. niscope.proto
    ```
    
    Output for NI-SCOPE will be `__init__.py`, `niscope_pb2_grpc.py`, `session_pb2_grpc.py`, and a `grpc` folder.
