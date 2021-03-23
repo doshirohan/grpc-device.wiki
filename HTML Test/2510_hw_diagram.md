@@ -10,7 +10,7 @@
 <h1>NI PXI-2510 Hardware Diagram</h1>
 <p class="Body">The following figure shows the hardware diagram for the NI&nbsp;PXI-2510.</p>
 
-<p class="Anchor"><img src="noloc_2510_hw_diagram.gif"></p>
+<p class="Anchor"><img src="../images/noloc_2510_hw_diagram.gif"></p>
 
 <p class="Body">The following table lists relay names for the NI PXI-2510.</p>
 
