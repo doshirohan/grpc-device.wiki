@@ -465,7 +465,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-If-Digitizer-Attributes">If Digitizer Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IF-Digitizer-Attributes">IF Digitizer Attributes</a></summary>
           <ul>
             <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-If-Digitizer-Attributes#NISCOPE_ATTR_DEVICE_NUMBER">NISCOPE_ATTR_DEVICE_NUMBER</a></li>
             <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-If-Digitizer-Attributes#NISCOPE_ATTR_FETCH_INTERLEAVED_DATA">NISCOPE_ATTR_FETCH_INTERLEAVED_DATA</a></li>
