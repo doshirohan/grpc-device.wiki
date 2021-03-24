@@ -1,4 +1,4 @@
-# Ivi Compliance Or Obsolete Functions
+# IVI Compliance Or Obsolete Functions
   - [**niScope\_ClearError**](#niScope_ClearError)
   - [**niScope\_ClearInterchangeWarnings**](#niScope_ClearInterchangeWarnings)
   - [**niScope\_ConfigureAcquisitionRecord**](#niScope_ConfigureAcquisitionRecord)
