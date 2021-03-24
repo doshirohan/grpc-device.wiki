@@ -146,6 +146,8 @@ com0->ch0; com0->ch1; com0->ch2;
 
 Refer to Scan Lists) for more information on scan list syntax.
 
+**Note** : To determine the scan list for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.
+
 To see the status of the scan, call either niSwitch_IsScanning or niSwitch_WaitForScanComplete. Use the niSwitch_ConfigureScanTrigger function to configure the scan trigger. Use the niSwitch_InitiateScan function to start the scan.
 ## **Parameters**
 
