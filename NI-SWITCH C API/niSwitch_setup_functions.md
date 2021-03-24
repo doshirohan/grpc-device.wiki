@@ -199,7 +199,7 @@ Enable simulation by specifying the topology and setting the **simulate** parame
 | :- | :- | :- |
 |**topology**|ViConstString|Pass the topology name you want to use for the switch you specify with the **resourceName** parameter. You can also pass NISWITCH\_TOPOLOGY\_CONFIGURED\_TOPOLOGY to use the last topology that was configured for the device in MAX. |
 
-|![](clipboard.png)|**Note**  To determine the names of the supported topologies for your switch device, expand the **Devices** book, and select the switch module you are using from the **Contents** tab of this help file. In the device overview, the Operation Modes table(s) lists all supported topology and software names for the switch module. |
+|![](clipboard.png)|**Note**  To determine the names of the supported topologies for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file. In the device overview, the Operation Modes table(s) lists all supported topology and software names for the switch module. |
 | :- | :- |
 
 | Topology Constant Name | Topology String Value |
