@@ -37,6 +37,8 @@ Refer to Relay Count) to determine if the switch module supports relay counting.
 |**vi**|ViSession|A particular NI-SWITCH session established with niSwitch_InitWithTopology, niSwitch_InitWithOptions, or niSwitch_init and used for all subsequent NI-SWITCH calls.|
 |**relayName**|ViConstString|Name of the relay. Refer to Devices) for a list of valid relay names for the switch module.<br><br>Examples of valid relay names:<br><br>ch0, ab0, 1wire, hlselect|
 |**relayCount**|ViInt32|The number of relay cycles.|
+|![](clipboard.png)|**Note**  To determine the names of the valid relay name for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.|
+| :- | :- |
 ## **Related Information**
 - niSwitch_GetRelayName
 # **niSwitch\_GetRelayPosition**
