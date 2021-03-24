@@ -30,7 +30,8 @@ The information in the remainder of this document applies to creating a gRPC cli
    **Note:** The Better Protobuf compiler has a bug generating helpers for gRPC messages with `oneof` types. The problem is that zero-value messages in a `oneof` group take priority based on order and overwrite other set values. Therefore, only the last field, the field that has '_raw` appended to the name, can be properly set without wrapper modification.
 
 3. Generate the supporting files for each API required by the client:
-Example commands ran from directory containing example file as organized in the client release
+
+   Example commands ran from directory containing example file as organized in the client release
 
    a. **Standard compiler:**
    ```
