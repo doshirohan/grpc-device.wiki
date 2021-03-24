@@ -30,6 +30,9 @@ ViStatus niSwitch\_GetRelayCount (ViSession vi, ViConstString relayName, ViI
 Returns the number of times the relay has changed from closed to open. Relay count is useful for tracking relay lifetime and usage. Call niSwitch_WaitForDebounce before niSwitch\_GetRelayCount to ensure an accurate count.
 
 Refer to Relay Count) to determine if the switch module supports relay counting. 
+
+**Note** : To determine the names of the valid relay name for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.
+
 ## **Parameters**
 
 |**Name**|**Type**|**Description**|
@@ -37,8 +40,7 @@ Refer to Relay Count) to determine if the switch module supports relay counting.
 |**vi**|ViSession|A particular NI-SWITCH session established with niSwitch_InitWithTopology, niSwitch_InitWithOptions, or niSwitch_init and used for all subsequent NI-SWITCH calls.|
 |**relayName**|ViConstString|Name of the relay. Refer to Devices) for a list of valid relay names for the switch module.<br><br>Examples of valid relay names:<br><br>ch0, ab0, 1wire, hlselect|
 |**relayCount**|ViInt32|The number of relay cycles.|
-| :- | :- |
-|![](clipboard.png)|**Note**  To determine the names of the valid relay name for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.|
+
 ## **Related Information**
 - niSwitch_GetRelayName
 # **niSwitch\_GetRelayPosition**
@@ -47,6 +49,8 @@ Refer to Relay Count) to determine if the switch module supports relay counting.
 ViStatus niSwitch\_GetRelayPosition (ViSession vi, ViConstString relayName, ViInt32\* relayPosition);
 ## **Purpose**
 Returns the relay position for the relay specified in the **relayName** parameter.
+
+**Note** : To determine the names of the valid relay name for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.
 ## **Parameters**
 
 |**Name**|**Type**|**Description**|
@@ -65,6 +69,8 @@ ViStatus niSwitch\_RelayControl (ViSession vi, ViConstString relayNames, ViI
 Controls individual relays of the switch. When controlling individual relays, the protection offered by setting the usage of source channels and configuration channels, and by enabling or disabling analog bus sharing) on the NI SwitchBlock, does not apply. 
 
 Refer to Devices) to determine if the switch supports individual relay control).
+
+**Note** : To determine the names of the valid relay name for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.
 ## **Parameters**
 
 |**Name**|**Type**|**Description**|
