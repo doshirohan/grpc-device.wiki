@@ -11,7 +11,7 @@
 **[Session Utilities API Reference](https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference)**
 
 <details>
-  <summary>C API Docs</summary>
+  <summary><a href="https://github.com/ni/grpc-device/wiki/C-API-Documentation">C API Docs</a></summary>
   <blockquote>
     <!--  --------------NI-SCOPE details block------------------- -->
     <details>
