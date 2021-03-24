@@ -1,23 +1,21 @@
 # Scan Functions
   - [**niSwitch\_SendSoftwareTrigger**](#niSwitch_SendSoftwareTrigger)
-  - [**niSwitch\_ConfigureScanList**](#niSwitch_ConfigureScanList)
-  - [**niSwitch\_SetContinuousScan**](#niSwitch_SetContinuousScan)
-  - [**niSwitch\_InitiateScan**](#niSwitch_InitiateScan)
+  - [**niSwitch\_WaitForScanComplete**](#niSwitch_WaitForScanComplete)
   - [**niSwitch\_Scan**](#niSwitch_Scan)
   - [**niSwitch\_AbortScan**](#niSwitch_AbortScan)
-  - [**niSwitch\_IsScanning**](#niSwitch_IsScanning)
-  - [**niSwitch\_RouteTriggerInput**](#niSwitch_RouteTriggerInput)
   - [**niSwitch\_ConfigureScanTrigger**](#niSwitch_ConfigureScanTrigger)
+  - [**niSwitch\_RouteTriggerInput**](#niSwitch_RouteTriggerInput)
+  - [**niSwitch\_IsScanning**](#niSwitch_IsScanning)
+  - [**niSwitch\_InitiateScan**](#niSwitch_InitiateScan)
+  - [**niSwitch\_SetContinuousScan**](#niSwitch_SetContinuousScan)
   - [**niSwitch\_RouteScanAdvancedOutput**](#niSwitch_RouteScanAdvancedOutput)
-  - [**niSwitch\_WaitForScanComplete**](#niSwitch_WaitForScanComplete)
+  - [**niSwitch\_ConfigureScanList**](#niSwitch_ConfigureScanList)
 # **niSwitch\_Scan**
 ## **Specific Function** 
 ## **C Function Prototype**
 ViStatus niSwitch\_Scan (ViSession vi, ViConstString scanlist, ViInt16 initiation);
 ## **Purpose**
 Takes the scan list provided, programs the switching hardware and initiates the scan. Once initiation is complete, the operation will return. The scan list itself is comprised of a list of channel connections separated by semicolons. For example, the following scan list would scan the first three channels of a multiplexer. Example: com0->ch0; com0->ch1; com0->ch2;. Refer to scan lists) for additional information. To see the status of the scan, you can call either niSwitch_IsScanning or niSwitch_WaitForScanComplete. Use the niSwitch_ConfigureScanTrigger function to configure the scan trigger. Use the niSwitch_AbortScan function to stop the scan if you are in continuous scan mode (Refer to niSwitch_SetContinuousScan); otherwise the scan halts automatically when the end of the scan list is reached. For reference, this operation is equivalent to calling niSwitch_ConfigureScanList and niSwitch_InitiateScan.
-
-**Note** : To determine the scan list for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.
 ## **Parameters**
 
 |**Name**|**Type**|**Description**|
@@ -145,8 +143,6 @@ The scan list is comprised of a list of channel connections separated by semicol
 com0->ch0; com0->ch1; com0->ch2;
 
 Refer to Scan Lists) for more information on scan list syntax.
-
-**Note** : To determine the scan list for your switch device, select the **[Devices](https://zone.ni.com/reference/en-XX/help/375472H-01/)** tab from the **Contents**, and select the switch module you are using from the list in this help file.
 
 To see the status of the scan, call either niSwitch_IsScanning or niSwitch_WaitForScanComplete. Use the niSwitch_ConfigureScanTrigger function to configure the scan trigger. Use the niSwitch_InitiateScan function to start the scan.
 ## **Parameters**

@@ -165,31 +165,31 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions">Ivi Compliance Or Obsolete Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions">IVI Compliance Or Obsolete Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ClearError">niScope_ClearError</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ClearInterchangeWarnings">niScope_ClearInterchangeWarnings</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureAcquisitionRecord">niScope_ConfigureAcquisitionRecord</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureChannel">niScope_ConfigureChannel</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureEdgeTriggerSource">niScope_ConfigureEdgeTriggerSource</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureRefLevels">niScope_ConfigureRefLevels</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureTrigger">niScope_ConfigureTrigger</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureTriggerCoupling">niScope_ConfigureTriggerCoupling</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureTriggerOutput">niScope_ConfigureTriggerOutput</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureTVTriggerLineNumber">niScope_ConfigureTVTriggerLineNumber</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ConfigureTVTriggerSource">niScope_ConfigureTVTriggerSource</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_error_message">niScope_error_message</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_error_query">niScope_error_query</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_FetchWaveform">niScope_FetchWaveform</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_FetchWaveformMeasurement">niScope_FetchWaveformMeasurement</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_GetChannelName">niScope_GetChannelName</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_GetNextCoercionRecord">niScope_GetNextCoercionRecord</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_GetNextInterchangeWarning">niScope_GetNextInterchangeWarning</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_IsInvalidWfmElement">niScope_IsInvalidWfmElement</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ReadWaveform">niScope_ReadWaveform</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ReadWaveformMeasurement">niScope_ReadWaveformMeasurement</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_ResetInterchangeCheck">niScope_ResetInterchangeCheck</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Compliance-Or-Obsolete-Functions#niScope_SendSWTrigger">niScope_SendSWTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ClearError">niScope_ClearError</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ClearInterchangeWarnings">niScope_ClearInterchangeWarnings</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureAcquisitionRecord">niScope_ConfigureAcquisitionRecord</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureChannel">niScope_ConfigureChannel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureEdgeTriggerSource">niScope_ConfigureEdgeTriggerSource</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureRefLevels">niScope_ConfigureRefLevels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTrigger">niScope_ConfigureTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTriggerCoupling">niScope_ConfigureTriggerCoupling</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTriggerOutput">niScope_ConfigureTriggerOutput</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTVTriggerLineNumber">niScope_ConfigureTVTriggerLineNumber</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTVTriggerSource">niScope_ConfigureTVTriggerSource</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_error_message">niScope_error_message</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_error_query">niScope_error_query</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_FetchWaveform">niScope_FetchWaveform</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_FetchWaveformMeasurement">niScope_FetchWaveformMeasurement</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_GetChannelName">niScope_GetChannelName</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_GetNextCoercionRecord">niScope_GetNextCoercionRecord</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_GetNextInterchangeWarning">niScope_GetNextInterchangeWarning</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_IsInvalidWfmElement">niScope_IsInvalidWfmElement</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ReadWaveform">niScope_ReadWaveform</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ReadWaveformMeasurement">niScope_ReadWaveformMeasurement</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ResetInterchangeCheck">niScope_ResetInterchangeCheck</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_SendSWTrigger">niScope_SendSWTrigger</a></li>
           </ul>
         </details>
         <details>
@@ -424,36 +424,36 @@
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes">Ivi Or Obsolete Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes">IVI Or Obsolete Attributes</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_BANDWIDTH">NISCOPE_ATTR_BANDWIDTH</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_CACHE">NISCOPE_ATTR_CACHE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_CHANNEL_COUNT">NISCOPE_ATTR_CHANNEL_COUNT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_DRIVER_SETUP">NISCOPE_ATTR_DRIVER_SETUP</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_GROUP_CAPABILITIES">NISCOPE_ATTR_GROUP_CAPABILITIES</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_INSTRUMENT_FIRMWARE_REVISION">NISCOPE_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_INSTRUMENT_MANUFACTURER">NISCOPE_ATTR_INSTRUMENT_MANUFACTURER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_INSTRUMENT_MODEL">NISCOPE_ATTR_INSTRUMENT_MODEL</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_INTERCHANGE_CHECK">NISCOPE_ATTR_INTERCHANGE_CHECK</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_LOGICAL_NAME">NISCOPE_ATTR_LOGICAL_NAME</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_HIGH_REF">NISCOPE_ATTR_MEAS_HIGH_REF</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_LOW_REF">NISCOPE_ATTR_MEAS_LOW_REF</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_MID_REF">NISCOPE_ATTR_MEAS_MID_REF</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_PERCENTAGE_METHOD">NISCOPE_ATTR_MEAS_PERCENTAGE_METHOD</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_REF_LEVEL_UNITS">NISCOPE_ATTR_MEAS_REF_LEVEL_UNITS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_NUM_CHANNELS">NISCOPE_ATTR_NUM_CHANNELS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_QUERY_INSTRUMENT_STATUS">NISCOPE_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_RANGE_CHECK">NISCOPE_ATTR_RANGE_CHECK</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_RECORD_COERCIONS">NISCOPE_ATTR_RECORD_COERCIONS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_RESOURCE_DESCRIPTOR">NISCOPE_ATTR_RESOURCE_DESCRIPTOR</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SIMULATE">NISCOPE_ATTR_SIMULATE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NISCOPE_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_PREFIX">NISCOPE_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_REVISION">NISCOPE_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_VENDOR">NISCOPE_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Ivi-Or-Obsolete-Attributes#NISCOPE_ATTR_SUPPORTED_INSTRUMENT_MODELS">NISCOPE_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_BANDWIDTH">NISCOPE_ATTR_BANDWIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_CACHE">NISCOPE_ATTR_CACHE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_CHANNEL_COUNT">NISCOPE_ATTR_CHANNEL_COUNT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_DRIVER_SETUP">NISCOPE_ATTR_DRIVER_SETUP</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_GROUP_CAPABILITIES">NISCOPE_ATTR_GROUP_CAPABILITIES</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_INSTRUMENT_FIRMWARE_REVISION">NISCOPE_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_INSTRUMENT_MANUFACTURER">NISCOPE_ATTR_INSTRUMENT_MANUFACTURER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_INSTRUMENT_MODEL">NISCOPE_ATTR_INSTRUMENT_MODEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_INTERCHANGE_CHECK">NISCOPE_ATTR_INTERCHANGE_CHECK</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_LOGICAL_NAME">NISCOPE_ATTR_LOGICAL_NAME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_HIGH_REF">NISCOPE_ATTR_MEAS_HIGH_REF</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_LOW_REF">NISCOPE_ATTR_MEAS_LOW_REF</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_MID_REF">NISCOPE_ATTR_MEAS_MID_REF</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_PERCENTAGE_METHOD">NISCOPE_ATTR_MEAS_PERCENTAGE_METHOD</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_MEAS_REF_LEVEL_UNITS">NISCOPE_ATTR_MEAS_REF_LEVEL_UNITS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_NUM_CHANNELS">NISCOPE_ATTR_NUM_CHANNELS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_QUERY_INSTRUMENT_STATUS">NISCOPE_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_RANGE_CHECK">NISCOPE_ATTR_RANGE_CHECK</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_RECORD_COERCIONS">NISCOPE_ATTR_RECORD_COERCIONS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_RESOURCE_DESCRIPTOR">NISCOPE_ATTR_RESOURCE_DESCRIPTOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SIMULATE">NISCOPE_ATTR_SIMULATE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NISCOPE_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NISCOPE_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_PREFIX">NISCOPE_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_REVISION">NISCOPE_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SPECIFIC_DRIVER_VENDOR">NISCOPE_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTR_SUPPORTED_INSTRUMENT_MODELS">NISCOPE_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
           </ul>
         </details>
         <details>
@@ -475,239 +475,239 @@
     </details>
     <!--  --------------NI-SWITCH details block------------------- -->
     <details>
-      <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_header">NI-SWITCH</a></summary>
+      <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-C-Function-Reference">NI-SWITCH</a></summary>
       <blockquote>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_setup_functions">Setup Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions">Setup Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_setup_functions#niSwitch_init">niSwitch_init</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_setup_functions#niSwitch_close">niSwitch_close</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_setup_functions#niSwitch_InitWithTopology">niSwitch_InitWithTopology</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_setup_functions#niSwitch_InitWithOptions">niSwitch_InitWithOptions</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions#niSwitch_close">niSwitch_close</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions#niSwitch_InitWithOptions">niSwitch_InitWithOptions</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions#niSwitch_init">niSwitch_init</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions#niSwitch_InitWithTopology">niSwitch_InitWithTopology</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions">Attribute Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions">Attribute Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_GetAttributeViSession">niSwitch_GetAttributeViSession</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_SetAttributeViSession">niSwitch_SetAttributeViSession</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_SetAttributeViString">niSwitch_SetAttributeViString</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_CheckAttributeViSession">niSwitch_CheckAttributeViSession</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_CheckAttributeViReal64">niSwitch_CheckAttributeViReal64</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_GetAttributeViString">niSwitch_GetAttributeViString</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_CheckAttributeViInt32">niSwitch_CheckAttributeViInt32</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_GetAttributeViInt32">niSwitch_GetAttributeViInt32</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_CheckAttributeViString">niSwitch_CheckAttributeViString</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_CheckAttributeViBoolean">niSwitch_CheckAttributeViBoolean</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_SetAttributeViInt32">niSwitch_SetAttributeViInt32</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_GetAttributeViReal64">niSwitch_GetAttributeViReal64</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_SetAttributeViBoolean">niSwitch_SetAttributeViBoolean</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_SetAttributeViReal64">niSwitch_SetAttributeViReal64</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_attribute_functions#niSwitch_GetAttributeViBoolean">niSwitch_GetAttributeViBoolean</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_SetAttributeViBoolean">niSwitch_SetAttributeViBoolean</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_SetAttributeViInt32">niSwitch_SetAttributeViInt32</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_GetAttributeViBoolean">niSwitch_GetAttributeViBoolean</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_GetAttributeViReal64">niSwitch_GetAttributeViReal64</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_CheckAttributeViString">niSwitch_CheckAttributeViString</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_SetAttributeViReal64">niSwitch_SetAttributeViReal64</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_GetAttributeViInt32">niSwitch_GetAttributeViInt32</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_CheckAttributeViReal64">niSwitch_CheckAttributeViReal64</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_CheckAttributeViSession">niSwitch_CheckAttributeViSession</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_CheckAttributeViBoolean">niSwitch_CheckAttributeViBoolean</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_CheckAttributeViInt32">niSwitch_CheckAttributeViInt32</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_SetAttributeViString">niSwitch_SetAttributeViString</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_SetAttributeViSession">niSwitch_SetAttributeViSession</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_GetAttributeViString">niSwitch_GetAttributeViString</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Attribute-Functions#niSwitch_GetAttributeViSession">niSwitch_GetAttributeViSession</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions">Route Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions">Route Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_DisconnectAll">niSwitch_DisconnectAll</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_ConnectMultiple">niSwitch_ConnectMultiple</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_Connect">niSwitch_Connect</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_WaitForDebounce">niSwitch_WaitForDebounce</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_GetPath">niSwitch_GetPath</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_Disconnect">niSwitch_Disconnect</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_CanConnect">niSwitch_CanConnect</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_IsDebounced">niSwitch_IsDebounced</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_SetPath">niSwitch_SetPath</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_route_functions#niSwitch_DisconnectMultiple">niSwitch_DisconnectMultiple</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_IsDebounced">niSwitch_IsDebounced</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_Connect">niSwitch_Connect</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_ConnectMultiple">niSwitch_ConnectMultiple</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_GetPath">niSwitch_GetPath</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_DisconnectAll">niSwitch_DisconnectAll</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_SetPath">niSwitch_SetPath</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_CanConnect">niSwitch_CanConnect</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_WaitForDebounce">niSwitch_WaitForDebounce</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_DisconnectMultiple">niSwitch_DisconnectMultiple</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Route-Functions#niSwitch_Disconnect">niSwitch_Disconnect</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions">Scan Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions">Scan Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_InitiateScan">niSwitch_InitiateScan</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_WaitForScanComplete">niSwitch_WaitForScanComplete</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_AbortScan">niSwitch_AbortScan</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_ConfigureScanList">niSwitch_ConfigureScanList</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_SetContinuousScan">niSwitch_SetContinuousScan</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_Scan">niSwitch_Scan</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_RouteTriggerInput">niSwitch_RouteTriggerInput</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_SendSoftwareTrigger">niSwitch_SendSoftwareTrigger</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_ConfigureScanTrigger">niSwitch_ConfigureScanTrigger</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_RouteScanAdvancedOutput">niSwitch_RouteScanAdvancedOutput</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scan_functions#niSwitch_IsScanning">niSwitch_IsScanning</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_SendSoftwareTrigger">niSwitch_SendSoftwareTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_WaitForScanComplete">niSwitch_WaitForScanComplete</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_Scan">niSwitch_Scan</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_AbortScan">niSwitch_AbortScan</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_ConfigureScanTrigger">niSwitch_ConfigureScanTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_RouteTriggerInput">niSwitch_RouteTriggerInput</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_IsScanning">niSwitch_IsScanning</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_InitiateScan">niSwitch_InitiateScan</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_SetContinuousScan">niSwitch_SetContinuousScan</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_RouteScanAdvancedOutput">niSwitch_RouteScanAdvancedOutput</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scan-Functions#niSwitch_ConfigureScanList">niSwitch_ConfigureScanList</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_relay_functions">Relay Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Relay-Functions">Relay Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_relay_functions#niSwitch_RelayControl">niSwitch_RelayControl</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_relay_functions#niSwitch_GetRelayName">niSwitch_GetRelayName</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_relay_functions#niSwitch_GetRelayCount">niSwitch_GetRelayCount</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_relay_functions#niSwitch_GetRelayPosition">niSwitch_GetRelayPosition</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Relay-Functions#niSwitch_GetRelayName">niSwitch_GetRelayName</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Relay-Functions#niSwitch_RelayControl">niSwitch_RelayControl</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Relay-Functions#niSwitch_GetRelayCount">niSwitch_GetRelayCount</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Relay-Functions#niSwitch_GetRelayPosition">niSwitch_GetRelayPosition</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions">Utility Functions</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions">Utility Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_GetNextInterchangeWarning">niSwitch_GetNextInterchangeWarning</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_ClearInterchangeWarnings">niSwitch_ClearInterchangeWarnings</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_LockSession">niSwitch_LockSession</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_error_message">niSwitch_error_message</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_self_test">niSwitch_self_test</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_ResetWithDefaults">niSwitch_ResetWithDefaults</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_ResetInterchangeCheck">niSwitch_ResetInterchangeCheck</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_revision_query">niSwitch_revision_query</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_error_query">niSwitch_error_query</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_Commit">niSwitch_Commit</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_GetNextCoercionRecord">niSwitch_GetNextCoercionRecord</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_Disable">niSwitch_Disable</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_UnlockSession">niSwitch_UnlockSession</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_reset">niSwitch_reset</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_GetError">niSwitch_GetError</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_InvalidateAllAttributes">niSwitch_InvalidateAllAttributes</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_GetChannelName">niSwitch_GetChannelName</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_utility_functions#niSwitch_ClearError">niSwitch_ClearError</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_reset">niSwitch_reset</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_LockSession">niSwitch_LockSession</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_self_test">niSwitch_self_test</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_Commit">niSwitch_Commit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_error_message">niSwitch_error_message</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_ClearError">niSwitch_ClearError</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_GetNextCoercionRecord">niSwitch_GetNextCoercionRecord</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_GetNextInterchangeWarning">niSwitch_GetNextInterchangeWarning</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_GetError">niSwitch_GetError</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_ClearInterchangeWarnings">niSwitch_ClearInterchangeWarnings</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_error_query">niSwitch_error_query</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_GetChannelName">niSwitch_GetChannelName</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_Disable">niSwitch_Disable</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_revision_query">niSwitch_revision_query</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_ResetWithDefaults">niSwitch_ResetWithDefaults</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_UnlockSession">niSwitch_UnlockSession</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_InvalidateAllAttributes">niSwitch_InvalidateAllAttributes</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Utility-Functions#niSwitch_ResetInterchangeCheck">niSwitch_ResetInterchangeCheck</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants">Value Constants</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants">Value Constants</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE7">NISWITCH_VAL_FRONTCONNECTOR_MODULE7</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_SLAVE">NISWITCH_VAL_SLAVE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FALLING_EDGE">NISWITCH_VAL_FALLING_EDGE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL7">NISWITCH_VAL_TTL7</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE7">NISWITCH_VAL_REARCONNECTOR_MODULE7</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#VI_TRUE">VI_TRUE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE4">NISWITCH_VAL_FRONTCONNECTOR_MODULE4</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#VI_FALSE">VI_FALSE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE8">NISWITCH_VAL_FRONTCONNECTOR_MODULE8</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE10">NISWITCH_VAL_FRONTCONNECTOR_MODULE10</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE11">NISWITCH_VAL_FRONTCONNECTOR_MODULE11</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE11">NISWITCH_VAL_REARCONNECTOR_MODULE11</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE2">NISWITCH_VAL_REARCONNECTOR_MODULE2</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE12">NISWITCH_VAL_FRONTCONNECTOR_MODULE12</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_PXI_STAR">NISWITCH_VAL_PXI_STAR</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_EXTERNAL">NISWITCH_VAL_EXTERNAL</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE3">NISWITCH_VAL_FRONTCONNECTOR_MODULE3</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL2">NISWITCH_VAL_TTL2</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_BREAK_AFTER_MAKE">NISWITCH_VAL_BREAK_AFTER_MAKE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE6">NISWITCH_VAL_FRONTCONNECTOR_MODULE6</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_NONE">NISWITCH_VAL_NONE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE4">NISWITCH_VAL_REARCONNECTOR_MODULE4</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE2">NISWITCH_VAL_FRONTCONNECTOR_MODULE2</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_MASTER">NISWITCH_VAL_MASTER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE1">NISWITCH_VAL_FRONTCONNECTOR_MODULE1</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE1">NISWITCH_VAL_REARCONNECTOR_MODULE1</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_SINGLE">NISWITCH_VAL_SINGLE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_SW_TRIG_FUNC">NISWITCH_VAL_SW_TRIG_FUNC</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE9">NISWITCH_VAL_REARCONNECTOR_MODULE9</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL5">NISWITCH_VAL_TTL5</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL0">NISWITCH_VAL_TTL0</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_BREAK_BEFORE_MAKE">NISWITCH_VAL_BREAK_BEFORE_MAKE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE9">NISWITCH_VAL_FRONTCONNECTOR_MODULE9</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL1">NISWITCH_VAL_TTL1</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR">NISWITCH_VAL_REARCONNECTOR</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE3">NISWITCH_VAL_REARCONNECTOR_MODULE3</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL3">NISWITCH_VAL_TTL3</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL6">NISWITCH_VAL_TTL6</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE5">NISWITCH_VAL_FRONTCONNECTOR_MODULE5</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_TTL4">NISWITCH_VAL_TTL4</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE6">NISWITCH_VAL_REARCONNECTOR_MODULE6</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE10">NISWITCH_VAL_REARCONNECTOR_MODULE10</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_IMMEDIATE">NISWITCH_VAL_IMMEDIATE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE5">NISWITCH_VAL_REARCONNECTOR_MODULE5</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_RISING_EDGE">NISWITCH_VAL_RISING_EDGE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE8">NISWITCH_VAL_REARCONNECTOR_MODULE8</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_REARCONNECTOR_MODULE12">NISWITCH_VAL_REARCONNECTOR_MODULE12</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_value_constants#NISWITCH_VAL_FRONTCONNECTOR">NISWITCH_VAL_FRONTCONNECTOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE8">NISWITCH_VAL_REARCONNECTOR_MODULE8</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE12">NISWITCH_VAL_FRONTCONNECTOR_MODULE12</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE2">NISWITCH_VAL_REARCONNECTOR_MODULE2</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL0">NISWITCH_VAL_TTL0</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE9">NISWITCH_VAL_REARCONNECTOR_MODULE9</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE3">NISWITCH_VAL_FRONTCONNECTOR_MODULE3</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE10">NISWITCH_VAL_REARCONNECTOR_MODULE10</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE7">NISWITCH_VAL_REARCONNECTOR_MODULE7</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE12">NISWITCH_VAL_REARCONNECTOR_MODULE12</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_BREAK_BEFORE_MAKE">NISWITCH_VAL_BREAK_BEFORE_MAKE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#VI_TRUE">VI_TRUE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_MASTER">NISWITCH_VAL_MASTER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_NONE">NISWITCH_VAL_NONE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE4">NISWITCH_VAL_REARCONNECTOR_MODULE4</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL1">NISWITCH_VAL_TTL1</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE5">NISWITCH_VAL_FRONTCONNECTOR_MODULE5</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#VI_FALSE">VI_FALSE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_RISING_EDGE">NISWITCH_VAL_RISING_EDGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE5">NISWITCH_VAL_REARCONNECTOR_MODULE5</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL7">NISWITCH_VAL_TTL7</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL2">NISWITCH_VAL_TTL2</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE1">NISWITCH_VAL_FRONTCONNECTOR_MODULE1</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE6">NISWITCH_VAL_REARCONNECTOR_MODULE6</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR">NISWITCH_VAL_REARCONNECTOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_BREAK_AFTER_MAKE">NISWITCH_VAL_BREAK_AFTER_MAKE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL4">NISWITCH_VAL_TTL4</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_SINGLE">NISWITCH_VAL_SINGLE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE7">NISWITCH_VAL_FRONTCONNECTOR_MODULE7</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE10">NISWITCH_VAL_FRONTCONNECTOR_MODULE10</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_SW_TRIG_FUNC">NISWITCH_VAL_SW_TRIG_FUNC</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_PXI_STAR">NISWITCH_VAL_PXI_STAR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_EXTERNAL">NISWITCH_VAL_EXTERNAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE11">NISWITCH_VAL_REARCONNECTOR_MODULE11</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE9">NISWITCH_VAL_FRONTCONNECTOR_MODULE9</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE4">NISWITCH_VAL_FRONTCONNECTOR_MODULE4</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE8">NISWITCH_VAL_FRONTCONNECTOR_MODULE8</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE2">NISWITCH_VAL_FRONTCONNECTOR_MODULE2</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_SLAVE">NISWITCH_VAL_SLAVE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL3">NISWITCH_VAL_TTL3</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FALLING_EDGE">NISWITCH_VAL_FALLING_EDGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE11">NISWITCH_VAL_FRONTCONNECTOR_MODULE11</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL6">NISWITCH_VAL_TTL6</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE3">NISWITCH_VAL_REARCONNECTOR_MODULE3</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_TTL5">NISWITCH_VAL_TTL5</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR_MODULE6">NISWITCH_VAL_FRONTCONNECTOR_MODULE6</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE1">NISWITCH_VAL_REARCONNECTOR_MODULE1</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR">NISWITCH_VAL_FRONTCONNECTOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_IMMEDIATE">NISWITCH_VAL_IMMEDIATE</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_channel_configuration_attributes">Channel Configuration Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes">Channel Configuration Attributes</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_channel_configuration_attributes#NISWITCH_ATTR_IS_CONFIGURATION_CHANNEL">NISWITCH_ATTR_IS_CONFIGURATION_CHANNEL</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_channel_configuration_attributes#NISWITCH_ATTR_ANALOG_BUS_SHARING_ENABLE">NISWITCH_ATTR_ANALOG_BUS_SHARING_ENABLE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_channel_configuration_attributes#NISWITCH_ATTR_IS_SOURCE_CHANNEL">NISWITCH_ATTR_IS_SOURCE_CHANNEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTR_ANALOG_BUS_SHARING_ENABLE">NISWITCH_ATTR_ANALOG_BUS_SHARING_ENABLE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTR_IS_SOURCE_CHANNEL">NISWITCH_ATTR_IS_SOURCE_CHANNEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTR_IS_CONFIGURATION_CHANNEL">NISWITCH_ATTR_IS_CONFIGURATION_CHANNEL</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes">Ivi Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes">IVI Attributes</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_PREFIX">NISWITCH_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_INSTRUMENT_FIRMWARE_REVISION">NISWITCH_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_VENDOR">NISWITCH_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SUPPORTED_INSTRUMENT_MODELS">NISWITCH_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_GROUP_CAPABILITIES">NISWITCH_ATTR_GROUP_CAPABILITIES</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_CHANNEL_COUNT">NISWITCH_ATTR_CHANNEL_COUNT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_CACHE">NISWITCH_ATTR_CACHE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SIMULATE">NISWITCH_ATTR_SIMULATE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_LOGICAL_NAME">NISWITCH_ATTR_LOGICAL_NAME</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_DRIVER_SETUP">NISWITCH_ATTR_DRIVER_SETUP</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_INSTRUMENT_MANUFACTURER">NISWITCH_ATTR_INSTRUMENT_MANUFACTURER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_IO_RESOURCE_DESCRIPTOR">NISWITCH_ATTR_IO_RESOURCE_DESCRIPTOR</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_RANGE_CHECK">NISWITCH_ATTR_RANGE_CHECK</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_REVISION">NISWITCH_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_QUERY_INSTRUMENT_STATUS">NISWITCH_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_INTERCHANGE_CHECK">NISWITCH_ATTR_INTERCHANGE_CHECK</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_RECORD_COERCIONS">NISWITCH_ATTR_RECORD_COERCIONS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_INSTRUMENT_MODEL">NISWITCH_ATTR_INSTRUMENT_MODEL</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_ivi_attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NISWITCH_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_QUERY_INSTRUMENT_STATUS">NISWITCH_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_INTERCHANGE_CHECK">NISWITCH_ATTR_INTERCHANGE_CHECK</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_VENDOR">NISWITCH_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_LOGICAL_NAME">NISWITCH_ATTR_LOGICAL_NAME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_GROUP_CAPABILITIES">NISWITCH_ATTR_GROUP_CAPABILITIES</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SIMULATE">NISWITCH_ATTR_SIMULATE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_RECORD_COERCIONS">NISWITCH_ATTR_RECORD_COERCIONS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_DRIVER_SETUP">NISWITCH_ATTR_DRIVER_SETUP</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_INSTRUMENT_MODEL">NISWITCH_ATTR_INSTRUMENT_MODEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NISWITCH_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_PREFIX">NISWITCH_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_RANGE_CHECK">NISWITCH_ATTR_RANGE_CHECK</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_INSTRUMENT_FIRMWARE_REVISION">NISWITCH_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_CACHE">NISWITCH_ATTR_CACHE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_CHANNEL_COUNT">NISWITCH_ATTR_CHANNEL_COUNT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SUPPORTED_INSTRUMENT_MODELS">NISWITCH_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_SPECIFIC_DRIVER_REVISION">NISWITCH_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_IO_RESOURCE_DESCRIPTOR">NISWITCH_ATTR_IO_RESOURCE_DESCRIPTOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-IVI-Attributes#NISWITCH_ATTR_INSTRUMENT_MANUFACTURER">NISWITCH_ATTR_INSTRUMENT_MANUFACTURER</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_matrix_configuration_attributes">Matrix Configuration Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Matrix-Configuration-Attributes">Matrix Configuration Attributes</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_matrix_configuration_attributes#NISWITCH_ATTR_NUM_OF_ROWS">NISWITCH_ATTR_NUM_OF_ROWS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_matrix_configuration_attributes#NISWITCH_ATTR_NUM_OF_COLUMNS">NISWITCH_ATTR_NUM_OF_COLUMNS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Matrix-Configuration-Attributes#NISWITCH_ATTR_NUM_OF_ROWS">NISWITCH_ATTR_NUM_OF_ROWS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Matrix-Configuration-Attributes#NISWITCH_ATTR_NUM_OF_COLUMNS">NISWITCH_ATTR_NUM_OF_COLUMNS</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes">Module Characteristics Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes">Module Characteristics Attributes</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_CHARACTERISTIC_IMPEDANCE">NISWITCH_ATTR_CHARACTERISTIC_IMPEDANCE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_CARRY_DC_POWER">NISWITCH_ATTR_MAX_CARRY_DC_POWER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_SETTLING_TIME">NISWITCH_ATTR_SETTLING_TIME</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_DC_VOLTAGE">NISWITCH_ATTR_MAX_DC_VOLTAGE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_AC_VOLTAGE">NISWITCH_ATTR_MAX_AC_VOLTAGE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_CARRY_AC_CURRENT">NISWITCH_ATTR_MAX_CARRY_AC_CURRENT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_IS_DEBOUNCED">NISWITCH_ATTR_IS_DEBOUNCED</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_WIRE_MODE">NISWITCH_ATTR_WIRE_MODE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_CARRY_DC_CURRENT">NISWITCH_ATTR_MAX_CARRY_DC_CURRENT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_SWITCHING_DC_POWER">NISWITCH_ATTR_MAX_SWITCHING_DC_POWER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_SWITCHING_AC_POWER">NISWITCH_ATTR_MAX_SWITCHING_AC_POWER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_POWER_DOWN_LATCHING_RELAYS_AFTER_DEBOUNCE">NISWITCH_ATTR_POWER_DOWN_LATCHING_RELAYS_AFTER_DEBOUNCE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_SWITCHING_DC_CURRENT">NISWITCH_ATTR_MAX_SWITCHING_DC_CURRENT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_NUMBER_OF_RELAYS">NISWITCH_ATTR_NUMBER_OF_RELAYS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_SWITCHING_AC_CURRENT">NISWITCH_ATTR_MAX_SWITCHING_AC_CURRENT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_SERIAL_NUMBER">NISWITCH_ATTR_SERIAL_NUMBER</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_BANDWIDTH">NISWITCH_ATTR_BANDWIDTH</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_TEMPERATURE">NISWITCH_ATTR_TEMPERATURE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_module_characteristics_attributes#NISWITCH_ATTR_MAX_CARRY_AC_POWER">NISWITCH_ATTR_MAX_CARRY_AC_POWER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_SWITCHING_DC_CURRENT">NISWITCH_ATTR_MAX_SWITCHING_DC_CURRENT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_CHARACTERISTIC_IMPEDANCE">NISWITCH_ATTR_CHARACTERISTIC_IMPEDANCE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_CARRY_AC_POWER">NISWITCH_ATTR_MAX_CARRY_AC_POWER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_IS_DEBOUNCED">NISWITCH_ATTR_IS_DEBOUNCED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_CARRY_DC_CURRENT">NISWITCH_ATTR_MAX_CARRY_DC_CURRENT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_BANDWIDTH">NISWITCH_ATTR_BANDWIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_POWER_DOWN_LATCHING_RELAYS_AFTER_DEBOUNCE">NISWITCH_ATTR_POWER_DOWN_LATCHING_RELAYS_AFTER_DEBOUNCE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_TEMPERATURE">NISWITCH_ATTR_TEMPERATURE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_AC_VOLTAGE">NISWITCH_ATTR_MAX_AC_VOLTAGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_CARRY_AC_CURRENT">NISWITCH_ATTR_MAX_CARRY_AC_CURRENT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_SETTLING_TIME">NISWITCH_ATTR_SETTLING_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_DC_VOLTAGE">NISWITCH_ATTR_MAX_DC_VOLTAGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_SERIAL_NUMBER">NISWITCH_ATTR_SERIAL_NUMBER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_WIRE_MODE">NISWITCH_ATTR_WIRE_MODE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_SWITCHING_AC_CURRENT">NISWITCH_ATTR_MAX_SWITCHING_AC_CURRENT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_SWITCHING_AC_POWER">NISWITCH_ATTR_MAX_SWITCHING_AC_POWER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_CARRY_DC_POWER">NISWITCH_ATTR_MAX_CARRY_DC_POWER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_NUMBER_OF_RELAYS">NISWITCH_ATTR_NUMBER_OF_RELAYS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Module-Characteristics-Attributes#NISWITCH_ATTR_MAX_SWITCHING_DC_POWER">NISWITCH_ATTR_MAX_SWITCHING_DC_POWER</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes">Scanning Configuration Attributes</a></summary>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes">Scanning Configuration Attributes</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_CABLED_MODULE_SCAN_ADVANCED_BUS">NISWITCH_ATTR_CABLED_MODULE_SCAN_ADVANCED_BUS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_CONTINUOUS_SCAN">NISWITCH_ATTR_CONTINUOUS_SCAN</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_MASTER_SLAVE_SCAN_ADVANCED_BUS">NISWITCH_ATTR_MASTER_SLAVE_SCAN_ADVANCED_BUS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_SCAN_MODE">NISWITCH_ATTR_SCAN_MODE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_CABLED_MODULE_TRIGGER_BUS">NISWITCH_ATTR_CABLED_MODULE_TRIGGER_BUS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_DIGITAL_FILTER_ENABLE">NISWITCH_ATTR_DIGITAL_FILTER_ENABLE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_SCAN_LIST">NISWITCH_ATTR_SCAN_LIST</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_SCAN_ADVANCED_OUTPUT">NISWITCH_ATTR_SCAN_ADVANCED_OUTPUT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_SCAN_DELAY">NISWITCH_ATTR_SCAN_DELAY</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_PARSED_SCAN_LIST">NISWITCH_ATTR_PARSED_SCAN_LIST</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_SCAN_ADVANCED_POLARITY">NISWITCH_ATTR_SCAN_ADVANCED_POLARITY</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_IS_SCANNING">NISWITCH_ATTR_IS_SCANNING</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_IS_WAITING_FOR_TRIG">NISWITCH_ATTR_IS_WAITING_FOR_TRIG</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_MASTER_SLAVE_TRIGGER_BUS">NISWITCH_ATTR_MASTER_SLAVE_TRIGGER_BUS</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_TRIGGER_MODE">NISWITCH_ATTR_TRIGGER_MODE</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_TRIGGER_INPUT">NISWITCH_ATTR_TRIGGER_INPUT</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_HANDSHAKING_INITIATION">NISWITCH_ATTR_HANDSHAKING_INITIATION</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/niSwitch_scanning_configuration_attributes#NISWITCH_ATTR_TRIGGER_INPUT_POLARITY">NISWITCH_ATTR_TRIGGER_INPUT_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_CONTINUOUS_SCAN">NISWITCH_ATTR_CONTINUOUS_SCAN</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_MASTER_SLAVE_SCAN_ADVANCED_BUS">NISWITCH_ATTR_MASTER_SLAVE_SCAN_ADVANCED_BUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_SCAN_DELAY">NISWITCH_ATTR_SCAN_DELAY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_IS_WAITING_FOR_TRIG">NISWITCH_ATTR_IS_WAITING_FOR_TRIG</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_IS_SCANNING">NISWITCH_ATTR_IS_SCANNING</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_TRIGGER_MODE">NISWITCH_ATTR_TRIGGER_MODE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_PARSED_SCAN_LIST">NISWITCH_ATTR_PARSED_SCAN_LIST</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_TRIGGER_INPUT">NISWITCH_ATTR_TRIGGER_INPUT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_SCAN_ADVANCED_POLARITY">NISWITCH_ATTR_SCAN_ADVANCED_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_SCAN_ADVANCED_OUTPUT">NISWITCH_ATTR_SCAN_ADVANCED_OUTPUT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_CABLED_MODULE_SCAN_ADVANCED_BUS">NISWITCH_ATTR_CABLED_MODULE_SCAN_ADVANCED_BUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_HANDSHAKING_INITIATION">NISWITCH_ATTR_HANDSHAKING_INITIATION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_MASTER_SLAVE_TRIGGER_BUS">NISWITCH_ATTR_MASTER_SLAVE_TRIGGER_BUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_CABLED_MODULE_TRIGGER_BUS">NISWITCH_ATTR_CABLED_MODULE_TRIGGER_BUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_SCAN_LIST">NISWITCH_ATTR_SCAN_LIST</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_DIGITAL_FILTER_ENABLE">NISWITCH_ATTR_DIGITAL_FILTER_ENABLE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_TRIGGER_INPUT_POLARITY">NISWITCH_ATTR_TRIGGER_INPUT_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SWITCH-Scanning-Configuration-Attributes#NISWITCH_ATTR_SCAN_MODE">NISWITCH_ATTR_SCAN_MODE</a></li>
           </ul>
         </details>
       </blockquote>

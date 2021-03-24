@@ -1,14 +1,14 @@
 # Route Functions
-  - [**niSwitch\_Connect**](#niSwitch_Connect)
-  - [**niSwitch\_SetPath**](#niSwitch_SetPath)
-  - [**niSwitch\_Disconnect**](#niSwitch_Disconnect)
   - [**niSwitch\_IsDebounced**](#niSwitch_IsDebounced)
-  - [**niSwitch\_CanConnect**](#niSwitch_CanConnect)
-  - [**niSwitch\_GetPath**](#niSwitch_GetPath)
+  - [**niSwitch\_Connect**](#niSwitch_Connect)
   - [**niSwitch\_ConnectMultiple**](#niSwitch_ConnectMultiple)
+  - [**niSwitch\_GetPath**](#niSwitch_GetPath)
   - [**niSwitch\_DisconnectAll**](#niSwitch_DisconnectAll)
-  - [**niSwitch\_DisconnectMultiple**](#niSwitch_DisconnectMultiple)
+  - [**niSwitch\_SetPath**](#niSwitch_SetPath)
+  - [**niSwitch\_CanConnect**](#niSwitch_CanConnect)
   - [**niSwitch\_WaitForDebounce**](#niSwitch_WaitForDebounce)
+  - [**niSwitch\_DisconnectMultiple**](#niSwitch_DisconnectMultiple)
+  - [**niSwitch\_Disconnect**](#niSwitch_Disconnect)
 # **niSwitch\_Connect**
 ## **IviSwtchBase Capability Group** 
 ## **C Function Prototype**
