@@ -5,12 +5,12 @@
 **[Creating and Setting Up a gRPC Server](https://github.com/ni/grpc-device#downloading-a-release)**
 
 **[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
-
-**[Example Client Information](https://github.com/ni/grpc-device/wiki/Example-Client-Information)**
   
 **[Server SSL TLS Support](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support)**
 
 **[Session Utilities API Reference](https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference)**
+
+**[Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation)**
 
 <details>
   <summary><a href="https://github.com/ni/grpc-device/wiki/C-API-Documentation">C API Docs</a></summary>
