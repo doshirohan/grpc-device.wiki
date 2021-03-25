@@ -3,5 +3,5 @@ The C Function Reference documentation is taken from help content released with 
 Full driver documentation is installed with each driver at:
 >  "C:\Program Files (x86)\IVI Foundation\IVI\Drivers\\\<driver name\>\Documentation"
 
-- [NI-SCOPE Docs](https://github.com/ni/grpc-device/wiki/NI-SCOPE-C-Function-Reference)
-- [NI-SWITCH Docs](https://github.com/ni/grpc-device/wiki/NI-SWITCH-C-Function-Reference)
+- [NI-SCOPE C Function Reference](https://github.com/ni/grpc-device/wiki/NI-SCOPE-C-Function-Reference)
+- [NI-SWITCH C Function Reference](https://github.com/ni/grpc-device/wiki/NI-SWITCH-C-Function-Reference)
