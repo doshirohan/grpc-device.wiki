@@ -4,7 +4,7 @@
 
 **[Creating and Setting Up a gRPC Server](https://github.com/ni/grpc-device#downloading-a-release)**
   
-**[Server SSL TLS Support](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support)**
+**[Server Security Support](https://github.com/ni/grpc-device/wiki/Server-Security-Support)**
 
 **[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
 
