@@ -1,4 +1,4 @@
-# Example Client Information 
+# Example Client
 
 Included in the [Client Releases](https://github.com/ni/grpc-device/releases) are several example clients illustrating how to interact with the ni-grpc-device-server. These clients are based on Driver C API Examples included with driver. See [Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation) for where to find the right documentation for you.
   
