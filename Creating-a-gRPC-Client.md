@@ -89,7 +89,3 @@ taking into account the following considerations:
 3. Many of the constants defined in the C header are grouped into to enums in the `.proto` file. These enum types are used in the request message fields to which those values apply.
    - The request messages that use enum types will also have a `_raw` field that can be set to the raw numeric or string value. This allows a client to specify values other than those included in the enum.
    - The `value` fields in the request messages for variations of `GetAttribute` and `SetAttribute` do not use enum types. For integer attributes, clients such as C++ and Python can set the `value` field of the request message directly to the enum value that applies.
-
-If you are not able to access the installed help for the latest documentation, older versions of the help are hosted online as well:
- - [NI High-Speed Digitizers Help](https://zone.ni.com/reference/en-XX/help/370592AB-01/)
- - [NI Switches Help](https://zone.ni.com/reference/en-XX/help/375472H-01/)
