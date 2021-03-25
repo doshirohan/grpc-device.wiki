@@ -10,9 +10,7 @@
 
 **[gRPC Client Examples](https://github.com/ni/grpc-device/wiki/gRPC-Client-Examples)**
 
-**[Session Utilities API Reference](https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference)**
-
-**[Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation)**
+<a href="https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference">Session Utilities API Reference</a>
 
 <a href="https://github.com/ni/grpc-device/wiki/Driver-Documentation">Driver Documentation</a>
 
