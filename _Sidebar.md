@@ -2,7 +2,7 @@
 
 ## [Home](https://github.com/ni/grpc-device/wiki)
 
-**[Creating and setting up a gRPC Server](https://github.com/ni/grpc-device#downloading-a-release)**
+**[Creating and Setting Up a gRPC Server](https://github.com/ni/grpc-device#downloading-a-release)**
 
 **[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
 
