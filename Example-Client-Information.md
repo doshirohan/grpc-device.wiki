@@ -1,4 +1,4 @@
-# Example Clients
+# Example Client Information
 
  - Included in the [Client Releases](https://github.com/ni/grpc-device/releases) are several example clients illustrating how to interact with the ni-grpc-device-server.  
  - These clients are based on Driver C API Examples included with driver installed at: "C:\Program Files (x86)\IVI Foundation\IVI\Drivers\\\<driver name\>\Examples".
