@@ -6,7 +6,7 @@
 
 **[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
 
-**[Example gRPC Client Information](https://github.com/ni/grpc-device/wiki/Example-Client-Information)**
+**[gRPC Client Examples](https://github.com/ni/grpc-device/wiki/gRPC-Client-Examples)**
   
 **[Server SSL TLS Support](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support)**
 
