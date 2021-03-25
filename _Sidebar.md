@@ -14,6 +14,8 @@
 
 **[Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation)**
 
+<a href="https://github.com/ni/grpc-device/wiki/Driver-Documentation">Driver Documentation</a>
+
 <details>
   <summary><a href="https://github.com/ni/grpc-device/wiki/C-API-Documentation">C API Docs</a></summary>
   <blockquote>
