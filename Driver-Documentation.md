@@ -1,5 +1,3 @@
-# Driver Documentation
-
 The latest driver documentation can be found installed with the current release of the driver. Example installation path:
 > "C:\Program Files (x86)\IVI Foundation\IVI\Drivers\\\<driver name\>"
 
