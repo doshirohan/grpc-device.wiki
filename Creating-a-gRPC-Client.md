@@ -79,7 +79,7 @@ The information in the remainder of this document applies to creating a gRPC cli
 7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
 
 # Converting C API Calls to gRPC
-The gRPC API is based on the C APIs for each supported driver. Applications developed against the C APIs can be converted to use the gRPC API
+The gRPC API is based on the C APIs for each supported driver. See [Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation) for finding the right documentation for you. Applications developed against the C APIs can be converted to use the gRPC API
 taking into account the following considerations:
 1. Each of the functions in the C header have a corresponding RPC service method in the `.proto` file.<br>
    Example: the [`niScope_InitWithOptions`](https://github.com/ni/grpc-device/wiki/niScope_setup_functions#niScope_InitWithOptions) function defined in `niScope.h` corresponds to the `InitWithOptions` method on the `NiScope` service in `niscope.proto`.
