@@ -2,13 +2,13 @@
 
 ## [Home](https://github.com/ni/grpc-device/wiki)
 
-**[Creating and Setting Up a gRPC Server](https://github.com/ni/grpc-device#downloading-a-release)**
-  
-**[Server Security Support](https://github.com/ni/grpc-device/wiki/Server-Security-Support)**
+<a href="https://github.com/ni/grpc-device#downloading-a-release">Creating and Setting Up a gRPC Server</a>
 
-**[Creating a gRPC Client](https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client)**
+<a href="https://github.com/ni/grpc-device/wiki/Server-Security-Support">Server Security Support</a>
 
-**[gRPC Client Examples](https://github.com/ni/grpc-device/wiki/gRPC-Client-Examples)**
+<a href="https://github.com/ni/grpc-device/wiki/Creating-a-gRPC-Client">Creating a gRPC Client</a>
+
+<a href="https://github.com/ni/grpc-device/wiki/gRPC-Client-Examples">gRPC Client Examples</a>
 
 <a href="https://github.com/ni/grpc-device/wiki/Session-Utilities-API-Reference">Session Utilities API Reference</a>
 
