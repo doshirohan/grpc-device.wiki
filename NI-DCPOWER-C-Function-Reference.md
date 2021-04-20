@@ -38,7 +38,7 @@
   -[niDCPower\_niDCPower_DeleteAdvancedSequenceWithChannels](NI-DCPOWER-Configure-Functions#niDCPower_DeleteAdvancedSequenceWithChannels)
   -[niDCPower\_niDCPower_DeleteAdvancedSequence](NI-DCPOWER-Configure-Functions#niDCPower_DeleteAdvancedSequence)
          
-- [Measurement Functions](NI-DCPOWER-Measurement-Functions          
+- [Measurement Functions](NI-DCPOWER-Measurement-Functions)          
   -[niDCPower\_niDCPower_ConfigureApertureTime](NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureApertureTime)
   -[niDCPower\_niDCPower_ConfigureAutoZero](NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureAutoZero)
   -[niDCPower\_niDCPower_ConfigurePowerLineFrequency](NI-DCPOWER-Measurement-Functions#niDCPower_ConfigurePowerLineFrequency)
@@ -57,7 +57,7 @@
   -[niDCPower\_niDCPower_AbortWithChannels](NI-DCPOWER-Control-Functions#niDCPower_AbortWithChannels)
   -[niDCPower\_niDCPower_Abort](NI-DCPOWER-Control-Functions#niDCPower_Abort)
     
--[NI-DCPOWER-Trigger-And-Event-Functions](Trigger And Event Functions)
+- [NI-DCPOWER-Trigger-And-Event-Functions](Trigger And Event Functions)
   -[niDCPower\_niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels)
   -[niDCPower\_niDCPower_ConfigureDigitalEdgeStartTrigger](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTrigger)
   -[niDCPower\_niDCPower_ConfigureSoftwareEdgeStartTriggerWithChannels](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeStartTriggerWithChannels)
@@ -115,7 +115,7 @@
   -[niDCPower\_niDCPower_QueryLatchedOutputCutoffState](NI-DCPOWER-Query-Functions#niDCPower_QueryLatchedOutputCutoffState)
   -[niDCPower\_niDCPower_ClearLatchedOutputCutoffState](NI-DCPOWER-Query-Functions#niDCPower_ClearLatchedOutputCutoffState)
   
--[NI-DCPOWER-Calibration-Functions](Calibration Functions)        
+- [NI-DCPOWER-Calibration-Functions](Calibration Functions)        
   -[niDCPower\_niDCPower_CalSelfCalibrate](NI-DCPOWER-Calibration-Functions#niDCPower_CalSelfCalibrate)
   -[niDCPower\_niDCPower_InitExtCal](NI-DCPOWER-Calibration-Functions#niDCPower_InitExtCal)
   -[niDCPower\_niDCPower_CloseExtCal](NI-DCPOWER-Calibration-Functions#niDCPower_CloseExtCal)
