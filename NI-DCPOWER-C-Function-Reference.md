@@ -1,7 +1,7 @@
 - [Setup Functions](NI-DCPOWER-Setup-Functions)
-  -[niDCPower\_niDCPower_InitializeWithIndependentChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels)
-  -[niDCPower\_niDCPower_InitializeWithChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels)
-  -[niDCPower\_niDCPower_close](NI-DCPOWER-Setup-Functions#niDCPower_close)
+  - [niDCPower\_niDCPower_InitializeWithIndependentChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels)
+  - [niDCPower\_niDCPower_InitializeWithChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels)
+  - [niDCPower\_niDCPower_close](NI-DCPOWER-Setup-Functions#niDCPower_close)
 
 - [Configure Functions](NI-DCPOWER-Configure-Functions)
   -[niDCPower\_niDCPower_ConfigureVoltageLevel](NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevel)
