@@ -26,13 +26,13 @@
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1050002|ViBoolean|R/W|Session|None|[niDCPower_InitializeWithIndependentChannels](#chmtopic2)|
+|1050002|ViBoolean|R/W|Session|None|niDCPower_InitializeWithIndependentChannels|
 ## **Description**
 Specifies whether to validate attribute values and function parameters.
 
 If this attribute is enabled, NI-DCPower validates the parameter values that you pass to NI-DCPower functions. Range checking parameters is useful for debugging. After you validate your program, you can set this attribute to VI\_FALSE to disable range checking and maximize performance.
 
-Use the [niDCPower_InitializeWithIndependentChannels](#chmtopic2) function to override the default value.
+Use the niDCPower_InitializeWithIndependentChannels function to override the default value.
 
 **Default Value:** VI\_TRUE.
 # **NIDCPOWER\_ATTR\_QUERY\_INSTRUMENT\_STATUS**
@@ -48,7 +48,7 @@ Querying the instrument status is useful for debugging. After you validate your 
 
 NI-DCPower ignores status checking for particular attributes regardless of the setting of this attribute.
 
-Use the [niDCPower_InitializeWithIndependentChannels](#chmtopic2) function to override this value.
+Use the niDCPower_InitializeWithIndependentChannels function to override this value.
 
 **Default Value:** VI\_TRUE
 # **NIDCPOWER\_ATTR\_CACHE**
@@ -56,7 +56,7 @@ Use the [niDCPower_InitializeWithIndependentChannels](#chmtopic2) function to ov
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1050004|ViBoolean|R/W|Session|None|[niDCPower_InitializeWithChannels](#chmtopic3)|
+|1050004|ViBoolean|R/W|Session|None|niDCPower_InitializeWithChannels|
 ## **Description**
 Specifies whether to cache the value of attributes.
 
@@ -72,7 +72,7 @@ Use the niDCPower\_InitializeWithIndependentChannels function to override this v
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1050005|ViBoolean|R/W|Session|None|[niDCPower_InitializeWithIndependentChannels](#chmtopic2)|
+|1050005|ViBoolean|R/W|Session|None|niDCPower_InitializeWithIndependentChannels|
 ## **Description**
 Specifies whether to simulate NI-DCPower I/O operations. VI\_TRUE specifies that operation is simulated.
 
@@ -90,19 +90,19 @@ Specifies whether to simulate NI-DCPower I/O operations. VI\_TRUE specifies that
 | :- | :- | :- | :- | :- | :- |
 |1050006|ViBoolean|R/W|Session|None|None|
 ## **Description**
-Specifies whether the IVI engine records the value coercions it makes for ViInt32 and ViReal64 attributes. Call the [niDCPower_GetNextCoercionRecord](#chmtopic140) function to read and delete the earliest coercion record from the list.
+Specifies whether the IVI engine records the value coercions it makes for ViInt32 and ViReal64 attributes. Call the niDCPower_GetNextCoercionRecord function to read and delete the earliest coercion record from the list.
 
-**Default Value:** The default value is VI\_FALSE. Use the [niDCPower_InitializeWithIndependentChannels](#chmtopic2) function to override this value.
+**Default Value:** The default value is VI\_FALSE. Use the niDCPower_InitializeWithIndependentChannels function to override this value.
 # **NIDCPOWER\_ATTR\_INTERCHANGE\_CHECK**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1050021|ViBoolean|R/W|Session|None|[niDCPower_InitializeWithIndependentChannels](#chmtopic2)|
+|1050021|ViBoolean|R/W|Session|None|niDCPower_InitializeWithIndependentChannels|
 ## **Description**
 Specifies whether to perform interchangeability checking and log interchangeability warnings when you call NI-DCPower functions. VI\_TRUE specifies that interchangeability checking is enabled.
 
-Interchangeability warnings indicate that using your application with a different instrument might cause different behavior. Call the [niDCPower_GetNextInterchangeWarning](#chmtopic143) function to retrieve interchange warnings.
+Interchangeability warnings indicate that using your application with a different instrument might cause different behavior. Call the niDCPower_GetNextInterchangeWarning function to retrieve interchange warnings.
 
 Call the niDCPower\_GetNextInterchangeWarning function to clear the list of interchangeability warnings without reading them.
 
@@ -190,7 +190,7 @@ Indicates the number of channels in the session. For channel-based attributes, t
 ## **Description**
 Contains the name of the manufacturer for the instrument you are currently using.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_INSTRUMENT\_MODEL**
@@ -202,7 +202,7 @@ Contains the name of the manufacturer for the instrument you are currently using
 ## **Description**
 Contains the model number or name of the instrument that you are currently using.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**
@@ -210,11 +210,11 @@ Contains the model number or name of the instrument that you are currently using
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1050510|ViString|RO|Instrument|None|[niDCPower_revision_query](#chmtopic136)|
+|1050510|ViString|RO|Instrument|None|niDCPower_revision_query|
 ## **Description**
 Contains the firmware revision information for the device you are currently using.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_SERIAL\_NUMBER**
@@ -222,11 +222,11 @@ Contains the firmware revision information for the device you are currently usin
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150152|ViString|RO|Instrument|None|[niDCPower_revision_query](#chmtopic136)|
+|1150152|ViString|RO|Instrument|None|niDCPower_revision_query|
 ## **Description**
 Contains the serial number for the instrument you are currently using.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_DRIVER\_SETUP**
@@ -234,11 +234,11 @@ Contains the serial number for the instrument you are currently using.
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1050007|ViString|RO|Session|None|[niDCPower_InitializeWithIndependentChannels](#chmtopic2)|
+|1050007|ViString|RO|Session|None|niDCPower_InitializeWithIndependentChannels|
 ## **Description**
 Indicates the Driver Setup string that you specified when initializing the driver.
 
-Some cases exist where you must specify the instrument driver options at initialization time. An example of this case is specifying a particular device model from among a family of devices that the driver supports. This attribute is useful when [simulating](NI_DC_Power_Supplies_Help.chm::/simulate.html) a device. You can specify the driver-specific options through the DriverSetup keyword in the **optionsString** parameter in the niDCPower\_InitializeWithIndependentChannels function or through the IVI Configuration Utility.
+Some cases exist where you must specify the instrument driver options at initialization time. An example of this case is specifying a particular device model from among a family of devices that the driver supports. This attribute is useful when simulating a device. You can specify the driver-specific options through the DriverSetup keyword in the **optionsString** parameter in the niDCPower\_InitializeWithIndependentChannels function or through the IVI Configuration Utility.
 
 If you do not specify a Driver Setup string, this attribute returns an empty string.
 # **NIDCPOWER\_ATTR\_LOGICAL\_NAME**
@@ -250,7 +250,7 @@ If you do not specify a Driver Setup string, this attribute returns an empty str
 ## **Description**
 Contains the logical name(s) you specified when opening the current IVI session.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  IVI logical names are not supported in sessions created using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  IVI logical names are not supported in sessions created using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 You can pass a logical name to a deprecated initialize function. The IVI Configuration utility must contain an entry for the logical name. The logical name entry refers to a function section in the IVI Configuration file. The function section specifies a physical instrument and initial user options.
 # **NIDCPOWER\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**
