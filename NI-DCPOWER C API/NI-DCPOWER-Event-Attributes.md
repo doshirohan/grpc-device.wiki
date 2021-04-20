@@ -28,15 +28,15 @@
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150043|ViString|R/W|Channel|None|[niDCPower_ExportSignalWithChannels](#chmtopic84)|
+|1150043|ViString|R/W|Channel|None|niDCPower_ExportSignalWithChannels|
 ## **Description**
 Specifies the output terminal for exporting the Source Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the instrument and PXI\_Trig0 is the terminal.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
@@ -48,11 +48,11 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 ## **Description**
 Specifies the behavior of the Source Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:**
 
@@ -73,11 +73,11 @@ The minimum event pulse width value for PXI devices is 150 ns, and the minimum e
 
 The maximum event pulse width value for all devices is 1.6 microseconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Valid Values:** 1.5e-7 to 1.6e-6 seconds
 
@@ -91,11 +91,11 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 ## **Description**
 Specifies the output terminal for exporting the Measure Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the instrument and PXI\_Trig0 is the terminal.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_DELAY**
@@ -107,13 +107,13 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 ## **Description**
 Specifies the amount of time to delay the generation of the Measure Complete event, in seconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values:** 1.5e-7 to 1.6e-6 seconds
 
 **Default Value:**The PXI-4132, PXIe-4135/4136/4137/4138/4139, and PXIe-4140/4141/4142/4143/4144/4145/4154 support values from 0 seconds to 167 seconds. The PXIe-4147 supports values from 0 seconds to 26.5 seconds. The PXIe-4162/4163 support values from 0 seconds to 23 seconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
@@ -125,11 +125,11 @@ Specifies the amount of time to delay the generation of the Measure Complete eve
 ## **Description**
 Specifies the behavior of the Measure Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:**
 
@@ -150,11 +150,11 @@ The minimum event pulse width value for PXI devices is 150 ns, and the minimum e
 
 The maximum event pulse width value for all devices is 1.6 microseconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Valid Values:** 1.5e-7 to 1.6e-6
 
@@ -164,15 +164,15 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150040|ViString|R/W|Channel|None|[niDCPower_ExportSignalWithChannels](#chmtopic84)|
+|1150040|ViString|R/W|Channel|None|niDCPower_ExportSignalWithChannels|
 ## **Description**
 Specifies the output terminal for exporting the Sequence Iteration Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the instrument and PXI\_Trig0 is the terminal.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_POLARITY**
@@ -184,11 +184,11 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 ## **Description**
 Specifies the behavior of the Sequence Iteration Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:**
 
@@ -209,11 +209,11 @@ The minimum event pulse width value for PXI devices is 150 ns, and the minimum e
 
 The maximum event pulse width value for all devices is 1.6 microseconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Valid Values:** 1.5e-7 to 1.6e-6 seconds
 
@@ -223,15 +223,15 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150050|ViString|R/W|Channel|None|[niDCPower_ExportSignalWithChannels](#chmtopic84)|
+|1150050|ViString|R/W|Channel|None|niDCPower_ExportSignalWithChannels|
 ## **Description**
 Specifies the output terminal for exporting the Sequence Engine Done Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the instrument and PXI\_Trig0 is the terminal.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_POLARITY**
@@ -243,11 +243,11 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 ## **Description**
 Specifies the behavior of the Sequence Engine Done event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:**
 
@@ -268,11 +268,11 @@ The minimum event pulse width value for PXI devices is 150 ns, and the minimum e
 
 The maximum event pulse width value for all devices is 1.6 microseconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note** This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note** This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Valid Values:** 1.5e-7 to 1.5e-6 seconds
 
@@ -282,15 +282,15 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150099 |ViString|R/W|Channel|None|[niDCPower_ExportSignal](#chmtopic85)|
+|1150099 |ViString|R/W|Channel|None|niDCPower_ExportSignal|
 ## **Description**
 Specifies the output terminal for exporting the Pulse Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the instrument and PXI\_Trig0 is the terminal.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
@@ -302,11 +302,11 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 ## **Description**
 Specifies the behavior of the Pulse Complete event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:** 
 
@@ -327,11 +327,11 @@ The minimum event pulse width value for PXI Express devices is 250 ns.
 
 The maximum event pulse width value for PXI Express devices is 1.6 microseconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_OUTPUT\_TERMINAL**
@@ -339,15 +339,15 @@ The maximum event pulse width value for PXI Express devices is 1.6 microseconds.
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150102 |ViString|R/W|Channel|None|[niDCPower_ExportSignalWithChannels](#chmtopic84)|
+|1150102 |ViString|R/W|Channel|None|niDCPower_ExportSignalWithChannels|
 ## **Description**
 Specifies the output terminal for exporting the Ready For Pulse Trigger event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the instrument and PXI\_Trig0 is the terminal.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_POLARITY**
@@ -359,11 +359,11 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 ## **Description**
 Specifies the behavior of the Ready For Pulse Trigger event.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:** 
 
@@ -384,11 +384,11 @@ The minimum event pulse width value for PXI Express devices is 250 ns.
 
 The maximum event pulse width value for all devices is 1.6 microseconds.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Default Value**: The default value for PXI Express devices is 250 ns.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_POWER\_SOURCE**
@@ -410,13 +410,13 @@ This attribute is not supported in sessions initialized with the niDCPower\_Init
 |NIDCPOWER\_VAL\_AUTOMATIC (1005)|Uses the auxiliary power source if it is available; otherwise uses the PXI chassis power source.|
 **Default Value:** NIDCPOWER\_VAL\_AUTOMATIC
 
-|![Note Image](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  Automatic selection is not persistent and occurs only at the time this attribute is set to NIDCPOWER\_VAL\_AUTOMATIC. However, if the session is in the [Committed](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/programmingStates.html'\)) or [Uncommitted](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/programmingStates.html'\)) state when you set this attribute, the power source selection only occurs after you call the [niDCPower_InitiateWithChannels](#chmtopic49) function for all channels in the session.|
+|!Note Image|**Note**  Automatic selection is not persistent and occurs only at the time this attribute is set to NIDCPOWER\_VAL\_AUTOMATIC. However, if the session is in the Committed or Uncommitted state when you set this attribute, the power source selection only occurs after you call the niDCPower_InitiateWithChannels function for all channels in the session.|
 | :- | :- |
 **Related Topics:**
 
-[NI PXI-4110 Internal and Auxiliary Power](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4110_Internal_Auxiliary_Power.html'\))
+NI PXI-4110 Internal and Auxiliary Power
 
-[NI PXI-4130 Internal and Auxiliary Power](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4130_Internal_Auxiliary_Power.html'\)) 
+NI PXI-4130 Internal and Auxiliary Power 
 # **NIDCPOWER\_ATTR\_POWER\_SOURCE\_IN\_USE**
 ## **Specific Attribute**
 
@@ -426,7 +426,7 @@ This attribute is not supported in sessions initialized with the niDCPower\_Init
 ## **Description**
 Indicates whether the device is using the internal or auxiliary power source to generate power.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported in sessions initialized with independent channels.|
+|!Note|**Note**  This attribute is not supported in sessions initialized with independent channels.|
 | :- | :- |
 **Defined Values:**
 
@@ -435,9 +435,9 @@ Indicates whether the device is using the internal or auxiliary power source to 
 |NIDCPOWER\_VAL\_AUXILIARY (1004)|Uses the auxiliary power source connected to the device. Only the NI PXI-4110, NI PXIe-4112, NI PXIe-4113, and NI PXI-4130 support this value. This is the only supported value for the NI PXIe-4112 and NI PXIe-4113.|
 **Related Topics:**
 
-[NI PXI-4110 Internal and Auxiliary Power](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4110_Internal_Auxiliary_Power.html'\))
+NI PXI-4110 Internal and Auxiliary Power
 
-[NI PXI-4130 Internal and Auxiliary Power](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4130_Internal_Auxiliary_Power.html'\)) 
+NI PXI-4130 Internal and Auxiliary Power 
 # **NIDCPOWER\_ATTR\_AUXILIARY\_POWER\_SOURCE\_AVAILABLE**
 ## **Specific Attribute**
 
@@ -447,17 +447,17 @@ Indicates whether the device is using the internal or auxiliary power source to 
 ## **Description**
 Indicates whether an auxiliary power source is connected to the device.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported in sessions initialized with independent channels.|
+|!Note|**Note**  This attribute is not supported in sessions initialized with independent channels.|
 | :- | :- |
-A value of VI\_FALSE may indicate that the auxiliary input fuse has blown. Refer to the [Detecting Internal/Auxiliary Power](NI_DC_Power_Supplies_Help.chm::/Detecting_Internal_Auxiliary_Power.html) topic in the *NI DC Power Supplies and SMUs Help* for more information about internal and auxiliary power.
+A value of VI\_FALSE may indicate that the auxiliary input fuse has blown. Refer to the Detecting Internal/Auxiliary Power topic in the *NI DC Power Supplies and SMUs Help* for more information about internal and auxiliary power.
 
-|![](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute does not necessarily indicate if the device is using the auxiliary power source to generate power. Use the [NIDCPOWER_ATTR_POWER_SOURCE_IN_USE](#chmtopic306) attribute to retrieve this information.|
+|!|**Note**  This attribute does not necessarily indicate if the device is using the auxiliary power source to generate power. Use the NIDCPOWER_ATTR_POWER_SOURCE_IN_USE attribute to retrieve this information.|
 | :- | :- |
 **Related Topics:**
 
-[NI PXI-4110 Internal and Auxiliary Power](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4110_Internal_Auxiliary_Power.html'\))
+NI PXI-4110 Internal and Auxiliary Power
 
-[NI PXI-4130 Internal and Auxiliary Power](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4130_Internal_Auxiliary_Power.html'\)) 
+NI PXI-4130 Internal and Auxiliary Power 
 # **NIDCPOWER\_ATTR\_SELF\_CALIBRATION\_PERSISTENCE**
 ## **Specific Attribute**
 
@@ -465,15 +465,15 @@ A value of VI\_FALSE may indicate that the auxiliary input fuse has blown. Refer
 | :- | :- | :- | :- | :- | :- |
 |1150073|ViInt32|R/W|Instrument|None|N/A|
 ## **Description**
-Specifies whether the values calculated during self-calibration should be written to hardware to be used until the next self-calibration or only used until the [niDCPower_ResetDevice](#chmtopic130) function is called or the machine is powered down.
+Specifies whether the values calculated during self-calibration should be written to hardware to be used until the next self-calibration or only used until the niDCPower_ResetDevice function is called or the machine is powered down.
 
-This attribute affects the behavior of the [niDCPower_CalSelfCalibrate](#chmtopic105) function. When set to NIDCPOWER\_VAL\_KEEP\_IN\_MEMORY, the values calculated by the niDCPower\_CalSelfCalibrate function are used in the existing session, as well as in all further sessions until you call the niDCPower\_ResetDevice function or restart the machine. When you set this property to NIDCPOWER\_VAL\_WRITE\_TO\_EEPROM, the values calculated by the niDCPower\_CalSelfCalibrate function are written to hardware and used in the existing session and in all subsequent sessions until another call to the niDCPower\_CalSelfCalibrate function is made.
+This attribute affects the behavior of the niDCPower_CalSelfCalibrate function. When set to NIDCPOWER\_VAL\_KEEP\_IN\_MEMORY, the values calculated by the niDCPower\_CalSelfCalibrate function are used in the existing session, as well as in all further sessions until you call the niDCPower\_ResetDevice function or restart the machine. When you set this property to NIDCPOWER\_VAL\_WRITE\_TO\_EEPROM, the values calculated by the niDCPower\_CalSelfCalibrate function are written to hardware and used in the existing session and in all subsequent sessions until another call to the niDCPower\_CalSelfCalibrate function is made.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Defined Values:**
 
@@ -497,14 +497,14 @@ Indicates whether the safety interlock input is open.
 |VI\_TRUE (1)|Safety interlock input is open.|
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Related Topics:**
 
-[Safety Interlock](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Interlock.html'\))
+Safety Interlock
 
-[Connecting the Safety Interlock](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4136_4137_ConnectingSafetyInterlock.html'\))
+Connecting the Safety Interlock

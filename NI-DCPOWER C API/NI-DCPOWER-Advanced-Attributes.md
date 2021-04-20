@@ -23,11 +23,11 @@
 | :- | :- | :- | :- | :- | :- |
 |1150051|ViReal64|R/W|Channel|Yes|None|
 ## **Description**
-Determines when, in seconds, the device generates the Source Complete event, potentially starting a measurement if the [NIDCPOWER_ATTR_MEASURE_WHEN](#chmtopic259) attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.
+Determines when, in seconds, the device generates the Source Complete event, potentially starting a measurement if the NIDCPOWER_ATTR_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.
 
-Refer to the [Single Point Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/SinglePt.html'\)) and [Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Sequencing.html'\)) topics for more information.
+Refer to the Single Point Source Mode and Sequence Source Mode topics for more information.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values:** For the PXIe-4147 and PXIe-4162/4163, 0-10 seconds. For all other supported instruments, 0 to 167 seconds.
 
@@ -35,7 +35,7 @@ Refer to the [Single Point Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supp
 
 **Related Topics:**
 
-[Settling Time](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/SettlingTime.html'\))
+Settling Time
 # **NIDCPOWER\_ATTR\_PULSE\_BIAS\_DELAY**
 ## **Specific Attribute**
 
@@ -45,7 +45,7 @@ Refer to the [Single Point Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supp
 ## **Description**
 Determines when, in seconds, the device generates the Pulse Complete event after generating the "off" level of a pulse.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values**: 0 to 167 seconds
 
@@ -59,7 +59,7 @@ Determines when, in seconds, the device generates the Pulse Complete event after
 ## **Description**
 Determines the length, in seconds, of the on phase of a pulse.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values**: For the PXIe-4139 (40 W), 10 microseconds to 167 seconds. For all other supported devices, 50 microseconds to 167 microseconds.
 
@@ -73,7 +73,7 @@ Determines the length, in seconds, of the on phase of a pulse.
 ## **Description**
 Determines the length, in seconds, of the off phase of a pulse.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values**: 50 microseconds to 167 seconds
 
@@ -85,9 +85,9 @@ Determines the length, in seconds, of the off phase of a pulse.
 | :- | :- | :- | :- | :- | :- |
 |1150007|ViBoolean|R/W|Channel|None|None|
 ## **Description**
-Specifies whether NI-DCPower allows setting the [voltage level](#chmtopic176), [current level](#chmtopic184), [voltage limit](#chmtopic187) and [current limit](#chmtopic179) outside the device specification limits. VI\_TRUE means that overranging is enabled.
+Specifies whether NI-DCPower allows setting the voltage level, current level, voltage limit and current limit outside the device specification limits. VI\_TRUE means that overranging is enabled.
 
-Refer to the [Ranges](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/ranges.html'\)) topic for more information about overranging.
+Refer to the Ranges topic for more information about overranging.
 
 **Defined Values:**
 
@@ -96,11 +96,11 @@ Refer to the [Ranges](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/ra
 |VI\_FALSE (0)|Overranging is disabled.|
 **Default Value:** VI\_FALSE
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+||**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Related Topics:**
 
-[Ranges](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/ranges.html'\))
+Ranges
 # **NIDCPOWER\_ATTR\_OUTPUT\_CAPACITANCE**
 ## **Specific Attribute**
 
@@ -110,9 +110,9 @@ Refer to the [Ranges](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/ra
 ## **Description**
 Specifies whether to use a low or high capacitance on the output for the specified channel(s).
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
-Refer to the [NI PXI-4130 Output Capacitance Selection](NI_DC_Power_Supplies_Help.chm::/4130_Output_Cap_Select.html) topic in the *NI DC Power Supplies and SMUs Help* for more information about capacitance.
+Refer to the NI PXI-4130 Output Capacitance Selection topic in the *NI DC Power Supplies and SMUs Help* for more information about capacitance.
 
 **Defined Values:**
 
@@ -121,7 +121,7 @@ Refer to the [NI PXI-4130 Output Capacitance Selection](NI_DC_Power_Supplies_Hel
 |NIDCPOWER\_VAL\_HIGH (1011)|Output capacitance is high.|
 **Related Topics:**
 
-[Output Capacitance](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Capacitance.html'\))
+Output Capacitance
 # **NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT**
 ## **Specific Attribute**
 
@@ -131,15 +131,15 @@ Refer to the [NI PXI-4130 Output Capacitance Selection](NI_DC_Power_Supplies_Hel
 ## **Description**
 Specifies the number of times a sequence is run after initiation.
 
-Refer to the [Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Sequencing.html'\)) topic in the *NI DC Power Supplies and SMUs Help* for more information about the sequence loop count.
+Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs Help* for more information about the sequence loop count.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices. When the [NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT_IS_FINITE](#chmtopic231) attribute is set to VI\_FALSE, the NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT attribute is ignored.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices. When the NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT_IS_FINITE attribute is set to VI\_FALSE, the NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT attribute is ignored.|
 | :- | :- |
 **Valid Range**: For the PXIe-4147 and PXIe-4162/4163, 1 to 10000. For all other supported instruments, 1 to 134217727.
 
 **Default Value**: 1
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+||**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Related Topics:**
 # **NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**
@@ -151,13 +151,13 @@ Refer to the [Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies
 ## **Description**
 Specifies whether a sequence should repeat indefinitely.
 
-Refer to the [Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Sequencing.html'\)) topic in the *NI DC Power Supplies and SMUs Help* for more information about infinite sequencing.
+Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs Help* for more information about infinite sequencing.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. When the NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE attribute is set to VI\_FALSE, the [NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT](#chmtopic230) attribute is ignored.|
+||**Note**  This attribute is not supported by all devices. When the NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE attribute is set to VI\_FALSE, the NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT attribute is ignored.|
 | :- | :- |
 **Default Value**: VI\_TRUE
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
+||**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 **Related Topics:**
 # **NIDCPOWER\_ATTR\_OVP\_ENABLED**
@@ -169,9 +169,9 @@ Refer to the [Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies
 ## **Description**
 Enables (VI\_TRUE) or disables (VI\_FALSE) overvoltage protection (OVP).
 
-Refer to the [Output Overvoltage Protection](NI_DC_Power_Supplies_Help.chm::/OutputOvervoltageProtection.html) topic for more information about overvoltage protection.
+Refer to the Output Overvoltage Protection topic for more information about overvoltage protection.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Defined Values:** 
 
@@ -181,17 +181,17 @@ Refer to the [Output Overvoltage Protection](NI_DC_Power_Supplies_Help.chm::/Out
 
 **Default Value:**
 
-Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
 
-[Output Overvoltage Protection](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/OutputOvervoltageProtection.html'\))
+Output Overvoltage Protection
 
-[PXIe-4135 Protection](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4135_Protection.html'\))
+PXIe-4135 Protection
 
-[NI PXIe-4136/4137 Protection](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4136_4137_Protection.html'\))
+NI PXIe-4136/4137 Protection
 
-[NI PXIe-4154 Protection](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4154_Protection.html'\))
+NI PXIe-4154 Protection
 # **NIDCPOWER\_ATTR\_OVP\_LIMIT**
 ## **Specific Attribute** 
 
@@ -201,7 +201,7 @@ Refer to [Supported Attributes by Device](#chmtopic332) for the default value by
 ## **Description**
 Determines the voltage limit, in volts, beyond which overvoltage protection (OVP) engages. The limit is specified as a positive value, but symmetric positive and negative limits are enforced simultaneously. For example, setting the OVP Limit to 65 will configure the OVP feature to trigger an OVP error if the output exceeds ±65 V.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values:**
 
@@ -209,13 +209,13 @@ Valid values vary by device.
 
 **Default Value:**
 
-Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device. 
+Refer to Supported Attributes by Device for the default value by device. 
 
 **Related Topics:**
 
-[PXIe-4135 Protection](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4135_Protection.html'\))
+PXIe-4135 Protection
 
-[NI PXIe-4136/4137 Protection](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/4136_4137_Protection.html'\))
+NI PXIe-4136/4137 Protection
 # **NIDCPOWER\_ATTR\_COMPLIANCE\_LIMIT\_SYMMETRY**
 ## **Specific Attribute** 
 
@@ -231,7 +231,7 @@ When set to NIDCPOWER\_VAL\_ASYMMETRIC, you must separately set a limit high and
 
 For asymmetric limits, the range bounded by the limit high and limit low must include zero.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  Refer to [Supported Attributes by Device](NIDCPowerCRef.chm::/supportedAttributes.html) for information about supported devices.|
+||**Note**  Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Defined Values:**
 
@@ -242,13 +242,13 @@ For asymmetric limits, the range bounded by the limit high and limit low must in
 
 **Related Topics:**
 
-[Compliance](NI_DC_Power_Supplies_Help.chm::/compliance.html)
+Compliance
 
-[Ranges](NI_DC_Power_Supplies_Help.chm::/ranges.html)
+Ranges
 
-[Changing Ranges](NI_DC_Power_Supplies_Help.chm::/changing_ranges.html)
+Changing Ranges
 
-[Overranging](NI_DC_Power_Supplies_Help.chm::/overranging.html)
+Overranging
 # **NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME**
 ## **Specific Attribute**
 
@@ -258,13 +258,13 @@ For asymmetric limits, the range bounded by the limit high and limit low must in
 ## **Description**
 Specifies the amount of time, in seconds, between the start of two consecutive steps in a sequence.
 
-You can specify this attribute as one of the **attributeIDs** when calling the [niDCPower_CreateAdvancedSequenceWithChannels](#chmtopic26) function. In this case, this attribute specifies the amount of time between the start of the active step and the start of the next step.
+You can specify this attribute as one of the **attributeIDs** when calling the niDCPower_CreateAdvancedSequenceWithChannels function. In this case, this attribute specifies the amount of time between the start of the active step and the start of the next step.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
-This attribute is applicable only if the [NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME_ENABLED](#chmtopic236) attribute is set to VI\_TRUE. This attribute does not apply to the last step of the last iteration of a sequence.
+This attribute is applicable only if the NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME_ENABLED attribute is set to VI\_TRUE. This attribute does not apply to the last step of the last iteration of a sequence.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**You can set values for the [NIDCPOWER_ATTR_SOURCE_DELAY](#chmtopic224) and Measure attributes in conjunction with this attribute. Values for NIDCPOWER\_ATTR\_SOURCE\_DELAY may conflict with the value of this attribute; Measure attributes may conflict with the value of this attribute only if the [NIDCPOWER_ATTR_MEASURE_WHEN](#chmtopic259) attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.|
+||**Note**You can set values for the NIDCPOWER_ATTR_SOURCE_DELAY and Measure attributes in conjunction with this attribute. Values for NIDCPOWER\_ATTR\_SOURCE\_DELAY may conflict with the value of this attribute; Measure attributes may conflict with the value of this attribute only if the NIDCPOWER_ATTR_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.|
 | :- | :- |
 **Valid Values**
 
@@ -272,9 +272,9 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIM
 | :-: | :-: |
 |PXIe4135<br>PXIe4136/4137<br>PXIe4138/4139|[12.5 μs, 60 s]|
 |PXIe4140/4141<br>PXIe4142/4143<br>PXIe4144/4145|[10 μs, 60 s]|
-**Default Value:** Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+**Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  NIDCPower coerces the value you specify for this attribute to the nearest multiple of a device-specific resolution. You can read back the value of this attribute to determine the coerced value. |
+||**Note**  NIDCPower coerces the value you specify for this attribute to the nearest multiple of a device-specific resolution. You can read back the value of this attribute to determine the coerced value. |
 | :- | :- |
 
 |**Device**|**Selected Value**|**Resolution**|
@@ -288,11 +288,11 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIM
 | :- | :- |
 **Related Topics:**
 
-[Sequence Step Delta Time](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/SequenceStepDeltaTime.html'\))
+Sequence Step Delta Time
 
-[Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Sequencing.html'\))
+Sequence Source Mode
 
-[Advanced Sequencing](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/AdvancedSequenceMode.html'\))
+Advanced Sequencing
 # **NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**
 ## **Specific Attribute**
 
@@ -300,27 +300,27 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIM
 | :- | :- | :- | :- | :- | :- |
 |1150199|ViBoolean|R/W|Channel|None|N/A|
 ## **Description**
-Specifies whether the [NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME](#chmtopic235) attribute is enabled (VI\_TRUE) or disabled (VI\_FALSE).
+Specifies whether the NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME attribute is enabled (VI\_TRUE) or disabled (VI\_FALSE).
 
 When this attribute is set to VI\_TRUE, you can set the NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME attribute to control the time between consecutive steps in the sequence.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is notsupported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is notsupported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
-This attribute is applicable only if the [NIDCPOWER_ATTR_SOURCE_MODE](#chmtopic164) attribute is set to NIDCPOWER\_VAL\_SEQUENCE and may be set to VI\_TRUE only if:
+This attribute is applicable only if the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE and may be set to VI\_TRUE only if:
 
-- The [NIDCPOWER_ATTR_SOURCE_TRIGGER_TYPE](#chmtopic267) attribute is set to NIDCPOWER\_VAL\_NONE;
-- The [NIDCPOWER_ATTR_SEQUENCE_ADVANCE_TRIGGER_TYPE](#chmtopic275) attribute is set to NIDCPOWER\_VAL\_NONE; and
-- The [NIDCPOWER_ATTR_OUTPUT_FUNCTION](#chmtopic165) attribute is set to NIDCPOWER\_VAL\_DC\_VOLTAGE or NIDCPOWER\_VAL\_DC\_CURRENT.
+- The NIDCPOWER_ATTR_SOURCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE;
+- The NIDCPOWER_ATTR_SEQUENCE_ADVANCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE; and
+- The NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_VOLTAGE or NIDCPOWER\_VAL\_DC\_CURRENT.
 
-**Default Value:** Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+**Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
 
-[Sequence Step Delta Time](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/SequenceStepDeltaTime.html'\))
+Sequence Step Delta Time
 
-[Sequence Source Mode](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/Sequencing.html'\))
+Sequence Source Mode
 
-[Advanced Sequencing](javascript:LaunchHelp\('NI_DC_Power_Supplies_Help.chm::/AdvancedSequenceMode.html'\))
+Advanced Sequencing
 # **NIDCPOWER\_ATTR\_ACTUAL\_POWER\_ALLOCATION**
 ## **Specific Attribute**
 
@@ -328,15 +328,15 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_SOURCE_MODE](#chmtopic1
 | :- | :- | :- | :- | :- | :- |
 |1150205|ViReal64|RO|Channel|None|N/A|
 ## **Description**
-Returns the power, in watts, the device is sourcing on the active channels if the [NIDCPOWER_ATTR_POWER_ALLOCATION_MODE](NIDCPowerCRef.chm::/NIDCPOWER_ATTR_POWER_ALLOCATION_MODE.html) attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC or NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
+Returns the power, in watts, the device is sourcing on the active channels if the NIDCPOWER_ATTR_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC or NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values**: [0, device per-channel maximum power]
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute returns 1 when the [NIDCPOWER_ATTR_POWER_ALLOCATION_MODE](NIDCPowerCRef.chm::/NIDCPOWER_ATTR_POWER_ALLOCATION_MODE.html) attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED.|
+||**Note**  This attribute returns 1 when the NIDCPOWER_ATTR_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED.|
 | :- | :- |
-**Default Value**: Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
 # **NIDCPOWER\_ATTR\_POWER\_ALLOCATION\_MODE**
 ## **Specific Attribute**
 
@@ -350,15 +350,15 @@ When this attribute configures NIDCPower to perform a sourcing power check, a d
 
 When this attribute does not configure NIDCPower to perform a sourcing power check, a device complies with requests to source power in excess of its maximum per-channel or overall sourcing power and may shut down to prevent damage.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices. Devices that do not support this attribute behave as if this attribute were set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices. Devices that do not support this attribute behave as if this attribute were set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED.|
 | :- | :- |
 **Defined Values**:
 
 |NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED (1058)|The device attempts to source, on each active channel, the power that the present source configuration requires; NIDCPower does not perform a sourcing power check. If the required power is greater than the maximum sourcing power, the device attempts to source the required amount and may shut down to prevent damage.|
 | :- | :- |
 |NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC (1059)|The device attempts to source, on each active channel, the power that the present source configuration requires; NIDCPower performs a sourcing power check. If the required power is greater than the maximum sourcing power, the device does not exceed the maximum power, and NIDCPower returns an error.|
-|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL (1060)|The device attempts to source, on each active channel, the power you request with the [NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION](NIDCPowerCRef.chm::/NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION.html) attribute; NIDCPower performs a sourcing power check. If the requested power is either less than the required power for the present source configuration or greater than the maximum sourcing power, the device does not exceed the requested or allowed power, respectively, and NIDCPower returns an error.|
-**Default Value**: Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL (1060)|The device attempts to source, on each active channel, the power you request with the NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION attribute; NIDCPower performs a sourcing power check. If the requested power is either less than the required power for the present source configuration or greater than the maximum sourcing power, the device does not exceed the requested or allowed power, respectively, and NIDCPower returns an error.|
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
 # **NIDCPOWER\_ATTR\_REQUESTED\_POWER\_ALLOCATION**
 ## **Specific Attribute**
 
@@ -368,7 +368,7 @@ When this attribute does not configure NIDCPower to perform a sourcing power ch
 ## **Description**
 Specifies the power, in watts, to request the device to source from each active channel.
 
-This attribute defines the power to source from the device only if the [NIDCPOWER_ATTR_POWER_ALLOCATION_MODE](NIDCPowerCRef.chm::/NIDCPOWER_ATTR_POWER_ALLOCATION_MODE.html) attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
+This attribute defines the power to source from the device only if the NIDCPOWER_ATTR_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
 
 The power you request with this attribute may be incompatible with the power a given source configuration requires or the power the device can provide:
 
@@ -378,11 +378,11 @@ The power you request with this attribute may be incompatible with the power a g
 |Requested power > maximum per-channel or overall sourcing power|Device does not exceed the allowed power NIDCPower returns an error |
 
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
 **Valid Values**: [0, device per-channel maximum power]
 
-**Default Value**: Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
 # **NIDCPOWER\_ATTR\_MERGED\_CHANNELS**
 ## **Specific Attribute**
 
@@ -397,20 +397,20 @@ This attribute designates the merge channels to combine with a primary channel. 
 - Initialize the session to the primary channel only
 - Pass the primary channel to the **channelName** control of the appropriate set function
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  You cannot change the merge configuration with this property when channels are in the Running state.|
+||**Note**  You cannot change the merge configuration with this property when channels are in the Running state.|
 | :- | :- |
-For complete information on using merged channels with this property, including valid merge configurations, refer to [Merged Channels](NI_DC_Power_Supplies_Help.chm::/merged-channels.html) in the *NI DC Power Supplies and SMUs Help*.
+For complete information on using merged channels with this property, including valid merge configurations, refer to Merged Channels in the *NI DC Power Supplies and SMUs Help*.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported devices.|
+||**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
-**Default Value**: Refer to [Supported Attributes by Device](#chmtopic332) for the default value by device.
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
 ### **Related Topics**
-[Increasing SMU Output Current by Merging Channels](NI_DC_Power_Supplies_Help.chm::/increasing-smu-current-merging-channels.html)
+Increasing SMU Output Current by Merging Channels
 
-[Effect of Merging Channels on Other Functions and Properties](NI_DC_Power_Supplies_Help.chm::/merged-channels-api-interactions.html)
+Effect of Merging Channels on Other Functions and Properties
 
-[Unmerging Merged Channels](NI_DC_Power_Supplies_Help.chm::/unmerging-merged-smu-channels.html)
+Unmerging Merged Channels
 
-[Programming States](NI_DC_Power_Supplies_Help.chm::/programmingStates.html)
+Programming States
 
-[Remote Sense](NI_DC_Power_Supplies_Help.chm::/SenseRemote.html)
+Remote Sense

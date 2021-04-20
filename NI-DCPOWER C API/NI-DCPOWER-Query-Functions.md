@@ -13,7 +13,7 @@ Queries the maximum current limit on an output channel if the output channel is 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the [niDCPower_InitializeWithIndependentChannels](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_InitializeWithIndependentChannels.html'\)) function.|
+|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |channelName|ViConstString|<p>Specifies the output channel to query. The maximum current limit may only be queried for one channel at a time. </p><p>Specify the channel using the form PXI1Slot3/0, where PXI1Slot3 is the instrument resource name and 0 is the channel.</p>|
 |voltageLevel|ViReal64|Specifies the voltage level to use when calculating the **maxCurrentLimit**.|
 |*Output*|||
@@ -23,7 +23,7 @@ Queries the maximum current limit on an output channel if the output channel is 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the [niDCPower_error_message](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_error_message.html'\)) function. To obtain additional information concerning the error condition, call the [niDCPower_GetError](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_GetError.html'\)) function. |
+|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 
 # **niDCPower\_QueryMaxVoltageLevel**
 ViStatus niDCPower\_QueryMaxVoltageLevel(ViSession vi, ViConstString channelName, ViReal64 currentLimit, ViReal64 \*maxVoltageLevel);
@@ -34,7 +34,7 @@ Queries the maximum voltage level on an output channel if the output channel is 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the [niDCPower_InitializeWithIndependentChannels](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_InitializeWithIndependentChannels.html'\)) function.|
+|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |channelName|ViConstString|<p>Specifies the output channel to query. The maximum voltage level may only be queried for one channel at a time. </p><p>Specify the channel using the form PXI1Slot3/0, where PXI1Slot3 is the instrument resource name and 0 is the channel.</p>|
 |currentLimit|ViReal64|Specifies the current limit to use when calculating the **maxVoltageLevel**.|
 |*Output*|||
@@ -44,7 +44,7 @@ Queries the maximum voltage level on an output channel if the output channel is 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the [niDCPower_error_message](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_error_message.html'\)) function. To obtain additional information concerning the error condition, call the [niDCPower_GetError](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_GetError.html'\)) function. |
+|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 
 # **niDCPower\_QueryMinCurrentLimit**
 ViStatus niDCPower\_QueryMinCurrentLimit(ViSession vi, ViConstString channelName, ViReal64 voltageLevel, ViReal64 \*minCurrentLimit);
@@ -55,7 +55,7 @@ Queries the minimum current limit on an output channel if the output channel is 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the [niDCPower_InitializeWithIndependentChannels](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_InitializeWithIndependentChannels.html'\)) function.|
+|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |channelName|ViConstString|<p>Specifies the output channel to query. The minimum current limit may only be queried for one channel at a time. </p><p>Specify the channel using the form PXI1Slot3/0, where PXI1Slot3 is the instrument resource name and 0 is the channel.</p>|
 |voltageLevel|ViReal64|Specifies the voltage level to use when calculating the **minCurrentLimit**.|
 |*Output*|||
@@ -65,12 +65,12 @@ Queries the minimum current limit on an output channel if the output channel is 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the [niDCPower_error_message](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_error_message.html'\)) function. To obtain additional information concerning the error condition, call the [niDCPower_GetError](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_GetError.html'\)) function. |
+|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 
 # **niDCPower\_QueryLatchedOutputCutoffState**
 ViStatus niDCPower\_QueryLatchedOutputCutoffState(ViSession vi, ViConstString channelName, ViInt32 outputCutoffReason ViBoolean\* outputCutoffState);
 ## **Purpose**
-Discovers if an output cutoff limit was exceeded for the specified reason. When an output cutoff is engaged, the output of the channel(s) is disconnected. If a limit was exceeded, the state is latched until you clear it with [niDCPower_ClearLatchedOutputCutoffState](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm','cviniDCPower_ClearLatchedOutputCutoffState.html'\)) or [niDCPower_ResetWithChannels](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm','cviniDCPower_ResetWithChannels.html'\)).
+Discovers if an output cutoff limit was exceeded for the specified reason. When an output cutoff is engaged, the output of the channel(s) is disconnected. If a limit was exceeded, the state is latched until you clear it with niDCPower_ClearLatchedOutputCutoffState or niDCPower_ResetWithChannels.
 
 **outputCutoffReason** specifies the conditions for which an output is disconnected.
 ## **Parameters**
@@ -78,7 +78,7 @@ Discovers if an output cutoff limit was exceeded for the specified reason. When 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the [niDCPower_InitializeWithIndependentChannels](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_InitializeWithIndependentChannels.html'\)) function.|
+|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |channelName|ViConstString|<p>Specifies the channel(s) to use. Specify the channel(s) using the form PXI1Slot3/0,PXI1Slot3/2-3,PXI1Slot4/2-3 or PXI1Slot3/0,PXI1Slot3/2:3,PXI1Slot4/2:3, where PXI1Slot3 and PXI1Slot4 are instrument resource names and 0, 2, and 3 are channels. </p><p>If you pass "" for this control, all channels in the session are used.</p>|
 |outputCutoffReason|ViInt32|Specifies which output cutoff conditions to query.<br><br>**Defined Values:** |
 
@@ -109,7 +109,7 @@ Discovers if an output cutoff limit was exceeded for the specified reason. When 
 
 |Name|Type|Description|
 | :- | :- | :- |
-|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the [niDCPower_error_message](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_error_message.html'\)) function. To obtain additional information concerning the error condition, call the [niDCPower_GetError](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_GetError.html'\)) function. |
+|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 
 # **niDCPower\_ClearLatchedOutputCutoffState**
 ViStatus niDCPower\_ClearLatchedOutputCutoffState(ViSession vi, ViConstString channelName, ViInt32 outputCutoffReason);
@@ -122,7 +122,7 @@ To clear the state for all output cutoff reasons, use NIDCPOWER\_VAL\_OUTPUT\_CU
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the [niDCPower_InitializeWithIndependentChannels](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_InitializeWithIndependentChannels.html'\)) function.|
+|vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |channelName|ViConstString|<p>Specifies the channel(s) to use. Specify the channel(s) using the form PXI1Slot3/0,PXI1Slot3/2-3,PXI1Slot4/2-3 or PXI1Slot3/0,PXI1Slot3/2:3,PXI1Slot4/2:3, where PXI1Slot3 and PXI1Slot4 are instrument resource names and 0, 2, and 3 are channels. </p><p>If you pass "" for this control, all channels in the session are used.</p>|
 |outputCutoffReason|ViInt32|Specifies the reasons for which to clear the output cutoff state.<br><br>**Defined Values:** |
 
@@ -143,5 +143,5 @@ To clear the state for all output cutoff reasons, use NIDCPOWER\_VAL\_OUTPUT\_CU
 
 |Name|Type|Description|
 | :- | :- | :- |
-|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the [niDCPower_error_message](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_error_message.html'\)) function. To obtain additional information concerning the error condition, call the [niDCPower_GetError](javascript:LaunchMergedHelp\('NI_DC_Power_Supplies_Help.chm', 'NIDCPowerCRef.chm', 'cviniDCPower_GetError.html'\)) function. |
+|Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 

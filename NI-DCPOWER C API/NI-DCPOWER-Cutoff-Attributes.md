@@ -20,7 +20,7 @@ Enables or disables output cutoff functionality. If enabled, you can define outp
 
 When this attribute is disabled, all other output cutoff attributes are ignored.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments. Instruments that do not support this attribute behave as if this attribute were set to VI\_FALSE.|
+|!Note(Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments. Instruments that do not support this attribute behave as if this attribute were set to VI\_FALSE.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_HIGH**
@@ -32,9 +32,9 @@ When this attribute is disabled, all other output cutoff attributes are ignored.
 ## **Description**
 Specifies a high limit voltage value, in volts, for output cutoff. If the voltage output exceeds this limit, the output is disconnected.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_VOLTAGE\_OUTPUT\_HIGH as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_VOLTAGE\_OUTPUT\_HIGH as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_LOW**
@@ -46,9 +46,9 @@ To find out whether an output has exceeded this limit, call the [niDCPower_Query
 ## **Description**
 Specifies a low limit voltage value, in volts, for output cutoff. If the voltage output falls below this limit, the output is disconnected.
 
-To find out whether an output has fallen below this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_VOLTAGE\_OUTPUT\_LOW as the **outputCutoffReason**.
+To find out whether an output has fallen below this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_VOLTAGE\_OUTPUT\_LOW as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_HIGH**
@@ -60,9 +60,9 @@ To find out whether an output has fallen below this limit, call the [niDCPower_Q
 ## **Description**
 Specifies a high limit current value, in amps, for output cutoff. If the measured current exceeds this limit, the output is disconnected.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_CURRENT\_MEASURE\_HIGH as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_CURRENT\_MEASURE\_HIGH as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_LOW**
@@ -74,9 +74,9 @@ To find out whether an output has exceeded this limit, call the [niDCPower_Query
 ## **Description**
 Specifies a low limit current value, in amps, for output cutoff. If the measured current exceeds this limit, the output is disconnected.
 
-To find out whether an output has fallen below this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_CURRENT\_MEASURE\_LOW as the **outputCutoffReason**.
+To find out whether an output has fallen below this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_CURRENT\_MEASURE\_LOW as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_HIGH**
@@ -88,9 +88,9 @@ To find out whether an output has fallen below this limit, call the [niDCPower_Q
 ## **Description**
 Specifies a limit for positive voltage slew rate, in volts per microsecond, for output cutoff. If the voltage increases at a rate that exceeds this limit, the output is disconnected.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_POSITIVE\_VOLTAGE\_CHANGE as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_POSITIVE\_VOLTAGE\_CHANGE as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_LOW**
@@ -102,9 +102,9 @@ To find out whether an output has exceeded this limit, call the [niDCPower_Query
 ## **Description**
 Specifies a limit for negative voltage slew rate, in volts per microsecond, for output cutoff. If the voltage decreases at a rate that exceeds this limit, the output is disconnected.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_NEGATIVE\_VOLTAGE\_CHANGE as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_NEGATIVE\_VOLTAGE\_CHANGE as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_HIGH**
@@ -116,9 +116,9 @@ To find out whether an output has exceeded this limit, call the [niDCPower_Query
 ## **Description**
 Specifies a limit for positive current slew rate, in amps per microsecond, for output cutoff. If the current increases at a rate that exceeds this limit, the output is disconnected.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_POSITIVE\_CURRENT\_CHANGE as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_POSITIVE\_CURRENT\_CHANGE as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_LOW**
@@ -130,9 +130,9 @@ To find out whether an output has exceeded this limit, call the [niDCPower_Query
 ## **Description**
 Specifies a limit for negative current slew rate, in amps per microsecond, for output cutoff. If the current decreases at a rate that exceeds this limit, the output is disconnected.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_NEGATIVE\_CURRENT\_CHANGE as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_NEGATIVE\_CURRENT\_CHANGE as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
 # **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_OVERRANGE\_ENABLED**
@@ -144,8 +144,8 @@ To find out whether an output has exceeded this limit, call the [niDCPower_Query
 ## **Description**
 Enables or disables current overrange functionality for output cutoff. If enabled, the output is disconnected when the measured current saturates the current range.
 
-To find out whether an output has exceeded this limit, call the [niDCPower_QueryLatchedOutputCutoffState](NIDCPowerCRef.chm::/cviniDCPower_QueryLatchedOutputCutoffState.html) function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_VOLTAGE\_OUTPUT\_HIGH as the **outputCutoffReason**.
+To find out whether an output has exceeded this limit, call the niDCPower_QueryLatchedOutputCutoffState function with NIDCPOWER\_VAL\_OUTPUT\_CUTOFF\_REASON\_VOLTAGE\_OUTPUT\_HIGH as the **outputCutoffReason**.
 
-|![Note](Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to [Supported Attributes by Device](#chmtopic332) for information about supported instruments.|
+|!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
