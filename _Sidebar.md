@@ -716,5 +716,459 @@
         </details>
       </blockquote>
     </details>
+    <!--  --------------NI-DC POWER details block------------------- -->
+    <details>
+      <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-C-Function-Reference">NI-DCPOWER</a></summary>
+      <blockquote>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions">Setup Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels">niDCPower_InitializeWithIndependentChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels">niDCPower_InitializeWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_close">niDCPower_close</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions">Configure Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevel">niDCPower_ConfigureVoltageLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevelRange">niDCPower_ConfigureVoltageLevelRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLimit">niDCPower_ConfigureCurrentLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLimitRange">niDCPower_ConfigureCurrentLimitRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputResistance">niDCPower_ConfigureOutputResistance</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLevel">niDCPower_ConfigureCurrentLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureCurrentLevelRange">niDCPower_ConfigureCurrentLevelRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLimit">niDCPower_ConfigureVoltageLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLimitRange">niDCPower_ConfigureVoltageLimitRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLevel">niDCPower_ConfigurePulseVoltageLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLevelRange">niDCPower_ConfigurePulseVoltageLevelRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasVoltageLevel">niDCPower_ConfigurePulseBiasVoltageLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLimit">niDCPower_ConfigurePulseCurrentLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLimitRange">niDCPower_ConfigurePulseCurrentLimitRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasCurrentLimit">niDCPower_ConfigurePulseBiasCurrentLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLevel">niDCPower_ConfigurePulseCurrentLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseCurrentLevelRange">niDCPower_ConfigurePulseCurrentLevelRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasCurrentLevel">niDCPower_ConfigurePulseBiasCurrentLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLimit">niDCPower_ConfigurePulseVoltageLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseVoltageLimitRange">niDCPower_ConfigurePulseVoltageLimitRange</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigurePulseBiasVoltageLimit">niDCPower_ConfigurePulseBiasVoltageLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureSourceModeWithChannels">niDCPower_ConfigureSourceModeWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureSourceMode">niDCPower_ConfigureSourceMode</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputFunction">niDCPower_ConfigureOutputFunction</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_SetSequence">niDCPower_SetSequence</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_ConfigureOutputEnabled">niDCPower_ConfigureOutputEnabled</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequenceWithChannels">niDCPower_CreateAdvancedSequenceWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequence">niDCPower_CreateAdvancedSequence</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequenceCommitStepWithChannels">niDCPower_CreateAdvancedSequenceCommitStepWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequenceStepWithChannels">niDCPower_CreateAdvancedSequenceStepWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequenceStep">niDCPower_CreateAdvancedSequenceStep</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_DeleteAdvancedSequenceWithChannels">niDCPower_DeleteAdvancedSequenceWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Configure-Functions#niDCPower_DeleteAdvancedSequence">niDCPower_DeleteAdvancedSequence</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions">Measurement Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureApertureTime">niDCPower_ConfigureApertureTime</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureAutoZero">niDCPower_ConfigureAutoZero</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_ConfigurePowerLineFrequency">niDCPower_ConfigurePowerLineFrequency</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureSense">niDCPower_ConfigureSense</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_Measure">niDCPower_Measure</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_MeasureMultiple">niDCPower_MeasureMultiple</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_FetchMultiple">niDCPower_FetchMultiple</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Functions#niDCPower_QueryInCompliance">niDCPower_QueryInCompliance</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_QueryOutputState">niDCPower_QueryOutputState</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions">Control Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions#niDCPower_CommitWithChannels">niDCPower_CommitWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions#niDCPower_Commit">niDCPower_Commit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions#niDCPower_InitiateWithChannels">niDCPower_InitiateWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions#niDCPower_Initiate">niDCPower_Initiate</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions#niDCPower_AbortWithChannels">niDCPower_AbortWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Control-Functions#niDCPower_Abort">niDCPower_Abort</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions">Trigger And Event Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels">niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTrigger">niDCPower_ConfigureDigitalEdgeStartTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeStartTriggerWithChannels">niDCPower_ConfigureSoftwareEdgeStartTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeStartTrigger">niDCPower_ConfigureSoftwareEdgeStartTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableStartTriggerWithChannels">niDCPower_DisableStartTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableStartTrigger">niDCPower_DisableStartTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeSourceTriggerWithChannels">niDCPower_ConfigureDigitalEdgeSourceTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeSourceTrigger">niDCPower_ConfigureDigitalEdgeSourceTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeSourceTriggerWithChannels">niDCPower_ConfigureSoftwareEdgeSourceTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeSourceTrigger">niDCPower_ConfigureSoftwareEdgeSourceTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableSourceTriggerWithChannels">niDCPower_DisableSourceTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableSourceTrigger">niDCPower_DisableSourceTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeMeasureTriggerWithChannels">niDCPower_ConfigureDigitalEdgeMeasureTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeMeasureTrigger">niDCPower_ConfigureDigitalEdgeMeasureTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeMeasureTriggerWithChannels">niDCPower_ConfigureSoftwareEdgeMeasureTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeMeasureTrigger">niDCPower_ConfigureSoftwareEdgeMeasureTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeSequenceAdvanceTriggerWithChannels">niDCPower_ConfigureDigitalEdgeSequenceAdvanceTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeSequenceAdvanceTrigger">niDCPower_ConfigureDigitalEdgeSequenceAdvanceTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeSequenceAdvanceTriggerWithChannels">niDCPower_ConfigureSoftwareEdgeSequenceAdvanceTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeSequenceAdvanceTrigger">niDCPower_ConfigureSoftwareEdgeSequenceAdvanceTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableSequenceAdvanceTriggerWithChannels">niDCPower_DisableSequenceAdvanceTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableSequenceAdvanceTrigger">niDCPower_DisableSequenceAdvanceTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgePulseTriggerWithChannels">niDCPower_ConfigureDigitalEdgePulseTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgePulseTrigger">niDCPower_ConfigureDigitalEdgePulseTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgePulseTriggerWithChannels">niDCPower_ConfigureSoftwareEdgePulseTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgePulseTrigger">niDCPower_ConfigureSoftwareEdgePulseTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisablePulseTriggerWithChannels">niDCPower_DisablePulseTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisablePulseTrigger">niDCPower_DisablePulseTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeShutdownTriggerWithChannels">niDCPower_ConfigureDigitalEdgeShutdownTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeShutdownTriggerWithChannels">niDCPower_ConfigureSoftwareEdgeShutdownTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_DisableShutdownTriggerWithChannels">niDCPower_DisableShutdownTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ExportSignalWithChannels">niDCPower_ExportSignalWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ExportSignal">niDCPower_ExportSignal</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_SendSoftwareEdgeTriggerWithChannels">niDCPower_SendSoftwareEdgeTriggerWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_SendSoftwareEdgeTrigger">niDCPower_SendSoftwareEdgeTrigger</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_WaitForEventWithChannels">niDCPower_WaitForEventWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_WaitForEvent">niDCPower_WaitForEvent</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions">Attribute Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViInt32">niDCPower_SetAttributeViInt32</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViReal64">niDCPower_SetAttributeViReal64</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViString">niDCPower_SetAttributeViString</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViBoolean">niDCPower_SetAttributeViBoolean</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViSession">niDCPower_SetAttributeViSession</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViInt32">niDCPower_GetAttributeViInt32</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViReal64">niDCPower_GetAttributeViReal64</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViString">niDCPower_GetAttributeViString</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViBoolean">niDCPower_GetAttributeViBoolean</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViSession">niDCPower_GetAttributeViSession</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Query-Functions">Query Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Query-Functions#niDCPower_QueryMaxCurrentLimit">niDCPower_QueryMaxCurrentLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Query-Functions#niDCPower_QueryMaxVoltageLevel">niDCPower_QueryMaxVoltageLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Query-Functions#niDCPower_QueryMinCurrentLimit">niDCPower_QueryMinCurrentLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Query-Functions#niDCPower_QueryLatchedOutputCutoffState">niDCPower_QueryLatchedOutputCutoffState</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Query-Functions#niDCPower_ClearLatchedOutputCutoffState">niDCPower_ClearLatchedOutputCutoffState</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions">Calibration Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalSelfCalibrate">niDCPower_CalSelfCalibrate</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_InitExtCal">niDCPower_InitExtCal</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CloseExtCal">niDCPower_CloseExtCal</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustVoltageLevel">niDCPower_CalAdjustVoltageLevel</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustVoltageMeasurement">niDCPower_CalAdjustVoltageMeasurement</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustCurrentLimit">niDCPower_CalAdjustCurrentLimit</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustCurrentMeasurement">niDCPower_CalAdjustCurrentMeasurement</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustOutputResistance">niDCPower_CalAdjustOutputResistance</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustResidualVoltageOffset">niDCPower_CalAdjustResidualVoltageOffset</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustResidualCurrentOffset">niDCPower_CalAdjustResidualCurrentOffset</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_ConnectInternalReference">niDCPower_ConnectInternalReference</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustInternalReference">niDCPower_CalAdjustInternalReference</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_ChangeExtCalPassword">niDCPower_ChangeExtCalPassword</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetExtCalRecommendedInterval">niDCPower_GetExtCalRecommendedInterval</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetExtCalLastDateAndTime">niDCPower_GetExtCalLastDateAndTime</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetSelfCalLastDateAndTime">niDCPower_GetSelfCalLastDateAndTime</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetCalUserDefinedInfoMaxSize">niDCPower_GetCalUserDefinedInfoMaxSize</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_SetCalUserDefinedInfo">niDCPower_SetCalUserDefinedInfo</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetCalUserDefinedInfo">niDCPower_GetCalUserDefinedInfo</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_ReadCurrentTemperature">niDCPower_ReadCurrentTemperature</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetExtCalLastTemp">niDCPower_GetExtCalLastTemp</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Calibration-Functions#niDCPower_GetSelfCalLastTemp">niDCPower_GetSelfCalLastTemp</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions">Utility Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_Disable">niDCPower_Disable</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ResetWithChannels">niDCPower_ResetWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_reset">niDCPower_reset</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ResetDevice">niDCPower_ResetDevice</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_self_test">niDCPower_self_test</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ImportAttributeConfigurationFile">niDCPower_ImportAttributeConfigurationFile</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ExportAttributeConfigurationFile">niDCPower_ExportAttributeConfigurationFile</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ImportAttributeConfigurationBuffer">niDCPower_ImportAttributeConfigurationBuffer</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ExportAttributeConfigurationBuffer">niDCPower_ExportAttributeConfigurationBuffer</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_revision_query">niDCPower_revision_query</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ResetWithDefaults">niDCPower_ResetWithDefaults</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_GetChannelName">niDCPower_GetChannelName</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_GetChannelNameFromString">niDCPower_GetChannelNameFromString</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_GetNextCoercionRecord">niDCPower_GetNextCoercionRecord</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ClearInterchangeWarnings">niDCPower_ClearInterchangeWarnings</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ResetInterchangeCheck">niDCPower_ResetInterchangeCheck</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_GetNextInterchangeWarning">niDCPower_GetNextInterchangeWarning</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_GetError">niDCPower_GetError</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_ClearError">niDCPower_ClearError</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_error_message">niDCPower_error_message</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_LockSession">niDCPower_LockSession</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Utility-Functions#niDCPower_UnlockSession">niDCPower_UnlockSession</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Obsolete-Functions">Obsolete Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Obsolete-Functions#niDCPower_init(Obsolete)">niDCPower_init(Obsolete)</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Obsolete-Functions#niDCPower_InitWithOptions(Obsolete)">niDCPower_InitWithOptions(Obsolete)</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_ConfigureOutputRange(Obsolete)">niDCPower_ConfigureOutputRange(Obsolete)</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions">Supported Device Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXI-4110">FunctionsSupportedbythePXI-4110</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4112/4113">FunctionsSupportedbythePXIe-4112/4113</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXI-4130">FunctionsSupportedbythePXI-4130</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXI-4132">FunctionsSupportedbythePXI-4132</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4135">FunctionsSupportedbythePXIe-4135</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4136/4137">FunctionsSupportedbythePXIe-4136/4137</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4138/4139">FunctionsSupportedbythePXIe-4138/4139</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4140/4141/4142/4143/4144/4145">FunctionsSupportedbythePXIe-4140/4141/4142/4143/4144/4145</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4147">FunctionsSupportedbythePXIe-4147</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4154">FunctionsSupportedbythePXIe-4154</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4162/4163">FunctionsSupportedbythePXIe-4162/4163</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Functions">Source Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_SOURCE_MODE">NIDCPOWER_ATTR_SOURCE_MODE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_FUNCTION">NIDCPOWER_ATTR_OUTPUT_FUNCTION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_ENABLED">NIDCPOWER_ATTR_OUTPUT_ENABLED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_CONNECTED">NIDCPOWER_ATTR_OUTPUT_CONNECTED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_RESISTANCE">NIDCPOWER_ATTR_OUTPUT_RESISTANCE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_TRANSIENT_RESPONSE">NIDCPOWER_ATTR_TRANSIENT_RESPONSE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes">Transient Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_VOLTAGE_GAIN_BANDWIDTH">NIDCPOWER_ATTR_VOLTAGE_GAIN_BANDWIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_VOLTAGE_COMPENSATION_FREQUENCY">NIDCPOWER_ATTR_VOLTAGE_COMPENSATION_FREQUENCY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_VOLTAGE_POLE_ZERO_RATIO">NIDCPOWER_ATTR_VOLTAGE_POLE_ZERO_RATIO</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_CURRENT_GAIN_BANDWIDTH">NIDCPOWER_ATTR_CURRENT_GAIN_BANDWIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_CURRENT_COMPENSATION_FREQUENCY">NIDCPOWER_ATTR_CURRENT_COMPENSATION_FREQUENCY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_CURRENT_POLE_ZERO_RATIO">NIDCPOWER_ATTR_CURRENT_POLE_ZERO_RATIO</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes">Voltage Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_VOLTAGE_LEVEL">NIDCPOWER_ATTR_VOLTAGE_LEVEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_VOLTAGE_LEVEL_RANGE">NIDCPOWER_ATTR_VOLTAGE_LEVEL_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_VOLTAGE_LEVEL_AUTORANGE">NIDCPOWER_ATTR_VOLTAGE_LEVEL_AUTORANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT">NIDCPOWER_ATTR_CURRENT_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_HIGH">NIDCPOWER_ATTR_CURRENT_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_LOW">NIDCPOWER_ATTR_CURRENT_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE">NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_AUTORANGE">NIDCPOWER_ATTR_CURRENT_LIMIT_AUTORANGE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes">Current Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_CURRENT_LEVEL">NIDCPOWER_ATTR_CURRENT_LEVEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE">NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_CURRENT_LEVEL_AUTORANGE">NIDCPOWER_ATTR_CURRENT_LEVEL_AUTORANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT">NIDCPOWER_ATTR_VOLTAGE_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_HIGH">NIDCPOWER_ATTR_VOLTAGE_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW">NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE">NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_AUTORANGE">NIDCPOWER_ATTR_VOLTAGE_LIMIT_AUTORANGE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes">Pulse Voltage Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL">NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LEVEL">NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LEVEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL_RANGE">NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT">NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_HIGH">NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_LOW">NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT">NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_HIGH">NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_LOW">NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE">NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes">Pulse Current Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL">NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LEVEL">NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LEVEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL_RANGE">NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT">NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_HIGH">NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_LOW">NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT">NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_HIGH">NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_LOW">NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_RANGE">NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_RANGE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes">Cutoff Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_ENABLED">NIDCPOWER_ATTR_OUTPUT_CUTOFF_ENABLED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_HIGH">NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_LOW">NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_HIGH">NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_LOW">NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_HIGH">NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_LOW">NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_HIGH">NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_HIGH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_LOW">NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_LOW</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_OVERRANGE_ENABLED">NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_OVERRANGE_ENABLED</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes">Measurement Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_SENSE">NIDCPOWER_ATTR_SENSE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_AUTO_ZERO">NIDCPOWER_ATTR_AUTO_ZERO</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_APERTURE_TIME_UNITS">NIDCPOWER_ATTR_APERTURE_TIME_UNITS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_APERTURE_TIME">NIDCPOWER_ATTR_APERTURE_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_POWER_LINE_FREQUENCY">NIDCPOWER_ATTR_POWER_LINE_FREQUENCY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE">NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_RECORD_LENGTH">NIDCPOWER_ATTR_MEASURE_RECORD_LENGTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_RECORD_LENGTH_IS_FINITE">NIDCPOWER_ATTR_MEASURE_RECORD_LENGTH_IS_FINITE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_RECORD_DELTA_TIME">NIDCPOWER_ATTR_MEASURE_RECORD_DELTA_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_FETCH_BACKLOG">NIDCPOWER_ATTR_FETCH_BACKLOG</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_AUTORANGE_MINIMUM_CURRENT_RANGE">NIDCPOWER_ATTR_AUTORANGE_MINIMUM_CURRENT_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_AUTORANGE_MINIMUM_VOLTAGE_RANGE">NIDCPOWER_ATTR_AUTORANGE_MINIMUM_VOLTAGE_RANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_AUTORANGE_THRESHOLD_MODE">NIDCPOWER_ATTR_AUTORANGE_THRESHOLD_MODE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_AUTORANGE">NIDCPOWER_ATTR_MEASURE_AUTORANGE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_AUTORANGE_APERTURE_TIME_MODE">NIDCPOWER_ATTR_MEASURE_AUTORANGE_APERTURE_TIME_MODE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_AUTORANGE_BEHAVIOR">NIDCPOWER_ATTR_MEASURE_AUTORANGE_BEHAVIOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME">NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS">NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_WHEN">NIDCPOWER_ATTR_MEASURE_WHEN</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_RESET_AVERAGE_BEFORE_MEASUREMENT">NIDCPOWER_ATTR_RESET_AVERAGE_BEFORE_MEASUREMENT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_DC_NOISE_REJECTION">NIDCPOWER_ATTR_DC_NOISE_REJECTION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_BUFFER_SIZE">NIDCPOWER_ATTR_MEASURE_BUFFER_SIZE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-Attributes">Trigger Attributes Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-Attributes#niDCPower_InitializeWithIndependentChannels">niDCPower_InitializeWithIndependentChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-Attributes#niDCPower_InitializeWithChannels">niDCPower_InitializeWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Trigger-Attributes#niDCPower_close">niDCPower_close</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes">Event Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL">NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_POLARITY">NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_WIDTH">NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_WIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_OUTPUT_TERMINAL">NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_OUTPUT_TERMINAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_DELAY">NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_DELAY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_PULSE_POLARITY">NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_PULSE_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_PULSE_WIDTH">NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_PULSE_WIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_OUTPUT_TERMINAL">NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_OUTPUT_TERMINAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_POLARITY">NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_WIDTH">NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_WIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_OUTPUT_TERMINAL">NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_OUTPUT_TERMINAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_PULSE_POLARITY">NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_PULSE_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_PULSE_WIDTH">NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_PULSE_WIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_OUTPUT_TERMINAL">NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_OUTPUT_TERMINAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_PULSE_POLARITY">NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_PULSE_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_PULSE_WIDTH">NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_PULSE_WIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_OUTPUT_TERMINAL">NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_OUTPUT_TERMINAL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_POLARITY">NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_POLARITY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_WIDTH">NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_WIDTH</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_POWER_SOURCE">NIDCPOWER_ATTR_POWER_SOURCE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_POWER_SOURCE_IN_USE">NIDCPOWER_ATTR_POWER_SOURCE_IN_USE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_AUXILIARY_POWER_SOURCE_AVAILABLE">NIDCPOWER_ATTR_AUXILIARY_POWER_SOURCE_AVAILABLE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SELF_CALIBRATION_PERSISTENCE">NIDCPOWER_ATTR_SELF_CALIBRATION_PERSISTENCE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_INTERLOCK_INPUT_OPEN">NIDCPOWER_ATTR_INTERLOCK_INPUT_OPEN</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes">Advanced Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_SOURCE_DELAY">NIDCPOWER_ATTR_SOURCE_DELAY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_DELAY">NIDCPOWER_ATTR_PULSE_BIAS_DELAY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_PULSE_ON_TIME">NIDCPOWER_ATTR_PULSE_ON_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_PULSE_OFF_TIME">NIDCPOWER_ATTR_PULSE_OFF_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_OVERRANGING_ENABLED">NIDCPOWER_ATTR_OVERRANGING_ENABLED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_OUTPUT_CAPACITANCE">NIDCPOWER_ATTR_OUTPUT_CAPACITANCE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT">NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT_IS_FINITE">NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT_IS_FINITE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_OVP_ENABLED">NIDCPOWER_ATTR_OVP_ENABLED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_OVP_LIMIT">NIDCPOWER_ATTR_OVP_LIMIT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY">NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME">NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME_ENABLED">NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME_ENABLED</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_ACTUAL_POWER_ALLOCATION">NIDCPOWER_ATTR_ACTUAL_POWER_ALLOCATION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_POWER_ALLOCATION_MODE">NIDCPOWER_ATTR_POWER_ALLOCATION_MODE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION">NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_MERGED_CHANNELS">NIDCPOWER_ATTR_MERGED_CHANNELS</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions">Setup Functions</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels">niDCPower_InitializeWithIndependentChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels">niDCPower_InitializeWithChannels</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Setup-Functions#niDCPower_close">niDCPower_close</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes">Inherent Ivi Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_RANGE_CHECK">NIDCPOWER_ATTR_RANGE_CHECK</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_QUERY_INSTRUMENT_STATUS">NIDCPOWER_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_CACHE">NIDCPOWER_ATTR_CACHE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SIMULATE">NIDCPOWER_ATTR_SIMULATE</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_RECORD_COERCIONS">NIDCPOWER_ATTR_RECORD_COERCIONS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_INTERCHANGE_CHECK">NIDCPOWER_ATTR_INTERCHANGE_CHECK</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NIDCPOWER_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SPECIFIC_DRIVER_PREFIX">NIDCPOWER_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SPECIFIC_DRIVER_VENDOR">NIDCPOWER_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SPECIFIC_DRIVER_REVISION">NIDCPOWER_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIDCPOWER_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NIDCPOWER_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SUPPORTED_INSTRUMENT_MODELS">NIDCPOWER_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_GROUP_CAPABILITIES">NIDCPOWER_ATTR_GROUP_CAPABILITIES</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_CHANNEL_COUNT">NIDCPOWER_ATTR_CHANNEL_COUNT</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_INSTRUMENT_MANUFACTURER">NIDCPOWER_ATTR_INSTRUMENT_MANUFACTURER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_INSTRUMENT_MODEL">NIDCPOWER_ATTR_INSTRUMENT_MODEL</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_INSTRUMENT_FIRMWARE_REVISION">NIDCPOWER_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_SERIAL_NUMBER">NIDCPOWER_ATTR_SERIAL_NUMBER</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_DRIVER_SETUP">NIDCPOWER_ATTR_DRIVER_SETUP</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_LOGICAL_NAME">NIDCPOWER_ATTR_LOGICAL_NAME</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_IO_RESOURCE_DESCRIPTOR">NIDCPOWER_ATTR_IO_RESOURCE_DESCRIPTOR</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes">Supported Device Attributes</a></summary>
+          <ul>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4110">AttributesSupportedbythePXI-4110</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-SCOPE-Supported-Device-Attributes#AttributesSupportedbythePXIe-4112/4113">AttributesSupportedbythePXIe-4112/4113</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4130">AttributesSupportedbythePXI-4130</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4132">AttributesSupportedbythePXI-4132</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4135">AttributesSupportedbythePXIe-4135</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4136/4137">AttributesSupportedbythePXIe-4136/4137</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4138/4139">AttributesSupportedbythePXIe-4138/4139</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4140/4141">AttributesSupportedbythePXIe-4140/4141</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4142/4143">AttributesSupportedbythePXIe-4142/4143</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4144/4145">AttributesSupportedbythePXIe-4144/4145</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4147">AttributesSupportedbythePXIe-4147</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4154">AttributesSupportedbythePXIe-4154</a></li>
+            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4162/4163">AttributesSupportedbythePXIe-4162/4163</a></li>
+          </ul>
+        </details>
+      </blockquote>
+    </details>
   </blockquote>
 </details>
