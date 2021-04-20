@@ -57,7 +57,7 @@
   -[niDCPower\_niDCPower_AbortWithChannels](NI-DCPOWER-Control-Functions#niDCPower_AbortWithChannels)
   -[niDCPower\_niDCPower_Abort](NI-DCPOWER-Control-Functions#niDCPower_Abort)
     
--[NI-DCPOWER-Trigger-And-Event-Functions)Trigger And Event Functions
+-[NI-DCPOWER-Trigger-And-Event-Functions](Trigger And Event Functions)
   -[niDCPower\_niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels)
   -[niDCPower\_niDCPower_ConfigureDigitalEdgeStartTrigger](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTrigger)
   -[niDCPower\_niDCPower_ConfigureSoftwareEdgeStartTriggerWithChannels](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureSoftwareEdgeStartTriggerWithChannels)
