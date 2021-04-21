@@ -36,7 +36,8 @@ Refer to the Local and Remote Sense topic in the *NI DC Power Supplies and SMUs*
 
 |NIDCPOWER\_VAL\_LOCAL (1008)|Local sensing is selected.|
 | :- | :- |
-|NIDCPOWER\_VAL\_REMOTE (1009)|Remote sensing is selected.|
+|NIDCPOWER\_VAL\_REMOTE (1009)|Remote sensing is selected.
+
 **Default Value:** The default value is NIDCPOWER\_VAL\_LOCAL if the device supports local sense. Otherwise, the default and only supported value is NIDCPOWER\_VAL\_REMOTE.
 
 **Related Topics:**
