@@ -59,7 +59,7 @@ Refer to the NI PXI-4132 Measurement Configuration and Timing topics for more in
 |NIDCPOWER\_VAL\_OFF (0)|Disables auto zero.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ONCE (1024)|Makes zero conversions following the first measurement after initiating the device. The device uses these zero conversions for the preceding measurement and future measurements until the device is reinitiated.|
-|NIDCPOWER\_VAL\_ON (1)|Makes zero conversions for every measurement.|
+|NIDCPOWER\_VAL\_ON (1)|Makes zero conversions for every measurement
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -82,8 +82,7 @@ Refer to the Aperture Time topic in the *NI DC Power Supplies and SMUs Help* for
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds
-|NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs).|
-**Default Value:**
+|NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs)
 
 Refer to Supported Attributes by Device for the default value by device.
 
@@ -137,7 +136,7 @@ Refer to the following topics for more information about how to configure your m
 
 |NIDCPOWER\_VAL\_50\_HERTZ (50.0)|Specifies a power line frequency of 50 Hz.|
 | :- | :- |
-|NIDCPOWER\_VAL\_60\_HERTZ (60.0)|Specifies a power line frequency of 60 Hz.|
+|NIDCPOWER\_VAL\_60\_HERTZ (60.0)|Specifies a power line frequency of 60 Hz
 **Default Value:** NIDCPOWER\_VAL\_60\_HERTZ
 
 **Related Topics:**
@@ -292,7 +291,7 @@ Specifies thresholds used during autoranging to determine when range changing oc
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_FAST\_STEP (1113)|Optimized for faster changes in the measured signal. Thresholds are configured to be a smaller percentage of the range.|
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_HIGH\_HYSTERESIS (1114)|Optimized for noisy signals to minimize frequent and unpredictable range changes. Thresholds are configured to be a larger percentage of the range.|
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_MEDIUM\_HYSTERESIS (1115)|Optimized for faster changes in the measured signal. Thresholds are configured to be a smaller percentage of the range.|
-|NIDCPOWER\_VAL\_THRESHOLD\_MODE\_HOLD (1116)|Attempt to maintain the active range. Thresholds will favor the active range.|
+|NIDCPOWER\_VAL\_THRESHOLD\_MODE\_HOLD (1116)|Attempt to maintain the active range. Thresholds will favor the active range
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -317,7 +316,7 @@ Specifies whether the hardware automatically selects the best range to measure t
 
 |NIDCPOWER\_VAL\_OFF (0)|The hardware does not select the range.|
 | :- | :- |
-|NIDCPOWER\_VAL\_ON (1)|The hardware selects the range based on the compliance range and autorange attributes.|
+|NIDCPOWER\_VAL\_ON (1)|The hardware selects the range based on the compliance range and autorange attributes
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -339,7 +338,7 @@ Specifies whether the aperture time used for the measurement autorange algorithm
 
 |NIDCPOWER\_VAL\_APERTURE\_TIME\_AUTO (0)|NI-DCPower optimizes the aperture time for the autorange algorithm based on the module range.|
 | :- | :- |
-|NIDCPOWER\_VAL\_APERTURE\_TIME\_CUSTOM (1)|The user specifies a minimum aperture time for the algorithm using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute and the corresponding NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute.|
+|NIDCPOWER\_VAL\_APERTURE\_TIME\_CUSTOM (1)|The user specifies a minimum aperture time for the algorithm using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute and the corresponding NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -362,7 +361,7 @@ Specifies the algorithm the hardware uses for measurement autoranging.
 |NIDCPOWER\_VAL\_RANGE\_UP\_TO\_LIMIT\_THEN\_DOWN (0)|Range up to maximum, then down—Go to limit range then range down as needed until measured value is within thresholds.|
 | :- | :- |
 |NIDCPOWER\_VAL\_RANGE\_UP (1)|Range up—Go up one range when the upper threshold is reached.|
-|NIDCPOWER\_VAL\_RANGE\_UP\_AND\_DOWN (1)|Range up and down—Go up or down one range when the upper/lower threshold is reached.|
+|NIDCPOWER\_VAL\_RANGE\_UP\_AND\_DOWN (1)|Range up and down—Go up or down one range when the upper/lower threshold is reached
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -404,7 +403,7 @@ Specifies the units of the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIM
 
 |NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds.|
 | :- | :- |
-|NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs).|
+|NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs)
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -429,7 +428,7 @@ Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs 
 |NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE (1025)|Acquires a measurement after each Source Complete event.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ON\_DEMAND (1026)|Acquires a measurement when the niDCPower_Measure function or niDCPower_MeasureMultiple function is called.|
-|NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER (1027)|Acquires a measurement when a Measure trigger is received.|
+|NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER (1027)|Acquires a measurement when a Measure trigger is received
 **Default Value:** If the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the default value is NIDCPOWER\_VAL\_ON\_DEMAND. This value supports only the niDCPower_Measure function and niDCPower_MeasureMultiple function. If the NIDCPOWER\_ATTR\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the default value is NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE. This value supports only the niDCPower_FetchMultiple function.
 
 **Related Topics:**
