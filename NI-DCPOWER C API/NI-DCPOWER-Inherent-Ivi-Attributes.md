@@ -190,8 +190,8 @@ Indicates the number of channels in the session. For channel-based attributes, t
 ## **Description**
 Contains the name of the manufacturer for the instrument you are currently using.
 
-|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
 
 # **NIDCPOWER\_ATTR\_INSTRUMENT\_MODEL**
 ## **Specific Attribute**
@@ -202,8 +202,8 @@ Contains the name of the manufacturer for the instrument you are currently using
 ## **Description**
 Contains the model number or name of the instrument that you are currently using.
 
-|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
 
 # **NIDCPOWER\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**
 ## **Specific Attribute**
@@ -214,8 +214,8 @@ Contains the model number or name of the instrument that you are currently using
 ## **Description**
 Contains the firmware revision information for the device you are currently using.
 
-|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
 
 # **NIDCPOWER\_ATTR\_SERIAL\_NUMBER**
 ## **Specific Attribute**
@@ -226,8 +226,8 @@ Contains the firmware revision information for the device you are currently usin
 ## **Description**
 Contains the serial number for the instrument you are currently using.
 
-|!Note|**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
 
 # **NIDCPOWER\_ATTR\_DRIVER\_SETUP**
 ## **Specific Attribute**
@@ -250,8 +250,8 @@ If you do not specify a Driver Setup string, this attribute returns an empty str
 ## **Description**
 Contains the logical name(s) you specified when opening the current IVI session.
 
-|!Note|**Note**  IVI logical names are not supported in sessions created using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  IVI logical names are not supported in sessions created using the niDCPower\_InitializeWithIndependentChannels function
+
 You can pass a logical name to a deprecated initialize function. The IVI Configuration utility must contain an entry for the logical name. The logical name entry refers to a function section in the IVI Configuration file. The function section specifies a physical instrument and initial user options.
 # **NIDCPOWER\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**
 ## **Specific Attribute**
