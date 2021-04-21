@@ -60,6 +60,7 @@ Refer to the NI PXI-4132 Measurement Configuration and Timing topics for more in
 | :- | :- |
 |NIDCPOWER\_VAL\_ONCE (1024)|Makes zero conversions following the first measurement after initiating the device. The device uses these zero conversions for the preceding measurement and future measurements until the device is reinitiated.|
 |NIDCPOWER\_VAL\_ON (1)|Makes zero conversions for every measurement
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -138,6 +139,7 @@ Refer to the following topics for more information about how to configure your m
 |NIDCPOWER\_VAL\_50\_HERTZ (50.0)|Specifies a power line frequency of 50 Hz.|
 | :- | :- |
 |NIDCPOWER\_VAL\_60\_HERTZ (60.0)|Specifies a power line frequency of 60 Hz
+
 **Default Value:** NIDCPOWER\_VAL\_60\_HERTZ
 
 **Related Topics:**
@@ -164,6 +166,7 @@ For information about improving noise immunity for NI-DCPower devices that suppo
 |NI PXI-4132|1 to 127 samples|
 |NI PXIe-4154|1 to 65,535 samples|
 |All other supported instruments|1|
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -293,6 +296,7 @@ Specifies thresholds used during autoranging to determine when range changing oc
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_HIGH\_HYSTERESIS (1114)|Optimized for noisy signals to minimize frequent and unpredictable range changes. Thresholds are configured to be a larger percentage of the range.|
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_MEDIUM\_HYSTERESIS (1115)|Optimized for faster changes in the measured signal. Thresholds are configured to be a smaller percentage of the range.|
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_HOLD (1116)|Attempt to maintain the active range. Thresholds will favor the active range
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -318,6 +322,7 @@ Specifies whether the hardware automatically selects the best range to measure t
 |NIDCPOWER\_VAL\_OFF (0)|The hardware does not select the range.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ON (1)|The hardware selects the range based on the compliance range and autorange attributes
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -340,6 +345,7 @@ Specifies whether the aperture time used for the measurement autorange algorithm
 |NIDCPOWER\_VAL\_APERTURE\_TIME\_AUTO (0)|NI-DCPower optimizes the aperture time for the autorange algorithm based on the module range.|
 | :- | :- |
 |NIDCPOWER\_VAL\_APERTURE\_TIME\_CUSTOM (1)|The user specifies a minimum aperture time for the algorithm using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute and the corresponding NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -363,6 +369,7 @@ Specifies the algorithm the hardware uses for measurement autoranging.
 | :- | :- |
 |NIDCPOWER\_VAL\_RANGE\_UP (1)|Range up—Go up one range when the upper threshold is reached.|
 |NIDCPOWER\_VAL\_RANGE\_UP\_AND\_DOWN (1)|Range up and down—Go up or down one range when the upper/lower threshold is reached
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -383,6 +390,7 @@ Specifies the measurement autorange aperture time used for the measurement autor
 
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -405,6 +413,7 @@ Specifies the units of the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIM
 |NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds.|
 | :- | :- |
 |NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs)
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
