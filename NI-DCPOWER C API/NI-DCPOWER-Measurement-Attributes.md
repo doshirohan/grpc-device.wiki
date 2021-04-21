@@ -254,6 +254,7 @@ Returns the number of measurements acquired that have not been fetched yet.
 Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
 
 Supported Attributes by Device for information about devices that support this attribute
+
 **Default Value:Supported Attributes by Device**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -271,6 +272,7 @@ Ranges
 Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
 
 Supported Attributes by Device for information about devices that support this attribute
+
 **Default Value:Supported Attributes by Device**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -363,6 +365,7 @@ Aperture Time
 Specifies the algorithm the hardware uses for measurement autoranging.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_RANGE\_UP\_TO\_LIMIT\_THEN\_DOWN (0)|Range up to maximum, then down—Go to limit range then range down as needed until measured value is within thresholds.|
@@ -439,6 +442,7 @@ Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs 
 | :- | :- |
 |NIDCPOWER\_VAL\_ON\_DEMAND (1026)|Acquires a measurement when the niDCPower_Measure function or niDCPower_MeasureMultiple function is called.|
 |NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER (1027)|Acquires a measurement when a Measure trigger is received
+
 **Default Value:** If the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the default value is NIDCPOWER\_VAL\_ON\_DEMAND. This value supports only the niDCPower_Measure function and niDCPower_MeasureMultiple function. If the NIDCPOWER\_ATTR\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the default value is NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE. This value supports only the niDCPower_FetchMultiple function.
 
 **Related Topics:**
@@ -479,7 +483,8 @@ Refer the DC noise rejection topics of supported devices for more information ab
 
 |NIDCPOWER\_VAL\_NORMAL (1044)|Normal DC noise rejection.|
 | :- | :- |
-|NIDCPOWER\_VAL\_SECOND\_ORDER (1043)|Second-order DC noise rejection. Refer to Configuring the Measure Unit for supported devices.|
+|NIDCPOWER\_VAL\_SECOND\_ORDER (1043)|Second-order DC noise rejection. Refer to Configuring the Measure Unit for supported devices.
+
 **Default Value**: NIDCPOWER\_VAL\_NORMAL
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
