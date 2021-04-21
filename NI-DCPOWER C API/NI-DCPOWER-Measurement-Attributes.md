@@ -208,8 +208,8 @@ Specifies whether to take continuous measurements. Call the niDCPower_AbortWithC
 
 |VI\_FALSE (0)|Allows continuous measurement.|
 | :- | :- |
-|VI\_TRUE (1)|Does not allow continuous measurement.|
-| :- | :- |
+|VI\_TRUE (1)|Does not allow continuous measurement.
+
 **Default Value:** VI\_TRUE
 
 **Related Topics:**
