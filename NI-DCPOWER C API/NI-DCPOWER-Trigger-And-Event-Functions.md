@@ -41,8 +41,8 @@ ViStatus niDCPower\_ConfigureDigitalEdgeStartTriggerWithChannels(ViSession vi, V
 ## **Purpose**
 Configures the Start trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -57,8 +57,7 @@ Configures the Start trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -72,8 +71,7 @@ This function is deprecated. Use niDCPower_ConfigureDigitalEdgeStartTriggerWithC
 
 Configures the Start trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
 ## **Parameters**
 
 |*Input*|||
@@ -87,8 +85,7 @@ Configures the Start trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -100,8 +97,7 @@ ViStatus niDCPower\_ConfigureSoftwareEdgeStartTriggerWithChannels(ViSession vi);
 ## **Purpose**
 Configures the Start trigger for software edge triggering. Use the niDCPower_SendSoftwareEdgeTriggerWithChannels function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
 ## **Parameters**
 
 |*Input*|||
@@ -122,8 +118,8 @@ This function is deprecated. Use niDCPower_ConfigureSoftwareEdgeStartTriggerWith
 
 Configures the Start trigger for software triggering. Use the niDCPower_SendSoftwareEdgeTrigger function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -143,8 +139,8 @@ Disables the Start trigger. The specified channel(s) do not wait for a Start tri
 
 This function is necessary only if you configured a Start trigger in the past and now want to disable it.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -165,8 +161,8 @@ This function is deprecated. Use niDCPower_DisableStartTriggerWithChannels inste
 
 Disables the Start trigger. The device does not wait for a Start trigger when starting generation or acquisition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -184,8 +180,8 @@ ViStatus niDCPower\_ConfigureDigitalEdgeSourceTriggerWithChannels(ViSession vi, 
 ## **Purpose**
 Configures the Source trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||||
@@ -199,8 +195,7 @@ Configures the Source trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||||
-| :- | :- | :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -214,8 +209,8 @@ This function is deprecated. Use niDCPower_ConfigureDigitalEdgeSourceTriggerWith
 
 Configures the Source trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -229,8 +224,7 @@ Configures the Source trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -242,8 +236,8 @@ ViStatus niDCPower\_ConfigureSoftwareEdgeSourceTriggerWithChannels(ViSession vi)
 ## **Purpose**
 Configures the Source trigger for software edge triggering. Use the niDCPower_SendSoftwareEdgeTriggerWithChannels function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -264,8 +258,8 @@ This function is deprecated. Use niDCPower_ConfigureSoftwareEdgeSourceTriggerWit
 
 Configures the Source trigger for software triggering. Use the niDCPower_SendSoftwareEdgeTrigger function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -285,8 +279,8 @@ Disables the Source trigger. The specified channel(s) do not wait for a source t
 
 This function is necessary only if you configured a Source trigger in the past and now want to disable it.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -307,8 +301,8 @@ This function is deprecated. Use niDCPower_DisableSourceTriggerWithChannels inst
 
 Disables the Source trigger. The device does not wait for a source trigger before performing a source operation. Refer to the Single Point Source Mode topics for more information about the Source trigger. 
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -326,8 +320,8 @@ ViStatus niDCPower\_ConfigureDigitalEdgeMeasureTriggerWithChannels(ViSession vi,
 ## **Purpose**
 Configures the Measure trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -342,8 +336,7 @@ Configures the Measure trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -357,8 +350,8 @@ This function is deprecated. Use niDCPower_ConfigureDigitalEdgeMeasureTriggerWit
 
 Configures the Measure trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -372,8 +365,7 @@ Configures the Measure trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -385,8 +377,8 @@ ViStatus niDCPower\_ConfigureSoftwareEdgeMeasureTriggerWithChannels(ViSession vi
 ## **Purpose**
 Configures the Measure trigger for software edge triggering. Use the niDCPower_SendSoftwareEdgeTriggerWithChannels function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -407,8 +399,8 @@ This function is deprecated. Use niDCPower_ConfigureSoftwareEdgeMeasureTriggerWi
 
 Configures the Measure trigger for software triggering. Use the niDCPower_SendSoftwareEdgeTrigger function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -426,8 +418,8 @@ ViStatus niDCPower\_ConfigureDigitalEdgeSequenceAdvanceTriggerWithChannels(ViSes
 ## **Purpose**
 Configures the Sequence Advance trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -442,8 +434,7 @@ Configures the Sequence Advance trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -457,8 +448,8 @@ This function is deprecated. Use niDCPower_ConfigureDigitalEdgeSequenceAdvanceTr
 
 Configures the Sequence Advance trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -472,8 +463,7 @@ Configures the Sequence Advance trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -485,8 +475,8 @@ ViStatus niDCPower\_ConfigureSoftwareEdgeSequenceAdvanceTriggerWithChannels(ViSe
 ## **Purpose**
 Configures the Sequence Advance trigger for software edge triggering. Use the niDCPower_SendSoftwareEdgeTriggerWithChannels function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -507,8 +497,8 @@ This function is deprecated. Use niDCPower_ConfigureSoftwareEdgeSequenceAdvanceT
 
 Configures the Sequence Advance trigger for software triggering. Use the niDCPower_SendSoftwareEdgeTrigger function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -528,8 +518,8 @@ Disables the Sequence Advance trigger. The specified channel(s) do not wait for 
 
 This function is necessary only if you configured a Sequence Advance trigger in the past and now want to disable it.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -550,8 +540,8 @@ This function is deprecated. Use niDCPower_DisableSequenceAdvanceTriggerWithChan
 
 Disables the Sequence Advance trigger. The device does not wait for a Sequence Advance trigger before advancing to the next iteration of the sequence. Refer to the Sequence Source Mode topic for more information about the Sequence Advance trigger.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -569,8 +559,7 @@ ViStatus niDCPower\_ConfigureDigitalEdgePulseTriggerWithChannels(ViSession vi, V
 ## **Purpose**
 Configures the Pulse trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -585,8 +574,7 @@ Configures the Pulse trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -600,8 +588,7 @@ This function is deprecated. Use niDCPower_ConfigureDigitalEdgePulseTriggerWithC
 
 Configures the Pulse trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -615,8 +602,7 @@ Configures the Pulse trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -628,8 +614,7 @@ ViStatus niDCPower\_ConfigureSoftwareEdgePulseTriggerWithChannels(ViSession vi);
 ## **Purpose**
 Configures the Pulse trigger for software edge triggering. Use the niDCPower_SendSoftwareEdgeTriggerWithChannels function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -650,8 +635,7 @@ This function is deprecated. Use niDCPower_ConfigureSoftwareEdgePulseTriggerWith
 
 Configures the Pulse trigger for software triggering. Use the niDCPower_SendSoftwareEdgeTrigger function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -671,8 +655,7 @@ Disables the Pulse trigger. The specified channel(s) do not wait for a pulse tri
 
 This function is necessary only if you configured a Pulse trigger in the past and now want to disable it.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -695,8 +678,7 @@ Disables the Pulse trigger. The device does not wait for a pulse trigger before 
 
 This function is necessary only if you configured a Pulse trigger in the past and now want to disable it. 
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -714,8 +696,7 @@ ViStatus niDCPower\_ConfigureDigitalEdgeShutdownTriggerWithChannels(ViSession vi
 ## **Purpose**
 Configures the Shutdown trigger for digital edge triggering.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -730,8 +711,7 @@ Configures the Shutdown trigger for digital edge triggering.
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -743,8 +723,7 @@ ViStatus niDCPower\_ConfigureSoftwareEdgeShutdownTriggerWithChannels(ViSession v
 ## **Purpose**
 Configures the Shutdown trigger for software edge triggering. Use the niDCPower_SendSoftwareEdgeTriggerWithChannels function to assert the trigger condition.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -765,8 +744,7 @@ Disables the Shutdown trigger. The specified channel(s) do not wait for a Shutdo
 
 This function is necessary only if you configured a Shutdown trigger in the past and now want to disable it.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -785,8 +763,7 @@ ViStatus niDCPower\_ExportSignalWithChannels(ViSession vi, ViInt32 signal, ViCon
 ## **Purpose**
 Routes signals (triggers and events) to the output terminal you specify. The route is created when the specified channel is committed.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 **Related Topics:**
 
 Triggers
@@ -843,8 +820,7 @@ This function is deprecated. Use niDCPower_ExportSignalWithChannels instead.
 
 Routes signals (triggers and events) to the output terminal you specify. The route is created when the session is committed.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 **Related Topics:**
 
 Triggers
@@ -885,8 +861,7 @@ Triggers
 |"PXI\_Trig6"|PXI trigger line 6|
 |"PXI\_Trig7"|PXI trigger line 7|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -898,8 +873,7 @@ ViStatus niDCPower\_SendSoftwareEdgeTriggerWithChannels(ViSession vi, ViInt32 tr
 ## **Purpose**
 Asserts the specified trigger. This function can override an external edge trigger.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 **Related Topics:**
 
 Triggers
@@ -920,8 +894,7 @@ Triggers
 |NIDCPOWER\_VAL\_PULSE\_TRIGGER (1053)|Asserts the Pulse trigger. |
 |NIDCPOWER\_VAL\_SHUTDOWN\_TRIGGER (1118)|Asserts the Shutdown trigger. |
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -935,8 +908,7 @@ This function is deprecated. Use niDCPower_SendSoftwareEdgeTriggerWithChannels i
 
 Asserts the specified trigger. This function can override an external edge trigger.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 **Related Topics:**
 
 Triggers
@@ -955,8 +927,7 @@ Triggers
 |NIDCPOWER\_VAL\_SEQUENCE\_ADVANCE\_TRIGGER (1037)|Asserts the Sequence Advance trigger. |
 |NIDCPOWER\_VAL\_PULSE\_TRIGGER (1053 |Asserts the Pulse trigger. |
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -970,12 +941,11 @@ Waits until the specified channel(s) have generated the specified event.
 
 The session monitors whether each type of event has occurred at least once for the specified channel(s) since the last time this function or the niDCPower_InitiateWithChannels function were called. If an event has only been generated once and you call this function successively, the function times out. Individual events must be generated between separate calls of this function.
 
-|!Note are in the Running state.|
+|Note are in the Running state.|
 | :- | :- |
 
 
-|!Note|**Note**  Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  Refer to Supported Functions by Device for more information about supported devices
 ### **Related topics:**
 Programming States
 ## **Parameters**
@@ -999,11 +969,9 @@ Programming States
 | :- | :- | :- |
 |timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
 
-|!Note|**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application.|
-| :- | :- |
+**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1019,12 +987,10 @@ Waits until the device has generated the specified event.
 
 The session monitors whether each type of event has occurred at least once since the last time this function or the niDCPower_Initiate function were called. If an event has only been generated once and you call this function successively, the function times out. Individual events must be generated between separate calls of this function.
 
-|!Note|**Note**  This function should only be called in the Running state. Refer to the Programming States Diagram for more information.|
-| :- | :- |
+**Note**  This function should only be called in the Running state. Refer to the Programming States Diagram for more information
 
 
-|!Note|**Note**  Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -1045,11 +1011,9 @@ The session monitors whether each type of event has occurred at least once since
 | :- | :- | :- |
 |timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
 
-|!Note|**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application.|
-| :- | :- |
+**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
