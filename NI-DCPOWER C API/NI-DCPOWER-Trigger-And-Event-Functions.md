@@ -805,8 +805,8 @@ Triggers
 |"PXI\_Trig6"|PXI trigger line 6|
 |"PXI\_Trig7"|PXI trigger line 7|
 
-|||You can also supply a fully qualified terminal name to this control, for example, /Dev1/PXI\_Trig0, or /Dev1/Engine0/PXI\_Trig0, where Engine0 is channel 0.|
-| :- | :- | :- |
+You can also supply a fully qualified terminal name to this control, for example, /Dev1/PXI\_Trig0, or /Dev1/Engine0/PXI\_Trig0, where Engine0 is channel 0.
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -961,7 +961,8 @@ Programming States
 |NIDCPOWER\_VAL\_PULSE\_COMPLETE\_EVENT (1051)|Waits for the Pulse Complete event. |
 |NIDCPOWER\_VAL\_READY\_FOR\_PULSE\_TRIGGER\_EVENT (1052)|Waits for the Ready for Pulse Trigger event. |
 
-
+||||
+| :- | :- | :- |
 |timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
 
 **Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
