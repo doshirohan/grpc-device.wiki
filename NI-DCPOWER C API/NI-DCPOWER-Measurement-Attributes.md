@@ -80,7 +80,7 @@ Specifies the units of the NIDCPOWER_ATTR_APERTURE_TIME attribute for the channe
 Refer to the Aperture Time topic in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements and for information about valid values.
 
 **Defined Values:**
-
+| :- | :- |
 |NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds
 |NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs)
 
