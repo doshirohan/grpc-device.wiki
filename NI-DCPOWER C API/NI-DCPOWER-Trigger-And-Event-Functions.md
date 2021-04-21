@@ -844,7 +844,8 @@ Triggers
 |NIDCPOWER\_VAL\_SEQUENCE\_ADVANCE\_TRIGGER (1037)|Exports the Sequence Advance trigger. |
 |NIDCPOWER\_VAL\_PULSE\_TRIGGER (1053)|Exports the Pulse trigger.|
 
-
+||||
+| :- | :- | :- |
 |signalIdentifier|ViConstString|Reserved for future use. Pass in an empty string for this parameter. |
 |outputTerminal|ViConstString |Specifies where to export the selected signal. <br><br>**Relative Terminals**: |
 
