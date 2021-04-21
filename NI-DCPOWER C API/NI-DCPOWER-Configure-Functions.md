@@ -104,8 +104,6 @@ Compliance
 |NIDCPOWER\_VAL\_CURRENT\_REGULATE|Controls output current so that it does not exceed the current limit. Power continues to generate even if the current limit is reached.|
 | :- | :- |
 
-
-| :- | :- | :- |
 |limit|ViReal64|Specifies the current limit, in amps, on the specified channel(s). The limit is specified as a positive value, but symmetric positive and negative limits are enforced simultaneously.<br><br>**Valid Values:**<br>The valid values for this parameter are defined by the current limit range that is configured using the niDCPower_ConfigureCurrentLimitRange function.|
 ## **Return Value**
 
@@ -955,8 +953,6 @@ Sequence Source Mode
 | :- | :- |
 |NIDCPOWER\_VAL\_SEQUENCE (1021)|Applies a list of voltage or current configurations sequentially.|
 
-
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -981,8 +977,6 @@ Configures the NIDCPOWER_ATTR_SOURCE_MODE attribute. Specifies whether to run a 
 | :- | :- |
 |NIDCPOWER\_VAL\_SEQUENCE (1021)|Applies a list of voltage or current configurations sequentially.|
 
-
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -1046,8 +1040,6 @@ Constant Current Mode
 |NIDCPOWER\_VAL\_PULSE\_VOLTAGE (1049)|Sets the output function to pulse voltage.|
 |NIDCPOWER\_VAL\_PULSE\_CURRENT (1050)|Sets the output function to pulse current.|
 
-
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
