@@ -556,14 +556,14 @@ Creates an empty advanced sequence. Call the niDCPower\_CreateAdvancedSequenceSt
 
 You can create multiple advanced sequences for a channel. Advanced sequences for a particular channel are independent from any advanced sequences of other channels. You can configure advanced sequences for one channel at a time or you can confiugre identical advanced sequences for multiple channels in unison.
 
-||**Note**  Each channel can have only one active advanced sequence at a time.|
-| :- | :- |
+**Note**  Each channel can have only one active advanced sequence at a time.
+
 **Support for this function**
 
 You must set the source mode to Sequence to use this function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
+
 Using the niDCPower\_SetSequence function with Advanced Sequence functions for the same channel in the same session is unsupported.
 
 Use this function in the Uncommitted or Committed programming states.
