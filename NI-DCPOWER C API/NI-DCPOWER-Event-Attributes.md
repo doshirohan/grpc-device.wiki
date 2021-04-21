@@ -133,7 +133,7 @@ Specifies the behavior of the Measure Complete event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
-
+| :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
@@ -193,7 +193,7 @@ Specifies the behavior of the Sequence Iteration Complete event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
-
+| :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
@@ -253,7 +253,7 @@ Specifies the behavior of the Sequence Engine Done event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
-
+| :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
@@ -313,7 +313,7 @@ Specifies the behavior of the Pulse Complete event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:** 
-
+| :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
@@ -371,7 +371,7 @@ Specifies the behavior of the Ready For Pulse Trigger event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:** 
-
+| :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
@@ -436,7 +436,7 @@ Indicates whether the device is using the internal or auxiliary power source to 
 **Note**  This attribute is not supported in sessions initialized with independent channels
 
 **Defined Values:**
-
+| :- | :- |
 |NIDCPOWER\_VAL\_INTERNAL (1003)|Uses the PXI chassis power source.|
 | :- | :- |
 |NIDCPOWER\_VAL\_AUXILIARY (1004)|Uses the auxiliary power source connected to the device. Only the NI PXI-4110, NI PXIe-4112, NI PXIe-4113, and NI PXI-4130 support this value. This is the only supported value for the NI PXIe-4112 and NI PXIe-4113.|
@@ -481,7 +481,7 @@ This attribute affects the behavior of the niDCPower_CalSelfCalibrate function. 
 **Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
-
+| :- | :- |
 |NIDCPOWER\_VAL\_KEEP\_IN\_MEMORY (1045)|Keep new self-calibration values in memory only.|
 | :- | :- |
 |NIDCPOWER\_VAL\_WRITE\_TO\_EEPROM (1046)|Write new self-calibration values to hardware. Refer to your device documentation for more information about the implications of frequent writes to the EEPROM.|
@@ -496,7 +496,7 @@ This attribute affects the behavior of the niDCPower_CalSelfCalibrate function. 
 Indicates whether the safety interlock input is open.
 
 **Defined Values:** 
-
+| :- | :- |
 |VI\_FALSE (0)|Safety interlock input is closed.|
 | :- | :- |
 |VI\_TRUE (1)|Safety interlock input is open.|
