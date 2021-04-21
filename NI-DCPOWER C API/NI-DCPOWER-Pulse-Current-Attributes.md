@@ -99,8 +99,7 @@ You must also specify NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_LOW to complete the asy
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
@@ -132,8 +131,7 @@ You must also specify NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_HIGH to complete the as
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
@@ -183,8 +181,7 @@ You must also specify NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_LOW to complete th
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
@@ -216,8 +213,7 @@ You must also specify NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_HIGH to complete t
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
