@@ -133,6 +133,7 @@ Specifies the behavior of the Measure Complete event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
+
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
@@ -193,6 +194,7 @@ Specifies the behavior of the Sequence Iteration Complete event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
+
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
@@ -253,6 +255,7 @@ Specifies the behavior of the Sequence Engine Done event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
+
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
@@ -313,6 +316,7 @@ Specifies the behavior of the Pulse Complete event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:** 
+
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
@@ -371,6 +375,7 @@ Specifies the behavior of the Ready For Pulse Trigger event.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:** 
+
 | :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
@@ -436,6 +441,7 @@ Indicates whether the device is using the internal or auxiliary power source to 
 **Note**  This attribute is not supported in sessions initialized with independent channels
 
 **Defined Values:**
+
 | :- | :- |
 |NIDCPOWER\_VAL\_INTERNAL (1003)|Uses the PXI chassis power source.|
 | :- | :- |
@@ -481,6 +487,7 @@ This attribute affects the behavior of the niDCPower_CalSelfCalibrate function. 
 **Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Defined Values:**
+
 | :- | :- |
 |NIDCPOWER\_VAL\_KEEP\_IN\_MEMORY (1045)|Keep new self-calibration values in memory only.|
 | :- | :- |
@@ -496,6 +503,7 @@ This attribute affects the behavior of the niDCPower_CalSelfCalibrate function. 
 Indicates whether the safety interlock input is open.
 
 **Defined Values:** 
+
 | :- | :- |
 |VI\_FALSE (0)|Safety interlock input is closed.|
 | :- | :- |
