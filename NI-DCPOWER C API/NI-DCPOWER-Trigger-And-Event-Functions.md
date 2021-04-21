@@ -940,10 +940,6 @@ Waits until the specified channel(s) have generated the specified event.
 
 The session monitors whether each type of event has occurred at least once for the specified channel(s) since the last time this function or the niDCPower_InitiateWithChannels function were called. If an event has only been generated once and you call this function successively, the function times out. Individual events must be generated between separate calls of this function.
 
-|Note are in the Running state.|
-| :- | :- |
-
-
 **Note**  Refer to Supported Functions by Device for more information about supported devices
 ### **Related topics:**
 Programming States
@@ -969,7 +965,6 @@ Programming States
 
 **Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
 
-
 ## **Return Value**
 
 |Name|Type|Description|
@@ -986,7 +981,6 @@ Waits until the device has generated the specified event.
 The session monitors whether each type of event has occurred at least once since the last time this function or the niDCPower_Initiate function were called. If an event has only been generated once and you call this function successively, the function times out. Individual events must be generated between separate calls of this function.
 
 **Note**  This function should only be called in the Running state. Refer to the Programming States Diagram for more information
-
 
 **Note**  Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
