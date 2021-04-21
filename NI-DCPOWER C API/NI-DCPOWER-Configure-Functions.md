@@ -146,7 +146,7 @@ Refer to the niDCPower_ConfigureOutputEnabled function for more information abou
 
 Channels actively regulate the current and voltage to reach the specified output resistance, although in DC Voltage output mode, the voltage at the output experiences a "virtual drop" that is proportional to its current. In DC Current output mode, the output experiences a "virtual leakage current" that is proportional to the output voltage.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
+|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
 | :- | :- |
 Depending on the instrument, output resistance is configurable only if you set the output function of the channel using the niDCPower\_ConfigureOutputFunction function as follows:
 
