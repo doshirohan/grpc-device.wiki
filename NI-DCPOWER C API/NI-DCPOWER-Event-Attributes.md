@@ -58,7 +58,7 @@ Specifies the behavior of the Source Complete event.
 
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated
-
+| :- | :- |
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
