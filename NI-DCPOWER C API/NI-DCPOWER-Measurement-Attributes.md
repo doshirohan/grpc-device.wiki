@@ -208,7 +208,7 @@ Specifies whether to take continuous measurements. Call the niDCPower_AbortWithC
 |VI\_FALSE (0)|Allows continuous measurement.|
 | :- | :- |
 |VI\_TRUE (1)|Does not allow continuous measurement.|
-
+| :- | :- |
 **Default Value:** VI\_TRUE
 
 **Related Topics:**
@@ -249,8 +249,7 @@ Returns the number of measurements acquired that have not been fetched yet.
 ## **Description**
 Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
 
-Supported Attributes by Device for information about devices that support this attribute.|
-| :- | :- |
+Supported Attributes by Device for information about devices that support this attribute
 **Default Value:Supported Attributes by Device**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -267,8 +266,7 @@ Ranges
 ## **Description**
 Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
 
-Supported Attributes by Device for information about devices that support this attribute.|
-| :- | :- |
+Supported Attributes by Device for information about devices that support this attribute
 **Default Value:Supported Attributes by Device**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -450,7 +448,8 @@ When you set the NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE attribute in the Running stat
 
 |VI\_FALSE (0)|Do not reset the average before measurement.|
 | :- | :- |
-|VI\_TRUE (1)|Reset the average before measurement.|
+|VI\_TRUE (1)|Reset the average before measurement.
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
