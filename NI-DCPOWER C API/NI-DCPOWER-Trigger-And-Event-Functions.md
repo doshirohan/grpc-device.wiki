@@ -789,8 +789,7 @@ Triggers
 |NIDCPOWER\_VAL\_SEQUENCE\_ADVANCE\_TRIGGER (1037)|Exports the Sequence Advance trigger. |
 |NIDCPOWER\_VAL\_PULSE\_TRIGGER (1053)|Exports the Pulse trigger.|
 
-||||
-| :- | :- | :- |
+
 |signalIdentifier|ViConstString|Reserved for future use. Pass in an empty string for this parameter. |
 |outputTerminal|ViConstString |Specifies where to export the selected signal. <br><br>**Relative Terminals**: |
 
@@ -845,8 +844,7 @@ Triggers
 |NIDCPOWER\_VAL\_SEQUENCE\_ADVANCE\_TRIGGER (1037)|Exports the Sequence Advance trigger. |
 |NIDCPOWER\_VAL\_PULSE\_TRIGGER (1053)|Exports the Pulse trigger.|
 
-||||
-| :- | :- | :- |
+
 |signalIdentifier|ViConstString|Reserved for future use. Pass in an empty string for this parameter. |
 |outputTerminal|ViConstString |Specifies where to export the selected signal. <br><br>**Relative Terminals**: |
 
@@ -965,8 +963,7 @@ Programming States
 |NIDCPOWER\_VAL\_PULSE\_COMPLETE\_EVENT (1051)|Waits for the Pulse Complete event. |
 |NIDCPOWER\_VAL\_READY\_FOR\_PULSE\_TRIGGER\_EVENT (1052)|Waits for the Ready for Pulse Trigger event. |
 
-||||
-| :- | :- | :- |
+
 |timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
 
 **Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
@@ -1007,8 +1004,7 @@ The session monitors whether each type of event has occurred at least once since
 |NIDCPOWER\_VAL\_PULSE\_COMPLETE\_EVENT (1051 )|Waits for the Pulse Complete event. |
 |NIDCPOWER\_VAL\_READY\_FOR\_PULSE\_TRIGGER\_EVENT (1052)|Waits for the Ready for Pulse Trigger event. |
 
-||||
-| :- | :- | :- |
+
 |timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
 
 **Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application
