@@ -95,8 +95,7 @@ Measurement Noise Rejection
 
 **Note**  Set this parameter to the frequency of the AC power line
 
-|||**Defined Values**: |
-| :- | :- | :- |
+**Defined Values**:
 
 |NIDCPOWER\_VAL\_50\_HERTZ (50.0) |Specifies 50 Hz.|
 | :- | :- |
