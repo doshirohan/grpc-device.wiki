@@ -1105,8 +1105,8 @@ Enables or disables generation on the specified channel(s). Depending on the sel
 | :- | :- |
 |VI\_FALSE|Disables generation on the specified output channel(s). This parameter has no effect on the output disconnect relay. To toggle the relay, use the NIDCPOWER\_ATTR\_OUTPUT\_CONNECTED attribute.|
 
-The default value is VI\_TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session. Otherwise the default value is VI\_FALSE, including when you use a calibration session.|
-| :- | :- | :- |
+The default value is VI\_TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session. Otherwise the default value is VI\_FALSE, including when you use a calibration session.
+
 ## **Return Value**
 
 |Name|Type|Description|
