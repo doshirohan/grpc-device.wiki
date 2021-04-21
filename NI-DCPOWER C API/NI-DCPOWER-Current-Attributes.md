@@ -18,8 +18,8 @@ Specifies the current level, in amps, that the device attempts to generate on th
 
 This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-|!Note|**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
+
 **Valid Values:** The valid values for this attribute are defined by the values to which the NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE attribute is set.
 
 **Related Topics:**
@@ -38,8 +38,7 @@ The range defines the valid value to which the current level can be set. Use the
 
 This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-|!Note|**Note**  The channel must be enabled for the specified current level range to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note**  The channel must be enabled for the specified current level range to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
 For valid ranges, refer to the ranges topic for your device in the *NI DC Power Supplies and SMUs Help*.
 
 **Related Topics:**
@@ -85,8 +84,8 @@ The limit is specified as a positive value, but symmetric positive and negative 
 
 This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT and the NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_SYMMETRIC.
 
-|!Note|**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
+
 **Valid Values:** The valid values for this attribute are defined by the values to which the NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute is set.
 
 **Related Topics:**
@@ -105,17 +104,16 @@ This attribute is applicable only if the NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETR
 
 You must also specify NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW to complete the asymmetric range.
 
-|!Note|**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.|
-| :- | :- |
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
-|!Note|**Note**  Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  Refer to Supported Attributes by Device for information about supported devices.
+
 **Valid Values:** 1% of NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE
 
 - The range bounded by the limit high and limit low must include zero.
 
-|!Note|**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
 | :- | :- |
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
@@ -139,17 +137,16 @@ This attribute is applicable only if the NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETR
 
 You must also specify NIDCPOWER_ATTR_VOLTAGE_LIMIT_HIGH to complete the asymmetric range.
 
-|!Note|**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.|
-| :- | :- |
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
-|!Note|**Note**  Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  Refer to Supported Attributes by Device for information about supported devices.
+
 **Valid Values:** -NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE, -1% of NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE
 
 - The range bounded by the limit high and limit low must include zero.
 
-|!Note|**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
 | :- | :- |
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
@@ -173,8 +170,7 @@ The range defines the valid values to which the voltage limit can be set. Use th
 
 This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-|!Note|**Note**  The channel must be enabled for the specified voltage limit range to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note**  The channel must be enabled for the specified voltage limit range to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
 For valid ranges, refer to the Ranges topic for your device in the *NI DC Power Supplies and SMUs Help*.
 
 **Related Topics:**
@@ -200,7 +196,6 @@ This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribut
 |NIDCPOWER\_VAL\_OFF (0)|NI-DCPower does not automatically select the voltage limit range.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ON (1)|NI-DCPower automatically selects the voltage limit range.|
-nn 
 
 **Default Value:**
 
