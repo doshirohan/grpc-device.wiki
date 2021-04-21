@@ -13,7 +13,7 @@ ViStatus niDCPower\_ConfigureApertureTime(ViSession vi, ViConstString channelNam
 ## **Purpose**
 Configures the aperture time on the specified channel(s).
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
 | :- | :- |
 The supported values depend on the **units**. Refer to the *Aperture Time* topic for your device in the *NI DC Power Supplies and SMUs Help* for more information. In general, devices support discrete **apertureTime** values, and if you configure **apertureTime** to some unsupported value, NI-DCPower coerces it up to the next supported value.
 
@@ -36,8 +36,7 @@ Aperture Time
 | :- | :- |
 |NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies Power Line Cycles.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -49,7 +48,7 @@ ViStatus niDCPower\_ConfigureAutoZero(ViSession vi, ViConstString channelName, V
 ## **Purpose**
 Configures auto zero for the device.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
 | :- | :- |
 Refer to the NI PXI-4132 Auto Zero and NI PXI-4132 Measurement Configuration and Timing topics in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements. 
 
@@ -70,8 +69,7 @@ Auto Zero
 |NIDCPOWER\_VAL\_ONCE (1024)|Makes zero conversions following the first measurement after initiating the channel(s). Channels use these zero conversions for the preceding measurement and future measurements until they are reinitiated.|
 |NIDCPOWER\_VAL\_ON (1)|Makes zero conversions for every measurement. |
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -83,7 +81,7 @@ ViStatus niDCPower\_ConfigurePowerLineFrequency(ViSession vi, ViReal64 powerLine
 ## **Purpose**
 Specifies the power line frequency for all channels in the session. NI-DCPower uses this value to select a timebase for setting the niDCPower_ConfigureApertureTime function in power line cycles (PLCs).
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
 | :- | :- |
 Refer to the *Measurement Configuration and Timing* topic for your device in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements.
 
@@ -98,7 +96,7 @@ Measurement Noise Rejection
 |vi|ViSession|Identifies a particular instrument session. **vi** is obtained from the niDCPower_InitializeWithIndependentChannels function.|
 |powerLineFrequency|ViReal64|Specifies the power line frequency in hertz for specified channel(s). NI-DCPower uses this value to select a timebase for the NIDCPOWER_ATTR_APERTURE_TIME attribute. Refer to the *Measurement Configuration and Timing* topic for your device for more information about how to configure your measurements.|
 
-|!Note|**Note**  Set this parameter to the frequency of the AC power line.|
+**Note**  Set this parameter to the frequency of the AC power line.|
 | :- | :- |
 
 |||**Defined Values**: |
@@ -108,8 +106,7 @@ Measurement Noise Rejection
 | :- | :- |
 |NIDCPOWER\_VAL\_60\_HERTZ (60.0)|Specifies 60 Hz.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -137,8 +134,7 @@ Local and Remote Sense
 | :- | :- |
 |NIDCPOWER\_VAL\_REMOTE (1009)|Remote sensing|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -162,8 +158,7 @@ Returns the measured value of either the voltage or current on the specified out
 | :- | :- |
 |NIDCPOWER\_VAL\_MEASURE\_CURRENT (0)|The instrument measures current.|
 
-||||
-| :- | :- | :- |
+
 |*Output*|||
 |Name|Type|Description|
 |measurement|ViReal64\*|Returns the value of the measurement, either in volts for voltage or amps for current.|
@@ -199,7 +194,7 @@ ViStatus niDCPower\_FetchMultiple(ViSession vi, ViConstString channelName, ViRea
 ## **Purpose**
 Returns an array of voltage measurements, an array of current measurements, and an array of compliance measurements that were previously taken and are stored in the NI-DCPower buffer. This function should not be used when the NIDCPOWER_ATTR_MEASURE_WHENattribute is set to NIDCPOWER\_VAL\_ON\_DEMAND. You must first call niDCPower_InitiateWithChannels before calling this function.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
 | :- | :- |
 Refer to the Acquiring Measurements topics in the *NI DC Power Supplies and SMUs Help* for more information about configuring this function.
 ## **Parameters**
@@ -211,11 +206,10 @@ Refer to the Acquiring Measurements topics in the *NI DC Power Supplies and SMUs
 |channelName|ViConstString|<p>Specifies the channel(s) to use. Specify the channel(s) using the form PXI1Slot3/0,PXI1Slot3/2-3,PXI1Slot4/2-3 or PXI1Slot3/0,PXI1Slot3/2:3,PXI1Slot4/2:3, where PXI1Slot3 and PXI1Slot4 are instrument resource names and 0, 2, and 3 are channels. </p><p>If you pass "" for this control, all channels in the session are used.</p>|
 |timeout|ViReal64|Specifies the maximum time allowed for this function to complete, in seconds. If the function does not complete within this time interval, NI-DCPower returns an error.|
 
-|!Note|**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application.|
+**Note**  When setting the timeout interval, ensure you take into account any triggers so that the timeout interval is long enough for your application.|
 | :- | :- |
 
-||||
-| :- | :- | :- |
+
 |count|ViInt32|Specifies the number of measurements to fetch. |
 |*Output*|||
 |Name|Type|Description|
@@ -278,8 +272,7 @@ Compliance
 | :- | :- |
 |NIDCPOWER\_VAL\_OUTPUT\_CONSTANT\_CURRENT (1)|The device maintains a constant current by adjusting the voltage.|
 
-||||
-| :- | :- | :- |
+
 |*Output*|||
 |Name|Type|Description|
 |inState|ViBoolean\*|Returns whether the specified output channel is in the specified output state.|
