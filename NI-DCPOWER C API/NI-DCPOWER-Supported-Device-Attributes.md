@@ -562,8 +562,7 @@ The following table lists the default values for each attribute you can configur
 8 NIDCPOWER\_VAL\_AUXILIARY is the only valid value.
 
 9 Only valid value.
-## ** 
-## ** 
+
 ## **Related Topics:**
 - Supported Attributes by Device
 # **Attributes Supported by the PXI-4132**
