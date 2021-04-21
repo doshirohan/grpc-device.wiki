@@ -146,8 +146,8 @@ Refer to the niDCPower_ConfigureOutputEnabled function for more information abou
 
 Channels actively regulate the current and voltage to reach the specified output resistance, although in DC Voltage output mode, the voltage at the output experiences a "virtual drop" that is proportional to its current. In DC Current output mode, the output experiences a "virtual leakage current" that is proportional to the output voltage.
 
-|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 Depending on the instrument, output resistance is configurable only if you set the output function of the channel using the niDCPower\_ConfigureOutputFunction function as follows:
 
 - PXIe-4141, PXIe-4143, PXIe-4145: NIDCPOWER\_VAL\_DC\_VOLTAGE
@@ -273,8 +273,8 @@ Refer to the niDCPower_ConfigureOutputEnabled function for more information abou
 
 Channels actively regulate the voltage at the specified level unless doing so causes a current greater than the pulse current limit through the channels' output terminals.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -296,8 +296,8 @@ Configures the pulse voltage level range for the specified channel(s).
 
 The configured range defines the valid values to which you can set the pulse voltage level and pulse bias voltage level using the niDCPower_ConfigurePulseVoltageLevel and niDCPower_ConfigurePulseBiasVoltageLevel functions. The pulse voltage level range setting is applicable only if the channel is set to the NIDCPOWER\_VAL\_PULSE\_VOLTAGE output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -321,8 +321,8 @@ Refer to the niDCPower_ConfigureOutputEnabled function for more information abou
 
 Channels actively regulate the voltage at the specified level unless doing so causes a current greater than the pulse bias current limit through the channels' output terminals.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -344,8 +344,8 @@ Configures the pulse current limit for the specified channel(s). A channel must 
 
 Refer to the niDCPower_ConfigureOutputEnabled function for more information about enabling the output channel. The pulse current limit is the current that the output must not exceed when generating the desired pulse voltage level. The pulse current limit setting is only applicable if the channel is set to the NIDCPOWER\_VAL\_PULSE\_VOLTAGE output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -367,8 +367,8 @@ Configures the pulse current limit range for the specified channel(s).
 
 The configured range defines the valid values to which you can set the pulse current limit and pulse bias current limit using the niDCPower_ConfigurePulseCurrentLimit and niDCPower_ConfigurePulseBiasCurrentLimit functions. The pulse current limit range setting is applicable only if the channel is set to the NIDCPOWER\_VAL\_PULSE\_VOLTAGE output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -390,8 +390,8 @@ Configures the pulse bias current limit for the specified channel(s). A channel 
 
 Refer to the niDCPower_ConfigureOutputEnabled function for more information about enabling the output channel. The pulse bias current limit is the current that the output must not exceed when generating the desired pulse bias voltage level. The pulse bias current limit setting is only applicable if the channel is set to the NIDCPOWER\_VAL\_PULSE\_VOLTAGE output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -415,8 +415,8 @@ Refer to the niDCPower_ConfigureOutputEnabled function for more information abou
 
 Channels actively regulate the current at the specified level unless doing so causes a voltage drop greater than the pulse voltage limit across the channels' output terminals.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -438,8 +438,8 @@ Configures the pulse current level range for the specified channel(s).
 
 The configured range defines the valid values to which you can set the pulse current level and pulse bias current level using the niDCPower_ConfigurePulseCurrentLevel and niDCPower_ConfigurePulseBiasCurrentLevel functions. The pulse current level range setting is applicable only if the channel is set to the NIDCPOWER\_VAL\_PULSE\_CURRENT output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -463,8 +463,8 @@ Refer to the niDCPower_ConfigureOutputEnabled function for more information abou
 
 Channels actively regulate the current at the specified level unless doing so causes a voltage drop greater than the pulse bias voltage limit across the channels' output terminals.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -486,8 +486,8 @@ Configures the pulse voltage limit for the specified channel(s). A channel must 
 
 Refer to the niDCPower_ConfigureOutputEnabled function for more information about enabling the output channel. The pulse voltage limit is the voltage that the output must not exceed when generating the desired pulse current level. The pulse voltage limit setting is only applicable if the channel is set to the NIDCPOWER\_VAL\_PULSE\_CURRENT output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note** This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note** This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ## **Parameters**
 
 |*Input*|||
@@ -509,8 +509,7 @@ Configures the pulse voltage limit range for the specified channel(s).
 
 The configured range defines the valid values to which you can set the pulse voltage limit and pulse bias voltage limit using the niDCPower_ConfigurePulseVoltageLimit and niDCPower_ConfigurePulseBiasVoltageLimit functions. The pulse voltage limit range setting is applicable only if the channel is set to the NIDCPOWER\_VAL\_PULSE\_CURRENT output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 . 
 ## **Parameters**
 
@@ -533,8 +532,7 @@ Configures the pulse bias voltage limit for the specified channel(s). A channel 
 
 Refer to the niDCPower_ConfigureOutputEnabled function for more information about enabling the output channel. The pulse bias voltage limit is the voltage that the output must not exceed when generating the desired pulse bias current level. The pulse bias voltage limit setting is only applicable if the channel is set to the NIDCPOWER\_VAL\_PULSE\_CURRENT output function using the niDCPower_ConfigureOutputFunction function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 ## **Parameters**
 
 |*Input*|||
@@ -556,14 +554,12 @@ Creates an empty advanced sequence. Call the niDCPower\_CreateAdvancedSequenceSt
 
 You can create multiple advanced sequences for a channel. Advanced sequences for a particular channel are independent from any advanced sequences of other channels. You can configure advanced sequences for one channel at a time or you can confiugre identical advanced sequences for multiple channels in unison.
 
-**Note**  Each channel can have only one active advanced sequence at a time.
-
+**Note**  Each channel can have only one active advanced sequence at a time
 **Support for this function**
 
 You must set the source mode to Sequence to use this function.
 
-**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices
 Using the niDCPower\_SetSequence function with Advanced Sequence functions for the same channel in the same session is unsupported.
 
 Use this function in the Uncommitted or Committed programming states.
@@ -663,8 +659,8 @@ You can create multiple advanced sequences in a session.
 
 You must set the source mode to Sequence to use this function.
 
-||**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 Using the niDCPower\_SetSequence function with Advanced Sequence functions is unsupported.
 
 Use this function in the Uncommitted or Committed programming states. Refer to the Programming States topic in the *NI DC Power Supplies and SMUs Help* for more information about NI-DCPower programming states.
@@ -756,14 +752,14 @@ ViStatus niDCPower\_CreateAdvancedSequenceCommitStepWithChannels(ViSession vi, V
 ## **Purpose**
 Creates a Commit step in the Active advanced sequence. A Commit step configures channels to a user-defined known state before starting the advanced sequence.
 
-|!Note|**Note**  You can specify the Active advanced sequence using the NIDCPOWER\_ATTR\_ACTIVE\_ADVANCED\_SEQUENCE attribute.|
-| :- | :- |
+**Note**  You can specify the Active advanced sequence using the NIDCPOWER\_ATTR\_ACTIVE\_ADVANCED\_SEQUENCE attribute.
+
 When you create an advanced sequence step, each attribute you passed to the niDCPower\_CreateAdvancedSequenceWithChannels function is reset to its default value for the new step. To configure the step, you must first designate the new step as the Active step using the NIDCPOWER\_ATTR\_ACTIVE\_ADVANCED\_SEQUENCE attribute or the **setAsActiveStep** parameter of this function. Once the step is Active, use set functions to configure new values for the step.
 
 **Support for this Function**
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 You must set the source mode to NIDCPOWER\_VAL\_SEQUENCE to use this function.
 
 Using the niDCPower\_SetSequence function with Advanced Sequence functions for the same channel in the same session is unsupported.
@@ -774,8 +770,8 @@ When a Commit step exists in the Active advanced sequence, you cannot set the ni
 
 The driver applies the Commit step to a channel when it transitions to the Committed state. After the driver applies the Commit step to channels, the driver waits until the source delay has elapsed before waiting for the Start trigger.
 
-|!Note|<p>**Note** </p><p>- You can provide a specific source delay for the Commit step if you set NIDCPOWER\_ATTR\_SOURCE\_DELAY as one of the attributes to be configured with the niDCPower\_CreateAdvancedSequenceWithChannels function.</p><p>- If you call niDCPower\_InitiateWithChannels while a channel is in the Uncommitted state, the channel implicitly moves through the Committed state before moving to the Running state.</p>|
-| :- | :- |
+<p>**Note** </p><p>- You can provide a specific source delay for the Commit step if you set NIDCPOWER\_ATTR\_SOURCE\_DELAY as one of the attributes to be configured with the niDCPower\_CreateAdvancedSequenceWithChannels function.</p><p>- If you call niDCPower\_InitiateWithChannels while a channel is in the Uncommitted state, the channel implicitly moves through the Committed state before moving to the Running state.</p>
+
 **Differences Between the Commit Step and Other Steps**
 
 - The source unit does not wait on any triggers before running the Commit step.
@@ -811,8 +807,8 @@ Creates a new advanced sequence step in the advanced sequence specified by the A
 
 **Support for this Function**
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 You must set the source mode to NIDCPOWER\_VAL\_SEQUENCE to use this function.
 
 Using the niDCPower\_SetSequence function with Advanced Sequence functions for the same channel in the same session is unsupported.
@@ -847,8 +843,8 @@ Creates a new advanced sequence step in the advanced sequence specified by the A
 
 **Support for this Function**
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 You must set the source mode to NIDCPOWER\_VAL\_SEQUENCE to use this function.
 
 Using the niDCPower\_SetSequence function with Advanced Sequence functions is unsupported.
@@ -880,8 +876,8 @@ Deletes a previously created advanced sequence and all the advanced sequence ste
 
 **Support for this Function**
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 You must set the source mode to Sequence to use this function.
 
 Using the niDCPower\_SetSequence function with Advanced Sequence functions for the same channel in the same session is unsupported.
@@ -914,8 +910,8 @@ Deletes a previously created advanced sequence and all the advanced sequence ste
 
 **Support for this Function**
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 You must set the source mode to Sequence to use this function.
 
 Using the niDCPower\_SetSequence function with Advanced Sequence functions is unsupported.
@@ -1067,8 +1063,8 @@ Use this function in the Uncommitted or Committed programming states.
 ### **Support for this Function**
 Using this function and advanced sequence functions for the same channel in the same session is not supported.
 
-|!Note|**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.|
-| :- | :- |
+**Note**  This function is not supported on all devices. Refer to Supported Functions by Device for more information about supported devices.
+
 ### **Related topics:**
 Configuring the Source Unit
 
@@ -1094,8 +1090,8 @@ ViStatus niDCPower\_ConfigureOutputEnabled(ViSession vi, ViConstString channelNa
 ## **Purpose**
 Enables or disables generation on the specified channel(s). Depending on the selected output function, the voltage level, current level,or output resistance must be set in addition to enabling the output to generate the desired level. For more information about configuring the output level, refer to niDCPower_ConfigureOutputFunction.
 
-|!note|**Note**  If a channel is in the Uncommitted state, enabling the output does not take effect until you call the niDCPower_InitiateWithChannels function.|
-| :- | :- |
+**Note**  If a channel is in the Uncommitted state, enabling the output does not take effect until you call the niDCPower_InitiateWithChannels function.
+
 ## **Parameters**
 
 |*Input*|||
