@@ -66,7 +66,8 @@ NI-DCPower might always cache or never cache particular attributes regardless of
 
 Use the niDCPower\_InitializeWithIndependentChannels function to override this value.
 
-**Default Value:**VI\_TRUE
+**Default Value:**  VI\_TRUE
+
 # **NIDCPOWER\_ATTR\_SIMULATE**
 ## **Specific Attribute**
 
