@@ -58,7 +58,8 @@ Specifies the behavior of the Source Complete event.
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated
 
-|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.|
+|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
+
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
 # **NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
@@ -135,7 +136,8 @@ Specifies the behavior of the Measure Complete event.
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
-|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.|
+|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
+
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
 # **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
@@ -194,7 +196,8 @@ Specifies the behavior of the Sequence Iteration Complete event.
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
-|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.|
+|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
+
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
 # **NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
@@ -253,7 +256,8 @@ Specifies the behavior of the Sequence Engine Done event.
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
-|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.|
+|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
+
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
 # **NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
@@ -312,7 +316,8 @@ Specifies the behavior of the Pulse Complete event.
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
-|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.|
+|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
+
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
 # **NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
@@ -369,7 +374,8 @@ Specifies the behavior of the Ready For Pulse Trigger event.
 
 |NIDCPOWER\_VAL\_ACTIVE\_HIGH (1018)|A high pulse occurs when the event is generated. The exported signal is low level both before and after the event is generated.|
 | :- | :- |
-|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.|
+|NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
+
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
 # **NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
@@ -407,7 +413,8 @@ This attribute is not supported in sessions initialized with the niDCPower\_Init
 |NIDCPOWER\_VAL\_INTERNAL (1003)|Uses the PXI chassis power source.|
 | :- | :- |
 |NIDCPOWER\_VAL\_AUXILIARY (1004)|Uses the auxiliary power source connected to the device. Only the NI 4110 and NI 4130 support this value.|
-|NIDCPOWER\_VAL\_AUTOMATIC (1005)|Uses the auxiliary power source if it is available; otherwise uses the PXI chassis power source.|
+|NIDCPOWER\_VAL\_AUTOMATIC (1005)|Uses the auxiliary power source if it is available; otherwise uses the PXI chassis power source.
+
 **Default Value:** NIDCPOWER\_VAL\_AUTOMATIC
 
 **Note**  Automatic selection is not persistent and occurs only at the time this attribute is set to NIDCPOWER\_VAL\_AUTOMATIC. However, if the session is in the Committed or Uncommitted state when you set this attribute, the power source selection only occurs after you call the niDCPower_InitiateWithChannels function for all channels in the session
