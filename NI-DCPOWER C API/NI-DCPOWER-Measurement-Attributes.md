@@ -75,14 +75,12 @@ Auto Zero
 ## **Description**
 Specifies the units of the NIDCPOWER_ATTR_APERTURE_TIME attribute for the channel configuration.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer to the Aperture Time topic in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements and for information about valid values.
 
 **Defined Values:**
 
-|NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds.|
-| :- | :- |
+|NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds
 |NIDCPOWER\_VAL\_POWER\_LINE\_CYCLES (1029)|Specifies aperture time in power line cycles (PLCs).|
 **Default Value:**
 
@@ -100,8 +98,7 @@ Aperture Time
 ## **Description**
 Specifies the measurement aperture time for the channel configuration. Aperture time is specified in the units set by the NIDCPOWER_ATTR_APERTURE_TIME_UNITS attribute.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer to the Aperture Time topic in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements and for information about valid values.
 
 **Default Value:**
@@ -120,8 +117,7 @@ Aperture Time
 ## **Description**
 Specifies the power line frequency for specified channel(s). NI-DCPower uses this value to select a timebase for setting the NIDCPOWER_ATTR_APERTURE_TIME attribute in power line cycles (PLCs).
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer to the measurement configuration and timing topics and DC noise rejection topics of supported devices for more information about how to configure your measurements.
 
 Refer to the following topics for more information about how to configure your measurements: 
@@ -183,8 +179,7 @@ Measurement Noise Rejection
 ## **Description**
 Specifies how many measurements compose a measure record. When this attribute is set to a value greater than 1, the NIDCPOWER_ATTR_MEASURE_WHEN attribute must be set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE or NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Valid Values:** 1 to 16,777,216
 
 
@@ -193,8 +188,7 @@ Specifies how many measurements compose a measure record. When this attribute is
 
 **Default Value:** 1
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
 # **NIDCPOWER\_ATTR\_MEASURE\_RECORD\_LENGTH\_IS\_FINITE**
 ## **Specific Attribute**
@@ -205,12 +199,10 @@ Specifies how many measurements compose a measure record. When this attribute is
 ## **Description**
 Specifies whether to take continuous measurements. Call the niDCPower_AbortWithChannels function to stop continuous measurements. When this attribute is set to VI\_FALSE and the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the NIDCPOWER_ATTR_MEASURE_WHEN attribute must be set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE or NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER. When this attribute is set to VI\_FALSE and the NIDCPOWER\_ATTR\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the NIDCPOWER\_ATTR\_MEASURE\_WHEN attribute must be set to NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Defined Values:**
 
 |VI\_FALSE (0)|Allows continuous measurement.|
@@ -229,16 +221,13 @@ Specifies whether to take continuous measurements. Call the niDCPower_AbortWithC
 ## **Description**
 Queries the amount of time, in seconds, between the start of two consecutive measurements in a measure record. Only query this attribute after the desired measurement settings are committed.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
 
-|!Note|**Note**  This attribute is not available when Auto Zero is configured to Once because the amount of time between the first two measurements and the rest would differ.|
-| :- | :- |
+**Note**  This attribute is not available when Auto Zero is configured to Once because the amount of time between the first two measurements and the rest would differ
 
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
 # **NIDCPOWER\_ATTR\_FETCH\_BACKLOG**
 ## **Specific Attribute**
@@ -249,8 +238,7 @@ Queries the amount of time, in seconds, between the start of two consecutive mea
 ## **Description**
 Returns the number of measurements acquired that have not been fetched yet.
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
 # **NIDCPOWER\_ATTR\_AUTORANGE\_MINIMUM\_CURRENT\_RANGE**
 ## **Specific Attribute**
@@ -261,7 +249,7 @@ Returns the number of measurements acquired that have not been fetched yet.
 ## **Description**
 Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
 
-|!Note|Supported Attributes by Device for information about devices that support this attribute.|
+Supported Attributes by Device for information about devices that support this attribute.|
 | :- | :- |
 **Default Value:Supported Attributes by Device**
 
@@ -279,7 +267,7 @@ Ranges
 ## **Description**
 Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
 
-|!Note|Supported Attributes by Device for information about devices that support this attribute.|
+Supported Attributes by Device for information about devices that support this attribute.|
 | :- | :- |
 **Default Value:Supported Attributes by Device**
 
@@ -297,8 +285,7 @@ Ranges
 ## **Description**
 Specifies thresholds used during autoranging to determine when range changing occurs.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to the Supported Attributes by Device for information about devices that support this attribute.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to the Supported Attributes by Device for information about devices that support this attribute
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_THRESHOLD\_MODE\_NORMAL (1112)|Thresholds are selected based on a balance between accuracy and hysteresis.|
@@ -323,12 +310,10 @@ Ranges
 ## **Description**
 Specifies whether the hardware automatically selects the best range to measure the signal. Note the highest range the algorithm uses is dependent on the corresponding limit range property. The algorithm the hardware uses can be controlled using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_APERTURE_TIME_MODE attribute.
 
-|!Note|**Note**  This property is not supported by all devices. Refer to the Supported Attributes by Device for information about devices that support this attribute.|
-| :- | :- |
+**Note**  This property is not supported by all devices. Refer to the Supported Attributes by Device for information about devices that support this attribute
 
 
-|!Note|**Note**  Autoranging begins at instrument startup and remains active until the instrument is reconfigured or reset.|
-| :- | :- |
+**Note**  Autoranging begins at instrument startup and remains active until the instrument is reconfigured or reset
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_OFF (0)|The hardware does not select the range.|
@@ -350,8 +335,7 @@ Ranges
 ## **Description**
 Specifies whether the aperture time used for the measurement autorange algorithm is determined automatically or customized using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_APERTURE\_TIME\_AUTO (0)|NI-DCPower optimizes the aperture time for the autorange algorithm based on the module range.|
@@ -373,8 +357,7 @@ Aperture Time
 ## **Description**
 Specifies the algorithm the hardware uses for measurement autoranging.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_RANGE\_UP\_TO\_LIMIT\_THEN\_DOWN (0)|Range up to maximum, then down—Go to limit range then range down as needed until measured value is within thresholds.|
@@ -397,12 +380,10 @@ Ranges
 ## **Description**
 Specifies the measurement autorange aperture time used for the measurement autorange algorithm. The aperture time is specified in the units set by the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute. This value will typically be smaller than the aperture time used for measurements.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
@@ -419,8 +400,7 @@ Aperture Time
 ## **Description**
 Specifies the units of the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_SECONDS (1028)|Specifies aperture time in seconds.|
@@ -444,8 +424,7 @@ Specifies when the measure unit should acquire measurements. Unless this attribu
 
 Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs Help* topic for more information about how to configure your measurements.
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE (1025)|Acquires a measurement after each Source Complete event.|
@@ -464,8 +443,7 @@ Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs 
 ## **Description**
 Specifies whether the measurement returned from any measurement call starts with a new measurement call (VI\_TRUE) or returns a measurement that has already begun or completed(VI\_FALSE).
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 When you set the NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE attribute in the Running state, the output channel measurements might move out of synchronization. While NI-DCPower automatically synchronizes measurements upon the initialization of a session, you can force a synchronization in the running state before you run the niDCPower_MeasureMultiple function. To force a synchronization in the running state, set this attribute to VI\_TRUE, and then run the niDCPower\_MeasureMultiple function, specifying all channels in the channel name parameter. You can set the NIDCPOWER\_ATTR\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT attribute to VI\_FALSE after the niDCPower\_MeasureMultiple function completes.
 
 **Defined Values:**
@@ -487,8 +465,7 @@ Refer to Supported Attributes by Device for the default value by device.
 ## **Description**
 Determines the relative weighting of samples in a measurement.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer the DC noise rejection topics of supported devices for more information about noise rejection.
 
 |NIDCPOWER\_VAL\_NORMAL (1044)|Normal DC noise rejection.|
@@ -496,8 +473,7 @@ Refer the DC noise rejection topics of supported devices for more information ab
 |NIDCPOWER\_VAL\_SECOND\_ORDER (1043)|Second-order DC noise rejection. Refer to Configuring the Measure Unit for supported devices.|
 **Default Value**: NIDCPOWER\_VAL\_NORMAL
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
 
 Measurement Noise Rejection
@@ -512,12 +488,10 @@ Specifies the number of samples that the active channel measurement buffer can h
 
 The default value is the maximum number of samples that a device is capable of recording in one second.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Valid Range**: For the PXIe-4147, 256 to 18000128. For the PXIe-4162/4163, 256 to 1000192. For all other supported instruments, 1000 to 2147483647.
 
 **Default Value**: Varies by device. Refer to the Supported Attributes by Device topic in the *NI DC Power Supplies and SMUs Help* for more information about default values.
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
