@@ -14,8 +14,8 @@ With this function and channel-based NI-DCPower functions and attributes, you ca
 #### **Details of Independent Channel Operation**
 When you initialize with independent channels, each channel steps through the NI-DCPower programming state model independently of all other channels, and you can specify a subset of channels for most operations.
 
-|**Note**  You can make concurrent calls to a session from multiple threads, but the session executes the calls one at a time. If you specify multiple channels for a function or attribute, the session may perform the operation on multiple channels in parallel, though this is not guaranteed, and some operations may execute sequentially.|
-| :- | :- |
+|**Note**  You can make concurrent calls to a session from multiple threads, but the session executes the calls one at a time. If you specify multiple channels for a function or attribute, the session may perform the operation on multiple channels in parallel, though this is not guaranteed, and some operations may execute sequentially.
+
 **Related Topics:**
 
 Programming States
