@@ -155,6 +155,7 @@ Returns the measured value of either the voltage or current on the specified out
 
 
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |measurement|ViReal64\*|Returns the value of the measurement, either in volts for voltage or amps for current.|
 ## **Return Value**
