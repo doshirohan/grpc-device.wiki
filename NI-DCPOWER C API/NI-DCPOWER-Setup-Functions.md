@@ -129,8 +129,7 @@
 |niDCPower_WaitForEventWithChannels|Yes3|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -265,8 +264,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -401,8 +399,7 @@
 |niDCPower_WaitForEventWithChannels|Yes3|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -537,8 +534,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -673,8 +669,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -809,8 +804,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -948,8 +942,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -1084,8 +1077,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
@@ -1340,8 +1332,7 @@
 |niDCPower_WaitForEventWithChannels|Yes|
 
 
-|!Note|**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table|
-| :- | :- |
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 1 The default value is TRUE if you use the niDCPower\_InitializeWithIndependentChannels function to open the session, otherwise the default value is FALSE.
 
 2 Channel 0.
