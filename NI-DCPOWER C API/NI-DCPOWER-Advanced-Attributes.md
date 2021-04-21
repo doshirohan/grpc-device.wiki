@@ -94,6 +94,7 @@ Refer to the Ranges topic for more information about overranging.
 |VI\_TRUE (1)|Overranging is enabled.|
 | :- | :- |
 |VI\_FALSE (0)|Overranging is disabled.|
+
 **Default Value:** VI\_FALSE
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
@@ -119,9 +120,10 @@ Refer to the NI PXI-4130 Output Capacitance Selection topic in the *NI DC Power 
 |NIDCPOWER\_VAL\_LOW (1010)|Output capacitance is low.|
 | :- | :- |
 |NIDCPOWER\_VAL\_HIGH (1011)|Output capacitance is high.|
-**Related Topics:**
 
+**Related Topics:**
 Output Capacitance
+
 # **NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT**
 ## **Specific Attribute**
 
@@ -142,6 +144,7 @@ Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs He
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Related Topics:**
+
 # **NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**
 ## **Specific Attribute**
 
@@ -238,6 +241,7 @@ For asymmetric limits, the range bounded by the limit high and limit low must in
 |NIDCPOWER\_VAL\_SYMMETRIC (0)|Compliance limits are specified symmetrically about 0.|
 | :- | :- |
 |NIDCPOWER\_VAL\_ASYMMETRIC (1)|Compliance limits can be specified asymmetrically with respect to 0.|
+
 **Default Value:** NIDCPOWER\_VAL\_SYMMETRIC
 
 **Related Topics:**
@@ -272,6 +276,7 @@ This attribute is applicable only if the NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME
 | :-: | :-: |
 |PXIe4135<br>PXIe4136/4137<br>PXIe4138/4139|[12.5 μs, 60 s]|
 |PXIe4140/4141<br>PXIe4142/4143<br>PXIe4144/4145|[10 μs, 60 s]|
+
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
 **Note**  NIDCPower coerces the value you specify for this attribute to the nearest multiple of a device-specific resolution. You can read back the value of this attribute to determine the coerced value. |
@@ -284,8 +289,7 @@ This attribute is applicable only if the NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME
 |PXIe4140/4141<br>PXIe4142/4143<br>PXIe4144/4145|[10 μs, 233.0169 ms]|27.7778 ns|
 ||(233.0169 ms, 60 s]|10 μs|
 
-|||
-| :- | :- |
+
 **Related Topics:**
 
 Sequence Step Delta Time
