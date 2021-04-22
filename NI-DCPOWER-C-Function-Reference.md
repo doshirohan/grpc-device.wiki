@@ -2,7 +2,6 @@
   - [niDCPower\_niDCPower_InitializeWithIndependentChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels)
   - [niDCPower\_niDCPower_InitializeWithChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels)
   - [niDCPower\_niDCPower_close](NI-DCPOWER-Setup-Functions#niDCPower_close)
-
 - [Configure Functions](NI-DCPOWER-Configure-Functions)
   - [niDCPower\_niDCPower_ConfigureVoltageLevel](NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevel)
   - [niDCPower\_niDCPower_ConfigureVoltageLevelRange](NI-DCPOWER-Configure-Functions#niDCPower_ConfigureVoltageLevelRange)
@@ -37,7 +36,6 @@
   - [niDCPower\_niDCPower_CreateAdvancedSequenceStep](NI-DCPOWER-Configure-Functions#niDCPower_CreateAdvancedSequenceStep)
   - [niDCPower\_niDCPower_DeleteAdvancedSequenceWithChannels](NI-DCPOWER-Configure-Functions#niDCPower_DeleteAdvancedSequenceWithChannels)
   - [niDCPower\_niDCPower_DeleteAdvancedSequence](NI-DCPOWER-Configure-Functions#niDCPower_DeleteAdvancedSequence)
-         
 - [Measurement Functions](NI-DCPOWER-Measurement-Functions)          
   - [niDCPower\_niDCPower_ConfigureApertureTime](NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureApertureTime)
   - [niDCPower\_niDCPower_ConfigureAutoZero](NI-DCPOWER-Measurement-Functions#niDCPower_ConfigureAutoZero)
@@ -48,7 +46,6 @@
   - [niDCPower\_niDCPower_FetchMultiple](NI-DCPOWER-Measurement-Functions#niDCPower_FetchMultiple)
   - [niDCPower\_niDCPower_QueryInCompliance](NI-DCPOWER-Measurement-Functions#niDCPower_QueryInCompliance)
   - [niDCPower\_niDCPower_QueryOutputState](NI-DCPOWER-Setup-Functions#niDCPower_QueryOutputState)
-        
 - [NI DCPOWER Control Functions](NI-DCPOWER-Control-Functions)         
   - [niDCPower\_niDCPower_CommitWithChannels](NI-DCPOWER-Control-Functions#niDCPower_CommitWithChannels)
   - [niDCPower\_niDCPower_Commit](NI-DCPOWER-Control-Functions#niDCPower_Commit)
@@ -56,7 +53,6 @@
   - [niDCPower\_niDCPower_Initiate](NI-DCPOWER-Control-Functions#niDCPower_Initiate)
   - [niDCPower\_niDCPower_AbortWithChannels](NI-DCPOWER-Control-Functions#niDCPower_AbortWithChannels)
   - [niDCPower\_niDCPower_Abort](NI-DCPOWER-Control-Functions#niDCPower_Abort)
-    
 - [NI DCPOWER Trigger And Event Functions](NI-DCPOWER-Trigger-And-Event-Functions)
   - [niDCPower\_niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels)
   - [niDCPower\_niDCPower_ConfigureDigitalEdgeStartTrigger](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_ConfigureDigitalEdgeStartTrigger)
@@ -95,7 +91,6 @@
   - [niDCPower\_niDCPower_SendSoftwareEdgeTrigger](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_SendSoftwareEdgeTrigger)
   - [niDCPower\_niDCPower_WaitForEventWithChannels](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_WaitForEventWithChannels)
   - [niDCPower\_niDCPower_WaitForEvent](NI-DCPOWER-Trigger-And-Event-Functions#niDCPower_WaitForEvent)
-    
 - [NI DCPOWER Attribute Functions](NI-DCPOWER-Attribute-Functions)
   - [niDCPower\_niDCPower_SetAttributeViInt32](NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViInt32)
   - [niDCPower\_niDCPower_SetAttributeViReal64](NI-DCPOWER-Attribute-Functions#niDCPower_SetAttributeViReal64)
@@ -107,14 +102,12 @@
   - [niDCPower\_niDCPower_GetAttributeViString](NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViString)
   - [niDCPower\_niDCPower_GetAttributeViBoolean](NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViBoolean)
   - [niDCPower\_niDCPower_GetAttributeViSession](NI-DCPOWER-Attribute-Functions#niDCPower_GetAttributeViSession)
-
 - [NI DCPOWER Query Functions](NI-DCPOWER-Query-Functions)          
   - [niDCPower\_niDCPower_QueryMaxCurrentLimit](NI-DCPOWER-Query-Functions#niDCPower_QueryMaxCurrentLimit)
   - [niDCPower\_niDCPower_QueryMaxVoltageLevel](NI-DCPOWER-Query-Functions#niDCPower_QueryMaxVoltageLevel)
   - [niDCPower\_niDCPower_QueryMinCurrentLimit](NI-DCPOWER-Query-Functions#niDCPower_QueryMinCurrentLimit)
   - [niDCPower\_niDCPower_QueryLatchedOutputCutoffState](NI-DCPOWER-Query-Functions#niDCPower_QueryLatchedOutputCutoffState)
   - [niDCPower\_niDCPower_ClearLatchedOutputCutoffState](NI-DCPOWER-Query-Functions#niDCPower_ClearLatchedOutputCutoffState)
-  
 - [NI DCPOWER Calibration Functions](NI-DCPOWER-Calibration-Functions)        
   - [niDCPower\_niDCPower_CalSelfCalibrate](NI-DCPOWER-Calibration-Functions#niDCPower_CalSelfCalibrate)
   - [niDCPower\_niDCPower_InitExtCal](NI-DCPOWER-Calibration-Functions#niDCPower_InitExtCal)
@@ -138,7 +131,6 @@
   - [niDCPower\_niDCPower_ReadCurrentTemperature](NI-DCPOWER-Calibration-Functions#niDCPower_ReadCurrentTemperature)
   - [niDCPower\_niDCPower_GetExtCalLastTemp](NI-DCPOWER-Calibration-Functions#niDCPower_GetExtCalLastTemp)
   - [niDCPower\_niDCPower_GetSelfCalLastTemp](NI-DCPOWER-Calibration-Functions#niDCPower_GetSelfCalLastTemp)
-
 - [NI DCPOWER Utility Functions](NI-DCPOWER-Utility-Functions)        
   - [niDCPower\_niDCPower_Disable](NI-DCPOWER-Utility-Functions#niDCPower_Disable)
   - [niDCPower\_niDCPower_ResetWithChannels](NI-DCPOWER-Utility-Functions#niDCPower_ResetWithChannels)
@@ -162,12 +154,10 @@
   - [niDCPower\_niDCPower_error_message](NI-DCPOWER-Utility-Functions#niDCPower_error_message)
   - [niDCPower\_niDCPower_LockSession](NI-DCPOWER-Utility-Functions#niDCPower_LockSession)
   - [niDCPower\_niDCPower_UnlockSession](NI-DCPOWER-Utility-Functions#niDCPower_UnlockSession)
-    
 - [NI DCPOWER Obsolete Functions](NI-DCPOWER-Obsolete-Functions)       
   - [niDCPower\_niDCPower_init(Obsolete)](NI-DCPOWER-Obsolete-Functions#niDCPower_init(Obsolete))
   - [niDCPower\_niDCPower_InitWithOptions(Obsolete)](NI-DCPOWER-Obsolete-Functions#niDCPower_InitWithOptions(Obsolete))
   - [niDCPower\_niDCPower_ConfigureOutputRange(Obsolete)](NI-DCPOWER-Setup-Functions#niDCPower_ConfigureOutputRange(Obsolete))
-    
 - [NI DCPOWER Supported Device Functions](NI-DCPOWER-Supported-Device-Functions)        
   - [niDCPower\_FunctionsSupportedbythePXI-4110](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXI-4110)
   - [niDCPower\_FunctionsSupportedbythePXIe-4112/4113](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4112/4113)
@@ -180,7 +170,6 @@
   - [niDCPower\_FunctionsSupportedbythePXIe-4147](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4147)
   - [niDCPower\_FunctionsSupportedbythePXIe-4154](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4154)
   - [niDCPower\_FunctionsSupportedbythePXIe-4162/4163](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4162/4163)
-
 - [NI DCPOWER Source Functions](NI-DCPOWER-Source-Attributes)          
   - [niDCPower\_NIDCPOWER_ATTR_SOURCE_MODE](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_SOURCE_MODE)
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_FUNCTION](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_FUNCTION)
@@ -188,7 +177,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_CONNECTED](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_CONNECTED)
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_RESISTANCE](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_RESISTANCE)
   - [niDCPower\_NIDCPOWER_ATTR_TRANSIENT_RESPONSE](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_TRANSIENT_RESPONSE)
-    
 - [NI DCPOWER Transient Attributes](NI-DCPOWER-Transient-Attributes)      
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_GAIN_BANDWIDTH](NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_VOLTAGE_GAIN_BANDWIDTH)
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_COMPENSATION_FREQUENCY](NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_VOLTAGE_COMPENSATION_FREQUENCY)
@@ -196,7 +184,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_GAIN_BANDWIDTH](NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_CURRENT_GAIN_BANDWIDTH)
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_COMPENSATION_FREQUENCY](NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_CURRENT_COMPENSATION_FREQUENCY)
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_POLE_ZERO_RATIO](NI-DCPOWER-Transient-Attributes#NIDCPOWER_ATTR_CURRENT_POLE_ZERO_RATIO)
-    
 - [NI DCPOWER Voltage Attributes](NI-DCPOWER-Voltage-Attributes)      
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_LEVEL](NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_VOLTAGE_LEVEL)
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_LEVEL_RANGE](NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_VOLTAGE_LEVEL_RANGE)
@@ -206,7 +193,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_LIMIT_LOW](NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_LOW)
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE](NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE)
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_LIMIT_AUTORANGE](NI-DCPOWER-Voltage-Attributes#NIDCPOWER_ATTR_CURRENT_LIMIT_AUTORANGE)
-
 - [NI DCPOWER Current Attributes](NI-DCPOWER-Current-Attributes)        
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_LEVEL](NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_CURRENT_LEVEL)
   - [niDCPower\_NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE](NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE)
@@ -216,7 +202,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW](NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW)
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE](NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE)
   - [niDCPower\_NIDCPOWER_ATTR_VOLTAGE_LIMIT_AUTORANGE](NI-DCPOWER-Current-Attributes#NIDCPOWER_ATTR_VOLTAGE_LIMIT_AUTORANGE)
-
 - [NI DCPOWER Pulse Voltage Attributes](NI-DCPOWER-Pulse-Voltage-Attributes)        
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL](NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LEVEL](NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LEVEL)
@@ -228,7 +213,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_HIGH](NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_HIGH)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_LOW](NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_LOW)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE](NI-DCPOWER-Pulse-Voltage-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE)
-   
 - [NI DCPOWER Pulse Current Attributes](NI-DCPOWER-Pulse-Current-Attributes)        
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL](NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LEVEL](NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LEVEL)
@@ -240,7 +224,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_HIGH](NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_HIGH)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_LOW](NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_LOW)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_RANGE](NI-DCPOWER-Pulse-Current-Attributes#NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_RANGE)
-   
 - [NI DCPOWER Cutoff Attributes](NI-DCPOWER-Cutoff-Attributes)         
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_CUTOFF_ENABLED](NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_ENABLED)
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_HIGH](NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_HIGH)
@@ -252,7 +235,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_HIGH](NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_HIGH)
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_LOW](NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_LOW)
   - [niDCPower\_NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_OVERRANGE_ENABLED](NI-DCPOWER-Cutoff-Attributes#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_OVERRANGE_ENABLED)
-
 - [NI DCPOWER Measurement Attributes](NI-DCPOWER-Measurement-Attributes)          
   - [niDCPower\_NIDCPOWER_ATTR_SENSE](NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_SENSE)
   - [niDCPower\_NIDCPOWER_ATTR_AUTO_ZERO](NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_AUTO_ZERO)
@@ -276,12 +258,10 @@
   - [niDCPower\_NIDCPOWER_ATTR_RESET_AVERAGE_BEFORE_MEASUREMENT](NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_RESET_AVERAGE_BEFORE_MEASUREMENT)
   - [niDCPower\_NIDCPOWER_ATTR_DC_NOISE_REJECTION](NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_DC_NOISE_REJECTION)
   - [niDCPower\_NIDCPOWER_ATTR_MEASURE_BUFFER_SIZE](NI-DCPOWER-Measurement-Attributes#NIDCPOWER_ATTR_MEASURE_BUFFER_SIZE)
-    
 - [NI DCPOWER Trigger Attributes](NI-DCPOWER-Trigger-Attributes-Functions)      
   - [niDCPower\_niDCPower_InitializeWithIndependentChannels](NI-DCPOWER-Trigger-Attributes#niDCPower_InitializeWithIndependentChannels)
   - [niDCPower\_niDCPower_InitializeWithChannels](NI-DCPOWER-Trigger-Attributes#niDCPower_InitializeWithChannels)
   - [niDCPower\_niDCPower_close](NI-DCPOWER-Trigger-Attributes#niDCPower_close)
-    
 - [NI DCPOWER Event Attributes](NI-DCPOWER-Event-Attributes)      
   - [niDCPower\_NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL](NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL)
   - [niDCPower\_NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_POLARITY](NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_POLARITY)
@@ -307,7 +287,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_AUXILIARY_POWER_SOURCE_AVAILABLE](NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_AUXILIARY_POWER_SOURCE_AVAILABLE)
   - [niDCPower\_NIDCPOWER_ATTR_SELF_CALIBRATION_PERSISTENCE](NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_SELF_CALIBRATION_PERSISTENCE)
   - [niDCPower\_NIDCPOWER_ATTR_INTERLOCK_INPUT_OPEN](NI-DCPOWER-Event-Attributes#NIDCPOWER_ATTR_INTERLOCK_INPUT_OPEN)
-    
 - [NI DCPOWER Advanced Attributes](NI-DCPOWER-Advanced-Attributes)       
   - [niDCPower\_NIDCPOWER_ATTR_SOURCE_DELAY](NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_SOURCE_DELAY)
   - [niDCPower\_NIDCPOWER_ATTR_PULSE_BIAS_DELAY](NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_PULSE_BIAS_DELAY)
@@ -326,12 +305,10 @@
   - [niDCPower\_NIDCPOWER_ATTR_POWER_ALLOCATION_MODE](NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_POWER_ALLOCATION_MODE)
   - [niDCPower\_NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION](NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION)
   - [niDCPower\_NIDCPOWER_ATTR_MERGED_CHANNELS](NI-DCPOWER-Advanced-Attributes#NIDCPOWER_ATTR_MERGED_CHANNELS)
-    
 - [NI DCPOWER Setup Functions](NI-DCPOWER-Setup-Functions)        
   - [niDCPower\_niDCPower_InitializeWithIndependentChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels)
   - [niDCPower\_niDCPower_InitializeWithChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels)
   - [niDCPower\_niDCPower_close](NI-DCPOWER-Setup-Functions#niDCPower_close)
-    
 - [NI DCPOWER Inherent Ivi Attributes](NI-DCPOWER-Inherent-Ivi-Attributes)      
   - [niDCPower\_NIDCPOWER_ATTR_RANGE_CHECK](NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_RANGE_CHECK)
   - [niDCPower\_NIDCPOWER_ATTR_QUERY_INSTRUMENT_STATUS](NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_QUERY_INSTRUMENT_STATUS)
@@ -355,7 +332,6 @@
   - [niDCPower\_NIDCPOWER_ATTR_DRIVER_SETUP](NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_DRIVER_SETUP)
   - [niDCPower\_NIDCPOWER_ATTR_LOGICAL_NAME](NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_LOGICAL_NAME)
   - [niDCPower\_NIDCPOWER_ATTR_IO_RESOURCE_DESCRIPTOR](NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_IO_RESOURCE_DESCRIPTOR)
-
 - [NI DCPOWER Supported Device Attributes](NI-DCPOWER-Supported-Device-Attributes)         
   - [niDCPower\_AttributesSupportedbythePXI-4110](NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4110)
   - [niDCPower\_AttributesSupportedbythePXIe-4112/4113](NI-SCOPE-Supported-Device-Attributes#AttributesSupportedbythePXIe-4112/4113)
