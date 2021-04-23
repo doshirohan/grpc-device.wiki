@@ -730,6 +730,8 @@
             <li><a href="NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision(Obsolete)">niDMM_GetDigitsOfPrecision(Obsolete)</a></li>
           </ul>
         </details>
+        </blockquote>
+    </details>
     <!--  --------------NI-SCOPE details block------------------- -->
     <details>
       <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
