@@ -471,6 +471,265 @@
         </details>
       </blockquote>
     </details>
+      <!--  --------------NI-DMM details block------------------- -->
+    <details>
+      <summary><a href="NI-DMM-C-Function-Reference">NI-DMM</a></summary>
+      <blockquote>
+        <details>
+          <summary><a href="NI-DMM-Setup-Functions">Setup Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Setup-Functions#niDMM_init">niDMM_init</a></li>
+            <li><a href="NI-DMM-Setup-Functions#niDMM_InitWithOptions">niDMM_InitWithOptions</a></li>
+            <li><a href="NI-DMM-Setup-Functions#niDMM_close">niDMM_close</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Configuration-Functions">Configuration Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureMeasurementDigits">niDMM_ConfigureMeasurementDigits</a></li>
+            <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureMeasurementAbsolute">niDMM_ConfigureMeasurementAbsolute</a></li>
+            <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureMultiPoint">niDMM_ConfigureMultiPoint</a></li>
+            <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureWaveformAcquisition">niDMM_ConfigureWaveformAcquisition</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Measurement-Functions">Measurement Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureCableCompType">niDMM_ConfigureCableCompType</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureOpenCableCompValues">niDMM_ConfigureOpenCableCompValues</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureShortCableCompValues">niDMM_ConfigureShortCableCompValues</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_PerformOpenCableComp">niDMM_PerformOpenCableComp</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_PerformShortCableComp">niDMM_PerformShortCableComp</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureTransducerType">niDMM_ConfigureTransducerType</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureThermocouple">niDMM_ConfigureThermocouple</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureFixedRefJunction">niDMM_ConfigureFixedRefJunction</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureRTDType">niDMM_ConfigureRTDType</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureRTDCustom">niDMM_ConfigureRTDCustom</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureThermistorType">niDMM_ConfigureThermistorType</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureThermistorCustom">niDMM_ConfigureThermistorCustom</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureAutoZeroMode">niDMM_ConfigureAutoZeroMode</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureADCCalibration">niDMM_ConfigureADCCalibration</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureOffsetCompOhms">niDMM_ConfigureOffsetCompOhms</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureACBandwidth">niDMM_ConfigureACBandwidth</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureFrequencyVoltageRange">niDMM_ConfigureFrequencyVoltageRange</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigurePowerLineFrequency">niDMM_ConfigurePowerLineFrequency</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureCurrentSource">niDMM_ConfigureCurrentSource</a></li>
+            <li><a href="NI-DMM-Measurement-Functions#niDMM_ConfigureWaveformCoupling">niDMM_ConfigureWaveformCoupling</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Trigger-Functions">Trigger Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Trigger-Functions#niDMM_ConfigureTrigger">niDMM_ConfigureTrigger</a></li>
+            <li><a href="NI-DMM-Trigger-Functions#niDMM_SendSoftwareTrigger">niDMM_SendSoftwareTrigger</a></li>
+            <li><a href="NI-DMM-Trigger-Functions#niDMM_ConfigureMeasCompleteDest">niDMM_ConfigureMeasCompleteDest</a></li>
+            <li><a href="NI-DMM-Trigger-Functions#niDMM_ConfigureTriggerSlope">niDMM_ConfigureTriggerSlope</a></li>
+            <li><a href="NI-DMM-Trigger-Functions#niDMM_ConfigureSampleTriggerSlope">niDMM_ConfigureSampleTriggerSlope</a></li>
+            <li><a href="NI-DMM-Trigger-Functions#niDMM_ConfigureMeasCompleteSlope">niDMM_ConfigureMeasCompleteSlope</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Values-And-Attribute-Functions">Values And Attribute Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetAutoRangeValue">niDMM_GetAutoRangeValue</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetApertureTimeInfo">niDMM_GetApertureTimeInfo</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetMeasurementPeriod">niDMM_GetMeasurementPeriod</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_SetAttributeViBoolean">niDMM_SetAttributeViBoolean</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_SetAttributeViInt32">niDMM_SetAttributeViInt32</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_SetAttributeViReal64">niDMM_SetAttributeViReal64</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_SetAttributeViSession">niDMM_SetAttributeViSession</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_SetAttributeViString">niDMM_SetAttributeViString</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetAttributeViBoolean">niDMM_GetAttributeViBoolean</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetAttributeViInt32">niDMM_GetAttributeViInt32</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetAttributeViReal64">niDMM_GetAttributeViReal64</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetAttributeViSession">niDMM_GetAttributeViSession</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_GetAttributeViString">niDMM_GetAttributeViString</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_CheckAttributeViBoolean">niDMM_CheckAttributeViBoolean</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_CheckAttributeViInt32">niDMM_CheckAttributeViInt32</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_CheckAttributeViReal64">niDMM_CheckAttributeViReal64</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_CheckAttributeViSession">niDMM_CheckAttributeViSession</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_CheckAttributeViString">niDMM_CheckAttributeViString</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_ImportAttributeConfigurationFile">niDMM_ImportAttributeConfigurationFile</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_ExportAttributeConfigurationFile">niDMM_ExportAttributeConfigurationFile</a></li>
+            <li><a href="NI-DMM-Values-And-Attribute-Functions#niDMM_ImportAttributeConfigurationBuffer">niDMM_ImportAttributeConfigurationBuffer</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Acquisition-Functions">Acquisition Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_Read">niDMM_Read</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_ReadMultiPoint">niDMM_ReadMultiPoint</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_ReadWaveform">niDMM_ReadWaveform</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_IsOverRange">niDMM_IsOverRange</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_IsUnderRange">niDMM_IsUnderRange</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_Initiate">niDMM_Initiate</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_Fetch">niDMM_Fetch</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_FetchMultiPoint">niDMM_FetchMultiPoint</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_FetchWaveform">niDMM_FetchWaveform</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_Abort">niDMM_Abort</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_ReadStatus">niDMM_ReadStatus</a></li>
+            <li><a href="NI-DMM-Acquisition-Functions#niDMM_Control">niDMM_Control</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Calibration-Functions">Calibration Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_SelfCal">niDMM_SelfCal</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_InitExtCal">niDMM_InitExtCal</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustLinearization">niDMM_CalAdjustLinearization</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustGain">niDMM_CalAdjustGain</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustOffset">niDMM_CalAdjustOffset</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustMisc">niDMM_CalAdjustMisc</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustLC">niDMM_CalAdjustLC</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustACFilter">niDMM_CalAdjustACFilter</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_CloseExtCal">niDMM_CloseExtCal</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalCount">niDMM_GetCalCount</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalDateAndTime">niDMM_GetCalDateAndTime</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetDevTemp">niDMM_GetDevTemp</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetLastCalTemp">niDMM_GetLastCalTemp</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalUserDefinedInfoMaxSize">niDMM_GetCalUserDefinedInfoMaxSize</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalUserDefinedInfo">niDMM_GetCalUserDefinedInfo</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_SetCalUserDefinedInfo">niDMM_SetCalUserDefinedInfo</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetExtCalRecommendedInterval">niDMM_GetExtCalRecommendedInterval</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_GetSelfCalSupported">niDMM_GetSelfCalSupported</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_RestoreLastExtCalConstants">niDMM_RestoreLastExtCalConstants</a></li>
+            <li><a href="NI-DMM-Calibration-Functions#niDMM_SetCalPassword">niDMM_SetCalPassword</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Utility-Functions">Utility Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_reset">niDMM_reset</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_ResetWithDefaults">niDMM_ResetWithDefaults</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_self_test">niDMM_self_test</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_revision_query">niDMM_revision_query</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_FormatMeasAbsolute">niDMM_FormatMeasAbsolute</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_Disable">niDMM_Disable</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_GetChannelName">niDMM_GetChannelName</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_ClearError">niDMM_ClearError</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_GetError">niDMM_GetError</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_GetErrorMessage">niDMM_GetErrorMessage</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_error_query">niDMM_error_query</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_LockSession">niDMM_LockSession</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_UnlockSession">niDMM_UnlockSession</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_GetNextInterchangeWarning">niDMM_GetNextInterchangeWarning</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_ClearInterchangeWarnings">niDMM_ClearInterchangeWarnings</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_ResetInterchangeCheck">niDMM_ResetInterchangeCheck</a></li>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_GetNextCoercionRecord">niDMM_GetNextCoercionRecord</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Obsolete-Functions">Obsolete Functions</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_message">[OBSOLETE]niDMM_error_message</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Configuration-Attributes">Configuration Attributes</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_RESOLUTION_ABSOLUTE">NIDMM_ATTR_RESOLUTION_ABSOLUTE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_APERTURE_TIME">NIDMM_ATTR_APERTURE_TIME</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_APERTURE_TIME_UNITS">NIDMM_ATTR_APERTURE_TIME_UNITS</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_NUMBER_OF_AVERAGES">NIDMM_ATTR_NUMBER_OF_AVERAGES</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_OPERATION_MODE">NIDMM_ATTR_OPERATION_MODE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_SETTLE_TIME">NIDMM_ATTR_SETTLE_TIME</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_AUTO_RANGE_VALUE">NIDMM_ATTR_AUTO_RANGE_VALUE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_RESOLUTION_DIGITS">NIDMM_ATTR_RESOLUTION_DIGITS</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_FUNCTION">NIDMM_ATTR_FUNCTION</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_ADC_CALIBRATION">NIDMM_ATTR_ADC_CALIBRATION</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_AUTO_ZERO">NIDMM_ATTR_AUTO_ZERO</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_DC_BIAS">NIDMM_ATTR_DC_BIAS</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_LC_CALCULATION_MODEL">NIDMM_ATTR_LC_CALCULATION_MODEL</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_CABLE_COMP_TYPE">NIDMM_ATTR_CABLE_COMP_TYPE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_OPEN_CABLE_COMP_CONDUCTANCE">NIDMM_ATTR_OPEN_CABLE_COMP_CONDUCTANCE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_OPEN_CABLE_COMP_SUSCEPTANCE">NIDMM_ATTR_OPEN_CABLE_COMP_SUSCEPTANCE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_LC_NUMBER_MEAS_TO_AVERAGE">NIDMM_ATTR_LC_NUMBER_MEAS_TO_AVERAGE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_SHORT_CABLE_COMP_REACTANCE">NIDMM_ATTR_SHORT_CABLE_COMP_REACTANCE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_SHORT_CABLE_COMP_RESISTANCE">NIDMM_ATTR_SHORT_CABLE_COMP_RESISTANCE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_CURRENT_SOURCE">NIDMM_ATTR_CURRENT_SOURCE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_DC_NOISE_REJECTION">NIDMM_ATTR_DC_NOISE_REJECTION</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_FREQ_VOLTAGE_AUTO_RANGE">NIDMM_ATTR_FREQ_VOLTAGE_AUTO_RANGE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_FREQ_VOLTAGE_RANGE">NIDMM_ATTR_FREQ_VOLTAGE_RANGE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_INPUT_RESISTANCE">NIDMM_ATTR_INPUT_RESISTANCE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_AC_MAX_FREQ">NIDMM_ATTR_AC_MAX_FREQ</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_AC_MIN_FREQ">NIDMM_ATTR_AC_MIN_FREQ</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_OFFSET_COMP_OHMS">NIDMM_ATTR_OFFSET_COMP_OHMS</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_POWERLINE_FREQ">NIDMM_ATTR_POWERLINE_FREQ</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_SHUNT_VALUE">NIDMM_ATTR_SHUNT_VALUE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_RTD_A">NIDMM_ATTR_TEMP_RTD_A</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_RTD_B">NIDMM_ATTR_TEMP_RTD_B</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_RTD_C">NIDMM_ATTR_TEMP_RTD_C</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_RTD_RES">NIDMM_ATTR_TEMP_RTD_RES</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_RTD_TYPE">NIDMM_ATTR_TEMP_RTD_TYPE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_TC_FIXED_REF_JUNC">NIDMM_ATTR_TEMP_TC_FIXED_REF_JUNC</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_TC_REF_JUNC_TYPE">NIDMM_ATTR_TEMP_TC_REF_JUNC_TYPE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_TC_TYPE">NIDMM_ATTR_TEMP_TC_TYPE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_THERMISTOR_A">NIDMM_ATTR_TEMP_THERMISTOR_A</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_THERMISTOR_B">NIDMM_ATTR_TEMP_THERMISTOR_B</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_THERMISTOR_C">NIDMM_ATTR_TEMP_THERMISTOR_C</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_THERMISTOR_TYPE">NIDMM_ATTR_TEMP_THERMISTOR_TYPE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_TEMP_TRANSDUCER_TYPE">NIDMM_ATTR_TEMP_TRANSDUCER_TYPE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_RANGE">NIDMM_ATTR_RANGE</a></li>
+            <li><a href="NI-DMM-Configuration-Attributes#NIDMM_ATTR_APERTURE_TIME_UNITS">NIDMM_ATTR_APERTURE_TIME_UNITS</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Inherent-IVI-Attributes">Inherent IVI Attributes</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_RESOURCE_DESCRIPTOR">NIDMM_ATTR_RESOURCE_DESCRIPTOR</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_LOGICAL_NAME">NIDMM_ATTR_LOGICAL_NAME</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_CHANNEL_COUNT">NIDMM_ATTR_CHANNEL_COUNT</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_PREFIX">NIDMM_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_INSTRUMENT_FIRMWARE_REVISION">NIDMM_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_INSTRUMENT_MANUFACTURER">NIDMM_ATTR_INSTRUMENT_MANUFACTURER</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_INSTRUMENT_MODEL">NIDMM_ATTR_INSTRUMENT_MODEL</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_INSTR_SERIAL_NUMBER">NIDMM_ATTR_INSTR_SERIAL_NUMBER</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_GROUP_CAPABILITIES">NIDMM_ATTR_GROUP_CAPABILITIES</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SUPPORTED_INSTRUMENT_MODELS">NIDMM_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIDMM_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NIDMM_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NIDMM_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_VENDOR">NIDMM_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_CACHE">NIDMM_ATTR_CACHE</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_DRIVER_SETUP">NIDMM_ATTR_DRIVER_SETUP</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_INTERCHANGE_CHECK">NIDMM_ATTR_INTERCHANGE_CHECK</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_QUERY_INSTRUMENT_STATUS">NIDMM_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_RANGE_CHECK">NIDMM_ATTR_RANGE_CHECK</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_RECORD_COERCIONS">NIDMM_ATTR_RECORD_COERCIONS</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SIMULATE">NIDMM_ATTR_SIMULATE</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_MAJOR_VERSION">NIDMM_ATTR_SPECIFIC_DRIVER_MAJOR_VERSION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_MINOR_VERSION">NIDMM_ATTR_SPECIFIC_DRIVER_MINOR_VERSION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_SPECIFIC_DRIVER_REVISION">NIDMM_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
+            <li><a href="NI-DMM-Inherent-IVI-Attributes#NIDMM_ATTR_ID_QUERY_RESPONSE">NIDMM_ATTR_ID_QUERY_RESPONSE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Multi-Point-Acquisition-Attributes">Multi Point Acquisition Attributes</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_BUFFER_SIZE">NIDMM_ATTR_BUFFER_SIZE</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_LATENCY">NIDMM_ATTR_LATENCY</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_SAMPLE_COUNT">NIDMM_ATTR_SAMPLE_COUNT</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_SAMPLE_DELAY_MODE">NIDMM_ATTR_SAMPLE_DELAY_MODE</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_SAMPLE_INTERVAL">NIDMM_ATTR_SAMPLE_INTERVAL</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_SAMPLE_TRIGGER_SLOPE">NIDMM_ATTR_SAMPLE_TRIGGER_SLOPE</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_SAMPLE_TRIGGER">NIDMM_ATTR_SAMPLE_TRIGGER</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_TRIGGER_COUNT">NIDMM_ATTR_TRIGGER_COUNT</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_MEAS_COMPLETE_DEST">NIDMM_ATTR_MEAS_COMPLETE_DEST</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_MEAS_DEST_SLOPE">NIDMM_ATTR_MEAS_DEST_SLOPE</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_TRIGGER_DELAY">NIDMM_ATTR_TRIGGER_DELAY</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_TRIGGER_SLOPE">NIDMM_ATTR_TRIGGER_SLOPE</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_TRIGGER_SOURCE">NIDMM_ATTR_TRIGGER_SOURCE</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_WAVEFORM_COUPLING">NIDMM_ATTR_WAVEFORM_COUPLING</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_WAVEFORM_POINTS">NIDMM_ATTR_WAVEFORM_POINTS</a></li>
+            <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_WAVEFORM_RATE">NIDMM_ATTR_WAVEFORM_RATE</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-DMM-Obsolete-Attributes">Obsolete Attributes</a></summary>
+          <ul>
+            <li><a href="NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision(Obsolete)">niDMM_GetDigitsOfPrecision(Obsolete)</a></li>
+          </ul>
+        </details>
     <!--  --------------NI-SCOPE details block------------------- -->
     <details>
       <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>
