@@ -1,6 +1,6 @@
 # Obsolete Functions
-  - [**[OBSOLETE]niDMM\_error\_message**](#[OBSOLETE]niDMM_error_message)
-# **[OBSOLETE] niDMM\_error\_message**
+  - [**niDMM\_error\_message**](#[OBSOLETE]niDMM_error_message)
+# **niDMM\_error\_message**
 ViStatus = niDMM\_error\_message(ViSession Instrument\_Handle, ViStatus Error\_Code, ViChar Error\_Message[])
 ## **Purpose**
 Takes the **Error\_Code** returned by the instrument driver functions, interprets it, and returns it as a user-readable string.
