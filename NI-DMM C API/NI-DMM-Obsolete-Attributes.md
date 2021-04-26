@@ -1,6 +1,6 @@
 # Obsolete Attributes
-  - [**niDMM\_GetDigitsOfPrecision(Obsolete)**](#niDMM_GetDigitsOfPrecision(Obsolete))
-# **niDMM\_GetDigitsOfPrecision (Obsolete)**
+  - [**niDMM\_GetDigitsOfPrecision**](#niDMM_GetDigitsOfPrecision(Obsolete))
+# **niDMM\_GetDigitsOfPrecision**
 ## **Usage**
 ViStatus = niDMM\_GetDigitsOfPrecision(ViSession Instrument\_Handle, ViReal64 Digits)
 ## **Purpose**
