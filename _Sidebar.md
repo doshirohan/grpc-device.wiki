@@ -617,6 +617,8 @@
             <li><a href="NI-DMM-Utility-Functions#niDMM_ResetInterchangeCheck">niDMM_ResetInterchangeCheck</a></li>
             <li><a href="NI-DMM-Utility-Functions#niDMM_GetNextCoercionRecord">niDMM_GetNextCoercionRecord</a></li>
           </ul>
+            <li><a href="NI-DMM-Utility-Functions#niDMM_4022Control">niDMM_4022Control</a></li>
+          </ul>
         </details>
         <details>
           <summary><a href="NI-DMM-Obsolete-Functions">Obsolete Functions</a></summary>
