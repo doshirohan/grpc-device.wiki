@@ -394,7 +394,7 @@ Supported Devices: NI PXI-4022
 |resourceName|ViString|Contains the Resource_Name of the device to initialize. The Resource_Name is assigned in Measurement & Automation Explorer (MAX). Refer to Related Documentation for the NI Digital Multimeters Getting Started Guide for more information about configuring and testing the DMM in MAX.Valid Syntax: NI-DAQmx name DAQ::NI-DAQmx name[::INSTR] DAQ::Traditional NI-DAQ device number[::INSTR] IVI logical name **Caution**  All IVI names for the Resource_Name, such as logical names or virtual names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must make sure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters in the name.|
 |configuration|ViInt32|Configuration specifies the operating mode of the Guard and Current Amplifier module. The driver by default sets the module to operate as a guard output.
 
-|||
+
 | :- | :- |
 |NIDMM_4022_CONFIG_GUARD| Enables the internal amplifier to be a unity gain buffer for performing 6-wire guarded measurements.|
 |NIDMM_4022_CONFIG_CURRENT_100_NANOAMP| Enables the low current amplifier and applies a gain of 1E8 V/A.|
