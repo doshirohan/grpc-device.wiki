@@ -198,4 +198,4 @@
   - [niDMM\_ATTR_WAVEFORM_POINTS](NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_WAVEFORM_POINTS)
   - [niDMM\_ATTR_WAVEFORM_RATE](NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_WAVEFORM_RATE)
 - [Obsolete Attributes](NI-DMM-Obsolete-Attributes)        
-  - [niDMM\_GetDigitsOfPrecision(Obsolete)](NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision(Obsolete))
+  - [niDMM\_GetDigitsOfPrecision](NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision)
