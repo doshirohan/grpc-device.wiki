@@ -395,6 +395,7 @@ Supported Devices: NI PXI-4022
 |configuration|ViInt32|Configuration specifies the operating mode of the Guard and Current Amplifier module. The driver by default sets the module to operate as a guard output.
 
 ##
+|||
 | :- | :- |
 |NIDMM_4022_CONFIG_GUARD| Enables the internal amplifier to be a unity gain buffer for performing 6-wire guarded measurements.|
 |NIDMM_4022_CONFIG_CURRENT_100_NANOAMP| Enables the low current amplifier and applies a gain of 1E8 V/A.|
