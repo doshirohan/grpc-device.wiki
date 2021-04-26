@@ -16,3 +16,5 @@ Additional benefits of this client/server architecture are:
 * Enables control of test system from client machines where NI driver stack is not available
 * Avoids driver installation on client machines
 * Minimizes time to first measurement
+
+**Supported NI drivers**
