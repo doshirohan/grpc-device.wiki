@@ -94,7 +94,8 @@ This function completes the following tasks:
 |RecordCoercions|NIDMM\_ATTR\_RECORD\_COERCIONS|VI\_FALSE|0|
 |DriverSetup|NIDMM\_ATTR\_DRIVER\_SETUP|"" (empty string)|""|
 
-|||<p>The format of this string is, "AttributeName=Value." To set multiple attributes, separate their assignments with a comma. </p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for the attributes. You can override the default values by assigning a value explicitly in an **Option\_String** parameter. You do not have to specify all of the attributes and may leave any of them out (those left out use the default value).</p><p>Refer to Simulating NI Digital Multimeters for more information.</p>|
+<p>The format of this string is, "AttributeName=Value." To set multiple attributes, separate their assignments with a comma. </p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for the attributes. You can override the default values by assigning a value explicitly in an **Option\_String** parameter. You do not have to specify all of the attributes and may leave any of them out (those left out use the default value).</p><p>Refer to Simulating NI Digital Multimeters for more information.</p>
+
 | :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
