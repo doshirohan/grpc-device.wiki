@@ -94,14 +94,12 @@ Returns the revision numbers of the instrument driver and instrument firmware.
 
 **Note**   The array must contain at least 256 elements ViChar[256].
 
-||||
+|*Output*|||
 | :- | :- | :- |
 |Firmware\_Revision|ViChar[]|Returns a string containing the instrument **Firmware\_Revision** numbers. |
 
 **Note**   The array must contain at least 256 elements ViChar[256].
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
