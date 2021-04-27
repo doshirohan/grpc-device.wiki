@@ -367,11 +367,7 @@ Specifies the DC noise rejection mode.
 |NIDMM\_VAL\_DCNR\_SECOND\_ORDER|1|NI-DMM weighs the samples taken in the middle of the aperture time more than samples taken at the beginning and the end of the measurement using a triangular weighing function.|
 |NIDMM\_VAL\_DCNR\_HIGH\_ORDER|2|NI-DMM weighs the samples taken in the middle of the aperture time more than samples taken at the beginning and the end of the measurement using a bell-curve weighing function.|
 
-**Note**  The NI 4065 does *not* support this setting.|
-| :- | :- |
-
-||||
-| :- | :- | :- |
+**Note**  The NI 4065 does *not* support this setting.
 
 # **NIDMM\_ATTR\_FREQ\_VOLTAGE\_AUTO\_RANGE**
 ## **Specific Attribute**
