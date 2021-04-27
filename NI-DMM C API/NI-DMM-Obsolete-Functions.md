@@ -5,6 +5,8 @@
 ViStatus = niDMM\_error\_message(ViSession Instrument\_Handle, ViStatus Error\_Code, ViChar Error\_Message[])
 ## **Purpose**
 Takes the **Error\_Code** returned by the instrument driver functions, interprets it, and returns it as a user-readable string.
+
+**Note** Use niDMM_GetErrorMessage instead of this function.
 ## **Parameters**
 
 |*Input*|||
