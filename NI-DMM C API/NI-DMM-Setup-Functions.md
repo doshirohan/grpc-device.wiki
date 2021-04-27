@@ -21,7 +21,7 @@ This function completes the following tasks:
 
 **Caution**  All IVI names for the **Resource\_Name**, such as logical names or virtual names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must make sure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters in the name
 
-||||
+|*Input*|||
 | :- | :- | :- |
 |ID\_Query|ViBoolean|Verifies that the device you initialize is one that the driver supports. NI-DMM automatically performs this query, so setting this parameter is not necessary.<br><br>|
 
@@ -30,16 +30,16 @@ This function completes the following tasks:
 | :- | :- | :- |
 |VI\_FALSE|0|Skip ID Query|
 
-||||
+|*Input*|||
 | :- | :- | :- |
 |Reset\_Device|ViBoolean|Specifies whether to reset the instrument during the initialization procedure.<br><br>|
 
-Defined Values:
+**Defined Values:**
 |VI\_TRUE (default)|1|Reset Device|
 | :- | :- | :- |
 |VI\_FALSE|0|Don't Reset|
 
-||||
+|*Input*|||
 | :- | :- | :- |
 |*Output*|||
 |Name|Type|Description|
@@ -68,25 +68,25 @@ This function completes the following tasks:
 
 **Caution**  All IVI names for the **Resource\_Name**, such as logical names or virtual names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must make sure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters in the name
 
-||||
+|*Input*|||
 | :- | :- | :- |
 |ID\_Query|ViBoolean|Verifies that the device you initialize is one that the driver supports. NI-DMM automatically performs this query, so setting this parameter is not necessary.<br><br>|
 
-Defined Values:
+**Defined Values:**
 |VI\_TRUE (default)|1|Perform ID Query|
 | :- | :- | :- |
 |VI\_FALSE|0|Skip ID Query|
 
-||||
+|*Input*|||
 | :- | :- | :- |
 |Reset\_Device|ViBoolean|Specifies whether to reset the instrument during the initialization procedure.<br><br>|
 
-Defined Values:
+**Defined Values:**
 |VI\_TRUE (default)|1|Reset Device|
 | :- | :- | :- |
 |VI\_FALSE|0|Don't Reset|
 
-||||
+|*Input*|||
 | :- | :- | :- |
 |Option\_String|ViString|Sets the initial value of certain attributes for the session. The following table specifies the attribute name, attribute constant, and default value for each attribute that you can use in this parameter: |
 
