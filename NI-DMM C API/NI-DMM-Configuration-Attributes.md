@@ -191,8 +191,8 @@ For the NI 4080/4081/4082 and the NI 4070/4071/4072, specifies the ADC calibrati
 
 |NIDMM\_VAL\_ADC\_CALIBRATION\_AUTO (default)|-1.0|The DMM enables or disables ADC calibration based on the configured function and resolution.|
 | :- | :- | :- |
-|NIDMM\_VAL\_ADC\_CALIBRATION\_OFF|` `0|The DMM does not compensate for changes to the gain.|
-|NIDMM\_VAL\_ADC\_CALIBRATION\_ON|` `1|The DMM measures an internal reference to calculate the correct gain for the measurement.|
+|NIDMM\_VAL\_ADC\_CALIBRATION\_OFF|0|The DMM does not compensate for changes to the gain.|
+|NIDMM\_VAL\_ADC\_CALIBRATION\_ON|1|The DMM measures an internal reference to calculate the correct gain for the measurement.|
 
 # **NIDMM\_ATTR\_AUTO\_ZERO**
 ## **Specific Attribute**
@@ -206,27 +206,22 @@ Specifies the Auto Zero mode.
 
 |NIDMM\_VAL\_AUTO\_ZERO\_AUTO (default)|-1|NI-DMM chooses the Auto Zero setting based on the configured function and resolution.|
 | :- | :- | :- |
-|NIDMM\_VAL\_AUTO\_ZERO\_OFF|` `0|Disables Auto Zero. |
+|NIDMM\_VAL\_AUTO\_ZERO\_OFF|0|Disables Auto Zero. |
 
 **Note**  The NI 4065 does *not* support this setting
 
 
-||||
+|**Defined Values**|||
 | :- | :- | :- |
-|NIDMM\_VAL\_AUTO\_ZERO\_ON|` `1|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
+|NIDMM\_VAL\_AUTO\_ZERO\_ON|1|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
 
 **Note**  For NI 4065 devices, Auto Zero is always ON. Auto Zero is an integral part of the signal measurement phase and adds no extra time to the overall measurement
 
-
-||||
+|**Defined Values**|||
 | :- | :- | :- |
-|NIDMM\_VAL\_AUTO\_ZERO\_ONCE|` `2|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
+|NIDMM\_VAL\_AUTO\_ZERO\_ONCE|2|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
 
 **Note**  The NI 4060/4065 does *not* support this setting
-
-
-||||
-| :- | :- | :- |
 
 # **NIDMM\_ATTR\_DC\_BIAS**
 ## **Specific Attribute**
@@ -255,8 +250,8 @@ For the NI 4082 and NI 4072 only, specifies the type of algorithm that the meas
 
 |NIDMM\_VAL\_CALC\_MODEL\_AUTO|-1|NI-DMM chooses the algorithm based on function and range.|
 | :- | :- | :- |
-|NIDMM\_VAL\_CALC\_MODEL\_SERIES|` `0|NI-DMM uses the series impedance model to calculate capacitance and inductance.|
-|NIDMM\_VAL\_CALC\_MODEL\_PARALLEL|` `1|NI-DMM uses the parallel admittance model to calculate capacitance and inductance.|
+|NIDMM\_VAL\_CALC\_MODEL\_SERIES|0|NI-DMM uses the series impedance model to calculate capacitance and inductance.|
+|NIDMM\_VAL\_CALC\_MODEL\_PARALLEL|1|NI-DMM uses the parallel admittance model to calculate capacitance and inductance.|
 
 # **NIDMM\_ATTR\_CABLE\_COMP\_TYPE**
 ## **Specific Attribute**
