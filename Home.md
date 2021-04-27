@@ -21,7 +21,7 @@ Additional benefits of this client/server architecture are:
 
 |NI Driver|Minimum Version Tested|
 | :- | :- |
-| NI-DMM | 20.0.0.0 |
-| NI-DMM | 20.0.0.0 |
-| NI-DMM | 20.0.0.0 |
-| NI-DMM | 20.0.0.0 |
+| NI-DCPOWER | 21.0.0 |
+| NI-DMM | 21.0.0 |
+| NI-SCOPE | 21.0.0 |
+| NI-SWITCH | 21.0.0 |
