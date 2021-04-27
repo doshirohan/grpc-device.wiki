@@ -47,12 +47,12 @@ Acquires multiple measurements and returns an array of measured values. The numb
 |Name|Type|Description|
 |Reading\_Array|ViReal64[]|An array of measurement values. |
 
-" **Note**   The size of the **Reading\_Array** must be at least the size that you specify for the **Array\_Size** parameter
+**Note**   The size of the **Reading\_Array** must be at least the size that you specify for the **Array\_Size** parameter
 
 
-||||
+|*Input*|||
 | :- | :- | :- |
-|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
+|Name|Type|Description|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -75,12 +75,12 @@ For the NI 4080/4081/4082 and the NI 4070/4071/4072, acquires a waveform and ret
 |Name|Type|Description|
 |Waveform\_Array|ViReal64[]|An array of measurement values. |
 
-" **Note**   The size of the **Waveform\_Array** must be at least the size that you specify for the **Array\_Size** parameter
+**Note**   The size of the **Waveform\_Array** must be at least the size that you specify for the **Array\_Size** parameter
 
 
-||||
+|*Input*|||
 | :- | :- | :- |
-|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
+|Name|Type|Description|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -99,7 +99,7 @@ Takes a **Measurement\_Value** and determines if the value is a valid measuremen
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Measurement\_Value|ViReal64|The measured value returned from the DMM. |
 
-" **Note**   If an overrange condition occurs, the **Measurement\_Value** contains an IEEE-defined NaN (Not a Number) value
+**Note**   If an overrange condition occurs, the **Measurement\_Value** contains an IEEE-defined NaN (Not a Number) value
 
 
 
@@ -130,7 +130,7 @@ Takes a **Measurement\_Value** and determines if the value is a valid measuremen
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Measurement\_Value|ViReal64|The measured value returned from the DMM. |
 
-" **Note**   If an overrange condition occurs, the **Measurement\_Value** contains an IEEE-defined NaN (Not a Number) value
+**Note**   If an overrange condition occurs, the **Measurement\_Value** contains an IEEE-defined NaN (Not a Number) value
 
 
 
@@ -206,11 +206,12 @@ Returns an array of values from a previously initiated multipoint measurement. T
 |Name|Type|Description|
 |Reading\_Array|ViReal64[]|An array of measurement values. |
 
-" **Note**   The size of the **Reading\_Array** must be at least the size that you specify for the **Array\_Size** parameter
+**Note**   The size of the **Reading\_Array** must be at least the size that you specify for the **Array\_Size** parameter
 
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
 ## **Return Value**
 
@@ -261,7 +262,7 @@ ViStatus = niDMM\_ReadStatus(ViSession Instrument\_Handle, ViInt32 \*Acquisition
 ## **Purpose**
 Returns measurement backlog and acquisition status. Use this function to determine how many measurements are available before calling niDMM_Fetch, niDMM_FetchMultipoint, or niDMM_FetchWaveform.
 
-" **Note**  The NI 4050 is not supported
+**Note**  The NI 4050 is not supported
 
 ## **Parameters**
 
@@ -273,7 +274,7 @@ Returns measurement backlog and acquisition status. Use this function to determi
 |Name|Type|Description|
 |Acquisition\_Backlog|ViInt32\*|The number of measurements available to be read. If the backlog continues to increase, data is eventually overwritten, resulting in an error. |
 
-" **Note**  On the NI 4060, the **Backlog** does not increase when autoranging. On the NI 4065, the **Backlog** does not increase when Range is set to AUTO RANGE ON (-1), or before the first point is fetched when Range is set to AUTO RANGE ONCE (-3). These behaviors are due to the autorange model of the devices.
+**Note**  On the NI 4060, the **Backlog** does not increase when autoranging. On the NI 4065, the **Backlog** does not increase when Range is set to AUTO RANGE ON (-1), or before the first point is fetched when Range is set to AUTO RANGE ONCE (-3). These behaviors are due to the autorange model of the devices.
 
 ||||
 | :- | :- | :- |
