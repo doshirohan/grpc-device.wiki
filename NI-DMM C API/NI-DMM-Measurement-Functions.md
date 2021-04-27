@@ -22,8 +22,7 @@
 # **niDMM\_ConfigureCableCompType**
 ViStatus = niDMM\_ConfigureCableCompType(ViSession Instrument\_Handle, ViInt32 Cable\_Comp\_Type)
 ## **Purpose**
-For the NI 4082 and NI 4072 only, sets the [NIDMM_ATTR_CABLE_COMPENSATION_TYPE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_CABLE_COMP_TYPE.html'\)) attribute for the current capacitance/inductance mode range.
+For the NI 4082 and NI 4072 only, sets the NIDMM_ATTR_CABLE_COMPENSATION_TYPE attribute for the current capacitance/inductance mode range.
 ## **Parameters**
 
 |*Input*|||
@@ -40,9 +39,7 @@ For the NI 4082 and NI 4072 only, sets the [NIDMM_ATTR_CABLE_COMPENSATION_TYPE
 # **niDMM\_ConfigureOpenCableCompValues**
 ViStatus = niDMM\_ConfigureOpenCableCompValues(ViSession Instrument\_Handle, ViReal64 Conductance, ViReal64 Susceptance)
 ## **Purpose**
-For the NI 4082 and NI 4072 only, configures the [NIDMM_ATTR_OPEN_CABLE_COMP_CONDUCTANCE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_OPEN_CABLE_COMP_CONDUCTANCE.html'\)) and [NIDMM_ATTR_OPEN_CABLE_COMP_SUSCEPTANCE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_OPEN_CABLE_COMP_SUSCEPTANCE.html'\)) attributes.
+For the NI 4082 and NI 4072 only, configures the NIDMM_ATTR_OPEN_CABLE_COMP_CONDUCTANCE and NIDMM_ATTR_OPEN_CABLE_COMP_SUSCEPTANCE attributes.
 ## **Parameters**
 
 |*Input*|||
@@ -60,7 +57,7 @@ For the NI 4082 and NI 4072 only, configures the [NIDMM_ATTR_OPEN_CABLE_COMP_C
 # **niDMM\_ConfigureShortCableCompValues**
 ViStatus = niDMM\_ConfigureShortCableCompValues(ViSession Instrument\_Handle, ViReal64 Resistance, ViReal64 Reactance)
 ## **Purpose**
-For the NI 4082 and NI 4072 only, configures the NIDMM_ATTR_SHORT_CABLE_COMP_RESISTANCE and NIDMM_ATTR_SHORT_CABLE_COMP_REACTANCE attributes.
+For the NI 4082 and NI 4072 only, configures the NIDMM_ATTR_SHORT_CABLE_COMP_RESISTANCE and NIDMM_ATTR_SHORT_CABLE_COMP_REACTANCE attributes.
 ## **Parameters**
 
 |*Input*|||
@@ -78,11 +75,9 @@ For the NI 4082 and NI 4072 only, configures the NIDMM_ATTR_SHORT_CABLE_COMP_R
 # **niDMM\_PerformOpenCableComp**
 ViStatus = niDMM\_PerformOpenCableComp(ViSession Instrument\_Handle, ViReal64 \*Conductance, ViReal64 \*Susceptance)
 ## **Purpose**
-For the NI 4082 and NI 4072 only, performs the open cable compensation measurements for the current capacitance/inductance range, and returns open cable compensation **Conductance** and **Susceptance** values. You can use the return values of this function as inputs to [niDMM_ConfigureOpenCableCompValues](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'cviniDMM_ConfigureOpenCableCompValues.html'\)).
+For the NI 4082 and NI 4072 only, performs the open cable compensation measurements for the current capacitance/inductance range, and returns open cable compensation **Conductance** and **Susceptance** values. You can use the return values of this function as inputs to niDMM_ConfigureOpenCableCompValues.
 
-This function returns an error if the value of the [NIDMM_ATTR_FUNCTION](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_FUNCTION.html'\)) attribute is not set to NIDMM\_VAL\_CAPACITANCE (1005) or NIDMM\_VAL\_INDUCTANCE (1006).
+This function returns an error if the value of the NIDMM_ATTR_FUNCTION attribute is not set to NIDMM\_VAL\_CAPACITANCE (1005) or NIDMM\_VAL\_INDUCTANCE (1006).
 ## **Parameters**
 
 |*Input*|||
@@ -102,11 +97,9 @@ This function returns an error if the value of the [NIDMM_ATTR_FUNCTION](javascr
 # **niDMM\_PerformShortCableComp**
 ViStatus = niDMM\_PerformShortCableComp(ViSession Instrument\_Handle, ViReal64 \*Resistance, ViReal64 \*Reactance)
 ## **Purpose**
-Performs the short cable compensation measurements for the current capacitance/inductance range, and returns short cable compensation **Resistance** and **Reactance** values. You can use the return values of this function as inputs to [niDMM_ConfigureShortCableCompValues](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'cviniDMM_ConfigureShortCableCompValues.html'\)).
+Performs the short cable compensation measurements for the current capacitance/inductance range, and returns short cable compensation **Resistance** and **Reactance** values. You can use the return values of this function as inputs to niDMM_ConfigureShortCableCompValues.
 
-This function returns an error if the value of the [NIDMM_ATTR_FUNCTION](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_FUNCTION.html'\)) attribute is not set to NIDMM\_VAL\_CAPACITANCE (1005) or NIDMM\_VAL\_INDUCTANCE (1006).
+This function returns an error if the value of the NIDMM_ATTR_FUNCTION attribute is not set to NIDMM\_VAL\_CAPACITANCE (1005) or NIDMM\_VAL\_INDUCTANCE (1006).
 ## **Parameters**
 
 |*Input*|||
@@ -299,27 +292,27 @@ Configures the DMM for **Auto\_Zero\_Mode**. When **Auto\_Zero\_Mode** is ON, th
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Auto\_Zero\_Mode|ViInt32|<p>Specifies the **Auto\_Zero\_Mode**. NI-DMM sets the NIDMM_ATTR_AUTO_ZERO attribute to this value. </p><p>ON enables **Auto\_Zero\_Mode** for each measurement. ONCE enables **Auto\_Zero\_Mode** before the next measurement. The **Auto\_Zero\_Mode** value is stored and used in subsequent measurements until the device is reconfigured.</p><p>OFF disables **Auto\_Zero\_Mode**. If you set this parameter to AUTO, NI-DMM determines whether to enable Auto Zero based on the measurement function that you configure. If you configure the NI 4080/4081/4082 or the NI 4070/4071/4072 for a 6½–digit and greater resolution DC measurement, NI-DMM sets **Auto\_Zero\_Mode** to ON.</p><p>For all other DC measurement configurations on the NI 4080/4081/4082 or the NI 4070/4071/4072, NI-DMM sets **Auto\_Zero\_Mode** to ONCE. For all AC measurements or waveform acquisitions on the NI 4080/4081/4082 or the NI 4070/4071/4072, NI-DMM sets **Auto\_Zero\_Mode** to OFF. For NI 4060, **Auto\_Zero\_Mode** is set to OFF when AUTO is selected.</p><p>For NI 4065 devices, **Auto\_Zero\_Mode** is always ON. **Auto\_Zero\_Mode** is an integral part of the signal measurement phase and adds no extra time to the overall measurement.</p>|
+|Auto\_Zero\_Mode|ViInt32|<p>Specifies the **Auto\_Zero\_Mode**. NI-DMM sets the NIDMM_ATTR_AUTO_ZERO attribute to this value. </p><p>ON enables **Auto\_Zero\_Mode** for each measurement. ONCE enables **Auto\_Zero\_Mode** before the next measurement. The **Auto\_Zero\_Mode** value is stored and used in subsequent measurements until the device is reconfigured.</p><p>OFF disables **Auto\_Zero\_Mode**. If you set this parameter to AUTO, NI-DMM determines whether to enable Auto Zero based on the measurement function that you configure. If you configure the NI 4080/4081/4082 or the NI 4070/4071/4072 for a 6½–digit and greater resolution DC measurement, NI-DMM sets **Auto\_Zero\_Mode** to ON.</p><p>For all other DC measurement configurations on the NI 4080/4081/4082 or the NI 4070/4071/4072, NI-DMM sets **Auto\_Zero\_Mode** to ONCE. For all AC measurements or waveform acquisitions on the NI 4080/4081/4082 or the NI 4070/4071/4072, NI-DMM sets **Auto\_Zero\_Mode** to OFF. For NI 4060, **Auto\_Zero\_Mode** is set to OFF when AUTO is selected.</p><p>For NI 4065 devices, **Auto\_Zero\_Mode** is always ON. **Auto\_Zero\_Mode** is an integral part of the signal measurement phase and adds no extra time to the overall measurement.</p>|
 
-|NIDMM\_VAL\_AUTO\_ZERO\_AUTO (default)|-1|NI-DMM chooses the Auto Zero setting based on the configured function and resolution.|
+|NIDMM\_VAL\_AUTO\_ZERO\_AUTO (default)|-1|NI-DMM chooses the Auto Zero setting based on the configured function and resolution.|
 | :- | :- | :- |
-|NIDMM\_VAL\_AUTO\_ZERO\_OFF|` `0|Disables Auto Zero.|
+|NIDMM\_VAL\_AUTO\_ZERO\_OFF|` `0|Disables Auto Zero.|
 
-**Note**  The NI 4065 does *not* support this setting.
+**Note**  The NI 4065 does *not* support this setting.
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|NIDMM\_VAL\_AUTO\_ZERO\_ON|` `1|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
+|NIDMM\_VAL\_AUTO\_ZERO\_ON|` `1|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
 
-**Note**  For NI 4065 devices, **Auto\_Zero\_Mode** is always ON. **Auto\_Zero\_Mode** is an integral part of the signal measurement phase and adds no extra time to the overall measurement.
+**Note**  For NI 4065 devices, **Auto\_Zero\_Mode** is always ON. **Auto\_Zero\_Mode** is an integral part of the signal measurement phase and adds no extra time to the overall measurement.
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|NIDMM\_VAL\_AUTO\_ZERO\_ONCE|` `2|The DMM internally disconnects the input signal following the first measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading and each measurement that follows. |
+|NIDMM\_VAL\_AUTO\_ZERO\_ONCE|` `2|The DMM internally disconnects the input signal following the first measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading and each measurement that follows. |
 
-**Note**  The NI 4060/4065 does *not* support this setting.
+**Note**  The NI 4060/4065 does *not* support this setting.
 
 ## **Return Value**
 
@@ -330,20 +323,20 @@ Configures the DMM for **Auto\_Zero\_Mode**. When **Auto\_Zero\_Mode** is ON, th
 # **niDMM\_ConfigureADCCalibration**
 ViStatus = niDMM\_ConfigureADCCalibration(ViSession Instrument\_Handle, ViInt32 ADC\_Calibration)
 ## **Purpose**
-For the NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for gain drift since the last external calibration or self-calibration. When **ADC\_Calibration** is ON, the DMM measures an internal reference to calculate the correct gain for the measurement. When **ADC\_Calibration** is OFF, the DMM does not compensate for changes to the gain.
+For the NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for gain drift since the last external calibration or self-calibration. When **ADC\_Calibration** is ON, the DMM measures an internal reference to calculate the correct gain for the measurement. When **ADC\_Calibration** is OFF, the DMM does not compensate for changes to the gain.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|ADC\_Calibration|ViInt32|Specifies the **ADC\_Calibration** setting. The driver sets NIDMM_ATTR_ADC_CALIBRATION to this value. <br><br>NIDMM\_VAL\_ADC\_CALIBRATION\_ON enables **ADC\_Calibration**. NIDMM\_VAL\_ADC\_CALIBRATION\_OFF disables **ADC\_Calibration**. If you set the value to NIDMM\_VAL\_ADC\_CALIBRATION\_AUTO, the driver determines whether to enable **ADC\_Calibration** based on the measurement function and resolution that you configure. If you configure the NI 4080/4081/4082 or NI 4070/4071/4072 for a 6½–digit and greater resolution DC measurement, the driver enables ADC Calibration. For all other measurement configurations, the driver disables **ADC\_Calibration**. |
+|ADC\_Calibration|ViInt32|Specifies the **ADC\_Calibration** setting. The driver sets NIDMM_ATTR_ADC_CALIBRATION to this value. <br><br>NIDMM\_VAL\_ADC\_CALIBRATION\_ON enables **ADC\_Calibration**. NIDMM\_VAL\_ADC\_CALIBRATION\_OFF disables **ADC\_Calibration**. If you set the value to NIDMM\_VAL\_ADC\_CALIBRATION\_AUTO, the driver determines whether to enable **ADC\_Calibration** based on the measurement function and resolution that you configure. If you configure the NI 4080/4081/4082 or NI 4070/4071/4072 for a 6½–digit and greater resolution DC measurement, the driver enables ADC Calibration. For all other measurement configurations, the driver disables **ADC\_Calibration**. |
 
 |**Name**|**Value**|**Description**|
 | :-: | :-: | :-: |
-|NIDMM\_VAL\_ADC\_CALIBRATION\_AUTO (default)|-1.0|The DMM enables or disables **ADC\_Calibration** based on the configured function and resolution.|
-|NIDMM\_VAL\_ADC\_CALIBRATION\_OFF|` `0|The DMM does not compensate for changes to the gain.|
-|NIDMM\_VAL\_ADC\_CALIBRATION\_ON|` `1|The DMM measures an internal reference to calculate the correct gain for the measurement.|
+|NIDMM\_VAL\_ADC\_CALIBRATION\_AUTO (default)|-1.0|The DMM enables or disables **ADC\_Calibration** based on the configured function and resolution.|
+|NIDMM\_VAL\_ADC\_CALIBRATION\_OFF|` `0|The DMM does not compensate for changes to the gain.|
+|NIDMM\_VAL\_ADC\_CALIBRATION\_ON|` `1|The DMM measures an internal reference to calculate the correct gain for the measurement.|
 
 ## **Return Value**
 
@@ -354,7 +347,7 @@ For the NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate 
 # **niDMM\_ConfigureOffsetCompOhms**
 ViStatus = niDMM\_ConfigureOffsetCompOhms(ViSession Instrument\_Handle, ViInt32 Offset\_Comp\_Ohms)
 ## **Purpose**
-For NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for voltage offsets in resistance measurements. When **Offset\_Comp\_Ohms** is enabled, the DMM measures the resistance twice (once with the current source on and again with it turned off). Any voltage offset present in both measurements is cancelled out. **Offset\_Comp\_Ohms** is useful when measuring resistance values less than 10 KΩ.
+For NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for voltage offsets in resistance measurements. When **Offset\_Comp\_Ohms** is enabled, the DMM measures the resistance twice (once with the current source on and again with it turned off). Any voltage offset present in both measurements is cancelled out. **Offset\_Comp\_Ohms** is useful when measuring resistance values less than 10 KΩ.
 ## **Parameters**
 
 |*Input*|||
@@ -365,7 +358,7 @@ For NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for 
 
 |**Name**|**Value**|**Description**|
 | :-: | :-: | :-: |
-|NIDMM\_VAL\_OFFSET\_COMP\_OHMS\_OFF (default)|0|Off disables **Offset\_Comp\_Ohms**.|
+|NIDMM\_VAL\_OFFSET\_COMP\_OHMS\_OFF (default)|0|Off disables **Offset\_Comp\_Ohms**.|
 |NIDMM\_VAL\_OFFSET\_COMP\_OHMS\_ON|1|On enables **Offset\_Comp\_Ohms**.|
 
 ## **Return Value**
@@ -377,18 +370,17 @@ For NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for 
 # **niDMM\_ConfigureACBandwidth**
 ViStatus = niDMM\_ConfigureACBandwidth(ViSession Instrument\_Handle, ViReal64 AC\_Minimum\_Frequency\_Hz, ViReal64 AC\_Maximum\_Frequency\_Hz)
 ## **Purpose**
-Configures the NIDMM_ATTR_AC_MIN_FREQ and [NIDMM_ATTR_AC_MAX_FREQ](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_AC_MAX_FREQ.html'\)) attributes, which the DMM uses for AC measurements.
+Configures the NIDMM_ATTR_AC_MIN_FREQ and NIDMM_ATTR_AC_MAX_FREQ attributes, which the DMM uses for AC measurements.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|AC\_Minimum\_Frequency\_Hz|ViReal64|Specifies the minimum expected frequency component of the input signal in hertz. This parameter affects the DMM only when you set the NIDMM_ATTR_FUNCTION attribute to AC measurements. NI-DMM uses this parameter to calculate the proper aperture for the measurement.<br><br>The driver sets the [NIDMM_ATTR_AC_MIN_FREQ](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_AC_MIN_FREQ.html'\)) attribute to this value. The valid range is 1 Hz–300 kHz for the NI 4080/4081/4082 and the NI 4070/4071/4072, 10 Hz–100 Hz for the NI 4065, and 20 Hz–25 kHz for the NI 4050 and NI 4060. |
-|AC\_Maximum\_Frequency\_Hz|ViReal64|<p>Specifies the maximum expected frequency component of the input signal in hertz within the device limits. This parameter is used only for error checking and verifies that the value of this parameter is less than the maximum frequency of the device. </p><p>This parameter affects the DMM only when you set the [NIDMM_ATTR_FUNCTION](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_FUNCTION.html'\)) attribute to AC measurements. The driver sets the NIDMM_ATTR_AC_MAX_FREQ attribute to this value. The valid range is 1 Hz–300 kHz for the NI 4080/4081/4082 and the NI 4070/4071/4072, 10 Hz–100 Hz for the NI 4065, and 20 Hz–25 kHz for the NI 4050 and NI 4060. </p>|
+|AC\_Minimum\_Frequency\_Hz|ViReal64|Specifies the minimum expected frequency component of the input signal in hertz. This parameter affects the DMM only when you set the NIDMM_ATTR_FUNCTION attribute to AC measurements. NI-DMM uses this parameter to calculate the proper aperture for the measurement.<br><br>The driver sets the NIDMM_ATTR_AC_MIN_FREQ
+ attribute to this value. The valid range is 1 Hz–300 kHz for the NI 4080/4081/4082 and the NI 4070/4071/4072, 10 Hz–100 Hz for the NI 4065, and 20 Hz–25 kHz for the NI 4050 and NI 4060. |
+|AC\_Maximum\_Frequency\_Hz|ViReal64|<p>Specifies the maximum expected frequency component of the input signal in hertz within the device limits. This parameter is used only for error checking and verifies that the value of this parameter is less than the maximum frequency of the device. </p><p>This parameter affects the DMM only when you set the NIDMM_ATTR_FUNCTION
+ attribute to AC measurements. The driver sets the NIDMM_ATTR_AC_MAX_FREQ attribute to this value. The valid range is 1 Hz–300 kHz for the NI 4080/4081/4082 and the NI 4070/4071/4072, 10 Hz–100 Hz for the NI 4065, and 20 Hz–25 kHz for the NI 4050 and NI 4060. </p>|
 ## **Return Value**
 
 |Name|Type|Description|
@@ -398,19 +390,18 @@ Configures the NIDMM_ATTR_AC_MIN_FREQ and [NIDMM_ATTR_AC_MAX_FREQ](javascript:La
 # **niDMM\_ConfigureFrequencyVoltageRange**
 ViStatus = niDMM\_ConfigureFrequencyVoltageRange(ViSession Instrument\_Handle, ViReal64 Voltage\_Range)
 ## **Purpose**
-For the NI 4080/4081/4082 and the NI 4070/4071/4072 only, specifies the expected maximum amplitude of the input signal for frequency and period measurements.
+For the NI 4080/4081/4082 and the NI 4070/4071/4072 only, specifies the expected maximum amplitude of the input signal for frequency and period measurements.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Voltage\_Range|ViReal64|Sets the expected maximum amplitude of the input signal. Refer to the NI 4080, NI 4081, NI 4072, NI 4070, NI 4071, and NI 4072 sections for a list of valid values. NI-DMM sets [NIDMM_ATTR_FREQ_VOLTAGE_RANGE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_FREQ_VOLTAGE_RANGE.html'\)) to this value. The minimum peak-to-peak signal amplitude that can be detected is 10% of the specified **Voltage\_Range**. |
+|Voltage\_Range|ViReal64|Sets the expected maximum amplitude of the input signal. Refer to the NI 4080, NI 4081, NI 4072, NI 4070, NI 4071, and NI 4072 sections for a list of valid values. NI-DMM sets NIDMM_ATTR_FREQ_VOLTAGE_RANGE to this value. The minimum peak-to-peak signal amplitude that can be detected is 10% of the specified **Voltage\_Range**. |
 
 |**Name**|**Value**|**Description**|
 | :-: | :-: | :-: |
-|NIDMM\_VAL\_AUTO\_RANGE\_ON (default)|-1.0|Configures the DMM to take an Auto Range measurement to calculate the voltage range before each frequency or period measurement.|
+|NIDMM\_VAL\_AUTO\_RANGE\_ON (default)|-1.0|Configures the DMM to take an Auto Range measurement to calculate the voltage range before each frequency or period measurement.|
 |NIDMM\_VAL\_AUTO\_RANGE\_OFF|-2.0|Disables Auto Ranging. The driver sets the voltage range to the last calculated voltage range.|
 
 ## **Return Value**
@@ -439,15 +430,15 @@ Specifies the powerline frequency.
 # **niDMM\_ConfigureCurrentSource**
 ViStatus = niDMM\_ConfigureCurrentSource(ViSession Instrument\_Handle, ViReal64 Current\_Source)
 ## **Purpose**
-The NI 4050 and NI 4060 are not supported. Configures the **Current\_Source** for diode measurements.
+The NI 4050 and NI 4060 are not supported. Configures the **Current\_Source** for diode measurements.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Current\_Source|ViReal64|Specifies the **Current\_Source** provided during diode measurements. For valid ranges, refer to the device sections for your device. The driver sets [NIDMM_ATTR_CURRENT_SOURCE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_CURRENT_SOURCE.html'\)) to this value. |
+|Current\_Source|ViReal64|Specifies the **Current\_Source** provided during diode measurements. For valid ranges, refer to the device sections for your device. The driver sets NIDMM_ATTR_CURRENT_SOURCE 
+to this value. |
 
 |NIDMM\_VAL\_1\_MICROAMP|1 µA|NI 4080/4081/4082 and NI 4070/4071/4072|
 | :- | :- | :- |
@@ -464,15 +455,14 @@ The NI 4050 and NI 4060 are not supported. Configures the **Current\_Source** 
 # **niDMM\_ConfigureWaveformCoupling**
 ViStatus = niDMM\_ConfigureWaveformCoupling(ViSession Instrument\_Handle, ViInt32 Waveform\_Coupling)
 ## **Purpose**
-For the NI 4080/4081/4082 and the NI 4070/4071/4072, configures instrument coupling for voltage waveforms.
+For the NI 4080/4081/4082 and the NI 4070/4071/4072, configures instrument coupling for voltage waveforms.
 ## **Parameters**
 
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Waveform\_Coupling|ViInt32|Selects DC or AC coupling. The driver sets [NIDMM_ATTR_WAVEFORM_COUPLING](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_WAVEFORM_COUPLING.html'\)) to this value. |
+|Waveform\_Coupling|ViInt32|Selects DC or AC coupling. The driver sets [NIDMM_ATTR_WAVEFORM_COUPLING to this value. |
 
 |**Name**|**Value**|**Description**|
 | :-: | :-: | :-: |
