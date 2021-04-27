@@ -97,7 +97,7 @@ This function completes the following tasks:
 <p>The format of this string is, "AttributeName=Value." To set multiple attributes, separate their assignments with a comma. </p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for the attributes. You can override the default values by assigning a value explicitly in an **Option\_String** parameter. You do not have to specify all of the attributes and may leave any of them out (those left out use the default value).</p><p>Refer to Simulating NI Digital Multimeters for more information.</p>
 
 
-|**Output**|||
+|*Output*|||
 |Name|Type|Description|
 | :- | :- | :- |
 |Instrument\_Handle|ViSession\*|Returns a ViSession handle that you use to identify the instrument in all subsequent instrument driver function calls.|
