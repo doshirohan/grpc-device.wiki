@@ -23,16 +23,18 @@ This function completes the following tasks:
 
 ||||
 | :- | :- | :- |
-|ID\_Query|ViBoolean|Verifies that the device you initialize is one that the driver supports. NI-DMM automatically performs this query, so setting this parameter is not necessary.<br><br>Defined Values:|
+|ID\_Query|ViBoolean|Verifies that the device you initialize is one that the driver supports. NI-DMM automatically performs this query, so setting this parameter is not necessary.<br><br>|
 
+**Defined Values:**
 |VI\_TRUE (default)|1|Perform ID Query|
 | :- | :- | :- |
 |VI\_FALSE|0|Skip ID Query|
 
 ||||
 | :- | :- | :- |
-|Reset\_Device|ViBoolean|Specifies whether to reset the instrument during the initialization procedure.<br><br>Defined Values:|
+|Reset\_Device|ViBoolean|Specifies whether to reset the instrument during the initialization procedure.<br><br>|
 
+Defined Values:
 |VI\_TRUE (default)|1|Reset Device|
 | :- | :- | :- |
 |VI\_FALSE|0|Don't Reset|
@@ -68,16 +70,18 @@ This function completes the following tasks:
 
 ||||
 | :- | :- | :- |
-|ID\_Query|ViBoolean|Verifies that the device you initialize is one that the driver supports. NI-DMM automatically performs this query, so setting this parameter is not necessary.<br><br>Defined Values:|
+|ID\_Query|ViBoolean|Verifies that the device you initialize is one that the driver supports. NI-DMM automatically performs this query, so setting this parameter is not necessary.<br><br>|
 
+Defined Values:
 |VI\_TRUE (default)|1|Perform ID Query|
 | :- | :- | :- |
 |VI\_FALSE|0|Skip ID Query|
 
 ||||
 | :- | :- | :- |
-|Reset\_Device|ViBoolean|Specifies whether to reset the instrument during the initialization procedure.<br><br>Defined Values:|
+|Reset\_Device|ViBoolean|Specifies whether to reset the instrument during the initialization procedure.<br><br>|
 
+Defined Values:
 |VI\_TRUE (default)|1|Reset Device|
 | :- | :- | :- |
 |VI\_FALSE|0|Don't Reset|
