@@ -74,8 +74,8 @@ On the NI 4060, when the powerline frequency is 60 Hz, the PLCs allowed are 1 
 |**Data<br>type**|**Access**|**Coercion**|**High-Level Function**|
 | :- | :- | :- | :- |
 |ViInt32|R/W|None|niDMM_GetApertureTimeInfo|
-ViInt32
-### **Description**
+
+### **ViInt32 Description**
 Specifies the units of aperture time for the current configuration.
 
 **Note**  The NI 4060 does *not* support an aperture time set in seconds
