@@ -24,7 +24,7 @@ ViStatus = niDMM\_SelfCal(ViSession Instrument\_Handle)
 ## **Purpose**
 For the NI 4080/4081/4082 and the NI 4070/4071/4072, executes the self-calibration routine to maintain measurement accuracy.
 
-**Note**  This function calls niDMM_reset, and any configurations previous to the call will be lost. All attributes will be set to their default values after the call returns.
+**Note**  This function calls niDMM_reset, and any configurations previous to the call will be lost. All attributes will be set to their default values after the call returns.
 
 ## **Parameters**
 
@@ -47,7 +47,7 @@ The following operations are performed if the **Calibration\_Password** is valid
 - Resets the device and prepares the EEPROM for new calibration coefficients.
 - Returns a ViSession handle that you use to identify the instrument in all calibration adjustments and post-adjustment verification steps.
 
-**Notes**|The NI 4050 and NI 4060 are not supported.<br><br>Refer to the *NI 4065 6½ Digit DMM Calibration Procedure*, the *NI 4070/4072 6½ Digit FlexDMM Calibration Procedure*, or the *NI 4071 7½–Digit FlexDMM Calibration Procedure* before using this function.<br><br>This function creates a new session the first time you invoke it for a device. If you call this function on the same resource, an error is returned. You should use niDMM_CloseExtCal to close a session obtained using this function.
+**Notes** The NI 4050 and NI 4060 are not supported.<br><br>Refer to the *NI 4065 6½ Digit DMM Calibration Procedure*, the *NI 4070/4072 6½ Digit FlexDMM Calibration Procedure*, or the *NI 4071 7½–Digit FlexDMM Calibration Procedure* before using this function.<br><br>This function creates a new session the first time you invoke it for a device. If you call this function on the same resource, an error is returned. You should use niDMM_CloseExtCal to close a session obtained using this function.
 
 After opening a calibration session, the device cannot take valid measurements using this session until the device has been properly adjusted. Once the adjustment phase is complete, you can use this session to verify the new calibration constants. After verification, you have the option of saving the new calibration constants or reverting to the previous calibration constants by specifying the **Action** parameter in niDMM_CloseExtCal.
 
@@ -57,13 +57,14 @@ If you encounter a fatal error such as a power failure or system crash while per
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|Resource\_Name|ViString|<p>Contains the **Resource\_Name** of the device to initialize. The **Resource\_Name** is assigned in Measurement & Automation Explorer (MAX). Refer to Related Documentation for the *NI Digital Multimeters Getting Started Guide* for more information about configuring and testing the DMM in MAX.<br><br>Valid Syntax:</p><p>- NI-DAQmx name</p><p>- DAQ::NI-DAQmx name[::INSTR]</p><p>- DAQ::Traditional NI-DAQ device number[::INSTR]</p><p>- IVI logical name</p>|
+|Resource\_Name|ViString|<p>Contains the **Resource\_Name** of the device to initialize. The **Resource\_Name** is assigned in Measurement & Automation Explorer (MAX). Refer to Related Documentation for the *NI Digital Multimeters Getting Started Guide* for more information about configuring and testing the DMM in MAX.<br><br>Valid Syntax:</p><p>- NI-DAQmx name</p><p>- DAQ::NI-DAQmx name[::INSTR]</p><p>- DAQ::Traditional NI-DAQ device number[::INSTR]</p><p>- IVI logical name</p>|
 
-|![](warning.png)|**Caution**  All IVI names for the **Resource\_Name**, such as logical names or virtual names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must make sure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters in the name.
+**Caution**  All IVI names for the **Resource\_Name**, such as logical names or virtual names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must make sure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters in the name.
 
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Calibration\_Password|ViChar[]|<p>Specifies the password required to enable external calibration functionality. </p><p>The maximum password string length is eight characters, excluding the termination character. "NI" is the factory-default password.</p>|
 |*Output*|||
 |Name|Type|Description|
@@ -84,8 +85,8 @@ For the NI 4065 only, compensates for any non-linearities.
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|The session handle that you obtain from niDMM_InitExtCal. The handle identifies a particular instrument calibration session. |
-|Function|ViInt32|<p>Specifies the calibration **Function** used to acquire the measurement.</p><p>For valid modes, refer to the *NI 4065 6½ Digit DMM Calibration Procedure*.</p>|
-|Range|ViReal64|<p>Specifies the **Range** to calibrate. **Range** values are coerced up to the closest **Range**.</p><p>For valid ranges, refer to the *NI 4065 6½ Digit DMM Calibration Procedure*. Auto-ranging is not supported for calibration operations.</p>|
+|Function|ViInt32|<p>Specifies the calibration **Function** used to acquire the measurement.</p><p>For valid modes, refer to the *NI 4065 6½ Digit DMM Calibration Procedure*.</p>|
+|Range|ViReal64|<p>Specifies the **Range** to calibrate. **Range** values are coerced up to the closest **Range**.</p><p>For valid ranges, refer to the *NI 4065 6½ Digit DMM Calibration Procedure*. Auto-ranging is not supported for calibration operations.</p>|
 |Input\_Resistance|ViReal64|Specifies the **Input\_Resistance** that the device should use. **Input\_Resistance** values are coerced up to the closest **Input\_Resistance**. |
 |Expected\_Value|ViReal64|Specifies the **Expected\_Value** of the measurement. |
 ## **Return Value**
@@ -99,7 +100,7 @@ ViStatus = niDMM\_CalAdjustGain(ViSession Instrument\_Handle, ViInt32 Mode, ViRe
 ## **Purpose**
 Calibrates the gain coefficient for the supplied **Mode**, **Range**, and **Input\_Resistance**.
 
-**Notes**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
+**Notes**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
 
 ## **Parameters**
 
@@ -122,7 +123,7 @@ ViStatus = niDMM\_CalAdjustOffset(ViSession Instrument\_Handle, ViInt32 Mode, Vi
 ## **Purpose**
 Calibrates the offset and Auto Zero offset for the supplied **Mode**, **Range**, and **Input\_Resistance**.
 
-**Note**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
+**Note**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
 
 ## **Parameters**
 
@@ -144,7 +145,7 @@ ViStatus = niDMM\_CalAdjustMisc(ViSession Instrument\_Handle, ViInt32 Type)
 ## **Purpose**
 Performs a specialized calibration step depending on the specified **Type**.
 
-**Note**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
+**Note**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
 
 ## **Parameters**
 
@@ -162,8 +163,7 @@ Performs a specialized calibration step depending on the specified **Type**.
 |NIDMM\_EXTCAL\_MISCCAL\_4WIRELEAKAGE|Calibrate the 4-wire Leakage resistance.|
 |NIDMM\_EXTCAL\_MISCCAL\_SECTION|Update calibration information and verify calibration completeness.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -173,9 +173,9 @@ Performs a specialized calibration step depending on the specified **Type**.
 # **niDMM\_CalAdjustLC**
 ViStatus = niDMM\_CalAdjustLC(ViSession Instrument\_Handle, ViInt32 Type)
 ## **Purpose**
-For the NI 4082 and NI 4072 only, performs a specialized LC calibration step depending on the specified **Type**.
+For the NI 4082 and NI 4072 only, performs a specialized LC calibration step depending on the specified **Type**.
 
-**Note**  Refer to the calibration procedure for your device before using this function
+**Note**  Refer to the calibration procedure for your device before using this function
 
 ## **Parameters**
 
@@ -193,8 +193,7 @@ For the NI 4082 and NI 4072 only, performs a specialized LC calibration step d
 |L & C 5 kΩ|Calibrates the 5 kΩ resistance.|
 |L & C 100 kΩ|Calibrates the 100 kΩ resistance.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -204,9 +203,9 @@ For the NI 4082 and NI 4072 only, performs a specialized LC calibration step d
 # **niDMM\_CalAdjustACFilter**
 ViStatus = niDMM\_CalAdjustACFilter(ViSession Instrument\_Handle, ViInt32 Mode, ViReal64 Range, ViReal64 Frequency, ViReal64 Expected\_Value)
 ## **Purpose**
-For the NI 4080/4081/4082 and the NI 4070/4071/4072, calibrates the filter coefficients used for AC measurements of the supplied **Mode** and **Range**.
+For the NI 4080/4081/4082 and the NI 4070/4071/4072, calibrates the filter coefficients used for AC measurements of the supplied **Mode** and **Range**.
 
-**Note**  Refer to the calibration procedure for your device before using this function
+**Note**  Refer to the calibration procedure for your device before using this function
 
 ## **Parameters**
 
@@ -229,7 +228,7 @@ ViStatus = niDMM\_CloseExtCal(ViSession Instrument\_Handle, ViInt32 Action)
 ## **Purpose**
 Performs the specified **Action**, closes the specified external calibration session obtained from niDMM_InitExtCal, and deallocates resources that it reserved.
 
-**Note**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
+**Note**  The NI 4050 and NI 4060 are not supported.<br><br>Refer to the calibration procedure for your device before using this function
 
 ## **Parameters**
 
@@ -239,12 +238,11 @@ Performs the specified **Action**, closes the specified external calibration ses
 |Instrument\_Handle|ViSession|The session handle that you obtain from niDMM_InitExtCal. The handle identifies a particular instrument calibration session. |
 |Action|ViInt32|Specifies whether the driver saves the updated calibration constants. |
 
-|NIDMM\_EXTCAL\_ACTION\_ABORT (default)|Restores the calibration constants to what they were before starting the external calibration procedure.|
+|NIDMM\_EXTCAL\_ACTION\_ABORT (default)|Restores the calibration constants to what they were before starting the external calibration procedure.|
 | :- | :- |
 |NIDMM\_EXTCAL\_ACTION\_SAVE|Saves the new calibration constants to the device.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -256,7 +254,7 @@ ViStatus = niDMM\_GetCalCount(ViSession Instrument\_Handle, ViInt32 Cal\_Type, V
 ## **Purpose**
 Returns the calibration **Count** for the specified type of calibration.
 
-**Note**  The NI 4050, NI 4060, and NI 4080/4081/4082 are not supported
+**Note**  The NI 4050, NI 4060, and NI 4080/4081/4082 are not supported
 
 ## **Parameters**
 
@@ -266,19 +264,14 @@ Returns the calibration **Count** for the specified type of calibration.
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
-|NIDMM\_VAL\_INTERNAL\_AREA (default)|||
-| :- | :- | :- |
-
-**Note**  The NI 4065 does not support self-calibration
-
-
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
 ||0|Self-Calibration|
 | :- | :- | :- |
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
-||||
-| :- | :- | :- |
+
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |Count|ViInt32\*|The number of times calibration has been performed. |
 ## **Return Value**
@@ -292,7 +285,7 @@ ViStatus = niDMM\_GetCalDateAndTime(ViSession Instrument\_Handle, ViInt32 Cal\_T
 ## **Purpose**
 Returns the date and time of the last calibration performed.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -302,19 +295,15 @@ Returns the date and time of the last calibration performed.
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
-|NIDMM\_VAL\_INTERNAL\_AREA (default)|||
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
 | :- | :- | :- |
-
-**Note**  The NI 4065 does not support self-calibration
-
-
 ||0|Self-Calibration|
 | :- | :- | :- |
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
-||||
-| :- | :- | :- |
+
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |Month|ViInt32\*|Indicates the **Month** of the last calibration. |
 |Day|ViInt32\*|Indicates the **Day** of the last calibration. |
@@ -332,7 +321,7 @@ ViStatus = niDMM\_GetDevTemp(ViSession Instrument\_Handle, ViString Options, ViR
 ## **Purpose**
 Returns the current **Temperature** of the device.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -355,7 +344,7 @@ ViStatus = niDMM\_GetLastCalTemp(ViSession Instrument\_Handle, ViInt32 Cal\_Type
 ## **Purpose**
 Returns the **Temperature** during the last calibration procedure.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -365,19 +354,15 @@ Returns the **Temperature** during the last calibration procedure.
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
-|NIDMM\_VAL\_INTERNAL\_AREA (default)|||
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
 | :- | :- | :- |
-
-**Note**  The NI 4065 does not support self-calibration
-
-
 ||0|Self-Calibration|
 | :- | :- | :- |
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
-||||
-| :- | :- | :- |
+
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |Temperature|ViReal64\*|Returns the **Temperature** during the last calibration. |
 ## **Return Value**
@@ -391,7 +376,7 @@ ViStatus = niDMM\_GetCalUserDefinedInfoMaxSize(ViSession Instrument\_Handle, ViI
 ## **Purpose**
 Returns the maximum string length that can be stored in the EEPROM. Use niDMM_SetCalUserDefinedInfo to store user-defined information.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -413,7 +398,7 @@ ViStatus = niDMM\_GetCalUserDefinedInfo(ViSession Instrument\_Handle, ViInt32 Bu
 ## **Purpose**
 Returns the user-defined calibration information stored in the EEPROM.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -436,7 +421,7 @@ ViStatus = niDMM\_SetCalUserDefinedInfo(ViSession Instrument\_Handle, ViChar Inf
 ## **Purpose**
 Stores the user-defined information in the EEPROM. Use niDMM_GetCalUserDefinedInfoMaxSize to learn the maximum string size that is allowed. If the **Info** string size is larger than the maximum string size, NI-DMM stores as much of the information as possible, truncates the remainder, and returns a warning.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -456,7 +441,7 @@ ViStatus = niDMM\_GetExtCalRecommendedInterval(ViSession Instrument\_Handle, ViI
 ## **Purpose**
 Returns the recommended interval between external recalibration in **Months**.
 
-**Note**  The NI 4050 and NI 4060 are not supported
+**Note**  The NI 4050 and NI 4060 are not supported
 
 ## **Parameters**
 
@@ -491,8 +476,7 @@ Returns a Boolean value that expresses whether or not the DMM that you are using
 | :- | :- | :- |
 |VI\_FALSE|0|The DMM that you are using cannot perform self-calibration.|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -506,7 +490,7 @@ Reverts the device to the calibration constants from the last complete external 
 
 After calling this function, you should call niDMM_SelfCal before taking measurements with the device to adjust the device for any temperature drifts since the last external calibration.
 
-**Note**  The NI 4050, NI 4060, and NI 4080/4081/4082 are not supported
+**Note**  The NI 4050, NI 4060, and NI 4080/4081/4082 are not supported
 
 ## **Parameters**
 
@@ -525,8 +509,8 @@ ViStatus = niDMM\_SetCalPassword(ViSession Instrument\_Handle, ViChar Old\_Passw
 ## **Purpose**
 Changes the password required to enable external calibration functionality for the specified instrument. The maximum password string length is eight characters, excluding the termination character. "NI" is the default password.
 
-**Notes**  |The NI 4050 and NI 4060 are not supported.<br><br>A password is required for external calibration. Be sure to record the password in a secure location
- :- |
+**Notes** The NI 4050 and NI 4060 are not supported.<br><br>A password is required for external calibration. Be sure to record the password in a secure location
+
 ## **Parameters**
 
 |*Input*|||
