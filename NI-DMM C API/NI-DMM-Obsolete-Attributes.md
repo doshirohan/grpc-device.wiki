@@ -1,4 +1,5 @@
 # Obsolete Attributes
+  These attributes are obsolete and are no longer encouraged to be used.
   - [**niDMM\_GetDigitsOfPrecision**](#niDMM_GetDigitsOfPrecision(Obsolete))
 # **niDMM\_GetDigitsOfPrecision**
 ## **Usage**
