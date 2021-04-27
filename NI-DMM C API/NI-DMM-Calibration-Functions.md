@@ -153,10 +153,11 @@ Performs a specialized calibration step depending on the specified **Type**.
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|The session handle that you obtain from niDMM_InitExtCal. The handle identifies a particular instrument calibration session. |
-|Type|ViInt32|Specifies which of the miscellaneous calibration steps to perform. |
+|Type|ViInt32|Specifies which of the miscellaneous calibration steps to perform. See table below.|
 
-|NIDMM\_EXTCAL\_MISCCAL\_VREF (default)|Calibrate the Voltage Reference.|
+| Calibration | Steps to perform |
 | :- | :- |
+|NIDMM\_EXTCAL\_MISCCAL\_VREF (default)|Calibrate the Voltage Reference.|
 |NIDMM\_EXTCAL\_MISCCAL\_RREF|Calibrate the Resistance Reference.|
 |NIDMM\_EXTCAL\_MISCCAL\_ZINT|Calibrate the Internal Impedance.|
 |NIDMM\_EXTCAL\_MISCCAL\_2WIRELEAKAGE|Calibrate the 2-wire Leakage resistance.|
@@ -183,10 +184,11 @@ For the NI 4082 and NI 4072 only, performs a specialized LC calibration step dep
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|The session handle that you obtain from niDMM_InitExtCal. The handle identifies a particular instrument calibration session. |
-|Type|ViInt32|Specifies which of the LC calibration steps to perform. |
+|Type|ViInt32|Specifies which of the LC calibration steps to perform. See table below.|
 
-|L & C Open (default)|Calibrates the open compensation.|
+| LC Calibration | Steps to perform |
 | :- | :- |
+|L & C Open (default)|Calibrates the open compensation.|
 |L & C Short|Calibrates the short compensation.|
 |L & C 25 Ω|Calibrates the 25 Ω resistance.|
 |L & C 1 kΩ|Calibrates the 1 kΩ resistance.|
@@ -236,8 +238,9 @@ Performs the specified **Action**, closes the specified external calibration ses
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|The session handle that you obtain from niDMM_InitExtCal. The handle identifies a particular instrument calibration session. |
-|Action|ViInt32|Specifies whether the driver saves the updated calibration constants. |
+|Action|ViInt32|Specifies whether the driver saves the updated calibration constants. See table below.|
 
+| Action Taken | Update done |
 |NIDMM\_EXTCAL\_ACTION\_ABORT (default)|Restores the calibration constants to what they were before starting the external calibration procedure.|
 | :- | :- |
 |NIDMM\_EXTCAL\_ACTION\_SAVE|Saves the new calibration constants to the device.|
@@ -262,11 +265,11 @@ Returns the calibration **Count** for the specified type of calibration.
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
+|Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). See table below.|
 
-
-|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
+| Action taken | Calibration performed |
 | :- | :- | :- |
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
 
@@ -293,11 +296,11 @@ Returns the date and time of the last calibration performed.
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
+|Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). See table below.|
 
-
-|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
+| Action taken | Calibration performed |
 | :- | :- | :- |
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
 
