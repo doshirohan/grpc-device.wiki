@@ -14,7 +14,7 @@ Configures the common attributes of the measurement. These attributes include NI
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Measurement\_Function|ViInt32|Specifies the **Measurement\_Function** used to acquire the measurement. The driver sets NIDMM_ATTR_FUNCTION to this value. |
-|Range|ViReal64|Specifies the range for the function specified in the **Measurement\_Function** parameter. When frequency is specified in the **Measurement\_Function** parameter, you must supply the minimum frequency expected in the **Range** parameter. For example, you must type in 100 Hz if you are measuring 101 Hz or higher. <br><br>For all other functions, you must supply a range that exceeds the value that you are measuring. For example, you must type in 10 V if you are measuring 9 V. Range values are coerced up to the closest input range. Refer to the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RANGE to this value. The default is 0.02 V.|
+|Range|ViReal64|Specifies the range for the function specified in the **Measurement\_Function** parameter. When frequency is specified in the **Measurement\_Function** parameter, you must supply the minimum frequency expected in the **Range** parameter. For example, you must type in 100 Hz if you are measuring 101 Hz or higher. For all other functions, you must supply a range that exceeds the value that you are measuring. For example, you must type in 10 V if you are measuring 9 V. Range values are coerced up to the closest input range. Refer to the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RANGE to this value. The default is 0.02 V.|
 
 **Note**  The NI 4050, NI 4060, and NI 4065 only support Auto Range when the trigger and sample trigger are set to IMMEDIATE
 
@@ -23,7 +23,7 @@ Configures the common attributes of the measurement. These attributes include NI
 
 |NIDMM\_VAL\_AUTO\_RANGE\_ON|-1.0|NI-DMM performs an Auto Range before acquiring the measurement.|
 | :- | :- | :- |
-|NIDMM\_VAL\_AUTO\_RANGE\_OFF|-2.0|NI-DMM sets the Range to the current NIDMM_ATTR_AUTO_RANGE_VALUE and uses this range<br>for all subsequent measurements until the measurement configuration is changed.|
+|NIDMM\_VAL\_AUTO\_RANGE\_OFF|-2.0|NI-DMM sets the Range to the current NIDMM_ATTR_AUTO_RANGE_VALUE and uses this range for all subsequent measurements until the measurement configuration is changed.|
 |NIDMM\_VAL\_AUTO\_RANGE\_ONCE|-3.0|NI-DMM performs an Auto Range before acquiring the measurement. The NIDMM_ATTR_AUTO_RANGE_VALUE is stored and used for all subsequent measurements until the measurement configuration is changed.|
 
 |*Input*|||
@@ -52,7 +52,7 @@ Configures the common attributes of the measurement. These attributes include NI
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Measurement\_Function|ViInt32|Specifies the **Measurement\_Function** used to acquire the measurement. The driver sets NIDMM_ATTR_FUNCTION to this value. |
-|Range|ViReal64|Specifies the **Range** for the function specified in the **Measurement\_Function** parameter. When frequency is specified in the **Measurement\_Function** parameter, you must supply the minimum frequency expected in the **Range** parameter. For example, you must type in 100 Hz if you are measuring 101 Hz or higher. <br><br>For all other functions, you must supply a **Range** that exceeds the value that you are measuring. For example, you must type in 10 V if you are measuring 9 V. **Range** values are coerced up to the closest input **Range**. Refer to the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RANGE to this value. The default is 0.02 V.|
+|Range|ViReal64|Specifies the **Range** for the function specified in the **Measurement\_Function** parameter. When frequency is specified in the **Measurement\_Function** parameter, you must supply the minimum frequency expected in the **Range** parameter. For example, you must type in 100 Hz if you are measuring 101 Hz or higher. For all other functions, you must supply a **Range** that exceeds the value that you are measuring. For example, you must type in 10 V if you are measuring 9 V. **Range** values are coerced up to the closest input **Range**. Refer to the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RANGE to this value. The default is 0.02 V.|
 
 **Note**  The NI 4050, NI 4060, and NI 4065 only support Auto Range when the trigger and sample trigger are set to IMMEDIATE
 
@@ -93,8 +93,7 @@ For continuous acquisitions, set NIDMM_ATTR_TRIGGER_COUNT or NIDMM_ATTR_SAMPLE_C
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Trigger\_Count|ViInt32|Sets the number of triggers you want the DMM to receive before returning to the Idle state. The driver sets NIDMM_ATTR_TRIGGER_COUNT to this value. The default value is 1. |
 |Sample\_Count|ViInt32|Sets the number of measurements the DMM makes in each measurement sequence initiated by a trigger. The driver sets NIDMM_ATTR_SAMPLE_COUNT to this value. The default value is 1. |
-|Sample\_Trigger|ViInt32|Specifies the **Sample\_Trigger** source you want to use. The driver sets [NIDMM_ATTR_SAMPLE_TRIGGER](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_SAMPLE_TRIGGER.html'\)) to this value. The default is Immediate.|
+|Sample\_Trigger|ViInt32|Specifies the **Sample\_Trigger** source you want to use. The driver sets NIDMM_ATTR_SAMPLE_TRIGGER to this value. The default is Immediate.|
 
 **Note**  To determine which values are supported by each device, refer to the LabWindows/CVI Trigger Routing section
 
@@ -125,8 +124,7 @@ Configures the DMM for waveform acquisitions. This feature is supported on the N
 | :- | :- | :- |
 |Name|Type|Description|
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
-|Measurement\_Function|ViInt32|Specifies the **Measurement\_Function** used in a waveform acquisition. The driver sets [NIDMM_ATTR_FUNCTION](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_FUNCTION.html'\)) to this value. |
+|Measurement\_Function|ViInt32|Specifies the **Measurement\_Function** used in a waveform acquisition. The driver sets NIDMM_ATTR_FUNCTION to this value. |
 
 |NIDMM\_VAL\_WAVEFORM\_VOLTAGE (default)|1003|Voltage Waveform|
 | :- | :- | :- |
@@ -135,12 +133,9 @@ Configures the DMM for waveform acquisitions. This feature is supported on the N
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|Range|ViReal64|<p>Specifies the expected maximum amplitude of the input signal and sets the **Range** for the **Measurement\_Function**. NI-DMM sets [NIDMM_ATTR_RANGE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_RANGE.html'\)) to this value. **Range** values are coerced up to the closest input **Range**. The default is 10.0. </p><p>For valid ranges refer to the topics in Devices.</p><p>Auto-ranging is not supported during waveform acquisitions.</p>|
-|Rate|ViReal64|<p>Specifies the **Rate** of the acquisition in samples per second. NI-DMM sets [NIDMM_ATTR_WAVEFORM_RATE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_WAVEFORM_RATE.html'\)) to this value. </p><p>The valid **Range** is 10.0–1,800,000 S/s. **Rate** values are coerced to the closest integer divisor of 1,800,000. The default value is 1,800,000.</p>|
-|Waveform\_Points|ViInt32|<p>Specifies the number of points to acquire before the waveform acquisition completes. NI-DMM sets [NIDMM_ATTR_WAVEFORM_POINTS](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_WAVEFORM_POINTS.html'\)) to this value. </p><p>To calculate the maximum and minimum number of waveform points that you can acquire in one acquisition, refer to the Waveform Acquisition Measurement Cycle.</p><p>The default value is 500.</p>|
+|Range|ViReal64|<p>Specifies the expected maximum amplitude of the input signal and sets the **Range** for the **Measurement\_Function**. NI-DMM sets NIDMM_ATTR_RANGE to this value. **Range** values are coerced up to the closest input **Range**. The default is 10.0. For valid ranges refer to the topics in Devices. Auto-ranging is not supported during waveform acquisitions.|
+|Rate|ViReal64|<p>Specifies the **Rate** of the acquisition in samples per second. NI-DMM sets NIDMM_ATTR_WAVEFORM_RATE to this value. The valid **Range** is 10.0–1,800,000 S/s. **Rate** values are coerced to the closest integer divisor of 1,800,000. The default value is 1,800,000.|
+|Waveform\_Points|ViInt32|<p>Specifies the number of points to acquire before the waveform acquisition completes. NI-DMM sets NIDMM_ATTR_WAVEFORM_POINTS to this value. To calculate the maximum and minimum number of waveform points that you can acquire in one acquisition, refer to the Waveform Acquisition Measurement Cycle.The default value is 500.|
 ## **Return Value**
 
 |Name|Type|Description|
