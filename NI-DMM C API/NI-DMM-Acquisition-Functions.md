@@ -52,7 +52,8 @@ Acquires multiple measurements and returns an array of measured values. The numb
 
 |*Input*|||
 | :- | :- | :- |
-|Name|Type|Description|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
+|Name|Type|Description|
+|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -80,7 +81,8 @@ For the NI 4080/4081/4082 and the NI 4070/4071/4072, acquires a waveform and ret
 
 |*Input*|||
 | :- | :- | :- |
-|Name|Type|Description|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
+|Name|Type|Description|
+|Actual\_Number\_Of\_Points|ViInt32\*|Indicates the number of measured values actually retrieved from the DMM. |
 ## **Return Value**
 
 |Name|Type|Description|
