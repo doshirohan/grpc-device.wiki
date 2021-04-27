@@ -106,6 +106,7 @@ Takes a **Measurement\_Value** and determines if the value is a valid measuremen
 
 
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |Is\_Over\_Range|ViBoolean\*|Returns whether the measurement value is a valid measurement or an overrange condition. |
 
@@ -137,6 +138,7 @@ Takes a **Measurement\_Value** and determines if the value is a valid measuremen
 
 
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |Is\_Under\_Range|ViBoolean\*|Returns whether the **Measurement\_Value** is a valid measurement or an underrange condition. |
 
@@ -278,8 +280,9 @@ Returns measurement backlog and acquisition status. Use this function to determi
 
 **Note**  On the NI 4060, the **Backlog** does not increase when autoranging. On the NI 4065, the **Backlog** does not increase when Range is set to AUTO RANGE ON (-1), or before the first point is fetched when Range is set to AUTO RANGE ONCE (-3). These behaviors are due to the autorange model of the devices.
 
-||||
+|*Output*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Acquisition\_Status|ViInt16\*|Indicates status of the acquisition. The following table shows the acquisition states: |
 
 |0|Running|
