@@ -1,4 +1,5 @@
 # Obsolete Functions
+  These functions are obsolete and are no longer encouraged to use.
   - [**niDMM\_error\_message**](#[OBSOLETE]niDMM_error_message)
 # **niDMM\_error\_message**
 ViStatus = niDMM\_error\_message(ViSession Instrument\_Handle, ViStatus Error\_Code, ViChar Error\_Message[])
