@@ -101,8 +101,7 @@ For continuous acquisitions, set NIDMM_ATTR_TRIGGER_COUNT or NIDMM_ATTR_SAMPLE_C
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|Sample\_Interval|ViReal64|<p>Sets the amount of time in seconds the DMM waits between measurement cycles. The driver sets NIDMM_ATTR_SAMPLE_INTERVAL to this value. Specify a sample interval to add settling time between measurement cycles or to decrease the measurement rate. **Sample\_Interval** only applies when the **Sample\_Trigger** is set to INTERVAL.
-On the NI 4060, the **Sample\_Interval** value is used as the settling time. When sample interval is set to 0, the DMM does not settle between measurement cycles. The NI 4065 and NI 4070/4071/4072 use the value specified in **Sample\_Interval** as additional delay. The default value (-1) ensures that the DMM settles for a recommended time. This is the same as using an Immediate trigger.|
+|Sample\_Interval|ViReal64|<p>Sets the amount of time in seconds the DMM waits between measurement cycles. The driver sets NIDMM_ATTR_SAMPLE_INTERVAL to this value. Specify a sample interval to add settling time between measurement cycles or to decrease the measurement rate. **Sample\_Interval** only applies when the **Sample\_Trigger** is set to INTERVAL. On the NI 4060, the **Sample\_Interval** value is used as the settling time. When sample interval is set to 0, the DMM does not settle between measurement cycles. The NI 4065 and NI 4070/4071/4072 use the value specified in **Sample\_Interval** as additional delay. The default value (-1) ensures that the DMM settles for a recommended time. This is the same as using an Immediate trigger.|
 
 **Note**  This attribute is not used on the NI 4080/4081/4082 and the NI 4050
 
