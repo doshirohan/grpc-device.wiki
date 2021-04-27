@@ -17,4 +17,11 @@ Additional benefits of this client/server architecture are:
 * Avoids driver installation on client machines
 * Minimizes time to first measurement
 
-**Supported NI drivers**
+##**Supported NI drivers**
+
+|NI Driver|Minimum Version Tested|
+| :- | :- |
+| NI-DMM | 20.0.0.0 |
+| NI-DMM | 20.0.0.0 |
+| NI-DMM | 20.0.0.0 |
+| NI-DMM | 20.0.0.0 |
