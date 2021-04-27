@@ -67,10 +67,10 @@ Performs a self-test on the DMM to ensure that the DMM is functioning properly. 
 |Self\_Test\_Result|ViInt16\*|<p>Contains the value returned from the instrument self-test. Zero indicates success. </p><p>On the NI 4080/4082 and NI 4070/4072, the error code 1013 indicates that you should check the fuse and replace it, if necessary.</p>|
 
 **Note**  Self-test does not check the fuse on the NI 4065, NI 4071, and NI 4081. Hence, even if the fuse is blown on the device, self-test does not return error code 1013.|
-| :- | :- |
 
-||||
+|*Output*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Self\_-\_Test\_Message|ViChar[ ]|<p>This parameter contains the string returned from the instrument self-test. The array must contain at least 256 elements. </p><p>For the NI 4050 and NI 4060, the error codes returned for self-test failures include the following:</p><p>- NIDMM\_ERROR\_AC\_TEST\_FAILURE</p><p>- NIDMM\_ERROR\_DC\_TEST\_FAILURE</p><p>- NIDMM\_ERROR\_RESISTANCE\_TEST\_FAILURE</p><p>These error codes indicate that the DMM should be repaired.</p><p>For the NI 4080/4081/4082 and the NI 4070/4071/4072, the error code returned for a self-test failure is NIDMM\_ERROR\_SELF\_TEST\_FAILURE. This error code indicates that the DMM should be repaired.</p>|
 ## **Return Value**
 
@@ -96,6 +96,7 @@ Returns the revision numbers of the instrument driver and instrument firmware.
 
 |*Output*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Firmware\_Revision|ViChar[]|Returns a string containing the instrument **Firmware\_Revision** numbers. |
 
 **Note**   The array must contain at least 256 elements ViChar[256].
