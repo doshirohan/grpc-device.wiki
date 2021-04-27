@@ -265,8 +265,7 @@ Returns the calibration **Count** for the specified type of calibration.
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
 | :- | :- | :- |
-|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
-||0|Self-Calibration|
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
 
@@ -296,8 +295,7 @@ Returns the date and time of the last calibration performed.
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
 | :- | :- | :- |
-|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
-||0|Self-Calibration|
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
 
@@ -354,8 +352,7 @@ Returns the **Temperature** during the last calibration procedure.
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
 | :- | :- | :- |
-|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
-||0|Self-Calibration|
+|NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
 
 
