@@ -16,11 +16,10 @@ Configures the common attributes of the measurement. These attributes include NI
 |Measurement\_Function|ViInt32|Specifies the **Measurement\_Function** used to acquire the measurement. The driver sets NIDMM_ATTR_FUNCTION to this value. |
 |Range|ViReal64|Specifies the range for the function specified in the **Measurement\_Function** parameter. When frequency is specified in the **Measurement\_Function** parameter, you must supply the minimum frequency expected in the **Range** parameter. For example, you must type in 100 Hz if you are measuring 101 Hz or higher. <br><br>For all other functions, you must supply a range that exceeds the value that you are measuring. For example, you must type in 10 V if you are measuring 9 V. Range values are coerced up to the closest input range. Refer to the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RANGE to this value. The default is 0.02 V.|
 
-**Note**  The NI 4050, NI 4060, and NI 4065 only support Auto Range when the trigger and sample trigger are set to IMMEDIATE
+**Note**  The NI 4050, NI 4060, and NI 4065 only support Auto Range when the trigger and sample trigger are set to IMMEDIATE
 
 
-||||
-| :- | :- | :- |
+
 
 |NIDMM\_VAL\_AUTO\_RANGE\_ON|-1.0|NI-DMM performs an Auto Range before acquiring the measurement.|
 | :- | :- | :- |
@@ -31,11 +30,10 @@ Configures the common attributes of the measurement. These attributes include NI
 | :- | :- | :- |
 |Resolution\_Digits|ViReal64|Specifies the resolution of the measurement in digits. The driver sets the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RESOLUTION_DIGITS. The default is 5½.|
 
-**Note**  NI-DMM ignores this parameter for capacitance and inductance measurements on the NI 4072. To achieve better resolution for such measurements, use the NIDMM_ATTR_LC_NUMBER_MEAS_TO_AVERAGE attribute
+**Note**  NI-DMM ignores this parameter for capacitance and inductance measurements on the NI 4072. To achieve better resolution for such measurements, use the NIDMM_ATTR_LC_NUMBER_MEAS_TO_AVERAGE attribute
 
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -55,11 +53,10 @@ Configures the common attributes of the measurement. These attributes include NI
 |Measurement\_Function|ViInt32|Specifies the **Measurement\_Function** used to acquire the measurement. The driver sets NIDMM_ATTR_FUNCTION to this value. |
 |Range|ViReal64|Specifies the **Range** for the function specified in the **Measurement\_Function** parameter. When frequency is specified in the **Measurement\_Function** parameter, you must supply the minimum frequency expected in the **Range** parameter. For example, you must type in 100 Hz if you are measuring 101 Hz or higher. <br><br>For all other functions, you must supply a **Range** that exceeds the value that you are measuring. For example, you must type in 10 V if you are measuring 9 V. **Range** values are coerced up to the closest input **Range**. Refer to the Devices Overview for a list of valid ranges. The driver sets NIDMM_ATTR_RANGE to this value. The default is 0.02 V.|
 
-**Note**  The NI 4050, NI 4060, and NI 4065 only support Auto Range when the trigger and sample trigger are set to IMMEDIATE
+**Note**  The NI 4050, NI 4060, and NI 4065 only support Auto Range when the trigger and sample trigger are set to IMMEDIATE
 
 
-||||
-| :- | :- | :- |
+
 
 |NIDMM\_VAL\_AUTO\_RANGE\_ON|-1.0|NI-DMM performs an Auto Range before acquiring the measurement.|
 | :- | :- | :- |
@@ -70,11 +67,10 @@ Configures the common attributes of the measurement. These attributes include NI
 | :- | :- | :- |
 |Resolution\_Absolute|ViReal64|Specifies the absolute resolution for the measurement. NI-DMM sets NIDMM_ATTR_RESOLUTION_ABSOLUTE. The default is 0.001 V.|
 
-**Note**  NI-DMM ignores this parameter for capacitance and inductance measurements on the NI 4072. To achieve better resolution for such measurements, use the NIDMM_ATTR_LC_NUMBER_MEAS_TO_AVERAGE attribute
+**Note**  NI-DMM ignores this parameter for capacitance and inductance measurements on the NI 4072. To achieve better resolution for such measurements, use the NIDMM_ATTR_LC_NUMBER_MEAS_TO_AVERAGE attribute
 
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -98,15 +94,15 @@ For continuous acquisitions, set NIDMM_ATTR_TRIGGER_COUNT or NIDMM_ATTR_SAMPLE_C
 |Sample\_Trigger|ViInt32|Specifies the **Sample\_Trigger** source you want to use. The driver sets [NIDMM_ATTR_SAMPLE_TRIGGER](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
 'caNIDMM_ATTR_SAMPLE_TRIGGER.html'\)) to this value. The default is Immediate.|
 
-**Note**  To determine which values are supported by each device, refer to the LabWindows/CVI Trigger Routing section
+**Note**  To determine which values are supported by each device, refer to the LabWindows/CVI Trigger Routing section
 
 
 ||||
 | :- | :- | :- |
 |Sample\_Interval|ViReal64|<p>Sets the amount of time in seconds the DMM waits between measurement cycles. The driver sets [NIDMM_ATTR_SAMPLE_INTERVAL](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_SAMPLE_INTERVAL.html'\)) to this value. Specify a sample interval to add settling time between measurement cycles or to decrease the measurement rate. **Sample\_Interval** only applies when the **Sample\_Trigger** is set to INTERVAL.</p><p>On the NI 4060, the **Sample\_Interval** value is used as the settling time. When sample interval is set to 0, the DMM does not settle between measurement cycles. The NI 4065 and NI 4070/4071/4072 use the value specified in **Sample\_Interval** as additional delay. The default value (-1) ensures that the DMM settles for a recommended time. This is the same as using an Immediate trigger.</p>|
+'caNIDMM_ATTR_SAMPLE_INTERVAL.html'\)) to this value. Specify a sample interval to add settling time between measurement cycles or to decrease the measurement rate. **Sample\_Interval** only applies when the **Sample\_Trigger** is set to INTERVAL.</p><p>On the NI 4060, the **Sample\_Interval** value is used as the settling time. When sample interval is set to 0, the DMM does not settle between measurement cycles. The NI 4065 and NI 4070/4071/4072 use the value specified in **Sample\_Interval** as additional delay. The default value (-1) ensures that the DMM settles for a recommended time. This is the same as using an Immediate trigger.</p>|
 
-**Note**  This attribute is not used on the NI 4080/4081/4082 and the NI 4050
+**Note**  This attribute is not used on the NI 4080/4081/4082 and the NI 4050
 
 
 ||||
