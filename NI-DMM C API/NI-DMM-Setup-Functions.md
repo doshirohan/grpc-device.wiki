@@ -39,8 +39,9 @@ This function completes the following tasks:
 | :- | :- | :- |
 |VI\_FALSE|0|Don't Reset|
 
-|*Output*|||
+**Output**
 |Name|Type|Description|
+| :- | :- | :- |
 |Instrument\_Handle|ViSession\*|Returns a ViSession handle that you use to identify the instrument in all subsequent instrument driver function calls.|
 ## **Return Value**
 
