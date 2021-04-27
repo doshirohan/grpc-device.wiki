@@ -102,8 +102,8 @@ For continuous acquisitions, set NIDMM_ATTR_TRIGGER_COUNT or NIDMM_ATTR_SAMPLE_C
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|Sample\_Interval|ViReal64|<p>Sets the amount of time in seconds the DMM waits between measurement cycles. The driver sets [NIDMM_ATTR_SAMPLE_INTERVAL](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
-'caNIDMM_ATTR_SAMPLE_INTERVAL.html'\)) to this value. Specify a sample interval to add settling time between measurement cycles or to decrease the measurement rate. **Sample\_Interval** only applies when the **Sample\_Trigger** is set to INTERVAL.</p><p>On the NI 4060, the **Sample\_Interval** value is used as the settling time. When sample interval is set to 0, the DMM does not settle between measurement cycles. The NI 4065 and NI 4070/4071/4072 use the value specified in **Sample\_Interval** as additional delay. The default value (-1) ensures that the DMM settles for a recommended time. This is the same as using an Immediate trigger.</p>|
+|Sample\_Interval|ViReal64|<p>Sets the amount of time in seconds the DMM waits between measurement cycles. The driver sets NIDMM_ATTR_SAMPLE_INTERVAL to this value. Specify a sample interval to add settling time between measurement cycles or to decrease the measurement rate. **Sample\_Interval** only applies when the **Sample\_Trigger** is set to INTERVAL.
+On the NI 4060, the **Sample\_Interval** value is used as the settling time. When sample interval is set to 0, the DMM does not settle between measurement cycles. The NI 4065 and NI 4070/4071/4072 use the value specified in **Sample\_Interval** as additional delay. The default value (-1) ensures that the DMM settles for a recommended time. This is the same as using an Immediate trigger.|
 
 **Note**  This attribute is not used on the NI 4080/4081/4082 and the NI 4050
 
@@ -132,8 +132,9 @@ Configures the DMM for waveform acquisitions. This feature is supported on the N
 | :- | :- | :- |
 |NIDMM\_VAL\_WAVEFORM\_CURRENT|1004|Current Waveform|
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Range|ViReal64|<p>Specifies the expected maximum amplitude of the input signal and sets the **Range** for the **Measurement\_Function**. NI-DMM sets [NIDMM_ATTR_RANGE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
 'caNIDMM_ATTR_RANGE.html'\)) to this value. **Range** values are coerced up to the closest input **Range**. The default is 10.0. </p><p>For valid ranges refer to the topics in Devices.</p><p>Auto-ranging is not supported during waveform acquisitions.</p>|
 |Rate|ViReal64|<p>Specifies the **Rate** of the acquisition in samples per second. NI-DMM sets [NIDMM_ATTR_WAVEFORM_RATE](javascript:LaunchMergedHelp\('dmm.chm', 'dmmcref.chm', 
