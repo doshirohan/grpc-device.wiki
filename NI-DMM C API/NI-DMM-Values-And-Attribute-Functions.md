@@ -58,8 +58,7 @@ Returns the DMM **Aperture\_Time** and **Aperture\_Time\_Units**.
 | :- | :- | :- |
 |NIDMM\_VAL\_POWER\_LINE\_CYCLES|1|Powerline Cycles|
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
