@@ -171,8 +171,9 @@ Configures the thermocouple type and reference junction type for a chosen thermo
 |NIDMM\_VAL\_TEMP\_TC\_S|Thermocouple type S|
 |NIDMM\_VAL\_TEMP\_TC\_T|Thermocouple type T|
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |Reference\_Junction\_Type|ViInt32|Specifies the type of reference junction to be used in the reference junction compensation of a thermocouple measurement. NI-DMM uses this value to set the Reference Junction Type property. The only supported value is NIDMM\_VAL\_TEMP\_REF\_JUNC\_FIXED. |
 ## **Return Value**
 
@@ -219,8 +220,9 @@ Configures the RTD Type and RTD Resistance parameters for an RTD.
 |NIDMM\_VAL\_TEMP\_RTD\_PT3928 |ITS-90 |Platinum |.003928|100 Ω|A = 3.9888 × 10–3 <br>B = –5.915×10–7 <br>C = –3.85 ×10–12|The definition of temperature|
 |\*No standard. Check the TCR. |||||||
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |RTD\_Resistance|ViReal64|Specifies the RTD resistance in ohms at 0 °C. NI-DMM uses this value to set the RTD Resistance property. The default is 100 (Ω). |
 ## **Return Value**
 
@@ -305,23 +307,20 @@ Configures the DMM for **Auto\_Zero\_Mode**. When **Auto\_Zero\_Mode** is ON, th
 
 **Note**  The NI 4065 does *not* support this setting.
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |NIDMM\_VAL\_AUTO\_ZERO\_ON|` `1|The DMM internally disconnects the input signal following each measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading. |
 
 **Note**  For NI 4065 devices, **Auto\_Zero\_Mode** is always ON. **Auto\_Zero\_Mode** is an integral part of the signal measurement phase and adds no extra time to the overall measurement.
 
-||||
+|*Input*|||
 | :- | :- | :- |
+|Name|Type|Description|
 |NIDMM\_VAL\_AUTO\_ZERO\_ONCE|` `2|The DMM internally disconnects the input signal following the first measurement and takes a zero reading. It then subtracts the zero reading from the preceding reading and each measurement that follows. |
 
 **Note**  The NI 4060/4065 does *not* support this setting.
 
-||||
-| :- | :- | :- |
-
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -346,8 +345,6 @@ For the NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate 
 |NIDMM\_VAL\_ADC\_CALIBRATION\_OFF|` `0|The DMM does not compensate for changes to the gain.|
 |NIDMM\_VAL\_ADC\_CALIBRATION\_ON|` `1|The DMM measures an internal reference to calculate the correct gain for the measurement.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -371,8 +368,6 @@ For NI 4080/4081/4082 and NI 4070/4071/4072, allows the DMM to compensate for 
 |NIDMM\_VAL\_OFFSET\_COMP\_OHMS\_OFF (default)|0|Off disables **Offset\_Comp\_Ohms**.|
 |NIDMM\_VAL\_OFFSET\_COMP\_OHMS\_ON|1|On enables **Offset\_Comp\_Ohms**.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -418,8 +413,6 @@ For the NI 4080/4081/4082 and the NI 4070/4071/4072 only, specifies the expect
 |NIDMM\_VAL\_AUTO\_RANGE\_ON (default)|-1.0|Configures the DMM to take an Auto Range measurement to calculate the voltage range before each frequency or period measurement.|
 |NIDMM\_VAL\_AUTO\_RANGE\_OFF|-2.0|Disables Auto Ranging. The driver sets the voltage range to the last calculated voltage range.|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -462,8 +455,6 @@ The NI 4050 and NI 4060 are not supported. Configures the **Current\_Source** 
 |NIDMM\_VAL\_100\_MICROAMP|100 µA|NI 4080/4081/4082, NI 4070/4071/4072, and NI 4065|
 |NIDMM\_VAL\_1\_MILLIAMP (default)|1 mA|NI 4080/4081/4082, NI 4070/4071/4072, and NI 4065|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
@@ -488,8 +479,6 @@ For the NI 4080/4081/4082 and the NI 4070/4071/4072, configures instrument cou
 |NIDMM\_VAL\_WAVEFORM\_COUPLING\_AC|0|AC coupling|
 |NIDMM\_VAL\_WAVEFORM\_COUPLING\_DC (default)|1|DC coupling|
 
-||||
-| :- | :- | :- |
 ## **Return Value**
 
 |Name|Type|Description|
