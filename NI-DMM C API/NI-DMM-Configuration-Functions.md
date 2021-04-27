@@ -105,8 +105,7 @@ For continuous acquisitions, set NIDMM_ATTR_TRIGGER_COUNT or NIDMM_ATTR_SAMPLE_C
 **Note**  This attribute is not used on the NI 4080/4081/4082 and the NI 4050
 
 
-||||
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
