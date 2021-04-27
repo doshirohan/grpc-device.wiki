@@ -264,6 +264,7 @@ Returns the calibration **Count** for the specified type of calibration.
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
+| :- | :- | :- |
 |NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
 ||0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
@@ -294,6 +295,7 @@ Returns the date and time of the last calibration performed.
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
+| :- | :- | :- |
 |NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
 ||0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
@@ -351,6 +353,7 @@ Returns the **Temperature** during the last calibration procedure.
 |Instrument\_Handle|ViSession|Identifies a particular instrument session. You obtain the **Instrument\_Handle** parameter from niDMM_init or niDMM_InitWithOptions. The default is None. |
 |Cal\_Type|ViInt32|Specifies the type of calibration performed (external or self-calibration). |
 
+| :- | :- | :- |
 |NIDMM\_VAL\_INTERNAL\_AREA (default) **Note**  The NI 4065 does not support self-calibration|||
 ||0|Self-Calibration|
 |NIDMM\_VAL\_EXTERNAL\_AREA|1|External Calibration|
