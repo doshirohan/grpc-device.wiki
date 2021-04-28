@@ -73,7 +73,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    from nidevice import niscope_grpc
    from grpclib.client import Channel
    ```
-6. In order to run a few examples, you might have to install matplotlib.
+6.  Install matplotlib if required.
    
    PIP
    ```
