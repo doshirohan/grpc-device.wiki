@@ -199,3 +199,6 @@
   - [niDMM\_ATTR_WAVEFORM_RATE](NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTR_WAVEFORM_RATE)
 - [Obsolete Attributes](NI-DMM-Obsolete-Attributes)        
   - [niDMM\_GetDigitsOfPrecision](NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision)
+- Not supported Attributes
+  - [niDMM\_ATTR_CURRENT_SOURCE](NI-DMM-Configuration-Attributes#NIDMM_ATTR_CURRENT_SOURCE)
+  - [niDMM\_ATTR_INPUT_RESISTANCE](NI-DMM-Configuration-Attributes#NIDMM_ATTR_INPUT_RESISTANCE)
