@@ -73,10 +73,19 @@ The information in the remainder of this document applies to creating a gRPC cli
    from nidevice import niscope_grpc
    from grpclib.client import Channel
    ```
+6. In order to run a few examples, you might have to install matplotlib.
+   PIP
+   ```
+   > pip install matplotlib
+   ```
+   Anaconda
+   ```
+   > conda install matplotlib
+   ```
 
-6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
+7. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
 
-7. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
+8. Write API specific calls to get data from your device. Refer to examples [here](https://github.com/ni/grpc-device/tree/main/examples).
 
 # Converting C API Calls to gRPC
 The gRPC API is based on the C APIs for each supported driver. See [Driver Documentation](https://github.com/ni/grpc-device/wiki/Driver-Documentation) for finding the right documentation for you. Applications developed against the C APIs can be converted to use the gRPC API
