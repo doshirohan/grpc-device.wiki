@@ -330,7 +330,7 @@ For the NI 4082 and NI 4072 only, represents the active part (resistance) of th
 
 
 # **NIDMM\_ATTR\_CURRENT\_SOURCE**
-This attribute is currently not supported for gRPC, instead, you can pass the values specified alongside directly.
+
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Coercion**|**High-Level Function**|
