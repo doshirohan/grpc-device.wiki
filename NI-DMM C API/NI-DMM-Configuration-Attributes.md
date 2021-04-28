@@ -396,6 +396,7 @@ For the NI 4070/4071/4072, specifies the maximum amplitude of the input signal 
 
 
 # **NIDMM\_ATTR\_INPUT\_RESISTANCE**
+This attribute is currently not supported for gRPC, instead, you can pass the values specified alongside directly.
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Coercion**|**High-Level Function**|
