@@ -74,6 +74,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    from grpclib.client import Channel
    ```
 6. In order to run a few examples, you might have to install matplotlib.
+   
    PIP
    ```
    > pip install matplotlib
