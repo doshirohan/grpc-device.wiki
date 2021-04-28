@@ -343,11 +343,13 @@ Specifies the current source provided during diode measurements.
 
 ### **Defined Values**
 
-|NIDMM\_VAL\_1\_MICROAMP|1 µA|NI 4080/4081/4082 and NI 4070/4071/4072 only|
-| :- | :- | :- |
-|NIDMM\_VAL\_10\_MICROAMP|10 µA|NI 4080/4081/4082 and NI 4070/4071/4072 only|
-|NIDMM\_VAL\_100\_MICROAMP|100 µA|NI 4080/4081/4082, NI 4070/4071/4072, and NI 4065|
-|NIDMM\_VAL\_1\_MILLIAMP (default)|1 mA|NI 4080/4081/4082, NI 4070/4071/4072, and NI 4065|
+|NIDMM\_VAL\_1\_MICROAMP|1 µA|NI 4080/4081/4082 and NI 4070/4071/4072 only|0.000001|
+| :- | :- | :- | :- |
+|NIDMM\_VAL\_10\_MICROAMP|10 µA|NI 4080/4081/4082 and NI 4070/4071/4072 only|0.00001|
+|NIDMM\_VAL\_100\_MICROAMP|100 µA|NI 4080/4081/4082, NI 4070/4071/4072, and NI 4065|0.0001|
+|NIDMM\_VAL\_1\_MILLIAMP (default)|1 mA|NI 4080/4081/4082, NI 4070/4071/4072, and NI 4065|0.001|
+
+**Note**  These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
 # **NIDMM\_ATTR\_DC\_NOISE\_REJECTION**
 ## **Specific Attribute**
