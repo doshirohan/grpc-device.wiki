@@ -73,7 +73,7 @@ The information in the remainder of this document applies to creating a gRPC cli
    from nidevice import niscope_grpc
    from grpclib.client import Channel
    ```
-   **Note**  Install matplotlib if required.
+   **Note** Install and import other libraries like matplotlib as required.
 
 6. Create a secure or insecure channel based on the server's security configuration. Refer to [this](https://github.com/ni/grpc-device/wiki/Server-SSL-TLS-Support#configuring-the-client-python-example) wiki page for details.
 
