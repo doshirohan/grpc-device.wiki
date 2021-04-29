@@ -154,7 +154,7 @@ Supported Devices: NI PXI-4022
 | :- | :- | :- |
 |Name|Type|Description|
 |resourceName|ViString|Contains the Resource_Name of the device to initialize. The Resource_Name is assigned in Measurement & Automation Explorer (MAX). Refer to Related Documentation for the NI Digital Multimeters Getting Started Guide for more information about configuring and testing the DMM in MAX. Refer **Valid Syntax** below.|
-|configuration|ViInt32|Configuration specifies the operating mode of the Guard and Current Amplifier module. The driver by default sets the module to operate as a guard output.
+|configuration|ViInt32|**Configurations** (below) specifies the operating mode of the Guard and Current Amplifier module. The driver by default sets the module to operate as a guard output.
 
 ## Valid Syntax
 - NI-DAQmx name
