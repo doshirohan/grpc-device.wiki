@@ -16,7 +16,6 @@
   - [**niDMM\_ClearInterchangeWarnings**](#niDMM_ClearInterchangeWarnings)
   - [**niDMM\_ResetInterchangeCheck**](#niDMM_ResetInterchangeCheck)
   - [**niDMM\_GetNextCoercionRecord**](#niDMM_GetNextCoercionRecord)
-  - [**niDMM\_4022Control**](#niDMM_4022Control)
 # **niDMM\_reset**
 ViStatus = niDMM\_reset(ViSession Instrument\_Handle)
 ## **Purpose**
@@ -378,41 +377,3 @@ If you set NIDMM_ATTR_RECORD_COERCIONS, NI-DMM keeps a list of all coercions it 
 |Name|Type|Description|
 | :- | :- | :- |
 |Status|ViStatus|Reports the **Status** of this operation. To obtain a text description of the status code, call niDMM_GetErrorMessage. To obtain additional information concerning the error condition, use niDMM_GetError.|
-
-# **niDMM_4022Control**
-ViStatus = niDMM_4022Control(ViString  resourceName, ViInt32 configuration)
-## **Purpose**
-Configures the NI 4022 Guard and Current Amplifier module.
-Supported Devices: NI PXI-4022
-
-## **Parameters**
-
-|*Input*|||
-| :- | :- | :- |
-|Name|Type|Description|
-|resourceName|ViString|Contains the Resource_Name of the device to initialize. The Resource_Name is assigned in Measurement & Automation Explorer (MAX). Refer to Related Documentation for the NI Digital Multimeters Getting Started Guide for more information about configuring and testing the DMM in MAX. Refer **Valid Syntax** below.|
-|configuration|ViInt32|Configuration specifies the operating mode of the Guard and Current Amplifier module. The driver by default sets the module to operate as a guard output.
-
-## Valid Syntax
-- NI-DAQmx name
-- DAQ::NI-DAQmx name[::INSTR]
-- DAQ::Traditional NI-DAQ device number[::INSTR]
-- IVI logical name
-
-**Caution**  All IVI names for the Resource_Name, such as logical names or virtual names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must make sure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters in the name.
-
-## Configurations
-
-|Operating Mode|Behavior|
-| :- | :- |
-|NIDMM_4022_CONFIG_GUARD| Enables the internal amplifier to be a unity gain buffer for performing 6-wire guarded measurements.|
-|NIDMM_4022_CONFIG_CURRENT_100_NANOAMP| Enables the low current amplifier and applies a gain of 1E8 V/A.|
-|NIDMM_4022_CONFIG_CURRENT_10_MICROAMP| Enables the low current amplifier and applies a gain of 1E6 V/A.|
-|NIDMM_4022_CONFIG_CURRENT_1_MILLIAMP| Enables the low current amplifier and applies a gain of 1E4 V/A.|
-|NIDMM_4022_CONFIG_DISCONNECT_AGND| When one of the current amplification ranges is selected, the +INPUT of the amplifier is tied to analog ground. This is the default case. This default configuration can be overridden by selecting this option to disconnect the +INPUT, and allow the user to provide an external reference. Calling one of the current amplification ranges after calling this VI will reconnect the +INPUT to analog ground.|
-
-## **Return Value**
-
-|Name|Type|Description|
-| :- | :- | :- |
-|Status|ViStatus|Reports the Status of this operation. To obtain a text description of the status code, call niDMM_GetErrorMessage. To obtain additional information concerning the error condition, use niDMM_GetError.|
