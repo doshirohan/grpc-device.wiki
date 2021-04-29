@@ -7,6 +7,7 @@
   - [niDMM\_ConfigureMeasurementAbsolute](NI-DMM-Configuration-Functions#niDMM_ConfigureMeasurementAbsolute)
   - [niDMM\_ConfigureMultiPoint](NI-DMM-Configuration-Functions#niDMM_ConfigureMultiPoint)
   - [niDMM\_ConfigureWaveformAcquisition](NI-DMM-Configuration-Functions#niDMM_ConfigureWaveformAcquisition)
+  - [niDMM\_4022Control](NI-DMM-Configuration-Functions#niDMM_4022Control)
 - [Measurement Functions](NI-DMM-Measurement-Functions)
   - [niDMM\_ConfigureCableCompType](NI-DMM-Measurement-Functions#niDMM_ConfigureCableCompType)
   - [niDMM\_ConfigureOpenCableCompValues](NI-DMM-Measurement-Functions#niDMM_ConfigureOpenCableCompValues)
