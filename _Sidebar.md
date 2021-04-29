@@ -490,7 +490,7 @@
             <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureMeasurementAbsolute">niDMM_ConfigureMeasurementAbsolute</a></li>
             <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureMultiPoint">niDMM_ConfigureMultiPoint</a></li>
             <li><a href="NI-DMM-Configuration-Functions#niDMM_ConfigureWaveformAcquisition">niDMM_ConfigureWaveformAcquisition</a></li>
-            <li><a href="NI-DMM-Utility-Functions#niDMM_4022Control">niDMM_4022Control</a></li>
+            <li><a href="NI-DMM-Configuration-Functions#niDMM_4022Control">niDMM_4022Control</a></li>
           </ul>
         </details>
         <details>
