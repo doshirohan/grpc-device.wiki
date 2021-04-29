@@ -1,8 +1,8 @@
 # Obsolete Functions
-  These functions are obsolete and are no longer encouraged to use.
+  These functions are obsolete. NI recommends no longer using them.
   - [**niDMM\_error\_message**](#[OBSOLETE]niDMM_error_message)
 
-**Note** niDMM_GetErrorMessage is the supported function replacing the above function.
+**Note** Use niDMM_GetErrorMessage to replace niDMM_error_message.
 
 # **niDMM\_error\_message**
 ViStatus = niDMM\_error\_message(ViSession Instrument\_Handle, ViStatus Error\_Code, ViChar Error\_Message[])
