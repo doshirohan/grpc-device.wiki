@@ -20,7 +20,7 @@ Additional benefits of this client/server architecture are:
 ## Supported NI drivers
 
 |NI Driver|Minimum Version Tested (Windows)|Minimum Version Tested (Linux)|Minimum Version Tested (Linux RT)|
-| :- | :- |
+| :- | :- | :- | :- |
 | NI-DCPOWER | 20.6 |||
 | NI-DMM | 20.0.0 |||
 | NI-SCOPE | 20.7 |||
