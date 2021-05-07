@@ -1,16 +1,16 @@
 # Clocking Attributes
-  - [**NISCOPE\_ATTR\_INPUT\_CLOCK\_SOURCE**](#NISCOPE_ATTR_INPUT_CLOCK_SOURCE)
-  - [**NISCOPE\_ATTR\_REF\_CLK\_RATE**](#NISCOPE_ATTR_REF_CLK_RATE)
-  - [**NISCOPE\_ATTR\_OUTPUT\_CLOCK\_SOURCE**](#NISCOPE_ATTR_OUTPUT_CLOCK_SOURCE)
-  - [**NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_SRC**](#NISCOPE_ATTR_SAMP_CLK_TIMEBASE_SRC)
-  - [**NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_RATE**](#NISCOPE_ATTR_SAMP_CLK_TIMEBASE_RATE)
-  - [**NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_DIV**](#NISCOPE_ATTR_SAMP_CLK_TIMEBASE_DIV)
-  - [**NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_MULT**](#NISCOPE_ATTR_SAMP_CLK_TIMEBASE_MULT)
-  - [**NISCOPE\_ATTR\_EXPORTED\_SAMPLE\_CLOCK\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_EXPORTED_SAMPLE_CLOCK_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_CLOCK\_SYNC\_PULSE\_SOURCE**](#NISCOPE_ATTR_CLOCK_SYNC_PULSE_SOURCE)
-  - [**NISCOPE\_ATTR\_PLL\_LOCK\_STATUS**](#NISCOPE_ATTR_PLL_LOCK_STATUS)
-  - [**NISCOPE\_ATTR\_OSCILLATOR\_PHASE\_DAC\_VALUE**](#NISCOPE_ATTR_OSCILLATOR_PHASE_DAC_VALUE)
-# **NISCOPE\_ATTR\_INPUT\_CLOCK\_SOURCE**
+  - [**NISCOPE\_ATTRIBUTE\_INPUT\_CLOCK\_SOURCE**](#NISCOPE_ATTRIBUTE_INPUT_CLOCK_SOURCE)
+  - [**NISCOPE\_ATTRIBUTE\_REF\_CLK\_RATE**](#NISCOPE_ATTRIBUTE_REF_CLK_RATE)
+  - [**NISCOPE\_ATTRIBUTE\_OUTPUT\_CLOCK\_SOURCE**](#NISCOPE_ATTRIBUTE_OUTPUT_CLOCK_SOURCE)
+  - [**NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_SRC**](#NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_SRC)
+  - [**NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_RATE**](#NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_RATE)
+  - [**NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_DIV**](#NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_DIV)
+  - [**NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_MULT**](#NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_MULT)
+  - [**NISCOPE\_ATTRIBUTE\_EXPORTED\_SAMPLE\_CLOCK\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_EXPORTED_SAMPLE_CLOCK_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_CLOCK\_SYNC\_PULSE\_SOURCE**](#NISCOPE_ATTRIBUTE_CLOCK_SYNC_PULSE_SOURCE)
+  - [**NISCOPE\_ATTRIBUTE\_PLL\_LOCK\_STATUS**](#NISCOPE_ATTRIBUTE_PLL_LOCK_STATUS)
+  - [**NISCOPE\_ATTRIBUTE\_OSCILLATOR\_PHASE\_DAC\_VALUE**](#NISCOPE_ATTRIBUTE_OSCILLATOR_PHASE_DAC_VALUE)
+# **NISCOPE\_ATTRIBUTE\_INPUT\_CLOCK\_SOURCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -32,18 +32,18 @@ Specifies the input source for the PLL reference clock.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_REF\_CLK\_RATE**
+# **NISCOPE\_ATTRIBUTE\_REF\_CLK\_RATE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|None|
 ## **Description**
-If NISCOPE_ATTR_INPUT_CLOCK_SOURCE is an external source, this attribute specifies the frequency of the input, or reference clock, to which the internal sample clock timebase is synchronized. The frequency is in hertz.
+If NISCOPE_ATTRIBUTE_INPUT_CLOCK_SOURCE is an external source, this attribute specifies the frequency of the input, or reference clock, to which the internal sample clock timebase is synchronized. The frequency is in hertz.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_OUTPUT\_CLOCK\_SOURCE**
+# **NISCOPE\_ATTRIBUTE\_OUTPUT\_CLOCK\_SOURCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -69,14 +69,14 @@ NISCOPE\_VAL\_CLK\_OUT
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_SRC**
+# **NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_SRC**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViString|R/W|N/A|None|None|
 ## **Description**
-Specifies the source of the sample clock timebase, which is the timebase used to control waveform sampling. The actual sample rate may be the timebase itself or a divided version of the timebase, depending on the NISCOPE_ATTR_MIN_SAMPLE_RATE attribute (for internal sources) or the NISCOPE_ATTR_SAMP_CLK_TIMEBASE_DIV and NISCOPE_ATTR_SAMP_CLK_TIMEBASE_MULT attributes (for external sources).
+Specifies the source of the sample clock timebase, which is the timebase used to control waveform sampling. The actual sample rate may be the timebase itself or a divided version of the timebase, depending on the NISCOPE_ATTRIBUTE_MIN_SAMPLE_RATE attribute (for internal sources) or the NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_DIV and NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_MULT attributes (for external sources).
 ### **Defined Values**
 NISCOPE\_VAL\_CLK\_IN 
 
@@ -92,42 +92,42 @@ VAL\_ONBOARD\_CONFIGURABLE\_RATE\_CLK
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_RATE**
+# **NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_RATE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|None|
 ## **Description**
-Specifies, in hertz, the frequency of the external clock used as the timebase source if NISCOPE_ATTR_SAMP_CLK_TIMEBASE_SRC is an external source or, if the timebase source is the internal clock for oscilloscopes that support multiple onboard clock rates, of the internal clock.
+Specifies, in hertz, the frequency of the external clock used as the timebase source if NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_SRC is an external source or, if the timebase source is the internal clock for oscilloscopes that support multiple onboard clock rates, of the internal clock.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_DIV**
+# **NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_DIV**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-If NISCOPE_ATTR_SAMP_CLK_TIMEBASE_SRC is an external source, specifies the ratio between the sample clock timebase rate and the actual sample rate, which can be slower.
+If NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_SRC is an external source, specifies the ratio between the sample clock timebase rate and the actual sample rate, which can be slower.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SAMP\_CLK\_TIMEBASE\_MULT**
+# **NISCOPE\_ATTRIBUTE\_SAMP\_CLK\_TIMEBASE\_MULT**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-If NISCOPE_ATTR_SAMP_CLK_TIMEBASE_SRC is an external source, this attribute specifies the ratio between the NISCOPE_ATTR_SAMP_CLK_TIMEBASE_RATE and the actual sample rate, which can be higher. This property can be used in conjunction with the NISCOPE_ATTR_SAMP_CLK_TIMEBASE_DIV attribute. 
+If NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_SRC is an external source, this attribute specifies the ratio between the NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_RATE and the actual sample rate, which can be higher. This property can be used in conjunction with the NISCOPE_ATTRIBUTE_SAMP_CLK_TIMEBASE_DIV attribute. 
 
 Some devices use multiple ADCs to sample the same channel at an effective sample rate that is greater than the specified clock rate. When providing an external sample clock use this property to indicate when you want a higher sample rate. Valid values for this attribute vary by device and current configuration.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_EXPORTED\_SAMPLE\_CLOCK\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_EXPORTED\_SAMPLE\_CLOCK\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -157,7 +157,7 @@ Exports the sample clock to the specified terminal.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_CLOCK\_SYNC\_PULSE\_SOURCE**
+# **NISCOPE\_ATTRIBUTE\_CLOCK\_SYNC\_PULSE\_SOURCE**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -192,7 +192,7 @@ NISCOPE\_VAL\_PFI\_2
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_PLL\_LOCK\_STATUS**
+# **NISCOPE\_ATTRIBUTE\_PLL\_LOCK\_STATUS**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -209,7 +209,7 @@ VI\_FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_OSCILLATOR\_PHASE\_DAC\_VALUE**
+# **NISCOPE\_ATTRIBUTE\_OSCILLATOR\_PHASE\_DAC\_VALUE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
