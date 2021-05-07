@@ -1,29 +1,29 @@
 # Advanced Attributes
-  - [**NIDCPOWER\_ATTR\_SOURCE\_DELAY**](#NIDCPOWER_ATTR_SOURCE_DELAY)
-  - [**NIDCPOWER\_ATTR\_PULSE\_BIAS\_DELAY**](#NIDCPOWER_ATTR_PULSE_BIAS_DELAY)
-  - [**NIDCPOWER\_ATTR\_PULSE\_ON\_TIME**](#NIDCPOWER_ATTR_PULSE_ON_TIME)
-  - [**NIDCPOWER\_ATTR\_PULSE\_OFF\_TIME**](#NIDCPOWER_ATTR_PULSE_OFF_TIME)
-  - [**NIDCPOWER\_ATTR\_OVERRANGING\_ENABLED**](#NIDCPOWER_ATTR_OVERRANGING_ENABLED)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CAPACITANCE**](#NIDCPOWER_ATTR_OUTPUT_CAPACITANCE)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT**](#NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**](#NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT_IS_FINITE)
-  - [**NIDCPOWER\_ATTR\_OVP\_ENABLED**](#NIDCPOWER_ATTR_OVP_ENABLED)
-  - [**NIDCPOWER\_ATTR\_OVP\_LIMIT**](#NIDCPOWER_ATTR_OVP_LIMIT)
-  - [**NIDCPOWER\_ATTR\_COMPLIANCE\_LIMIT\_SYMMETRY**](#NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME**](#NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**](#NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME_ENABLED)
-  - [**NIDCPOWER\_ATTR\_ACTUAL\_POWER\_ALLOCATION**](#NIDCPOWER_ATTR_ACTUAL_POWER_ALLOCATION)
-  - [**NIDCPOWER\_ATTR\_POWER\_ALLOCATION\_MODE**](#NIDCPOWER_ATTR_POWER_ALLOCATION_MODE)
-  - [**NIDCPOWER\_ATTR\_REQUESTED\_POWER\_ALLOCATION**](#NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION)
-  - [**NIDCPOWER\_ATTR\_MERGED\_CHANNELS**](#NIDCPOWER_ATTR_MERGED_CHANNELS)
-# **NIDCPOWER\_ATTR\_SOURCE\_DELAY**
+  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_DELAY**](#NIDCPOWER_ATTRIBUTE_SOURCE_DELAY)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_BIAS\_DELAY**](#NIDCPOWER_ATTRIBUTE_PULSE_BIAS_DELAY)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_ON\_TIME**](#NIDCPOWER_ATTRIBUTE_PULSE_ON_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_OFF\_TIME**](#NIDCPOWER_ATTRIBUTE_PULSE_OFF_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_OVERRANGING\_ENABLED**](#NIDCPOWER_ATTRIBUTE_OVERRANGING_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CAPACITANCE**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CAPACITANCE)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT_IS_FINITE)
+  - [**NIDCPOWER\_ATTRIBUTE\_OVP\_ENABLED**](#NIDCPOWER_ATTRIBUTE_OVP_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_OVP\_LIMIT**](#NIDCPOWER_ATTRIBUTE_OVP_LIMIT)
+  - [**NIDCPOWER\_ATTRIBUTE\_COMPLIANCE\_LIMIT\_SYMMETRY**](#NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_ACTUAL\_POWER\_ALLOCATION**](#NIDCPOWER_ATTRIBUTE_ACTUAL_POWER_ALLOCATION)
+  - [**NIDCPOWER\_ATTRIBUTE\_POWER\_ALLOCATION\_MODE**](#NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE)
+  - [**NIDCPOWER\_ATTRIBUTE\_REQUESTED\_POWER\_ALLOCATION**](#NIDCPOWER_ATTRIBUTE_REQUESTED_POWER_ALLOCATION)
+  - [**NIDCPOWER\_ATTRIBUTE\_MERGED\_CHANNELS**](#NIDCPOWER_ATTRIBUTE_MERGED_CHANNELS)
+# **NIDCPOWER\_ATTRIBUTE\_SOURCE\_DELAY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150051|ViReal64|R/W|Channel|Yes|None|
 ## **Description**
-Determines when, in seconds, the device generates the Source Complete event, potentially starting a measurement if the NIDCPOWER_ATTR_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.
+Determines when, in seconds, the device generates the Source Complete event, potentially starting a measurement if the NIDCPOWER_ATTRIBUTE_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.
 
 Refer to the Single Point Source Mode and Sequence Source Mode topics for more information.
 
@@ -36,7 +36,7 @@ Refer to the Single Point Source Mode and Sequence Source Mode topics for more i
 **Related Topics:**
 
 Settling Time
-# **NIDCPOWER\_ATTR\_PULSE\_BIAS\_DELAY**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_BIAS\_DELAY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -50,7 +50,7 @@ Determines when, in seconds, the device generates the Pulse Complete event after
 **Valid Values**: 0 to 167 seconds
 
 **Default Value**: 16.67 milliseconds
-# **NIDCPOWER\_ATTR\_PULSE\_ON\_TIME**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_ON\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -64,7 +64,7 @@ Determines the length, in seconds, of the on phase of a pulse.
 **Valid Values**: For the PXIe-4139 (40 W), 10 microseconds to 167 seconds. For all other supported devices, 50 microseconds to 167 microseconds.
 
 **Default Value**: 34 milliseconds
-# **NIDCPOWER\_ATTR\_PULSE\_OFF\_TIME**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_OFF\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -78,7 +78,7 @@ Determines the length, in seconds, of the off phase of a pulse.
 **Valid Values**: 50 microseconds to 167 seconds
 
 **Default Value**: 34 milliseconds
-# **NIDCPOWER\_ATTR\_OVERRANGING\_ENABLED**
+# **NIDCPOWER\_ATTRIBUTE\_OVERRANGING\_ENABLED**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -102,7 +102,7 @@ Refer to the Ranges topic for more information about overranging.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_OUTPUT\_CAPACITANCE**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CAPACITANCE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -124,7 +124,7 @@ Refer to the NI PXI-4130 Output Capacitance Selection topic in the *NI DC Power 
 **Related Topics:**
 Output Capacitance
 
-# **NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -135,7 +135,7 @@ Specifies the number of times a sequence is run after initiation.
 
 Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs Help* for more information about the sequence loop count.
 
-**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices. When the NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT_IS_FINITE attribute is set to VI\_FALSE, the NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT attribute is ignored
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices. When the NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT_IS_FINITE attribute is set to VI\_FALSE, the NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT attribute is ignored
 
 **Valid Range**: For the PXIe-4147 and PXIe-4162/4163, 1 to 10000. For all other supported instruments, 1 to 134217727.
 
@@ -145,7 +145,7 @@ Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs He
 
 **Related Topics:**
 
-# **NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -156,14 +156,14 @@ Specifies whether a sequence should repeat indefinitely.
 
 Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs Help* for more information about infinite sequencing.
 
-**Note**  This attribute is not supported by all devices. When the NIDCPOWER\_ATTR\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE attribute is set to VI\_FALSE, the NIDCPOWER_ATTR_SEQUENCE_LOOP_COUNT attribute is ignored
+**Note**  This attribute is not supported by all devices. When the NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE attribute is set to VI\_FALSE, the NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT attribute is ignored
 
 **Default Value**: VI\_TRUE
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_OVP\_ENABLED**
+# **NIDCPOWER\_ATTRIBUTE\_OVP\_ENABLED**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -195,7 +195,7 @@ PXIe-4135 Protection
 NI PXIe-4136/4137 Protection
 
 NI PXIe-4154 Protection
-# **NIDCPOWER\_ATTR\_OVP\_LIMIT**
+# **NIDCPOWER\_ATTRIBUTE\_OVP\_LIMIT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -219,7 +219,7 @@ Refer to Supported Attributes by Device for the default value by device.
 PXIe-4135 Protection
 
 NI PXIe-4136/4137 Protection
-# **NIDCPOWER\_ATTR\_COMPLIANCE\_LIMIT\_SYMMETRY**
+# **NIDCPOWER\_ATTRIBUTE\_COMPLIANCE\_LIMIT\_SYMMETRY**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -253,7 +253,7 @@ Ranges
 Changing Ranges
 
 Overranging
-# **NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -266,9 +266,9 @@ You can specify this attribute as one of the **attributeIDs** when calling the n
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
-This attribute is applicable only if the NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME_ENABLED attribute is set to VI\_TRUE. This attribute does not apply to the last step of the last iteration of a sequence.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME_ENABLED attribute is set to VI\_TRUE. This attribute does not apply to the last step of the last iteration of a sequence.
 
-**Note**You can set values for the NIDCPOWER_ATTR_SOURCE_DELAY and Measure attributes in conjunction with this attribute. Values for NIDCPOWER\_ATTR\_SOURCE\_DELAY may conflict with the value of this attribute; Measure attributes may conflict with the value of this attribute only if the NIDCPOWER_ATTR_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE
+**Note**You can set values for the NIDCPOWER_ATTRIBUTE_SOURCE_DELAY and Measure attributes in conjunction with this attribute. Values for NIDCPOWER\_ATTRIBUTE\_SOURCE\_DELAY may conflict with the value of this attribute; Measure attributes may conflict with the value of this attribute only if the NIDCPOWER_ATTRIBUTE_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE
 
 **Valid Values**
 
@@ -297,24 +297,24 @@ Sequence Step Delta Time
 Sequence Source Mode
 
 Advanced Sequencing
-# **NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150199|ViBoolean|R/W|Channel|None|N/A|
 ## **Description**
-Specifies whether the NIDCPOWER_ATTR_SEQUENCE_STEP_DELTA_TIME attribute is enabled (VI\_TRUE) or disabled (VI\_FALSE).
+Specifies whether the NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME attribute is enabled (VI\_TRUE) or disabled (VI\_FALSE).
 
-When this attribute is set to VI\_TRUE, you can set the NIDCPOWER\_ATTR\_SEQUENCE\_STEP\_DELTA\_TIME attribute to control the time between consecutive steps in the sequence.
+When this attribute is set to VI\_TRUE, you can set the NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME attribute to control the time between consecutive steps in the sequence.
 
 **Note**  This attribute is notsupported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
-This attribute is applicable only if the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE and may be set to VI\_TRUE only if:
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE and may be set to VI\_TRUE only if:
 
-- The NIDCPOWER_ATTR_SOURCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE;
-- The NIDCPOWER_ATTR_SEQUENCE_ADVANCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE; and
-- The NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_VOLTAGE or NIDCPOWER\_VAL\_DC\_CURRENT.
+- The NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE;
+- The NIDCPOWER_ATTRIBUTE_SEQUENCE_ADVANCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE; and
+- The NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_VOLTAGE or NIDCPOWER\_VAL\_DC\_CURRENT.
 
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
@@ -325,23 +325,23 @@ Sequence Step Delta Time
 Sequence Source Mode
 
 Advanced Sequencing
-# **NIDCPOWER\_ATTR\_ACTUAL\_POWER\_ALLOCATION**
+# **NIDCPOWER\_ATTRIBUTE\_ACTUAL\_POWER\_ALLOCATION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150205|ViReal64|RO|Channel|None|N/A|
 ## **Description**
-Returns the power, in watts, the device is sourcing on the active channels if the NIDCPOWER_ATTR_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC or NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
+Returns the power, in watts, the device is sourcing on the active channels if the NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC or NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
 **Valid Values**: [0, device per-channel maximum power]
 
-**Note**  This attribute returns 1 when the NIDCPOWER_ATTR_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED
+**Note**  This attribute returns 1 when the NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED
 
 **Default Value**: Refer to Supported Attributes by Device for the default value by device.
-# **NIDCPOWER\_ATTR\_POWER\_ALLOCATION\_MODE**
+# **NIDCPOWER\_ATTRIBUTE\_POWER\_ALLOCATION\_MODE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -361,10 +361,10 @@ When this attribute does not configure NIDCPower to perform a sourcing power ch
 |NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED (1058)|The device attempts to source, on each active channel, the power that the present source configuration requires; NIDCPower does not perform a sourcing power check. If the required power is greater than the maximum sourcing power, the device attempts to source the required amount and may shut down to prevent damage.|
 | :- | :- |
 |NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC (1059)|The device attempts to source, on each active channel, the power that the present source configuration requires; NIDCPower performs a sourcing power check. If the required power is greater than the maximum sourcing power, the device does not exceed the maximum power, and NIDCPower returns an error.|
-|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL (1060)|The device attempts to source, on each active channel, the power you request with the NIDCPOWER_ATTR_REQUESTED_POWER_ALLOCATION attribute; NIDCPower performs a sourcing power check. If the requested power is either less than the required power for the present source configuration or greater than the maximum sourcing power, the device does not exceed the requested or allowed power, respectively, and NIDCPower returns an error
+|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL (1060)|The device attempts to source, on each active channel, the power you request with the NIDCPOWER_ATTRIBUTE_REQUESTED_POWER_ALLOCATION attribute; NIDCPower performs a sourcing power check. If the requested power is either less than the required power for the present source configuration or greater than the maximum sourcing power, the device does not exceed the requested or allowed power, respectively, and NIDCPower returns an error
 
 **Default Value**: Refer to Supported Attributes by Device for the default value by device.
-# **NIDCPOWER\_ATTR\_REQUESTED\_POWER\_ALLOCATION**
+# **NIDCPOWER\_ATTRIBUTE\_REQUESTED\_POWER\_ALLOCATION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -373,7 +373,7 @@ When this attribute does not configure NIDCPower to perform a sourcing power ch
 ## **Description**
 Specifies the power, in watts, to request the device to source from each active channel.
 
-This attribute defines the power to source from the device only if the NIDCPOWER_ATTR_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
+This attribute defines the power to source from the device only if the NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
 
 The power you request with this attribute may be incompatible with the power a given source configuration requires or the power the device can provide:
 
@@ -388,7 +388,7 @@ The power you request with this attribute may be incompatible with the power a g
 **Valid Values**: [0, device per-channel maximum power]
 
 **Default Value**: Refer to Supported Attributes by Device for the default value by device.
-# **NIDCPOWER\_ATTR\_MERGED\_CHANNELS**
+# **NIDCPOWER\_ATTRIBUTE\_MERGED\_CHANNELS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
