@@ -1,13 +1,13 @@
 # Current Attributes
-  - [**NIDCPOWER\_ATTR\_CURRENT\_LEVEL**](#NIDCPOWER_ATTR_CURRENT_LEVEL)
-  - [**NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_RANGE**](#NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE)
-  - [**NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_AUTORANGE**](#NIDCPOWER_ATTR_CURRENT_LEVEL_AUTORANGE)
-  - [**NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT**](#NIDCPOWER_ATTR_VOLTAGE_LIMIT)
-  - [**NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_HIGH**](#NIDCPOWER_ATTR_VOLTAGE_LIMIT_HIGH)
-  - [**NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_LOW**](#NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW)
-  - [**NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_RANGE**](#NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE)
-  - [**NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_AUTORANGE**](#NIDCPOWER_ATTR_VOLTAGE_LIMIT_AUTORANGE)
-# **NIDCPOWER\_ATTR\_CURRENT\_LEVEL**
+  - [**NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL**](#NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL)
+  - [**NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_RANGE**](#NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_AUTORANGE**](#NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_AUTORANGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT**](#NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT)
+  - [**NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_HIGH**](#NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH)
+  - [**NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_LOW**](#NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW)
+  - [**NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_RANGE**](#NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_AUTORANGE**](#NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_AUTORANGE)
+# **NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -16,16 +16,16 @@
 ## **Description**
 Specifies the current level, in amps, that the device attempts to generate on the specified channel(s).
 
-This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
+**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTRIBUTE_OUTPUT_ENABLED attribute for more information about enabling the output channel.
 
-**Valid Values:** The valid values for this attribute are defined by the values to which the NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE attribute is set.
+**Valid Values:** The valid values for this attribute are defined by the values to which the NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE attribute is set.
 
 **Related Topics:**
 
 Constant Current Mode
-# **NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_RANGE**
+# **NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_RANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -34,17 +34,17 @@ Constant Current Mode
 ## **Description**
 Specifies the current level range, in amps, for the specified channel(s).
 
-The range defines the valid value to which the current level can be set. Use the NIDCPOWER_ATTR_CURRENT_LEVEL_AUTORANGE attribute to enable automatic selection of the current level range.
+The range defines the valid value to which the current level can be set. Use the NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_AUTORANGE attribute to enable automatic selection of the current level range.
 
-This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-**Note**  The channel must be enabled for the specified current level range to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
+**Note**  The channel must be enabled for the specified current level range to take effect. Refer to the NIDCPOWER_ATTRIBUTE_OUTPUT_ENABLED attribute for more information about enabling the output channel.
 For valid ranges, refer to the ranges topic for your device in the *NI DC Power Supplies and SMUs Help*.
 
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_AUTORANGE**
+# **NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_AUTORANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -53,11 +53,11 @@ Ranges
 ## **Description**
 Specifies whether NI-DCPower automatically selects the current level range based on the desired current level for the specified channel(s).
 
-If you set this attribute to NIDCPOWER\_VAL\_ON, NI-DCPower ignores any changes you make to the NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE attribute. If you change the NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_AUTORANGE attribute from NIDCPOWER\_VAL\_ON to NIDCPOWER\_VAL\_OFF, NI-DCPower retains the last value the NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_RANGE attribute was set to (or the default value if the attribute was never set) and uses that value as the current level range.
+If you set this attribute to NIDCPOWER\_VAL\_ON, NI-DCPower ignores any changes you make to the NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE attribute. If you change the NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_AUTORANGE attribute from NIDCPOWER\_VAL\_ON to NIDCPOWER\_VAL\_OFF, NI-DCPower retains the last value the NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_RANGE attribute was set to (or the default value if the attribute was never set) and uses that value as the current level range.
 
-Query the NIDCPOWER\_ATTR\_CURRENT\_LEVEL\_RANGE attribute by using the niDCPower_GetAttributeViInt32 function for information about which range NI-DCPower automatically selects.
+Query the NIDCPOWER\_ATTRIBUTE\_CURRENT\_LEVEL\_RANGE attribute by using the niDCPower_GetAttributeViInt32 function for information about which range NI-DCPower automatically selects.
 
-This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
 **Defined Values:**
 
@@ -71,7 +71,7 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT**
+# **NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -82,16 +82,16 @@ Specifies the voltage limit, in volts, that the output cannot exceed when genera
 
 The limit is specified as a positive value, but symmetric positive and negative limits are enforced simultaneously.
 
-This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT and the NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_SYMMETRIC.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT and the NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_SYMMETRIC.
 
-**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
+**Note**  The channel must be enabled for the specified current level to take effect. Refer to the NIDCPOWER_ATTRIBUTE_OUTPUT_ENABLED attribute for more information about enabling the output channel.
 
-**Valid Values:** The valid values for this attribute are defined by the values to which the NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute is set.
+**Valid Values:** The valid values for this attribute are defined by the values to which the NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE attribute is set.
 
 **Related Topics:**
 
 Compliance
-# **NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_HIGH**
+# **NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_HIGH**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -100,20 +100,20 @@ Compliance
 ## **Description**
 Specifies the maximum voltage, in volts, that the output can produce when generating the desired current on the specified channel(s).
 
-This attribute is applicable only if the NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_ASYMMETRIC and the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_ASYMMETRIC and the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-You must also specify NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW to complete the asymmetric range.
+You must also specify NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW to complete the asymmetric range.
 
-**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTRIBUTE_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTRIBUTE_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
 **Note**  Refer to Supported Attributes by Device for information about supported devices.
 
-**Valid Values:** 1% of NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE
+**Valid Values:** 1% of NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE, NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTRIBUTE_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
 | :- | :- |
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
@@ -124,7 +124,7 @@ Ranges
 Changing Ranges
 
 Overranging
-# **NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_LOW**
+# **NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_LOW**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -133,20 +133,20 @@ Overranging
 ## **Description**
 Specifies the minimum voltage, in volts, that the output can produce when generating the desired current on the specified channel(s).
 
-This attribute is applicable only if the NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_ASYMMETRIC and the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY attribute is set to NIDCPOWER\_VAL\_ASYMMETRIC and the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-You must also specify NIDCPOWER_ATTR_VOLTAGE_LIMIT_HIGH to complete the asymmetric range.
+You must also specify NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH to complete the asymmetric range.
 
-**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the NIDCPOWER_ATTRIBUTE_OUTPUT_ENABLED attribute and the NIDCPOWER_ATTRIBUTE_OUTPUT_CONNECTED attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
 **Note**  Refer to Supported Attributes by Device for information about supported devices.
 
-**Valid Values:** -NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE, -1% of NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE
+**Valid Values:** -NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE, -1% of NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTR_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
+**Note**  The limit may be extended beyond the selected limit range if the NIDCPOWER_ATTRIBUTE_OVERRANGING_ENABLED attribute is set to VI\_TRUE.|
 | :- | :- |
 **Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
@@ -157,7 +157,7 @@ Ranges
 Changing Ranges
 
 Overranging
-# **NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_RANGE**
+# **NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_RANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -166,17 +166,17 @@ Overranging
 ## **Description**
 Specifies the voltage limit range, in volts, for the specified channel(s).
 
-The range defines the valid values to which the voltage limit can be set. Use the NIDCPOWER_ATTR_VOLTAGE_LIMIT_AUTORANGE attribute to enable automatic selection of the voltage limit range.
+The range defines the valid values to which the voltage limit can be set. Use the NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_AUTORANGE attribute to enable automatic selection of the voltage limit range.
 
-This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
-**Note**  The channel must be enabled for the specified voltage limit range to take effect. Refer to the NIDCPOWER_ATTR_OUTPUT_ENABLED attribute for more information about enabling the output channel.
+**Note**  The channel must be enabled for the specified voltage limit range to take effect. Refer to the NIDCPOWER_ATTRIBUTE_OUTPUT_ENABLED attribute for more information about enabling the output channel.
 For valid ranges, refer to the Ranges topic for your device in the *NI DC Power Supplies and SMUs Help*.
 
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_AUTORANGE**
+# **NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_AUTORANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -185,11 +185,11 @@ Ranges
 ## **Description**
 Specifies whether NI-DCPower automatically selects the voltage limit range based on the desired voltage limit for the specified channel(s).
 
-If this attribute is set to NIDCPOWER\_VAL\_ON, NI-DCPower ignores any changes you make to the NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute. If you change the NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_AUTORANGE attribute from NIDCPOWER\_VAL\_ON to NIDCPOWER\_VAL\_OFF, NI-DCPower retains the last value the NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_RANGE attribute was set to (or the default value if the attribute was never set) and uses that value as the voltage limit range.
+If this attribute is set to NIDCPOWER\_VAL\_ON, NI-DCPower ignores any changes you make to the NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE attribute. If you change the NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_AUTORANGE attribute from NIDCPOWER\_VAL\_ON to NIDCPOWER\_VAL\_OFF, NI-DCPower retains the last value the NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_RANGE attribute was set to (or the default value if the attribute was never set) and uses that value as the voltage limit range.
 
-Query the NIDCPOWER\_ATTR\_VOLTAGE\_LIMIT\_RANGE attribute by using the niDCPower_GetAttributeViInt32 function to find out which range NI-DCPower automatically selects.
+Query the NIDCPOWER\_ATTRIBUTE\_VOLTAGE\_LIMIT\_RANGE attribute by using the niDCPower_GetAttributeViInt32 function to find out which range NI-DCPower automatically selects.
 
-This attribute is applicable only if the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_CURRENT.
 
 **Defined Values:**
 
