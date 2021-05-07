@@ -20,12 +20,10 @@ Specifies the pulse voltage level, in volts, that the device attempts to generat
 
 This attribute is applicable only if the [NIDCPOWER_ATTR_OUTPUT_FUNCTION] attribute is set to NIDCPOWER\_VAL\_PULSE\_VOLTAGE.
 
-**Note** The channel must be enabled for the specified voltage level to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note** The channel must be enabled for the specified voltage level to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.
 
 
-**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** The valid values for this attribute are defined by the values you specify for the [NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL_RANGE] attribute.
 # **NIDCPOWER\_ATTR\_PULSE\_BIAS\_VOLTAGE\_LEVEL**
 ## **Specific Attribute**
@@ -38,12 +36,10 @@ Specifies the pulse bias voltage level, in volts, that the device attempts to ge
 
 This attribute is applicable only if the [NIDCPOWER_ATTR_OUTPUT_FUNCTION] attribute is set to NIDCPOWER\_VAL\_PULSE\_VOLTAGE.
 
-**Note** The channel must be enabled for the specified voltage level to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note** The channel must be enabled for the specified voltage level to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.
 
 
-**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** The valid values for this attribute are defined by the values you specify for the [NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL_RANGE] attribute.
 # **NIDCPOWER\_ATTR\_PULSE\_VOLTAGE\_LEVEL\_RANGE**
 ## **Specific Attribute**
@@ -58,12 +54,10 @@ The range defines the valid values at which you can set the pulse voltage level 
 
 This attribute is applicable only if the [NIDCPOWER_ATTR_OUTPUT_FUNCTION] attribute is set to NIDCPOWER\_VAL\_PULSE\_VOLTAGE.
 
-**Note** The channel must be enabled for the specified pulse voltage level range to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note** The channel must be enabled for the specified pulse voltage level range to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.
 
 
-**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.
 For valid ranges, refer to the ranges topic for your device in the *NI DC Power Supplies and SMUs Help*.
 # **NIDCPOWER\_ATTR\_PULSE\_CURRENT\_LIMIT**
 ## **Specific Attribute**
@@ -78,12 +72,10 @@ The limit is specified as a positive value, but symmetric positive and negative 
 
 This attribute is applicable only if the [NIDCPOWER_ATTR_OUTPUT_FUNCTION] attribute is set to NIDCPOWER\_VAL\_PULSE\_VOLTAGE and the [NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY] attribute is set to NIDCPOWER\_VAL\_SYMMETRIC.
 
-**Note** The channel must be enabled for the specified current limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note** The channel must be enabled for the specified current limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.
 
 
-**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** The valid values for this attribute are defined by the values you specify for the [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE] attribute.
 # **NIDCPOWER\_ATTR\_PULSE\_CURRENT\_LIMIT\_HIGH**
 ## **Specific Attribute** 
@@ -98,18 +90,15 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMET
 
 You must also specify [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_LOW] to complete the asymmetric range.
 
-**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.|
-| :- | :- |
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
-**Note**  Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** [1% of [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE], [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE]]
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.
 **Default Value:** Refer to [Supported Attributes by Device] for the default value by device.
 
 **Related Topics:**
@@ -132,18 +121,15 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMET
 
 You must also specify [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_HIGH] to complete the asymmetric range.
 
-**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.|
-| :- | :- |
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
-**Note**  Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** [-[NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE], -1% of [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE]]
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.
 **Default Value:** Refer to [Supported Attributes by Device] for the default value by device.
 
 **Related Topics:**
@@ -166,12 +152,10 @@ The limit is specified as a positive value, but symmetric positive and negative 
 
 This attribute is applicable only if the [NIDCPOWER_ATTR_OUTPUT_FUNCTION] attribute is set to NIDCPOWER\_VAL\_PULSE\_VOLTAGE and the [NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY] attribute is set to NIDCPOWER\_VAL\_SYMMETRIC.
 
-**Note** The channel must be enabled for the specified current limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note** The channel must be enabled for the specified current limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.
 
 
-**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** The valid values for this attribute are defined by the values you specify for the [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE] property.
 # **NIDCPOWER\_ATTR\_PULSE\_BIAS\_CURRENT\_LIMIT\_HIGH**
 ## **Specific Attribute** 
@@ -186,18 +170,15 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMET
 
 You must also specify [NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_LOW] to complete the asymmetric range.
 
-**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.|
-| :- | :- |
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
-**Note**  Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** [1% of [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE], [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE]]
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.
 **Default Value:** Refer to [Supported Attributes by Device] for the default value by device.
 
 **Related Topics:**
@@ -220,18 +201,15 @@ This attribute is applicable only if the [NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMET
 
 You must also specify [NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_HIGH] to complete the asymmetric range.
 
-**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.|
-| :- | :- |
+**Note**  The channel must be enabled and the output relay must be connected for the specified limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute and the [NIDCPOWER_ATTR_OUTPUT_CONNECTED] attribute for more information about enabling the output channel and connecting the output relay respectively.
 
 
-**Note**  Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  Refer to [Supported Attributes by Device] for information about supported devices.
 **Valid Values:** [-[NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE], -1% of [NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE]]
 
 - The range bounded by the limit high and limit low must include zero.
 
-**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.|
-| :- | :- |
+**Note**  The limit may be extended beyond the selected limit range if the [NIDCPOWER_ATTR_OVERRANGING_ENABLED] attribute is set to VI\_TRUE.
 **Default Value:** Refer to [Supported Attributes by Device] for the default value by device.
 
 **Related Topics:**
@@ -254,10 +232,8 @@ The range defines the valid values to which you can set the pulse current limit 
 
 This attribute is applicable only if the [NIDCPOWER_ATTR_OUTPUT_FUNCTION] attribute is set to NIDCPOWER\_VAL\_PULSE\_VOLTAGE.
 
-**Note** The channel must be enabled for the specified current limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.|
-| :- | :- |
+**Note** The channel must be enabled for the specified current limit to take effect. Refer to the [NIDCPOWER_ATTR_OUTPUT_ENABLED] attribute for more information about enabling the output channel.
 
 
-**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.|
-| :- | :- |
+**Note**  This attribute is not supported by all devices. Refer to [Supported Attributes by Device] for information about supported devices.
 For valid ranges, refer to the ranges topic for your device in the *NI DC Power Supplies and SMUs Help*.
