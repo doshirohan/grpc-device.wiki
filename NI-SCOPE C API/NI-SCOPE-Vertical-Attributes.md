@@ -1,20 +1,20 @@
 # Vertical Attributes
-  - [**NISCOPE\_ATTR\_CHANNEL\_ENABLED**](#NISCOPE_ATTR_CHANNEL_ENABLED)
-  - [**NISCOPE\_ATTR\_VERTICAL\_RANGE**](#NISCOPE_ATTR_VERTICAL_RANGE)
-  - [**NISCOPE\_ATTR\_VERTICAL\_OFFSET**](#NISCOPE_ATTR_VERTICAL_OFFSET)
-  - [**NISCOPE\_ATTR\_MAX\_INPUT\_FREQUENCY**](#NISCOPE_ATTR_MAX_INPUT_FREQUENCY)
-  - [**NISCOPE\_ATTR\_VERTICAL\_COUPLING**](#NISCOPE_ATTR_VERTICAL_COUPLING)
-  - [**NISCOPE\_ATTR\_INPUT\_IMPEDANCE**](#NISCOPE_ATTR_INPUT_IMPEDANCE)
-  - [**NISCOPE\_ATTR\_PROBE\_ATTENUATION**](#NISCOPE_ATTR_PROBE_ATTENUATION)
-  - [**NISCOPE\_ATTR\_CHANNEL\_TERMINAL\_CONFIGURATION**](#NISCOPE_ATTR_CHANNEL_TERMINAL_CONFIGURATION)
-  - [**NISCOPE\_ATTR\_DIGITAL\_GAIN**](#NISCOPE_ATTR_DIGITAL_GAIN)
-  - [**NISCOPE\_ATTR\_DIGITAL\_OFFSET**](#NISCOPE_ATTR_DIGITAL_OFFSET)
-  - [**NISCOPE\_ATTR\_BANDPASS\_FILTER\_ENABLED**](#NISCOPE_ATTR_BANDPASS_FILTER_ENABLED)
-  - [**NISCOPE\_ATTR\_DITHER\_ENABLED**](#NISCOPE_ATTR_DITHER_ENABLED)
-  - [**NISCOPE\_ATTR\_FLEX\_FIR\_ANTIALIAS\_FILTER\_TYPE**](#NISCOPE_ATTR_FLEX_FIR_ANTIALIAS_FILTER_TYPE)
-  - [**NISCOPE\_ATTR\_HIGH\_PASS\_FILTER\_FREQUENCY**](#NISCOPE_ATTR_HIGH_PASS_FILTER_FREQUENCY)
-  - [**NISCOPE\_ATTR\_INTERLEAVING\_OFFSET\_CORRECTION\_ENABLED**](#NISCOPE_ATTR_INTERLEAVING_OFFSET_CORRECTION_ENABLED)
-# **NISCOPE\_ATTR\_CHANNEL\_ENABLED**
+  - [**NISCOPE\_ATTRIBUTE\_CHANNEL\_ENABLED**](#NISCOPE_ATTRIBUTE_CHANNEL_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_VERTICAL\_RANGE**](#NISCOPE_ATTRIBUTE_VERTICAL_RANGE)
+  - [**NISCOPE\_ATTRIBUTE\_VERTICAL\_OFFSET**](#NISCOPE_ATTRIBUTE_VERTICAL_OFFSET)
+  - [**NISCOPE\_ATTRIBUTE\_MAX\_INPUT\_FREQUENCY**](#NISCOPE_ATTRIBUTE_MAX_INPUT_FREQUENCY)
+  - [**NISCOPE\_ATTRIBUTE\_VERTICAL\_COUPLING**](#NISCOPE_ATTRIBUTE_VERTICAL_COUPLING)
+  - [**NISCOPE\_ATTRIBUTE\_INPUT\_IMPEDANCE**](#NISCOPE_ATTRIBUTE_INPUT_IMPEDANCE)
+  - [**NISCOPE\_ATTRIBUTE\_PROBE\_ATTENUATION**](#NISCOPE_ATTRIBUTE_PROBE_ATTENUATION)
+  - [**NISCOPE\_ATTRIBUTE\_CHANNEL\_TERMINAL\_CONFIGURATION**](#NISCOPE_ATTRIBUTE_CHANNEL_TERMINAL_CONFIGURATION)
+  - [**NISCOPE\_ATTRIBUTE\_DIGITAL\_GAIN**](#NISCOPE_ATTRIBUTE_DIGITAL_GAIN)
+  - [**NISCOPE\_ATTRIBUTE\_DIGITAL\_OFFSET**](#NISCOPE_ATTRIBUTE_DIGITAL_OFFSET)
+  - [**NISCOPE\_ATTRIBUTE\_BANDPASS\_FILTER\_ENABLED**](#NISCOPE_ATTRIBUTE_BANDPASS_FILTER_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_DITHER\_ENABLED**](#NISCOPE_ATTRIBUTE_DITHER_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_FLEX\_FIR\_ANTIALIAS\_FILTER\_TYPE**](#NISCOPE_ATTRIBUTE_FLEX_FIR_ANTIALIAS_FILTER_TYPE)
+  - [**NISCOPE\_ATTRIBUTE\_HIGH\_PASS\_FILTER\_FREQUENCY**](#NISCOPE_ATTRIBUTE_HIGH_PASS_FILTER_FREQUENCY)
+  - [**NISCOPE\_ATTRIBUTE\_INTERLEAVING\_OFFSET\_CORRECTION\_ENABLED**](#NISCOPE_ATTRIBUTE_INTERLEAVING_OFFSET_CORRECTION_ENABLED)
+# **NISCOPE\_ATTRIBUTE\_CHANNEL\_ENABLED**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -29,7 +29,7 @@ VI\_FALSE (0)— Do not acquire data on this channel.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_VERTICAL\_RANGE**
+# **NISCOPE\_ATTRIBUTE\_VERTICAL\_RANGE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -44,7 +44,7 @@ Refer to the *NI High-Speed Digitizers Help* for a list of supported vertical r
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_VERTICAL\_OFFSET**
+# **NISCOPE\_ATTRIBUTE\_VERTICAL\_OFFSET**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -59,7 +59,7 @@ Specifies the location of the center of the range with respect to ground in volt
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_MAX\_INPUT\_FREQUENCY**
+# **NISCOPE\_ATTRIBUTE\_MAX\_INPUT\_FREQUENCY**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -86,7 +86,7 @@ NISCOPE\_VAL\_100MHZ\_MAX\_INPUT\_FREQUENCY (100000000.0)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_VERTICAL\_COUPLING**
+# **NISCOPE\_ATTRIBUTE\_VERTICAL\_COUPLING**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -105,7 +105,7 @@ NISCOPE\_VAL\_GND (2)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_INPUT\_IMPEDANCE**
+# **NISCOPE\_ATTRIBUTE\_INPUT\_IMPEDANCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -122,7 +122,7 @@ NISCOPE\_VAL\_1\_MEG\_OHM (1000000)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_PROBE\_ATTENUATION**
+# **NISCOPE\_ATTRIBUTE\_PROBE\_ATTENUATION**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -137,7 +137,7 @@ Valid Values: Any positive real number. Typical values are 1, 10, and 100.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_CHANNEL\_TERMINAL\_CONFIGURATION**
+# **NISCOPE\_ATTRIBUTE\_CHANNEL\_TERMINAL\_CONFIGURATION**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -156,7 +156,7 @@ NISCOPE\_VAL\_DIFFERENTIAL (2)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DIGITAL\_GAIN**
+# **NISCOPE\_ATTRIBUTE\_DIGITAL\_GAIN**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -179,7 +179,7 @@ Default Value: 1
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DIGITAL\_OFFSET**
+# **NISCOPE\_ATTRIBUTE\_DIGITAL\_OFFSET**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -202,7 +202,7 @@ Default Value: 0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_BANDPASS\_FILTER\_ENABLED**
+# **NISCOPE\_ATTRIBUTE\_BANDPASS\_FILTER\_ENABLED**
 ## **Specific Attribute**
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -219,7 +219,7 @@ Enables the bandpass filter on the specified channel. For the NI PXIe-5622, set 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DITHER\_ENABLED**
+# **NISCOPE\_ATTRIBUTE\_DITHER\_ENABLED**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -237,7 +237,7 @@ Using dither can improve the spectral performance of the device by reducing the 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FLEX\_FIR\_ANTIALIAS\_FILTER\_TYPE**
+# **NISCOPE\_ATTRIBUTE\_FLEX\_FIR\_ANTIALIAS\_FILTER\_TYPE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -264,7 +264,7 @@ Default Value: NISCOPE\_VAL\_48\_TAP\_STANDARD
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HIGH\_PASS\_FILTER\_FREQUENCY**
+# **NISCOPE\_ATTRIBUTE\_HIGH\_PASS\_FILTER\_FREQUENCY**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -287,7 +287,7 @@ Default Value: 0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_INTERLEAVING\_OFFSET\_CORRECTION\_ENABLED**
+# **NISCOPE\_ATTRIBUTE\_INTERLEAVING\_OFFSET\_CORRECTION\_ENABLED**
 ## **Specific Attribute**
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
