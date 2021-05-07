@@ -1,27 +1,27 @@
 # Measurement Attributes
-  - [**NIDCPOWER\_ATTR\_SENSE**](#NIDCPOWER_ATTR_SENSE)
-  - [**NIDCPOWER\_ATTR\_AUTO\_ZERO**](#NIDCPOWER_ATTR_AUTO_ZERO)
-  - [**NIDCPOWER\_ATTR\_APERTURE\_TIME\_UNITS**](#NIDCPOWER_ATTR_APERTURE_TIME_UNITS)
-  - [**NIDCPOWER\_ATTR\_APERTURE\_TIME**](#NIDCPOWER_ATTR_APERTURE_TIME)
-  - [**NIDCPOWER\_ATTR\_POWER\_LINE\_FREQUENCY**](#NIDCPOWER_ATTR_POWER_LINE_FREQUENCY)
-  - [**NIDCPOWER\_ATTR\_SAMPLES\_TO\_AVERAGE**](#NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_RECORD\_LENGTH**](#NIDCPOWER_ATTR_MEASURE_RECORD_LENGTH)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_RECORD\_LENGTH\_IS\_FINITE**](#NIDCPOWER_ATTR_MEASURE_RECORD_LENGTH_IS_FINITE)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_RECORD\_DELTA\_TIME**](#NIDCPOWER_ATTR_MEASURE_RECORD_DELTA_TIME)
-  - [**NIDCPOWER\_ATTR\_FETCH\_BACKLOG**](#NIDCPOWER_ATTR_FETCH_BACKLOG)
-  - [**NIDCPOWER\_ATTR\_AUTORANGE\_MINIMUM\_CURRENT\_RANGE**](#NIDCPOWER_ATTR_AUTORANGE_MINIMUM_CURRENT_RANGE)
-  - [**NIDCPOWER\_ATTR\_AUTORANGE\_MINIMUM\_VOLTAGE\_RANGE**](#NIDCPOWER_ATTR_AUTORANGE_MINIMUM_VOLTAGE_RANGE)
-  - [**NIDCPOWER\_ATTR\_AUTORANGE\_THRESHOLD\_MODE**](#NIDCPOWER_ATTR_AUTORANGE_THRESHOLD_MODE)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE**](#NIDCPOWER_ATTR_MEASURE_AUTORANGE)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_APERTURE\_TIME\_MODE**](#NIDCPOWER_ATTR_MEASURE_AUTORANGE_APERTURE_TIME_MODE)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_BEHAVIOR**](#NIDCPOWER_ATTR_MEASURE_AUTORANGE_BEHAVIOR)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME**](#NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME\_UNITS**](#NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_WHEN**](#NIDCPOWER_ATTR_MEASURE_WHEN)
-  - [**NIDCPOWER\_ATTR\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT**](#NIDCPOWER_ATTR_RESET_AVERAGE_BEFORE_MEASUREMENT)
-  - [**NIDCPOWER\_ATTR\_DC\_NOISE\_REJECTION**](#NIDCPOWER_ATTR_DC_NOISE_REJECTION)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_BUFFER\_SIZE**](#NIDCPOWER_ATTR_MEASURE_BUFFER_SIZE)
-# **NIDCPOWER\_ATTR\_SENSE**
+  - [**NIDCPOWER\_ATTRIBUTE\_SENSE**](#NIDCPOWER_ATTRIBUTE_SENSE)
+  - [**NIDCPOWER\_ATTRIBUTE\_AUTO\_ZERO**](#NIDCPOWER_ATTRIBUTE_AUTO_ZERO)
+  - [**NIDCPOWER\_ATTRIBUTE\_APERTURE\_TIME\_UNITS**](#NIDCPOWER_ATTRIBUTE_APERTURE_TIME_UNITS)
+  - [**NIDCPOWER\_ATTRIBUTE\_APERTURE\_TIME**](#NIDCPOWER_ATTRIBUTE_APERTURE_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_POWER\_LINE\_FREQUENCY**](#NIDCPOWER_ATTRIBUTE_POWER_LINE_FREQUENCY)
+  - [**NIDCPOWER\_ATTRIBUTE\_SAMPLES\_TO\_AVERAGE**](#NIDCPOWER_ATTRIBUTE_SAMPLES_TO_AVERAGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_RECORD\_LENGTH**](#NIDCPOWER_ATTRIBUTE_MEASURE_RECORD_LENGTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_RECORD\_LENGTH\_IS\_FINITE**](#NIDCPOWER_ATTRIBUTE_MEASURE_RECORD_LENGTH_IS_FINITE)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_RECORD\_DELTA\_TIME**](#NIDCPOWER_ATTRIBUTE_MEASURE_RECORD_DELTA_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_FETCH\_BACKLOG**](#NIDCPOWER_ATTRIBUTE_FETCH_BACKLOG)
+  - [**NIDCPOWER\_ATTRIBUTE\_AUTORANGE\_MINIMUM\_CURRENT\_RANGE**](#NIDCPOWER_ATTRIBUTE_AUTORANGE_MINIMUM_CURRENT_RANGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_AUTORANGE\_MINIMUM\_VOLTAGE\_RANGE**](#NIDCPOWER_ATTRIBUTE_AUTORANGE_MINIMUM_VOLTAGE_RANGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_AUTORANGE\_THRESHOLD\_MODE**](#NIDCPOWER_ATTRIBUTE_AUTORANGE_THRESHOLD_MODE)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE**](#NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_APERTURE\_TIME\_MODE**](#NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_APERTURE_TIME_MODE)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_BEHAVIOR**](#NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_BEHAVIOR)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME**](#NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME\_UNITS**](#NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_WHEN**](#NIDCPOWER_ATTRIBUTE_MEASURE_WHEN)
+  - [**NIDCPOWER\_ATTRIBUTE\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT**](#NIDCPOWER_ATTRIBUTE_RESET_AVERAGE_BEFORE_MEASUREMENT)
+  - [**NIDCPOWER\_ATTRIBUTE\_DC\_NOISE\_REJECTION**](#NIDCPOWER_ATTRIBUTE_DC_NOISE_REJECTION)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_BUFFER\_SIZE**](#NIDCPOWER_ATTRIBUTE_MEASURE_BUFFER_SIZE)
+# **NIDCPOWER\_ATTRIBUTE\_SENSE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -43,7 +43,7 @@ Refer to the Local and Remote Sense topic in the *NI DC Power Supplies and SMUs*
 **Related Topics:**
 
 Local and Remote Sense
-# **NIDCPOWER\_ATTR\_AUTO\_ZERO**
+# **NIDCPOWER\_ATTRIBUTE\_AUTO\_ZERO**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -68,14 +68,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Auto Zero
-# **NIDCPOWER\_ATTR\_APERTURE\_TIME\_UNITS**
+# **NIDCPOWER\_ATTRIBUTE\_APERTURE\_TIME\_UNITS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150059|ViInt32|R/W|Channel|None|niDCPower_ConfigureApertureTime|
 ## **Description**
-Specifies the units of the NIDCPOWER_ATTR_APERTURE_TIME attribute for the channel configuration.
+Specifies the units of the NIDCPOWER_ATTRIBUTE_APERTURE_TIME attribute for the channel configuration.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer to the Aperture Time topic in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements and for information about valid values.
@@ -91,14 +91,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Aperture Time
-# **NIDCPOWER\_ATTR\_APERTURE\_TIME**
+# **NIDCPOWER\_ATTRIBUTE\_APERTURE\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150058|ViReal64|R/W|Channel|Yes|niDCPower_ConfigureApertureTime|
 ## **Description**
-Specifies the measurement aperture time for the channel configuration. Aperture time is specified in the units set by the NIDCPOWER_ATTR_APERTURE_TIME_UNITS attribute.
+Specifies the measurement aperture time for the channel configuration. Aperture time is specified in the units set by the NIDCPOWER_ATTRIBUTE_APERTURE_TIME_UNITS attribute.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer to the Aperture Time topic in the *NI DC Power Supplies and SMUs Help* for more information about how to configure your measurements and for information about valid values.
@@ -110,14 +110,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Aperture Time
-# **NIDCPOWER\_ATTR\_POWER\_LINE\_FREQUENCY**
+# **NIDCPOWER\_ATTRIBUTE\_POWER\_LINE\_FREQUENCY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150020|ViReal64|R/W|Channel|None|niDCPower_ConfigurePowerLineFrequency|
 ## **Description**
-Specifies the power line frequency for specified channel(s). NI-DCPower uses this value to select a timebase for setting the NIDCPOWER_ATTR_APERTURE_TIME attribute in power line cycles (PLCs).
+Specifies the power line frequency for specified channel(s). NI-DCPower uses this value to select a timebase for setting the NIDCPOWER_ATTRIBUTE_APERTURE_TIME attribute in power line cycles (PLCs).
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 Refer to the measurement configuration and timing topics and DC noise rejection topics of supported devices for more information about how to configure your measurements.
@@ -145,7 +145,7 @@ Refer to the following topics for more information about how to configure your m
 **Related Topics:**
 
 Measurement Noise Rejection
-# **NIDCPOWER\_ATTR\_SAMPLES\_TO\_AVERAGE**
+# **NIDCPOWER\_ATTRIBUTE\_SAMPLES\_TO\_AVERAGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -174,14 +174,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Measurement Noise Rejection
-# **NIDCPOWER\_ATTR\_MEASURE\_RECORD\_LENGTH**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_RECORD\_LENGTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150063|ViInt32|R/W|Channel|None|None|
 ## **Description**
-Specifies how many measurements compose a measure record. When this attribute is set to a value greater than 1, the NIDCPOWER_ATTR_MEASURE_WHEN attribute must be set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE or NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER.
+Specifies how many measurements compose a measure record. When this attribute is set to a value greater than 1, the NIDCPOWER_ATTRIBUTE_MEASURE_WHEN attribute must be set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE or NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Valid Values:** 1 to 16,777,216
@@ -194,14 +194,14 @@ Specifies how many measurements compose a measure record. When this attribute is
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_MEASURE\_RECORD\_LENGTH\_IS\_FINITE**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_RECORD\_LENGTH\_IS\_FINITE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150064|ViBoolean|R/W|Channel|None|None|
 ## **Description**
-Specifies whether to take continuous measurements. Call the niDCPower_AbortWithChannels function to stop continuous measurements. When this attribute is set to VI\_FALSE and the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the NIDCPOWER_ATTR_MEASURE_WHEN attribute must be set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE or NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER. When this attribute is set to VI\_FALSE and the NIDCPOWER\_ATTR\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the NIDCPOWER\_ATTR\_MEASURE\_WHEN attribute must be set to NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER.
+Specifies whether to take continuous measurements. Call the niDCPower_AbortWithChannels function to stop continuous measurements. When this attribute is set to VI\_FALSE and the NIDCPOWER_ATTRIBUTE_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the NIDCPOWER_ATTRIBUTE_MEASURE_WHEN attribute must be set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE or NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER. When this attribute is set to VI\_FALSE and the NIDCPOWER\_ATTRIBUTE\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the NIDCPOWER\_ATTRIBUTE\_MEASURE\_WHEN attribute must be set to NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
@@ -216,7 +216,7 @@ Specifies whether to take continuous measurements. Call the niDCPower_AbortWithC
 **Default Value:** VI\_TRUE
 
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_MEASURE\_RECORD\_DELTA\_TIME**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_RECORD\_DELTA\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -233,7 +233,7 @@ Queries the amount of time, in seconds, between the start of two consecutive mea
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_FETCH\_BACKLOG**
+# **NIDCPOWER\_ATTRIBUTE\_FETCH\_BACKLOG**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -244,14 +244,14 @@ Returns the number of measurements acquired that have not been fetched yet.
 
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_AUTORANGE\_MINIMUM\_CURRENT\_RANGE**
+# **NIDCPOWER\_ATTRIBUTE\_AUTORANGE\_MINIMUM\_CURRENT\_RANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150255|ViReal64|R/W|Channel|None|None|
 ## **Description**
-Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
+Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION.
 
 Supported Attributes by Device for information about devices that support this attribute
 
@@ -262,14 +262,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_AUTORANGE\_MINIMUM\_VOLTAGE\_RANGE**
+# **NIDCPOWER\_ATTRIBUTE\_AUTORANGE\_MINIMUM\_VOLTAGE\_RANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150256|ViReal64|R/W|Channel|None|None|
 ## **Description**
-Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTR_OUTPUT_FUNCTION.
+Limiting the lowest range used during autoranging can improve the speed of the autoranging algorithm and minimize frequent and unpredictable range changes for noisy signals. The maximum range used is the range that includes the value specified in the compliance limit attribute, NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE attribute or NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_RANGE attribute, depending on the selected NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION.
 
 Supported Attributes by Device for information about devices that support this attribute
 
@@ -280,7 +280,7 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_AUTORANGE\_THRESHOLD\_MODE**
+# **NIDCPOWER\_ATTRIBUTE\_AUTORANGE\_THRESHOLD\_MODE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -306,14 +306,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150244|ViInt32|R/W|Channel|None|None|
 ## **Description**
-Specifies whether the hardware automatically selects the best range to measure the signal. Note the highest range the algorithm uses is dependent on the corresponding limit range property. The algorithm the hardware uses can be controlled using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_APERTURE_TIME_MODE attribute.
+Specifies whether the hardware automatically selects the best range to measure the signal. Note the highest range the algorithm uses is dependent on the corresponding limit range property. The algorithm the hardware uses can be controlled using the NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_APERTURE_TIME_MODE attribute.
 
 **Note**  This property is not supported by all devices. Refer to the Supported Attributes by Device for information about devices that support this attribute
 
@@ -332,21 +332,21 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_APERTURE\_TIME\_MODE**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_APERTURE\_TIME\_MODE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150246|ViInt32|R/W|Channel|Yes|None|
 ## **Description**
-Specifies whether the aperture time used for the measurement autorange algorithm is determined automatically or customized using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute.
+Specifies whether the aperture time used for the measurement autorange algorithm is determined automatically or customized using the NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Defined Values:**
 
 |NIDCPOWER\_VAL\_APERTURE\_TIME\_AUTO (0)|NI-DCPower optimizes the aperture time for the autorange algorithm based on the module range.|
 | :- | :- |
-|NIDCPOWER\_VAL\_APERTURE\_TIME\_CUSTOM (1)|The user specifies a minimum aperture time for the algorithm using the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute and the corresponding NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute
+|NIDCPOWER\_VAL\_APERTURE\_TIME\_CUSTOM (1)|The user specifies a minimum aperture time for the algorithm using the NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute and the corresponding NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute
 
 **Default Value:**
 
@@ -355,7 +355,7 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Aperture Time
-# **NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_BEHAVIOR**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_BEHAVIOR**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -380,14 +380,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Ranges
-# **NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150246|ViReal64|R/W|Channel|Yes|None|
 ## **Description**
-Specifies the measurement autorange aperture time used for the measurement autorange algorithm. The aperture time is specified in the units set by the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute. This value will typically be smaller than the aperture time used for measurements.
+Specifies the measurement autorange aperture time used for the measurement autorange algorithm. The aperture time is specified in the units set by the NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME_UNITS attribute. This value will typically be smaller than the aperture time used for measurements.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
@@ -401,14 +401,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Aperture Time
-# **NIDCPOWER\_ATTR\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME\_UNITS**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_AUTORANGE\_MINIMUM\_APERTURE\_TIME\_UNITS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150247|ViInt32|R/W|Channel|None|None|
 ## **Description**
-Specifies the units of the NIDCPOWER_ATTR_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute.
+Specifies the units of the NIDCPOWER_ATTRIBUTE_MEASURE_AUTORANGE_MINIMUM_APERTURE_TIME attribute.
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 **Defined Values:**
@@ -424,14 +424,14 @@ Refer to Supported Attributes by Device for the default value by device.
 **Related Topics:**
 
 Aperture Time
-# **NIDCPOWER\_ATTR\_MEASURE\_WHEN**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_WHEN**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150057|ViInt32|R/W|Channel|None|None|
 ## **Description**
-Specifies when the measure unit should acquire measurements. Unless this attribute is configured to NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER, the NIDCPOWER_ATTR_MEASURE_TRIGGER_TYPE attribute is ignored.
+Specifies when the measure unit should acquire measurements. Unless this attribute is configured to NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER, the NIDCPOWER_ATTRIBUTE_MEASURE_TRIGGER_TYPE attribute is ignored.
 
 Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs Help* topic for more information about how to configure your measurements.
 
@@ -443,10 +443,10 @@ Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs 
 |NIDCPOWER\_VAL\_ON\_DEMAND (1026)|Acquires a measurement when the niDCPower_Measure function or niDCPower_MeasureMultiple function is called.|
 |NIDCPOWER\_VAL\_ON\_MEASURE\_TRIGGER (1027)|Acquires a measurement when a Measure trigger is received
 
-**Default Value:** If the NIDCPOWER_ATTR_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the default value is NIDCPOWER\_VAL\_ON\_DEMAND. This value supports only the niDCPower_Measure function and niDCPower_MeasureMultiple function. If the NIDCPOWER\_ATTR\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the default value is NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE. This value supports only the niDCPower_FetchMultiple function.
+**Default Value:** If the NIDCPOWER_ATTRIBUTE_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SINGLE\_POINT, the default value is NIDCPOWER\_VAL\_ON\_DEMAND. This value supports only the niDCPower_Measure function and niDCPower_MeasureMultiple function. If the NIDCPOWER\_ATTRIBUTE\_SOURCE\_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE, the default value is NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE. This value supports only the niDCPower_FetchMultiple function.
 
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT**
+# **NIDCPOWER\_ATTRIBUTE\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -456,7 +456,7 @@ Refer to the Acquiring Measurements topic in the *NI DC Power Supplies and SMUs 
 Specifies whether the measurement returned from any measurement call starts with a new measurement call (VI\_TRUE) or returns a measurement that has already begun or completed(VI\_FALSE).
 
 **Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
-When you set the NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE attribute in the Running state, the output channel measurements might move out of synchronization. While NI-DCPower automatically synchronizes measurements upon the initialization of a session, you can force a synchronization in the running state before you run the niDCPower_MeasureMultiple function. To force a synchronization in the running state, set this attribute to VI\_TRUE, and then run the niDCPower\_MeasureMultiple function, specifying all channels in the channel name parameter. You can set the NIDCPOWER\_ATTR\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT attribute to VI\_FALSE after the niDCPower\_MeasureMultiple function completes.
+When you set the NIDCPOWER_ATTRIBUTE_SAMPLES_TO_AVERAGE attribute in the Running state, the output channel measurements might move out of synchronization. While NI-DCPower automatically synchronizes measurements upon the initialization of a session, you can force a synchronization in the running state before you run the niDCPower_MeasureMultiple function. To force a synchronization in the running state, set this attribute to VI\_TRUE, and then run the niDCPower\_MeasureMultiple function, specifying all channels in the channel name parameter. You can set the NIDCPOWER\_ATTRIBUTE\_RESET\_AVERAGE\_BEFORE\_MEASUREMENT attribute to VI\_FALSE after the niDCPower\_MeasureMultiple function completes.
 
 **Defined Values:**
 
@@ -469,7 +469,7 @@ When you set the NIDCPOWER_ATTR_SAMPLES_TO_AVERAGE attribute in the Running stat
 Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_DC\_NOISE\_REJECTION**
+# **NIDCPOWER\_ATTRIBUTE\_DC\_NOISE\_REJECTION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -491,7 +491,7 @@ Refer the DC noise rejection topics of supported devices for more information ab
 **Related Topics:**
 
 Measurement Noise Rejection
-# **NIDCPOWER\_ATTR\_MEASURE\_BUFFER\_SIZE**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_BUFFER\_SIZE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
