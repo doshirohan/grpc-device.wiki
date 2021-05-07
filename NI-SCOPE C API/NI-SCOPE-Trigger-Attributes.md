@@ -1,43 +1,43 @@
 # Trigger Attributes
-  - [**NISCOPE\_ATTR\_TRIGGER\_TYPE**](#NISCOPE_ATTR_TRIGGER_TYPE)
-  - [**NISCOPE\_ATTR\_TRIGGER\_SOURCE**](#NISCOPE_ATTR_TRIGGER_SOURCE)
-  - [**NISCOPE\_ATTR\_END\_OF\_RECORD\_TO\_ADVANCE\_TRIGGER\_HOLDOFF**](#NISCOPE_ATTR_END_OF_RECORD_TO_ADVANCE_TRIGGER_HOLDOFF)
-  - [**NISCOPE\_ATTR\_EXPORTED\_REF\_TRIGGER\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_EXPORTED_REF_TRIGGER_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_REF\_TRIGGER\_TERMINAL\_NAME**](#NISCOPE_ATTR_REF_TRIGGER_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_TRIGGER\_LEVEL**](#NISCOPE_ATTR_TRIGGER_LEVEL)
-  - [**NISCOPE\_ATTR\_TRIGGER\_MODIFIER**](#NISCOPE_ATTR_TRIGGER_MODIFIER)
-  - [**NISCOPE\_ATTR\_TRIGGER\_AUTO\_TRIGGERED**](#NISCOPE_ATTR_TRIGGER_AUTO_TRIGGERED)
-  - [**NISCOPE\_ATTR\_TRIGGER\_HYSTERESIS**](#NISCOPE_ATTR_TRIGGER_HYSTERESIS)
-  - [**NISCOPE\_ATTR\_TRIGGER\_DELAY\_TIME**](#NISCOPE_ATTR_TRIGGER_DELAY_TIME)
-  - [**NISCOPE\_ATTR\_TRIGGER\_HOLDOFF**](#NISCOPE_ATTR_TRIGGER_HOLDOFF)
-  - [**NISCOPE\_ATTR\_TRIGGER\_SLOPE**](#NISCOPE_ATTR_TRIGGER_SLOPE)
-  - [**NISCOPE\_ATTR\_TRIGGER\_COUPLING**](#NISCOPE_ATTR_TRIGGER_COUPLING)
-  - [**NISCOPE\_ATTR\_TRIGGER\_IMPEDANCE**](#NISCOPE_ATTR_TRIGGER_IMPEDANCE)
-  - [**NISCOPE\_ATTR\_START\_TO\_REF\_TRIGGER\_HOLDOFF**](#NISCOPE_ATTR_START_TO_REF_TRIGGER_HOLDOFF)
-  - [**NISCOPE\_ATTR\_GLITCH\_CONDITION**](#NISCOPE_ATTR_GLITCH_CONDITION)
-  - [**NISCOPE\_ATTR\_GLITCH\_POLARITY**](#NISCOPE_ATTR_GLITCH_POLARITY)
-  - [**NISCOPE\_ATTR\_GLITCH\_WIDTH**](#NISCOPE_ATTR_GLITCH_WIDTH)
-  - [**NISCOPE\_ATTR\_RUNT\_HIGH\_THRESHOLD**](#NISCOPE_ATTR_RUNT_HIGH_THRESHOLD)
-  - [**NISCOPE\_ATTR\_RUNT\_LOW\_THRESHOLD**](#NISCOPE_ATTR_RUNT_LOW_THRESHOLD)
-  - [**NISCOPE\_ATTR\_RUNT\_POLARITY**](#NISCOPE_ATTR_RUNT_POLARITY)
-  - [**NISCOPE\_ATTR\_RUNT\_TIME\_CONDITION**](#NISCOPE_ATTR_RUNT_TIME_CONDITION)
-  - [**NISCOPE\_ATTR\_RUNT\_TIME\_HIGH\_LIMIT**](#NISCOPE_ATTR_RUNT_TIME_HIGH_LIMIT)
-  - [**NISCOPE\_ATTR\_RUNT\_TIME\_LOW\_LIMIT**](#NISCOPE_ATTR_RUNT_TIME_LOW_LIMIT)
-  - [**NISCOPE\_ATTR\_WIDTH\_CONDITION**](#NISCOPE_ATTR_WIDTH_CONDITION)
-  - [**NISCOPE\_ATTR\_WIDTH\_HIGH\_THRESHOLD**](#NISCOPE_ATTR_WIDTH_HIGH_THRESHOLD)
-  - [**NISCOPE\_ATTR\_WIDTH\_LOW\_THRESHOLD**](#NISCOPE_ATTR_WIDTH_LOW_THRESHOLD)
-  - [**NISCOPE\_ATTR\_WIDTH\_POLARITY**](#NISCOPE_ATTR_WIDTH_POLARITY)
-  - [**NISCOPE\_ATTR\_TRIGGER\_WINDOW\_MODE**](#NISCOPE_ATTR_TRIGGER_WINDOW_MODE)
-  - [**NISCOPE\_ATTR\_TRIGGER\_WINDOW\_LOW\_LEVEL**](#NISCOPE_ATTR_TRIGGER_WINDOW_LOW_LEVEL)
-  - [**NISCOPE\_ATTR\_TRIGGER\_WINDOW\_HIGH\_LEVEL**](#NISCOPE_ATTR_TRIGGER_WINDOW_HIGH_LEVEL)
-  - [**NISCOPE\_ATTR\_TV\_TRIGGER\_SIGNAL\_FORMAT**](#NISCOPE_ATTR_TV_TRIGGER_SIGNAL_FORMAT)
-  - [**NISCOPE\_ATTR\_TV\_TRIGGER\_LINE\_NUMBER**](#NISCOPE_ATTR_TV_TRIGGER_LINE_NUMBER)
-  - [**NISCOPE\_ATTR\_TV\_TRIGGER\_POLARITY**](#NISCOPE_ATTR_TV_TRIGGER_POLARITY)
-  - [**NISCOPE\_ATTR\_TV\_TRIGGER\_EVENT**](#NISCOPE_ATTR_TV_TRIGGER_EVENT)
-  - [**NISCOPE\_ATTR\_ENABLE\_DC\_RESTORE**](#NISCOPE_ATTR_ENABLE_DC_RESTORE)
-  - [**NISCOPE\_ATTR\_REF\_TRIGGER\_DETECTOR\_LOCATION**](#NISCOPE_ATTR_REF_TRIGGER_DETECTOR_LOCATION)
-  - [**NISCOPE\_ATTR\_REF\_TRIGGER\_MINIMUM\_QUIET\_TIME**](#NISCOPE_ATTR_REF_TRIGGER_MINIMUM_QUIET_TIME)
-# **NISCOPE\_ATTR\_TRIGGER\_TYPE**
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_TYPE**](#NISCOPE_ATTRIBUTE_TRIGGER_TYPE)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_SOURCE**](#NISCOPE_ATTRIBUTE_TRIGGER_SOURCE)
+  - [**NISCOPE\_ATTRIBUTE\_END\_OF\_RECORD\_TO\_ADVANCE\_TRIGGER\_HOLDOFF**](#NISCOPE_ATTRIBUTE_END_OF_RECORD_TO_ADVANCE_TRIGGER_HOLDOFF)
+  - [**NISCOPE\_ATTRIBUTE\_EXPORTED\_REF\_TRIGGER\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_EXPORTED_REF_TRIGGER_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_REF\_TRIGGER\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_REF_TRIGGER_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_LEVEL**](#NISCOPE_ATTRIBUTE_TRIGGER_LEVEL)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_MODIFIER**](#NISCOPE_ATTRIBUTE_TRIGGER_MODIFIER)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_AUTO\_TRIGGERED**](#NISCOPE_ATTRIBUTE_TRIGGER_AUTO_TRIGGERED)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_HYSTERESIS**](#NISCOPE_ATTRIBUTE_TRIGGER_HYSTERESIS)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_DELAY\_TIME**](#NISCOPE_ATTRIBUTE_TRIGGER_DELAY_TIME)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_HOLDOFF**](#NISCOPE_ATTRIBUTE_TRIGGER_HOLDOFF)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_SLOPE**](#NISCOPE_ATTRIBUTE_TRIGGER_SLOPE)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_COUPLING**](#NISCOPE_ATTRIBUTE_TRIGGER_COUPLING)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_IMPEDANCE**](#NISCOPE_ATTRIBUTE_TRIGGER_IMPEDANCE)
+  - [**NISCOPE\_ATTRIBUTE\_START\_TO\_REF\_TRIGGER\_HOLDOFF**](#NISCOPE_ATTRIBUTE_START_TO_REF_TRIGGER_HOLDOFF)
+  - [**NISCOPE\_ATTRIBUTE\_GLITCH\_CONDITION**](#NISCOPE_ATTRIBUTE_GLITCH_CONDITION)
+  - [**NISCOPE\_ATTRIBUTE\_GLITCH\_POLARITY**](#NISCOPE_ATTRIBUTE_GLITCH_POLARITY)
+  - [**NISCOPE\_ATTRIBUTE\_GLITCH\_WIDTH**](#NISCOPE_ATTRIBUTE_GLITCH_WIDTH)
+  - [**NISCOPE\_ATTRIBUTE\_RUNT\_HIGH\_THRESHOLD**](#NISCOPE_ATTRIBUTE_RUNT_HIGH_THRESHOLD)
+  - [**NISCOPE\_ATTRIBUTE\_RUNT\_LOW\_THRESHOLD**](#NISCOPE_ATTRIBUTE_RUNT_LOW_THRESHOLD)
+  - [**NISCOPE\_ATTRIBUTE\_RUNT\_POLARITY**](#NISCOPE_ATTRIBUTE_RUNT_POLARITY)
+  - [**NISCOPE\_ATTRIBUTE\_RUNT\_TIME\_CONDITION**](#NISCOPE_ATTRIBUTE_RUNT_TIME_CONDITION)
+  - [**NISCOPE\_ATTRIBUTE\_RUNT\_TIME\_HIGH\_LIMIT**](#NISCOPE_ATTRIBUTE_RUNT_TIME_HIGH_LIMIT)
+  - [**NISCOPE\_ATTRIBUTE\_RUNT\_TIME\_LOW\_LIMIT**](#NISCOPE_ATTRIBUTE_RUNT_TIME_LOW_LIMIT)
+  - [**NISCOPE\_ATTRIBUTE\_WIDTH\_CONDITION**](#NISCOPE_ATTRIBUTE_WIDTH_CONDITION)
+  - [**NISCOPE\_ATTRIBUTE\_WIDTH\_HIGH\_THRESHOLD**](#NISCOPE_ATTRIBUTE_WIDTH_HIGH_THRESHOLD)
+  - [**NISCOPE\_ATTRIBUTE\_WIDTH\_LOW\_THRESHOLD**](#NISCOPE_ATTRIBUTE_WIDTH_LOW_THRESHOLD)
+  - [**NISCOPE\_ATTRIBUTE\_WIDTH\_POLARITY**](#NISCOPE_ATTRIBUTE_WIDTH_POLARITY)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_WINDOW\_MODE**](#NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_MODE)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_WINDOW\_LOW\_LEVEL**](#NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_LOW_LEVEL)
+  - [**NISCOPE\_ATTRIBUTE\_TRIGGER\_WINDOW\_HIGH\_LEVEL**](#NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_HIGH_LEVEL)
+  - [**NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_SIGNAL\_FORMAT**](#NISCOPE_ATTRIBUTE_TV_TRIGGER_SIGNAL_FORMAT)
+  - [**NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_LINE\_NUMBER**](#NISCOPE_ATTRIBUTE_TV_TRIGGER_LINE_NUMBER)
+  - [**NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_POLARITY**](#NISCOPE_ATTRIBUTE_TV_TRIGGER_POLARITY)
+  - [**NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_EVENT**](#NISCOPE_ATTRIBUTE_TV_TRIGGER_EVENT)
+  - [**NISCOPE\_ATTRIBUTE\_ENABLE\_DC\_RESTORE**](#NISCOPE_ATTRIBUTE_ENABLE_DC_RESTORE)
+  - [**NISCOPE\_ATTRIBUTE\_REF\_TRIGGER\_DETECTOR\_LOCATION**](#NISCOPE_ATTRIBUTE_REF_TRIGGER_DETECTOR_LOCATION)
+  - [**NISCOPE\_ATTRIBUTE\_REF\_TRIGGER\_MINIMUM\_QUIET\_TIME**](#NISCOPE_ATTRIBUTE_REF_TRIGGER_MINIMUM_QUIET_TIME)
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_TYPE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -70,7 +70,7 @@ NISCOPE\_VAL\_WINDOW\_TRIGGER
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_SOURCE**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_SOURCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -137,7 +137,7 @@ NISCOPE\_VAL\_PXI\_STAR ("VAL\_PXI\_STAR")
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_END\_OF\_RECORD\_TO\_ADVANCE\_TRIGGER\_HOLDOFF**
+# **NISCOPE\_ATTRIBUTE\_END\_OF\_RECORD\_TO\_ADVANCE\_TRIGGER\_HOLDOFF**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -153,7 +153,7 @@ Specifies the adjustable period of time between records that allows for fetching
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_EXPORTED\_REF\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_EXPORTED\_REF\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -184,7 +184,7 @@ Specifies the destination export for the Reference (Stop) trigger. Refer to the 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_REF\_TRIGGER\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_REF\_TRIGGER\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -197,14 +197,14 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_LEVEL**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_LEVEL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|niScope_ConfigureTriggerEdge<br>niScope_ConfigureTriggerGlitch<br>niScope_ConfigureTriggerHysteresis<br>niScope_ConfigureTriggerWidth|
 ## **Description**
-Specifies the voltage threshold for the trigger subsystem in volts. This attribute affects instrument behavior only when the NISCOPE_ATTR_TRIGGER_TYPE is set to NISCOPE\_VAL\_EDGE, NISCOPE\_VAL\_HYSTERESIS, or NISCOPE\_VAL\_WINDOW.
+Specifies the voltage threshold for the trigger subsystem in volts. This attribute affects instrument behavior only when the NISCOPE_ATTRIBUTE_TRIGGER_TYPE is set to NISCOPE\_VAL\_EDGE, NISCOPE\_VAL\_HYSTERESIS, or NISCOPE\_VAL\_WINDOW.
 
 Valid Values: The values of the range and offset parameters in niScope_ConfigureVertical determine the valid range for the trigger level on the channel you use as the Trigger Source. The value you pass for this parameter must meet the following conditions: 
 
@@ -217,7 +217,7 @@ Valid Values: The values of the range and offset parameters in niScope_Configure
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_MODIFIER**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_MODIFIER**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -235,7 +235,7 @@ NISCOPE\_VAL\_AUTO (2)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_AUTO\_TRIGGERED**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_AUTO\_TRIGGERED**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -250,7 +250,7 @@ FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_HYSTERESIS**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_HYSTERESIS**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -269,7 +269,7 @@ Valid Values
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_DELAY\_TIME**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_DELAY\_TIME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -280,7 +280,7 @@ Specifies the trigger delay time in seconds. The trigger delay time is the lengt
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_HOLDOFF**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_HOLDOFF**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -296,14 +296,14 @@ Valid Values: 0.0 – 171.8
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_SLOPE**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_SLOPE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|niScope_ConfigureTriggerDigital<br>niScope_ConfigureTriggerEdge<br>niScope_ConfigureTriggerHysteresis|
 ## **Description**
-Specifies whether rising or a falling edge triggers the digitizer. This attribute affects instrument operation only when NISCOPE_ATTR_TRIGGER_TYPE is set to NISCOPE\_VAL\_EDGE\_TRIGGER, NISCOPE\_VAL\_HYSTERESIS\_TRIGGER, or NISCOPE\_VAL\_DIGITAL\_TRIGGER.
+Specifies whether rising or a falling edge triggers the digitizer. This attribute affects instrument operation only when NISCOPE_ATTRIBUTE_TRIGGER_TYPE is set to NISCOPE\_VAL\_EDGE\_TRIGGER, NISCOPE\_VAL\_HYSTERESIS\_TRIGGER, or NISCOPE\_VAL\_DIGITAL\_TRIGGER.
 ### **Defined Values**
 NISCOPE\_VAL\_POSITIVE
 
@@ -314,14 +314,14 @@ NISCOPE\_VAL\_NEGATIVE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_COUPLING**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_COUPLING**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Specifies how the digitizer couples the trigger source. This attribute affects instrument operation only when NISCOPE_ATTR_TRIGGER_TYPE is set to NISCOPE\_VAL\_EDGE, NISCOPE\_VAL\_HYSTERESIS, or NISCOPE\_VAL\_WINDOW.
+Specifies how the digitizer couples the trigger source. This attribute affects instrument operation only when NISCOPE_ATTRIBUTE_TRIGGER_TYPE is set to NISCOPE\_VAL\_EDGE, NISCOPE\_VAL\_HYSTERESIS, or NISCOPE\_VAL\_WINDOW.
 ### **Defined Values**
 NISCOPE\_VAL\_AC (0) 
 
@@ -338,7 +338,7 @@ NISCOPE\_VAL\_AC\_PLUS\_HF\_REJECT (1001)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_IMPEDANCE**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_IMPEDANCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -358,7 +358,7 @@ NISCOPE\_VAL\_1\_MEG\_OHM (1000000)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_START\_TO\_REF\_TRIGGER\_HOLDOFF**
+# **NISCOPE\_ATTRIBUTE\_START\_TO\_REF\_TRIGGER\_HOLDOFF**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -375,14 +375,14 @@ Valid Values: 0.0 – 171.8
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_GLITCH\_CONDITION**
+# **NISCOPE\_ATTRIBUTE\_GLITCH\_CONDITION**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|niScope_ConfigureTriggerGlitch|
 ## **Description**
-Specifies whether the oscilloscope triggers on pulses of duration less than or greater than the value specified by the NISCOPE_ATTR_GLITCH_WIDTH attribute.
+Specifies whether the oscilloscope triggers on pulses of duration less than or greater than the value specified by the NISCOPE_ATTRIBUTE_GLITCH_WIDTH attribute.
 
 Default Value: NISCOPE\_VAL\_GLITCH\_GREATER\_THAN
 ### **Defined Values**
@@ -395,7 +395,7 @@ Default Value: NISCOPE\_VAL\_GLITCH\_GREATER\_THAN
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_GLITCH\_POLARITY**
+# **NISCOPE\_ATTRIBUTE\_GLITCH\_POLARITY**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -416,7 +416,7 @@ Default Value: NISCOPE\_VAL\_GLITCH\_POSITIVE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_GLITCH\_WIDTH**
+# **NISCOPE\_ATTRIBUTE\_GLITCH\_WIDTH**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -425,7 +425,7 @@ Default Value: NISCOPE\_VAL\_GLITCH\_POSITIVE
 ## **Description**
 Specifies the glitch duration, in seconds.
 
-The oscilloscope triggers when it detects a pulse of duration either less than or greater than this value depending on the value of the NISCOPE_ATTR_GLITCH_CONDITION attribute.
+The oscilloscope triggers when it detects a pulse of duration either less than or greater than this value depending on the value of the NISCOPE_ATTRIBUTE_GLITCH_CONDITION attribute.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -433,7 +433,7 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RUNT\_HIGH\_THRESHOLD**
+# **NISCOPE\_ATTRIBUTE\_RUNT\_HIGH\_THRESHOLD**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -442,7 +442,7 @@ Default Value: 0.0
 ## **Description**
 Specifies the higher of two thresholds, in volts, that bound the vertical range to examine for runt pulses.
 
-The runt threshold that causes the oscilloscope to trigger depends on the runt polarity you select. Refer to the NISCOPE_ATTR_RUNT_POLARITY attribute for more information.
+The runt threshold that causes the oscilloscope to trigger depends on the runt polarity you select. Refer to the NISCOPE_ATTRIBUTE_RUNT_POLARITY attribute for more information.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -450,7 +450,7 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RUNT\_LOW\_THRESHOLD**
+# **NISCOPE\_ATTRIBUTE\_RUNT\_LOW\_THRESHOLD**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -459,7 +459,7 @@ Default Value: 0.0
 ## **Description**
 Specifies the lower of two thresholds, in volts, that bound the vertical range to examine for runt pulses.
 
-The runt threshold that causes the oscilloscope to trigger depends on the runt polarity you select. Refer to the NISCOPE_ATTR_RUNT_POLARITY attribute for more information.
+The runt threshold that causes the oscilloscope to trigger depends on the runt polarity you select. Refer to the NISCOPE_ATTRIBUTE_RUNT_POLARITY attribute for more information.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -467,7 +467,7 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RUNT\_POLARITY**
+# **NISCOPE\_ATTRIBUTE\_RUNT\_POLARITY**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -480,52 +480,52 @@ This attribute determines how the oscilloscope triggers relative to the runt thr
 
 When set to NISCOPE\_VAL\_RUNT\_POSITIVE, the oscilloscope triggers when the following conditions are met:
 
-- The leading edge of a pulse crosses the NISCOPE_ATTR_RUNT_LOW_THRESHOLD in a positive direction;
-- The trailing edge of the pulse crosses the NISCOPE_ATTR_RUNT_LOW_THRESHOLD in a negative direction; and
-- No portion of the pulse crosses the NISCOPE_ATTR_RUNT_HIGH_THRESHOLD.
+- The leading edge of a pulse crosses the NISCOPE_ATTRIBUTE_RUNT_LOW_THRESHOLD in a positive direction;
+- The trailing edge of the pulse crosses the NISCOPE_ATTRIBUTE_RUNT_LOW_THRESHOLD in a negative direction; and
+- No portion of the pulse crosses the NISCOPE_ATTRIBUTE_RUNT_HIGH_THRESHOLD.
 
 When set to NISCOPE\_VAL\_RUNT\_NEGATIVE, the oscilloscope triggers when the following conditions are met:
 
-- The leading edge of a pulse crosses the NISCOPE_ATTR_RUNT_HIGH_THRESHOLD in a negative direction;
-- The trailing edge of the pulse crosses the NISCOPE_ATTR_RUNT_HIGH_THRESHOLD in a positive direction; and
-- No portion of the pulse crosses the NISCOPE_ATTR_RUNT_LOW_THRESHOLD.
+- The leading edge of a pulse crosses the NISCOPE_ATTRIBUTE_RUNT_HIGH_THRESHOLD in a negative direction;
+- The trailing edge of the pulse crosses the NISCOPE_ATTRIBUTE_RUNT_HIGH_THRESHOLD in a positive direction; and
+- No portion of the pulse crosses the NISCOPE_ATTRIBUTE_RUNT_LOW_THRESHOLD.
 
 When set to NISCOPE\_VAL\_RUNT\_EITHER, the oscilloscope triggers in either case.
 
 Default Value: NISCOPE\_VAL\_RUNT\_POSITIVE
 ### **Defined Values**
 
-|NISCOPE\_VAL\_RUNT\_POSITIVE|(1)|The oscilloscope triggers on pulses of positive polarity relative to NISCOPE_ATTR_RUNT_LOW_THRESHOLD that do not cross NISCOPE_ATTR_RUNT_HIGH_THRESHOLD.|
+|NISCOPE\_VAL\_RUNT\_POSITIVE|(1)|The oscilloscope triggers on pulses of positive polarity relative to NISCOPE_ATTRIBUTE_RUNT_LOW_THRESHOLD that do not cross NISCOPE_ATTRIBUTE_RUNT_HIGH_THRESHOLD.|
 | :- | :- | :- |
-|NISCOPE\_VAL\_RUNT\_NEGATIVE|(2)|The oscilloscope triggers on pulses of negative polarity relative to NISCOPE_ATTR_RUNT_HIGH_THRESHOLD that do not cross NISCOPE_ATTR_RUNT_LOW_THRESHOLD.|
+|NISCOPE\_VAL\_RUNT\_NEGATIVE|(2)|The oscilloscope triggers on pulses of negative polarity relative to NISCOPE_ATTRIBUTE_RUNT_HIGH_THRESHOLD that do not cross NISCOPE_ATTRIBUTE_RUNT_LOW_THRESHOLD.|
 |NISCOPE\_VAL\_RUNT\_EITHER|(3)|The oscilloscope triggers on pulses of either positive or negative polarity.|
 ## **Related topics:**
 - Runt Triggers
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RUNT\_TIME\_CONDITION**
+# **NISCOPE\_ATTRIBUTE\_RUNT\_TIME\_CONDITION**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Specifies whether runt triggers are time qualified, and if so, how the oscilloscope triggers in relation to the duration range bounded by the NISCOPE_ATTR_RUNT_TIME_LOW_LIMIT and NISCOPE_ATTR_RUNT_TIME_HIGH_LIMIT attributes.
+Specifies whether runt triggers are time qualified, and if so, how the oscilloscope triggers in relation to the duration range bounded by the NISCOPE_ATTRIBUTE_RUNT_TIME_LOW_LIMIT and NISCOPE_ATTRIBUTE_RUNT_TIME_HIGH_LIMIT attributes.
 
 Default Value: NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_NONE
 ### **Defined Values**
 
 |NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_NONE|(0)|Time qualification is disabled. The oscilloscope triggers on runt pulses based solely on the voltage level of the pulses.|
 | :- | :- | :- |
-|NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_WITHIN|(1)|The oscilloscope triggers on pulses that, in addition to meeting runt voltage criteria, have a duration within the range bounded by NISCOPE_ATTR_RUNT_TIME_LOW_LIMIT and NISCOPE_ATTR_RUNT_TIME_HIGH_LIMIT.|
-|NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_OUTSIDE|(2)|The oscilloscope triggers on pulses that, in addition to meeting runt voltage criteria, have a duration not within the range bounded by NISCOPE_ATTR_RUNT_TIME_LOW_LIMIT and NISCOPE_ATTR_RUNT_TIME_HIGH_LIMIT.|
+|NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_WITHIN|(1)|The oscilloscope triggers on pulses that, in addition to meeting runt voltage criteria, have a duration within the range bounded by NISCOPE_ATTRIBUTE_RUNT_TIME_LOW_LIMIT and NISCOPE_ATTRIBUTE_RUNT_TIME_HIGH_LIMIT.|
+|NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_OUTSIDE|(2)|The oscilloscope triggers on pulses that, in addition to meeting runt voltage criteria, have a duration not within the range bounded by NISCOPE_ATTRIBUTE_RUNT_TIME_LOW_LIMIT and NISCOPE_ATTRIBUTE_RUNT_TIME_HIGH_LIMIT.|
 ## **Related topics:**
 - Runt Triggers
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RUNT\_TIME\_HIGH\_LIMIT**
+# **NISCOPE\_ATTRIBUTE\_RUNT\_TIME\_HIGH\_LIMIT**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -534,7 +534,7 @@ Default Value: NISCOPE\_VAL\_RUNT\_TIME\_CONDITION\_NONE
 ## **Description**
 Specifies, in seconds, the high runt threshold time.
 
-This attribute sets the upper bound on the duration of runt pulses that may trigger the oscilloscope. The NISCOPE_ATTR_RUNT_TIME_CONDITION attribute determines how the oscilloscope triggers in relation to the runt time limits.
+This attribute sets the upper bound on the duration of runt pulses that may trigger the oscilloscope. The NISCOPE_ATTRIBUTE_RUNT_TIME_CONDITION attribute determines how the oscilloscope triggers in relation to the runt time limits.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -542,7 +542,7 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RUNT\_TIME\_LOW\_LIMIT**
+# **NISCOPE\_ATTRIBUTE\_RUNT\_TIME\_LOW\_LIMIT**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -551,7 +551,7 @@ Default Value: 0.0
 ## **Description**
 Specifies, in seconds, the low runt threshold time.
 
-This attribute sets the lower bound on the duration of runt pulses that may trigger the oscilloscope. The NISCOPE_ATTR_RUNT_TIME_CONDITION attribute determines how the oscilloscope triggers in relation to the runt time limits.
+This attribute sets the lower bound on the duration of runt pulses that may trigger the oscilloscope. The NISCOPE_ATTRIBUTE_RUNT_TIME_CONDITION attribute determines how the oscilloscope triggers in relation to the runt time limits.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -559,27 +559,27 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_WIDTH\_CONDITION**
+# **NISCOPE\_ATTRIBUTE\_WIDTH\_CONDITION**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|niScope_ConfigureTriggerWidth|
 ## **Description**
-Specifies whether the oscilloscope triggers on pulses within or outside the duration range bounded by the NISCOPE_ATTR_WIDTH_LOW_THRESHOLD and NISCOPE_ATTR_WIDTH_HIGH_THRESHOLD attributes.
+Specifies whether the oscilloscope triggers on pulses within or outside the duration range bounded by the NISCOPE_ATTRIBUTE_WIDTH_LOW_THRESHOLD and NISCOPE_ATTRIBUTE_WIDTH_HIGH_THRESHOLD attributes.
 
 Default Value: NISCOPE\_VAL\_WIDTH\_WITHIN
 ### **Defined Values**
 
-|NISCOPE\_VAL\_WIDTH\_WITHIN|(1)|The oscilloscope triggers on pulses with a duration within the range bounded by NISCOPE_ATTR_WIDTH_LOW_THRESHOLD and NISCOPE_ATTR_WIDTH_HIGH_THRESHOLD.|
+|NISCOPE\_VAL\_WIDTH\_WITHIN|(1)|The oscilloscope triggers on pulses with a duration within the range bounded by NISCOPE_ATTRIBUTE_WIDTH_LOW_THRESHOLD and NISCOPE_ATTRIBUTE_WIDTH_HIGH_THRESHOLD.|
 | :- | :- | :- |
-|NISCOPE\_VAL\_WIDTH\_OUTSIDE|(2)|The oscilloscope triggers on pulses with a duration not within the range bounded by NISCOPE_ATTR_WIDTH_LOW_THRESHOLD and NISCOPE_ATTR_WIDTH_HIGH_THRESHOLD.|
+|NISCOPE\_VAL\_WIDTH\_OUTSIDE|(2)|The oscilloscope triggers on pulses with a duration not within the range bounded by NISCOPE_ATTRIBUTE_WIDTH_LOW_THRESHOLD and NISCOPE_ATTRIBUTE_WIDTH_HIGH_THRESHOLD.|
 ## **Related topics:**
 - Width Triggers
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_WIDTH\_HIGH\_THRESHOLD**
+# **NISCOPE\_ATTRIBUTE\_WIDTH\_HIGH\_THRESHOLD**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -588,7 +588,7 @@ Default Value: NISCOPE\_VAL\_WIDTH\_WITHIN
 ## **Description**
 Specifies the high width threshold, in seconds.
 
-This attribute sets the upper bound on the duration range that triggers the oscilloscope. The NISCOPE_ATTR_WIDTH_CONDITION attribute determines how the oscilloscope triggers in relation to the width thresholds.
+This attribute sets the upper bound on the duration range that triggers the oscilloscope. The NISCOPE_ATTRIBUTE_WIDTH_CONDITION attribute determines how the oscilloscope triggers in relation to the width thresholds.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -596,7 +596,7 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_WIDTH\_LOW\_THRESHOLD**
+# **NISCOPE\_ATTRIBUTE\_WIDTH\_LOW\_THRESHOLD**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -605,7 +605,7 @@ Default Value: 0.0
 ## **Description**
 Specifies the low width threshold, in seconds.
 
-This attribute sets the lower bound on the duration range that triggers the oscilloscope. The NISCOPE_ATTR_WIDTH_CONDITION attribute determines how the oscilloscope triggers in relation to the width thresholds.
+This attribute sets the lower bound on the duration range that triggers the oscilloscope. The NISCOPE_ATTRIBUTE_WIDTH_CONDITION attribute determines how the oscilloscope triggers in relation to the width thresholds.
 
 Default Value: 0.0
 ## **Related topics:**
@@ -613,7 +613,7 @@ Default Value: 0.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_WIDTH\_POLARITY**
+# **NISCOPE\_ATTRIBUTE\_WIDTH\_POLARITY**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -634,14 +634,14 @@ Default Value: NISCOPE\_VAL\_POSITIVE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_WINDOW\_MODE**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_WINDOW\_MODE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|niScope_ConfigureTriggerWindow|
 ## **Description**
-Specifies whether you want a trigger to occur when the signal enters or leaves the window specified by NISCOPE_ATTR_TRIGGER_WINDOW_LOW_LEVEL, or NISCOPE_ATTR_TRIGGER_WINDOW_HIGH_LEVEL.
+Specifies whether you want a trigger to occur when the signal enters or leaves the window specified by NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_LOW_LEVEL, or NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_HIGH_LEVEL.
 ### **Defined Values**
 NISCOPE\_VAL\_ENTERING\_WINDOW (0)
 
@@ -651,7 +651,7 @@ NISCOPE\_VAL\_LEAVING\_WINDOW (1)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_WINDOW\_LOW\_LEVEL**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_WINDOW\_LOW\_LEVEL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -660,7 +660,7 @@ NISCOPE\_VAL\_LEAVING\_WINDOW (1)
 ## **Description**
 The lower voltage threshold you want the digitizer to use for window triggering.
 
-The digitizer triggers when the trigger signal enters or leaves the window you specify with this attribute and NISCOPE_ATTR_TRIGGER_WINDOW_HIGH_LEVEL.
+The digitizer triggers when the trigger signal enters or leaves the window you specify with this attribute and NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_HIGH_LEVEL.
 
 Valid Values: The value you pass for this attribute must meet the following conditions:
 
@@ -674,7 +674,7 @@ Valid Values: The value you pass for this attribute must meet the following cond
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TRIGGER\_WINDOW\_HIGH\_LEVEL**
+# **NISCOPE\_ATTRIBUTE\_TRIGGER\_WINDOW\_HIGH\_LEVEL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -683,7 +683,7 @@ Valid Values: The value you pass for this attribute must meet the following cond
 ## **Description**
 The upper voltage threshold you want the digitizer to use for window triggering.
 
-The digitizer triggers when the trigger signal enters or leaves the window you specify with NISCOPE_ATTR_TRIGGER_WINDOW_LOW_LEVEL and this attribute.
+The digitizer triggers when the trigger signal enters or leaves the window you specify with NISCOPE_ATTRIBUTE_TRIGGER_WINDOW_LOW_LEVEL and this attribute.
 
 Valid Values: The value you pass for this parameter must meet the following conditions:
 
@@ -697,7 +697,7 @@ Valid Values: The value you pass for this parameter must meet the following cond
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TV\_TRIGGER\_SIGNAL\_FORMAT**
+# **NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_SIGNAL\_FORMAT**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -748,14 +748,14 @@ NISCOPE\_VAL\_1080P\_24\_FRAMES\_PER\_SECOND (1045)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TV\_TRIGGER\_LINE\_NUMBER**
+# **NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_LINE\_NUMBER**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|niScope_ConfigureTriggerVideo|
 ## **Description**
-Specifies the line on which to trigger, if NISCOPE_ATTR_TV_TRIGGER_EVENT is set to NISCOPE\_VAL\_TV\_EVENT\_LINE\_NUMBER. The valid range of the attribute depends on the signal format selected.
+Specifies the line on which to trigger, if NISCOPE_ATTRIBUTE_TV_TRIGGER_EVENT is set to NISCOPE\_VAL\_TV\_EVENT\_LINE\_NUMBER. The valid range of the attribute depends on the signal format selected.
 
 |**Signal Format**|**Line Numbers**|
 | :-: | :-: |
@@ -767,7 +767,7 @@ Specifies the line on which to trigger, if NISCOPE_ATTR_TV_TRIGGER_EVENT is set 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TV\_TRIGGER\_POLARITY**
+# **NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_POLARITY**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -782,7 +782,7 @@ NISCOPE\_VAL\_TV\_NEGATIVE (2)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_TV\_TRIGGER\_EVENT**
+# **NISCOPE\_ATTRIBUTE\_TV\_TRIGGER\_EVENT**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -803,7 +803,7 @@ NISCOPE\_VAL\_TV\_EVENT\_LINE\_NUMBER (5)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ENABLE\_DC\_RESTORE**
+# **NISCOPE\_ATTRIBUTE\_ENABLE\_DC\_RESTORE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -818,7 +818,7 @@ VI\_FALSE—Disable DC restore.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_REF\_TRIGGER\_DETECTOR\_LOCATION**
+# **NISCOPE\_ATTRIBUTE\_REF\_TRIGGER\_DETECTOR\_LOCATION**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -837,7 +837,7 @@ NISCOPE\_VAL\_ANALOG\_DETECTION\_CIRCUIT—Use the hardware analog circuitry to 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_REF\_TRIGGER\_MINIMUM\_QUIET\_TIME**
+# **NISCOPE\_ATTRIBUTE\_REF\_TRIGGER\_MINIMUM\_QUIET\_TIME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
