@@ -1444,5 +1444,59 @@
         </details>
       </blockquote>
     </details>
+    <!--  --------------NI-TCLK details block------------------- -->
+    <details>
+      <summary><a href="NI-TCLK-C-Function-Reference">NI-TCLK</a></summary>
+      <blockquote>
+        <details>
+          <summary><a href="NI-TCLK-Setup-Functions">Setup Functions</a></summary>
+          <ul>
+            <li><a href="NI-TCLK-Setup-Functions#niTClk_ConfigureForHomogeneousTriggers">niTClk_ConfigureForHomogeneousTriggers</a></li>
+            <li><a href="NI-TCLK-Setup-Functions#niTClk_Synchronize">niTClk_Synchronize</a></li>
+            <li><a href="NI-TCLK-Setup-Functions#niTClk_Initiate">niTClk_Initiate</a></li>
+            <li><a href="NI-TCLK-Setup-Functions#niTClk_WaitUntilDone">niTClk_WaitUntilDone</a></li>
+            <li><a href="NI-TCLK-Setup-Functions#niTClk_GetExtendedErrorInfo">niTClk_GetExtendedErrorInfo</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-TCLK-Advanced-Functions">Advanced Functions</a></summary>
+          <ul>
+            <li><a href="NI-TCLK-Advanced-Functions#niTClk_ConfigureForHomogeneousTriggers">niTClk_ConfigureForHomogeneousTriggers</a></li>
+            <li><a href="NI-TCLK-Advanced-Functions#niTClk_IsDone">niTClk_IsDone</a></li>
+            <li><a href="NI-TCLK-Advanced-Functions#niTClk_SetupForSyncPulseSenderSynchronize">niTClk_SetupForSyncPulseSenderSynchronize</a></li>
+            <li><a href="NI-TCLK-Advanced-Functions#niTClk_SynchronizeToSyncPulseSender">niTClk_SynchronizeToSyncPulseSender</a></li>
+            <li><a href="NI-TCLK-Advanced-Functions#niTClk_FinishSyncPulseSenderSynchronize">niTClk_FinishSyncPulseSenderSynchronize</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-TCLK-Attribute-Functions">Attribute Functions</a></summary>
+          <ul>
+            <li><a href="NI-TCLK-Attribute-Functions#niTClk_GetAttributeViReal64">niTClk_GetAttributeViReal64</a></li>
+            <li><a href="NI-TCLK-Attribute-Functions#niTClk_GetAttributeViSession">niTClk_GetAttributeViSession</a></li>
+            <li><a href="NI-TCLK-Attribute-Functions#niTClk_GetAttributeViString">niTClk_GetAttributeViString</a></li>
+            <li><a href="NI-TCLK-Attribute-Functions#niTClk_SetAttributeViReal64">niTClk_SetAttributeViReal64</a></li>
+            <li><a href="NI-TCLK-Attribute-Functions#niTClk_SetAttributeViSession">niTClk_SetAttributeViSession</a></li>
+            <li><a href="NI-TCLK-Attribute-Functions#niTClk_SetAttributeViString">niTClk_SetAttributeViString</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary><a href="NI-TCLK-Tclk-Attributes">Tclk Attributes</a></summary>
+          <ul>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL">NITCLK_ATTR_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_EXPORTED_TCLK_OUTPUT_TERMINAL">NITCLK_ATTR_EXPORTED_TCLK_OUTPUT_TERMINAL</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_PAUSE_TRIGGER_MASTER_SESSION">NITCLK_ATTR_PAUSE_TRIGGER_MASTER_SESSION</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_REF_TRIGGER_MASTER_SESSION">NITCLK_ATTR_REF_TRIGGER_MASTER_SESSION</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_SAMPLE_CLOCK_DELAY">NITCLK_ATTR_SAMPLE_CLOCK_DELAY</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_SCRIPT_TRIGGER_MASTER_SESSION">NITCLK_ATTR_SCRIPT_TRIGGER_MASTER_SESSION</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_START_TRIGGER_MASTER_SESSION">NITCLK_ATTR_START_TRIGGER_MASTER_SESSION</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_SEQUENCER_FLAG_MASTER_SESSION">NITCLK_ATTR_SEQUENCER_FLAG_MASTER_SESSION</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_SYNC_PULSE_CLOCK_SOURCE">NITCLK_ATTR_SYNC_PULSE_CLOCK_SOURCE</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_SYNC_PULSE_SENDER_SYNC_PULSE_SOURCE">NITCLK_ATTR_SYNC_PULSE_SENDER_SYNC_PULSE_SOURCE</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_SYNC_PULSE_SOURCE">NITCLK_ATTR_SYNC_PULSE_SOURCE</a></li>
+            <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTR_TCLK_ACTUAL_PERIOD">NITCLK_ATTR_TCLK_ACTUAL_PERIOD</a></li>
+          </ul>
+        </details>
+      </blockquote>
+    </details>
   </blockquote>
 </details>
