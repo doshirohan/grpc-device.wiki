@@ -1,24 +1,24 @@
 # Synchronization Attributes
-  - [**NISCOPE\_ATTR\_5V\_OUT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_5V_OUT_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_MASTER\_ENABLE**](#NISCOPE_ATTR_MASTER_ENABLE)
-  - [**NISCOPE\_ATTR\_ACQ\_ARM\_SOURCE**](#NISCOPE_ATTR_ACQ_ARM_SOURCE)
-  - [**NISCOPE\_ATTR\_END\_OF\_ACQUISITION\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_END_OF_ACQUISITION_EVENT_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_END\_OF\_ACQUISITION\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTR_END_OF_ACQUISITION_EVENT_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_ARM\_REF\_TRIG\_SRC**](#NISCOPE_ATTR_ARM_REF_TRIG_SRC)
-  - [**NISCOPE\_ATTR\_EXPORTED\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_EXPORTED_ADVANCE_TRIGGER_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_ADV\_TRIG\_SRC**](#NISCOPE_ATTR_ADV_TRIG_SRC)
-  - [**NISCOPE\_ATTR\_ADVANCE\_TRIGGER\_TERMINAL\_NAME**](#NISCOPE_ATTR_ADVANCE_TRIGGER_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_END\_OF\_RECORD\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_END_OF_RECORD_EVENT_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_END\_OF\_RECORD\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTR_END_OF_RECORD_EVENT_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_READY\_FOR\_ADVANCE\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_READY_FOR_ADVANCE_EVENT_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_READY\_FOR\_ADVANCE\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTR_READY_FOR_ADVANCE_EVENT_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_READY\_FOR\_START\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_READY_FOR_START_EVENT_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_READY\_FOR\_START\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTR_READY_FOR_START_EVENT_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_READY\_FOR\_REF\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTR_READY_FOR_REF_EVENT_OUTPUT_TERMINAL)
-  - [**NISCOPE\_ATTR\_READY\_FOR\_REF\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTR_READY_FOR_REF_EVENT_TERMINAL_NAME)
-  - [**NISCOPE\_ATTR\_START\_TRIGGER\_TERMINAL\_NAME**](#NISCOPE_ATTR_START_TRIGGER_TERMINAL_NAME)
-# **NISCOPE\_ATTR\_5V\_OUT\_OUTPUT\_TERMINAL**
+  - [**NISCOPE\_ATTRIBUTE\_5V\_OUT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_5V_OUT_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_MASTER\_ENABLE**](#NISCOPE_ATTRIBUTE_MASTER_ENABLE)
+  - [**NISCOPE\_ATTRIBUTE\_ACQ\_ARM\_SOURCE**](#NISCOPE_ATTRIBUTE_ACQ_ARM_SOURCE)
+  - [**NISCOPE\_ATTRIBUTE\_END\_OF\_ACQUISITION\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_END_OF_ACQUISITION_EVENT_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_END\_OF\_ACQUISITION\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_END_OF_ACQUISITION_EVENT_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_ARM\_REF\_TRIG\_SRC**](#NISCOPE_ATTRIBUTE_ARM_REF_TRIG_SRC)
+  - [**NISCOPE\_ATTRIBUTE\_EXPORTED\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_EXPORTED_ADVANCE_TRIGGER_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_ADV\_TRIG\_SRC**](#NISCOPE_ATTRIBUTE_ADV_TRIG_SRC)
+  - [**NISCOPE\_ATTRIBUTE\_ADVANCE\_TRIGGER\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_ADVANCE_TRIGGER_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_END\_OF\_RECORD\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_END_OF_RECORD_EVENT_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_END\_OF\_RECORD\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_END_OF_RECORD_EVENT_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_READY\_FOR\_ADVANCE\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_READY_FOR_ADVANCE_EVENT_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_READY\_FOR\_ADVANCE\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_READY_FOR_ADVANCE_EVENT_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_READY\_FOR\_START\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_READY_FOR_START_EVENT_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_READY\_FOR\_START\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_READY_FOR_START_EVENT_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_READY\_FOR\_REF\_EVENT\_OUTPUT\_TERMINAL**](#NISCOPE_ATTRIBUTE_READY_FOR_REF_EVENT_OUTPUT_TERMINAL)
+  - [**NISCOPE\_ATTRIBUTE\_READY\_FOR\_REF\_EVENT\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_READY_FOR_REF_EVENT_TERMINAL_NAME)
+  - [**NISCOPE\_ATTRIBUTE\_START\_TRIGGER\_TERMINAL\_NAME**](#NISCOPE_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME)
+# **NISCOPE\_ATTRIBUTE\_5V\_OUT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -47,7 +47,7 @@ Specifies the destination for the 5 Volt signal. Refer to the device specificati
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_MASTER\_ENABLE**
+# **NISCOPE\_ATTRIBUTE\_MASTER\_ENABLE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -64,7 +64,7 @@ VI\_FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ACQ\_ARM\_SOURCE**
+# **NISCOPE\_ATTRIBUTE\_ACQ\_ARM\_SOURCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -111,7 +111,7 @@ NISCOPE\_VAL\_SW\_TRIG\_FUNC
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_END\_OF\_ACQUISITION\_EVENT\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_END\_OF\_ACQUISITION\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -142,7 +142,7 @@ Specifies the destination for the End of Acquisition Event. When this event is a
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_END\_OF\_ACQUISITION\_EVENT\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_END\_OF\_ACQUISITION\_EVENT\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -155,7 +155,7 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -181,7 +181,7 @@ Specifies the destination to export the Start trigger. When the Start trigger is
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ARM\_REF\_TRIG\_SRC**
+# **NISCOPE\_ATTRIBUTE\_ARM\_REF\_TRIG\_SRC**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -228,7 +228,7 @@ NISCOPE\_VAL\_PFI\_7
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_EXPORTED\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_EXPORTED\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -261,7 +261,7 @@ Refer to the *NI High-Speed Digitizers Help* for a specific list of valid destin
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ADV\_TRIG\_SRC**
+# **NISCOPE\_ATTRIBUTE\_ADV\_TRIG\_SRC**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -308,7 +308,7 @@ NISCOPE\_VAL\_PFI\_7
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ADVANCE\_TRIGGER\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_ADVANCE\_TRIGGER\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -321,7 +321,7 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_END\_OF\_RECORD\_EVENT\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_END\_OF\_RECORD\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -352,7 +352,7 @@ Specifies the destination for the End of Record Event. When this event is assert
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_END\_OF\_RECORD\_EVENT\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_END\_OF\_RECORD\_EVENT\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -365,7 +365,7 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_READY\_FOR\_ADVANCE\_EVENT\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_READY\_FOR\_ADVANCE\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -393,7 +393,7 @@ Refer to the device-specific documentation in the *NI High-Speed Digitizers Help
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_READY\_FOR\_ADVANCE\_EVENT\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_READY\_FOR\_ADVANCE\_EVENT\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -406,7 +406,7 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_READY\_FOR\_START\_EVENT\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_READY\_FOR\_START\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -439,7 +439,7 @@ Refer to the *NI High-Speed Digitizers Help* for a specific list of valid destin
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_READY\_FOR\_START\_EVENT\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_READY\_FOR\_START\_EVENT\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -452,7 +452,7 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_READY\_FOR\_REF\_EVENT\_OUTPUT\_TERMINAL**
+# **NISCOPE\_ATTRIBUTE\_READY\_FOR\_REF\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -478,7 +478,7 @@ Specifies the destination for the Ready for Reference Event. When this event is 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_READY\_FOR\_REF\_EVENT\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_READY\_FOR\_REF\_EVENT\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -491,7 +491,7 @@ You can use this terminal as the source for a trigger.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_START\_TRIGGER\_TERMINAL\_NAME**
+# **NISCOPE\_ATTRIBUTE\_START\_TRIGGER\_TERMINAL\_NAME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
