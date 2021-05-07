@@ -1,29 +1,29 @@
 # Acquisition Attributes
-  - [**NISCOPE\_ATTR\_BINARY\_SAMPLE\_WIDTH**](#NISCOPE_ATTR_BINARY_SAMPLE_WIDTH)
-  - [**NISCOPE\_ATTR\_RESOLUTION**](#NISCOPE_ATTR_RESOLUTION)
-  - [**NISCOPE\_ATTR\_ACQUISITION\_TYPE**](#NISCOPE_ATTR_ACQUISITION_TYPE)
-  - [**NISCOPE\_ATTR\_SAMPLE\_MODE**](#NISCOPE_ATTR_SAMPLE_MODE)
-  - [**NISCOPE\_ATTR\_FETCH\_RELATIVE\_TO**](#NISCOPE_ATTR_FETCH_RELATIVE_TO)
-  - [**NISCOPE\_ATTR\_FETCH\_OFFSET**](#NISCOPE_ATTR_FETCH_OFFSET)
-  - [**NISCOPE\_ATTR\_FETCH\_RECORD\_NUMBER**](#NISCOPE_ATTR_FETCH_RECORD_NUMBER)
-  - [**NISCOPE\_ATTR\_FETCH\_NUM\_RECORDS**](#NISCOPE_ATTR_FETCH_NUM_RECORDS)
-  - [**NISCOPE\_ATTR\_FETCH\_MEAS\_NUM\_SAMPLES**](#NISCOPE_ATTR_FETCH_MEAS_NUM_SAMPLES)
-  - [**NISCOPE\_ATTR\_POINTS\_DONE**](#NISCOPE_ATTR_POINTS_DONE)
-  - [**NISCOPE\_ATTR\_RECORDS\_DONE**](#NISCOPE_ATTR_RECORDS_DONE)
-  - [**NISCOPE\_ATTR\_DATA\_TRANSFER\_BLOCK\_SIZE**](#NISCOPE_ATTR_DATA_TRANSFER_BLOCK_SIZE)
-  - [**NISCOPE\_ATTR\_BACKLOG**](#NISCOPE_ATTR_BACKLOG)
-  - [**NISCOPE\_ATTR\_ENABLED\_CHANNELS**](#NISCOPE_ATTR_ENABLED_CHANNELS)
-  - [**NISCOPE\_ATTR\_RIS\_IN\_AUTO\_SETUP\_ENABLE**](#NISCOPE_ATTR_RIS_IN_AUTO_SETUP_ENABLE)
-  - [**NISCOPE\_ATTR\_DATA\_TRANSFER\_MAXIMUM\_BANDWIDTH**](#NISCOPE_ATTR_DATA_TRANSFER_MAXIMUM_BANDWIDTH)
-  - [**NISCOPE\_ATTR\_DATA\_TRANSFER\_PREFERRED\_PACKET\_SIZE**](#NISCOPE_ATTR_DATA_TRANSFER_PREFERRED_PACKET_SIZE)
-# **NISCOPE\_ATTR\_BINARY\_SAMPLE\_WIDTH**
+  - [**NISCOPE\_ATTRIBUTE\_BINARY\_SAMPLE\_WIDTH**](#NISCOPE_ATTRIBUTE_BINARY_SAMPLE_WIDTH)
+  - [**NISCOPE\_ATTRIBUTE\_RESOLUTION**](#NISCOPE_ATTRIBUTE_RESOLUTION)
+  - [**NISCOPE\_ATTRIBUTE\_ACQUISITION\_TYPE**](#NISCOPE_ATTRIBUTE_ACQUISITION_TYPE)
+  - [**NISCOPE\_ATTRIBUTE\_SAMPLE\_MODE**](#NISCOPE_ATTRIBUTE_SAMPLE_MODE)
+  - [**NISCOPE\_ATTRIBUTE\_FETCH\_RELATIVE\_TO**](#NISCOPE_ATTRIBUTE_FETCH_RELATIVE_TO)
+  - [**NISCOPE\_ATTRIBUTE\_FETCH\_OFFSET**](#NISCOPE_ATTRIBUTE_FETCH_OFFSET)
+  - [**NISCOPE\_ATTRIBUTE\_FETCH\_RECORD\_NUMBER**](#NISCOPE_ATTRIBUTE_FETCH_RECORD_NUMBER)
+  - [**NISCOPE\_ATTRIBUTE\_FETCH\_NUM\_RECORDS**](#NISCOPE_ATTRIBUTE_FETCH_NUM_RECORDS)
+  - [**NISCOPE\_ATTRIBUTE\_FETCH\_MEAS\_NUM\_SAMPLES**](#NISCOPE_ATTRIBUTE_FETCH_MEAS_NUM_SAMPLES)
+  - [**NISCOPE\_ATTRIBUTE\_POINTS\_DONE**](#NISCOPE_ATTRIBUTE_POINTS_DONE)
+  - [**NISCOPE\_ATTRIBUTE\_RECORDS\_DONE**](#NISCOPE_ATTRIBUTE_RECORDS_DONE)
+  - [**NISCOPE\_ATTRIBUTE\_DATA\_TRANSFER\_BLOCK\_SIZE**](#NISCOPE_ATTRIBUTE_DATA_TRANSFER_BLOCK_SIZE)
+  - [**NISCOPE\_ATTRIBUTE\_BACKLOG**](#NISCOPE_ATTRIBUTE_BACKLOG)
+  - [**NISCOPE\_ATTRIBUTE\_ENABLED\_CHANNELS**](#NISCOPE_ATTRIBUTE_ENABLED_CHANNELS)
+  - [**NISCOPE\_ATTRIBUTE\_RIS\_IN\_AUTO\_SETUP\_ENABLE**](#NISCOPE_ATTRIBUTE_RIS_IN_AUTO_SETUP_ENABLE)
+  - [**NISCOPE\_ATTRIBUTE\_DATA\_TRANSFER\_MAXIMUM\_BANDWIDTH**](#NISCOPE_ATTRIBUTE_DATA_TRANSFER_MAXIMUM_BANDWIDTH)
+  - [**NISCOPE\_ATTRIBUTE\_DATA\_TRANSFER\_PREFERRED\_PACKET\_SIZE**](#NISCOPE_ATTRIBUTE_DATA_TRANSFER_PREFERRED_PACKET_SIZE)
+# **NISCOPE\_ATTRIBUTE\_BINARY\_SAMPLE\_WIDTH**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Indicates the bit width of the binary data in the acquired waveform, which is useful for determining which Binary Fetch function to use. Compare to NISCOPE_ATTR_RESOLUTION.
+Indicates the bit width of the binary data in the acquired waveform, which is useful for determining which Binary Fetch function to use. Compare to NISCOPE_ATTRIBUTE_RESOLUTION.
 
 To configure the device to store samples with a lower resolution than the native resolution, set this attribute to the desired binary width. This process can be useful for streaming at faster speeds at the cost of resolution. The least significant bits are lost with this configuration.
 ### **Defined Values**
@@ -31,20 +31,20 @@ To configure the device to store samples with a lower resolution than the native
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RESOLUTION**
+# **NISCOPE\_ATTRIBUTE\_RESOLUTION**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|RO|N/A|None|None|
 ## **Description**
-Indicates the bit width of valid data (as opposed to padding bits) in the acquired waveform. Compare to NISCOPE_ATTR_BINARY_SAMPLE_WIDTH.
+Indicates the bit width of valid data (as opposed to padding bits) in the acquired waveform. Compare to NISCOPE_ATTRIBUTE_BINARY_SAMPLE_WIDTH.
 ## **Related topics:**
 - Resolution
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ACQUISITION\_TYPE**
+# **NISCOPE\_ATTRIBUTE\_ACQUISITION\_TYPE**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -57,13 +57,13 @@ Specifies how the oscilloscope acquires data and fills the waveform record.
 |NISCOPE\_VAL\_NORMAL (0)|Sets the oscilloscope to normal resolution mode. The oscilloscope can use real-time sampling or equivalent-time sampling.|
 | :- | :- |
 |NISCOPE\_VAL\_FLEXRES (1001)|Sets legacy oscilloscopes to flexible resolution mode, if supported.|
-|NISCOPE\_VAL\_DDC (1002)|Sets legacy oscilloscopes to DDC mode, if supported. To use DDC mode for the PXI/PCI-5142 or PXIe-5622, set this attribute to NISCOPE\_VAL\_NORMAL and set the NISCOPE_ATTR_DDC_ENABLED attribute to VI\_TRUE.|
+|NISCOPE\_VAL\_DDC (1002)|Sets legacy oscilloscopes to DDC mode, if supported. To use DDC mode for the PXI/PCI-5142 or PXIe-5622, set this attribute to NISCOPE\_VAL\_NORMAL and set the NISCOPE_ATTRIBUTE_DDC_ENABLED attribute to VI\_TRUE.|
 ## **Related topics:**
 - Acquisition Functions
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SAMPLE\_MODE**
+# **NISCOPE\_ATTRIBUTE\_SAMPLE\_MODE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -78,7 +78,7 @@ NISCOPE\_VAL\_EQUIVALENT\_TIME (1)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FETCH\_RELATIVE\_TO**
+# **NISCOPE\_ATTRIBUTE\_FETCH\_RELATIVE\_TO**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -103,14 +103,14 @@ NISCOPE\_VAL\_READ\_POINTER (388)—The read pointer is set to zero when a new a
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FETCH\_OFFSET**
+# **NISCOPE\_ATTRIBUTE\_FETCH\_OFFSET**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Offset in samples to start fetching data within each record. The offset is applied relative to NISCOPE_ATTR_FETCH_RELATIVE_TO. The offset can be positive or negative.
+Offset in samples to start fetching data within each record. The offset is applied relative to NISCOPE_ATTRIBUTE_FETCH_RELATIVE_TO. The offset can be positive or negative.
 
 Default Value: 0
 ## **Related topics:**
@@ -118,14 +118,14 @@ Default Value: 0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FETCH\_RECORD\_NUMBER**
+# **NISCOPE\_ATTRIBUTE\_FETCH\_RECORD\_NUMBER**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Zero-based index of the first record to fetch. Use NISCOPE_ATTR_FETCH_NUM_RECORDS to set the number of records to fetch.
+Zero-based index of the first record to fetch. Use NISCOPE_ATTRIBUTE_FETCH_NUM_RECORDS to set the number of records to fetch.
 
 Default Value: 0
 ## **Related topics:**
@@ -134,7 +134,7 @@ Default Value: 0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FETCH\_NUM\_RECORDS**
+# **NISCOPE\_ATTRIBUTE\_FETCH\_NUM\_RECORDS**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -147,7 +147,7 @@ Default Value: –1
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FETCH\_MEAS\_NUM\_SAMPLES**
+# **NISCOPE\_ATTRIBUTE\_FETCH\_MEAS\_NUM\_SAMPLES**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -163,18 +163,18 @@ Default Value: –1
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_POINTS\_DONE**
+# **NISCOPE\_ATTRIBUTE\_POINTS\_DONE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|RO|N/A|None|None|
 ## **Description**
-Actual number of samples acquired since the last fetch, relative to the configured value for NISCOPE_ATTR_FETCH_RELATIVE_TO, including NISCOPE_ATTR_FETCH_OFFSET, and for the current configured NISCOPE_ATTR_FETCH_RECORD_NUMBER. 
+Actual number of samples acquired since the last fetch, relative to the configured value for NISCOPE_ATTRIBUTE_FETCH_RELATIVE_TO, including NISCOPE_ATTRIBUTE_FETCH_OFFSET, and for the current configured NISCOPE_ATTRIBUTE_FETCH_RECORD_NUMBER. 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RECORDS\_DONE**
+# **NISCOPE\_ATTRIBUTE\_RECORDS\_DONE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -188,7 +188,7 @@ Specifies the number of records that have been completely acquired.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DATA\_TRANSFER\_BLOCK\_SIZE**
+# **NISCOPE\_ATTRIBUTE\_DATA\_TRANSFER\_BLOCK\_SIZE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -202,18 +202,18 @@ Specifies the maximum number of samples to transfer at one time from the device 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_BACKLOG**
+# **NISCOPE\_ATTRIBUTE\_BACKLOG**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|RO|N/A|None|None|
 ## **Description**
-Returns the number of samples (NISCOPE_ATTR_POINTS_DONE that have been acquired but not fetched for the record specified by NISCOPE_ATTR_FETCH_RECORD_NUMBER.
+Returns the number of samples (NISCOPE_ATTRIBUTE_POINTS_DONE that have been acquired but not fetched for the record specified by NISCOPE_ATTRIBUTE_FETCH_RECORD_NUMBER.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ENABLED\_CHANNELS**
+# **NISCOPE\_ATTRIBUTE\_ENABLED\_CHANNELS**
 ## **Specific Attribute**
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -229,7 +229,7 @@ Because this attribute returns channels in ascending order, but the order in whi
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RIS\_IN\_AUTO\_SETUP\_ENABLE**
+# **NISCOPE\_ATTRIBUTE\_RIS\_IN\_AUTO\_SETUP\_ENABLE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -240,7 +240,7 @@ Indicates whether the digitizer should use RIS sample rates when searching for a
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DATA\_TRANSFER\_MAXIMUM\_BANDWIDTH**
+# **NISCOPE\_ATTRIBUTE\_DATA\_TRANSFER\_MAXIMUM\_BANDWIDTH**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -251,7 +251,7 @@ Specifies the maximum bandwidth that the device is allowed to consume. The NI de
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DATA\_TRANSFER\_PREFERRED\_PACKET\_SIZE**
+# **NISCOPE\_ATTRIBUTE\_DATA\_TRANSFER\_PREFERRED\_PACKET\_SIZE**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
