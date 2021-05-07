@@ -1,28 +1,28 @@
 # Trigger Attributes
-  - [**NIDCPOWER\_ATTR\_START\_TRIGGER\_TYPE**](#NIDCPOWER_ATTR_START_TRIGGER_TYPE)
-  - [**NIDCPOWER\_ATTR\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_START\_TRIGGER\_EDGE**](#NIDCPOWER_ATTR_DIGITAL_EDGE_START_TRIGGER_EDGE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_START\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTR_DIGITAL_EDGE_START_TRIGGER_INPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_SOURCE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTR_SOURCE_TRIGGER_TYPE)
-  - [**NIDCPOWER\_ATTR\_EXPORTED\_SOURCE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_EXPORTED_SOURCE_TRIGGER_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTR_DIGITAL_EDGE_SOURCE_TRIGGER_EDGE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTR_DIGITAL_EDGE_SOURCE_TRIGGER_INPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTR_MEASURE_TRIGGER_TYPE)
-  - [**NIDCPOWER\_ATTR\_EXPORTED\_MEASURE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_EXPORTED_MEASURE_TRIGGER_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTR_DIGITAL_EDGE_MEASURE_TRIGGER_EDGE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTR_DIGITAL_EDGE_MEASURE_TRIGGER_INPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ADVANCE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTR_SEQUENCE_ADVANCE_TRIGGER_TYPE)
-  - [**NIDCPOWER\_ATTR\_EXPORTED\_SEQUENCE\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_EXPORTED_SEQUENCE_ADVANCE_TRIGGER_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTR_DIGITAL_EDGE_SEQUENCE_ADVANCE_TRIGGER_EDGE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTR_DIGITAL_EDGE_SEQUENCE_ADVANCE_TRIGGER_INPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_PULSE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTR_PULSE_TRIGGER_TYPE)
-  - [**NIDCPOWER\_ATTR\_EXPORTED\_PULSE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_EXPORTED_PULSE_TRIGGER_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTR_DIGITAL_EDGE_PULSE_TRIGGER_EDGE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTR_DIGITAL_EDGE_PULSE_TRIGGER_INPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_SHUTDOWN\_TRIGGER\_TYPE**](#NIDCPOWER_ATTR_SHUTDOWN_TRIGGER_TYPE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_EDGE**](#NIDCPOWER_ATTR_DIGITAL_EDGE_SHUTDOWN_TRIGGER_EDGE)
-  - [**NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTR_DIGITAL_EDGE_SHUTDOWN_TRIGGER_INPUT_TERMINAL)
-# **NIDCPOWER\_ATTR\_START\_TRIGGER\_TYPE**
+  - [**NIDCPOWER\_ATTRIBUTE\_START\_TRIGGER\_TYPE**](#NIDCPOWER_ATTRIBUTE_START_TRIGGER_TYPE)
+  - [**NIDCPOWER\_ATTRIBUTE\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_START\_TRIGGER\_EDGE**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_START\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_INPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE)
+  - [**NIDCPOWER\_ATTRIBUTE\_EXPORTED\_SOURCE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_EXPORTED_SOURCE_TRIGGER_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_SOURCE_TRIGGER_EDGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_SOURCE_TRIGGER_INPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTRIBUTE_MEASURE_TRIGGER_TYPE)
+  - [**NIDCPOWER\_ATTRIBUTE\_EXPORTED\_MEASURE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_EXPORTED_MEASURE_TRIGGER_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_MEASURE_TRIGGER_EDGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_MEASURE_TRIGGER_INPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ADVANCE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ADVANCE_TRIGGER_TYPE)
+  - [**NIDCPOWER\_ATTRIBUTE\_EXPORTED\_SEQUENCE\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_EXPORTED_SEQUENCE_ADVANCE_TRIGGER_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_SEQUENCE_ADVANCE_TRIGGER_EDGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_SEQUENCE_ADVANCE_TRIGGER_INPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_TRIGGER\_TYPE**](#NIDCPOWER_ATTRIBUTE_PULSE_TRIGGER_TYPE)
+  - [**NIDCPOWER\_ATTRIBUTE\_EXPORTED\_PULSE\_TRIGGER\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_EXPORTED_PULSE_TRIGGER_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_EDGE**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_PULSE_TRIGGER_EDGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_PULSE_TRIGGER_INPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_SHUTDOWN\_TRIGGER\_TYPE**](#NIDCPOWER_ATTRIBUTE_SHUTDOWN_TRIGGER_TYPE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_EDGE**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_SHUTDOWN_TRIGGER_EDGE)
+  - [**NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_INPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_SHUTDOWN_TRIGGER_INPUT_TERMINAL)
+# **NIDCPOWER\_ATTRIBUTE\_START\_TRIGGER\_TYPE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -44,7 +44,7 @@ Specifies the behavior of the Start trigger.
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -64,7 +64,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_START\_TRIGGER\_EDGE**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_START\_TRIGGER\_EDGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -85,14 +85,14 @@ Specifies whether to configure the Start trigger to assert on the rising or fall
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_START\_TRIGGER\_INPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_START\_TRIGGER\_INPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150023|ViString|R/W|Channel|None|niDCPower_ConfigureDigitalEdgeStartTriggerWithChannels|
 ## **Description**
-Specifies the input terminal for the Start trigger. Use this attribute only when the NIDCPOWER\_ATTR\_START\_TRIGGER\_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
+Specifies the input terminal for the Start trigger. Use this attribute only when the NIDCPOWER\_ATTRIBUTE\_START\_TRIGGER\_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
 
 |!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
@@ -107,7 +107,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_SOURCE\_TRIGGER\_TYPE**
+# **NIDCPOWER\_ATTRIBUTE\_SOURCE\_TRIGGER\_TYPE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -129,7 +129,7 @@ Specifies the behavior of the Source trigger.
 |NIDCPOWER\_VAL\_DIGITAL\_EDGE (1014)|The data operation starts when a digital edge is detected.|
 |NIDCPOWER\_VAL\_SOFTWARE\_EDGE (1015)|The data operation starts when a software trigger occurs.|
 **Default Value:** NIDCPOWER\_VAL\_NONE
-# **NIDCPOWER\_ATTR\_EXPORTED\_SOURCE\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_EXPORTED\_SOURCE\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -149,7 +149,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_EDGE**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_EDGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -170,14 +170,14 @@ Specifies whether to configure the Source trigger to assert on the rising or fal
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 **Default Value:** NIDCPOWER\_VAL\_RISING
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_INPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SOURCE\_TRIGGER\_INPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150032|ViString|R/W|Channel|None|niDCPower_ConfigureDigitalEdgeSourceTriggerWithChannels|
 ## **Description**
-Specifies the input terminal for the Source trigger. Use this attribute only when the NIDCPOWER_ATTR_SOURCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
+Specifies the input terminal for the Source trigger. Use this attribute only when the NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
 
 |!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
@@ -192,7 +192,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_MEASURE\_TRIGGER\_TYPE**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_TRIGGER\_TYPE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -213,7 +213,7 @@ Specifies the behavior of the Measure trigger.
 | :- | :- |
 |NIDCPOWER\_VAL\_SOFTWARE\_EDGE (1015)|The data operation starts when a software trigger occurs.|
 **Default Value:** NIDCPOWER\_VAL\_DIGITAL\_EDGE
-# **NIDCPOWER\_ATTR\_EXPORTED\_MEASURE\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_EXPORTED\_MEASURE\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -233,7 +233,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_EDGE**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_EDGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -254,7 +254,7 @@ Specifies whether to configure the Measure trigger to assert on the rising or fa
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 **Default Value:** NIDCPOWER\_VAL\_RISING
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_INPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_MEASURE\_TRIGGER\_INPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -263,7 +263,7 @@ Specifies whether to configure the Measure trigger to assert on the rising or fa
 ## **Description**
 
 
-Specifies the input terminal for the Measure trigger. This attribute is used only when the NIDCPOWER_ATTR_MEASURE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
+Specifies the input terminal for the Measure trigger. This attribute is used only when the NIDCPOWER_ATTRIBUTE_MEASURE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
 
 |!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
@@ -278,7 +278,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ADVANCE\_TRIGGER\_TYPE**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ADVANCE\_TRIGGER\_TYPE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -300,7 +300,7 @@ Specifies the behavior of the Sequence Advance trigger.
 |NIDCPOWER\_VAL\_DIGITAL\_EDGE (1014)|The data operation starts when a digital edge is detected.|
 |NIDCPOWER\_VAL\_SOFTWARE\_EDGE (1015)|The data operation starts when a software trigger occurs.|
 **Default Value:** NIDCPOWER\_VAL\_NONE
-# **NIDCPOWER\_ATTR\_EXPORTED\_SEQUENCE\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_EXPORTED\_SEQUENCE\_ADVANCE\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -320,7 +320,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_EDGE**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_EDGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -341,14 +341,14 @@ Specifies whether to configure the Sequence Advance trigger to assert on the ris
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 **Default Value:** NIDCPOWER\_VAL\_RISING
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_INPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SEQUENCE\_ADVANCE\_TRIGGER\_INPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150028|ViString|R/W|Channel|None|niDCPower_ConfigureDigitalEdgeSequenceAdvanceTriggerWithChannels|
 ## **Description**
-Specifies the input terminal for the Sequence Advance trigger. Use this attribute only when the NIDCPOWER_ATTR_SEQUENCE_ADVANCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
+Specifies the input terminal for the Sequence Advance trigger. Use this attribute only when the NIDCPOWER_ATTRIBUTE_SEQUENCE_ADVANCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_DIGITAL\_EDGE.
 
 |!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
@@ -363,7 +363,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_PULSE\_TRIGGER\_TYPE**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_TRIGGER\_TYPE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -385,7 +385,7 @@ Specifies the behavior of the Pulse trigger.
 |NIDCPOWER\_VAL\_SOFTWARE\_EDGE (1015)|The data operation starts when a software trigger occurs.|
 |NIDCPOWER\_VAL\_NONE (1012)|No trigger is configured.|
 **Default Value**: NIDCPOWER\_VAL\_NONE
-# **NIDCPOWER\_ATTR\_EXPORTED\_PULSE\_TRIGGER\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_EXPORTED\_PULSE\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -405,7 +405,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_EDGE**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_EDGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -426,14 +426,14 @@ Specifies whether to configure the Pulse trigger to assert on the rising or fall
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 **Default Value**: NIDCPOWER\_VAL\_RISING
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_INPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_PULSE\_TRIGGER\_INPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150097 |ViString|R/W|Channel|None|niDCPower_ConfigureDigitalEdgePulseTriggerWithChannels|
 ## **Description**
-Specifies the input terminal for the Pulse trigger. This attribute is used only when the NIDCPOWER_ATTR_PULSE_TRIGGER_TYPE attribute is set to digital edge.
+Specifies the input terminal for the Pulse trigger. This attribute is used only when the NIDCPOWER_ATTRIBUTE_PULSE_TRIGGER_TYPE attribute is set to digital edge.
 
 |!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
@@ -446,7 +446,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 |!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_SHUTDOWN\_TRIGGER\_TYPE**
+# **NIDCPOWER\_ATTRIBUTE\_SHUTDOWN\_TRIGGER\_TYPE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -468,7 +468,7 @@ Specifies the behavior of the Shutdown trigger.
 |NIDCPOWER\_VAL\_SOFTWARE\_EDGE (1015)|The data operation starts when a software trigger occurs.|
 |NIDCPOWER\_VAL\_NONE (1012)|No trigger is configured.|
 **Default Value**: NIDCPOWER\_VAL\_NONE
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_EDGE**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_EDGE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -489,14 +489,14 @@ Specifies whether to configure the Pulse trigger to assert on the rising or fall
 | :- | :- |
 |NIDCPOWER\_VAL\_FALLING (1017)|Asserts the trigger on the falling edge of the digital signal.|
 **Default Value**: NIDCPOWER\_VAL\_RISING
-# **NIDCPOWER\_ATTR\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_INPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_DIGITAL\_EDGE\_SHUTDOWN\_TRIGGER\_INPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1150277 |ViString|R/W|Channel|None|niDCPower_ConfigureDigitalEdgeShutdownTriggerWithChannels|
 ## **Description**
-Specifies the input terminal for the Pulse trigger. This attribute is used only when the NIDCPOWER_ATTR_SHUTDOWN_TRIGGER_TYPE attribute is set to digital edge.
+Specifies the input terminal for the Pulse trigger. This attribute is used only when the NIDCPOWER_ATTRIBUTE_SHUTDOWN_TRIGGER_TYPE attribute is set to digital edge.
 
 |!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
 | :- | :- |
