@@ -1,15 +1,15 @@
 # Cutoff Attributes
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_ENABLED**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_ENABLED)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_HIGH**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_HIGH)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_LOW**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_LOW)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_HIGH**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_HIGH)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_LOW**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_LOW)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_HIGH**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_HIGH)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_LOW**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_LOW)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_HIGH**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_HIGH)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_LOW**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_LOW)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_OVERRANGE\_ENABLED**](#NIDCPOWER_ATTR_OUTPUT_CUTOFF_CURRENT_OVERRANGE_ENABLED)
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_ENABLED**
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_ENABLED**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_HIGH**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_HIGH)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_LOW**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_VOLTAGE_OUTPUT_LIMIT_LOW)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_HIGH**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_HIGH)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_LOW**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_CURRENT_MEASURE_LIMIT_LOW)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_HIGH**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_HIGH)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_LOW**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_VOLTAGE_CHANGE_LIMIT_LOW)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_HIGH**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_HIGH)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_LOW**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_CURRENT_CHANGE_LIMIT_LOW)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_OVERRANGE\_ENABLED**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CUTOFF_CURRENT_OVERRANGE_ENABLED)
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_ENABLED**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -23,7 +23,7 @@ When this attribute is disabled, all other output cutoff attributes are ignored.
 |!Note(Aspose.Words.41885b0c-31fa-440b-9ab8-b894c1d71458.001.png)|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments. Instruments that do not support this attribute behave as if this attribute were set to VI\_FALSE.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_HIGH**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_HIGH**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -37,7 +37,7 @@ To find out whether an output has exceeded this limit, call the niDCPower_QueryL
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_LOW**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_OUTPUT\_LIMIT\_LOW**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -51,7 +51,7 @@ To find out whether an output has fallen below this limit, call the niDCPower_Qu
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_HIGH**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_HIGH**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -65,7 +65,7 @@ To find out whether an output has exceeded this limit, call the niDCPower_QueryL
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_LOW**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_MEASURE\_LIMIT\_LOW**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -79,7 +79,7 @@ To find out whether an output has fallen below this limit, call the niDCPower_Qu
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_HIGH**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_HIGH**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -93,7 +93,7 @@ To find out whether an output has exceeded this limit, call the niDCPower_QueryL
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_LOW**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_VOLTAGE\_CHANGE\_LIMIT\_LOW**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -107,7 +107,7 @@ To find out whether an output has exceeded this limit, call the niDCPower_QueryL
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_HIGH**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_HIGH**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -121,7 +121,7 @@ To find out whether an output has exceeded this limit, call the niDCPower_QueryL
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_LOW**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_CHANGE\_LIMIT\_LOW**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -135,7 +135,7 @@ To find out whether an output has exceeded this limit, call the niDCPower_QueryL
 |!Note|**Note**  This attribute is not supported by all instruments. Refer to Supported Attributes by Device for information about supported instruments.|
 | :- | :- |
 
-# **NIDCPOWER\_ATTR\_OUTPUT\_CUTOFF\_CURRENT\_OVERRANGE\_ENABLED**
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CUTOFF\_CURRENT\_OVERRANGE\_ENABLED**
 ## **Specific Attribute** 
 
 |**Numeric<br>value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
