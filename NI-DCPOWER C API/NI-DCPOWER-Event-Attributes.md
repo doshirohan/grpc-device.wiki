@@ -1,29 +1,29 @@
 # Event Attributes
-  - [**NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_POLARITY)
-  - [**NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTR_SOURCE_COMPLETE_EVENT_PULSE_WIDTH)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_DELAY**](#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_DELAY)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_PULSE_POLARITY)
-  - [**NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTR_MEASURE_COMPLETE_EVENT_PULSE_WIDTH)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_POLARITY)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTR_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_WIDTH)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_PULSE_POLARITY)
-  - [**NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTR_SEQUENCE_ENGINE_DONE_EVENT_PULSE_WIDTH)
-  - [**NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_PULSE_POLARITY)
-  - [**NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTR_PULSE_COMPLETE_EVENT_PULSE_WIDTH)
-  - [**NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_OUTPUT_TERMINAL)
-  - [**NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_POLARITY)
-  - [**NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTR_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_WIDTH)
-  - [**NIDCPOWER\_ATTR\_POWER\_SOURCE**](#NIDCPOWER_ATTR_POWER_SOURCE)
-  - [**NIDCPOWER\_ATTR\_POWER\_SOURCE\_IN\_USE**](#NIDCPOWER_ATTR_POWER_SOURCE_IN_USE)
-  - [**NIDCPOWER\_ATTR\_AUXILIARY\_POWER\_SOURCE\_AVAILABLE**](#NIDCPOWER_ATTR_AUXILIARY_POWER_SOURCE_AVAILABLE)
-  - [**NIDCPOWER\_ATTR\_SELF\_CALIBRATION\_PERSISTENCE**](#NIDCPOWER_ATTR_SELF_CALIBRATION_PERSISTENCE)
-  - [**NIDCPOWER\_ATTR\_INTERLOCK\_INPUT\_OPEN**](#NIDCPOWER_ATTR_INTERLOCK_INPUT_OPEN)
-# **NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
+  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY)
+  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_MEASURE_COMPLETE_EVENT_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_DELAY**](#NIDCPOWER_ATTRIBUTE_MEASURE_COMPLETE_EVENT_DELAY)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTRIBUTE_MEASURE_COMPLETE_EVENT_PULSE_POLARITY)
+  - [**NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTRIBUTE_MEASURE_COMPLETE_EVENT_PULSE_WIDTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ITERATION_COMPLETE_EVENT_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_POLARITY)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ITERATION_COMPLETE_EVENT_PULSE_WIDTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ENGINE\_DONE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ENGINE_DONE_EVENT_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ENGINE_DONE_EVENT_PULSE_POLARITY)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_ENGINE_DONE_EVENT_PULSE_WIDTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_PULSE_COMPLETE_EVENT_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_COMPLETE\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTRIBUTE_PULSE_COMPLETE_EVENT_PULSE_POLARITY)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_COMPLETE\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTRIBUTE_PULSE_COMPLETE_EVENT_PULSE_WIDTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_OUTPUT\_TERMINAL**](#NIDCPOWER_ATTRIBUTE_READY_FOR_PULSE_TRIGGER_EVENT_OUTPUT_TERMINAL)
+  - [**NIDCPOWER\_ATTRIBUTE\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_POLARITY**](#NIDCPOWER_ATTRIBUTE_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_POLARITY)
+  - [**NIDCPOWER\_ATTRIBUTE\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_WIDTH**](#NIDCPOWER_ATTRIBUTE_READY_FOR_PULSE_TRIGGER_EVENT_PULSE_WIDTH)
+  - [**NIDCPOWER\_ATTRIBUTE\_POWER\_SOURCE**](#NIDCPOWER_ATTRIBUTE_POWER_SOURCE)
+  - [**NIDCPOWER\_ATTRIBUTE\_POWER\_SOURCE\_IN\_USE**](#NIDCPOWER_ATTRIBUTE_POWER_SOURCE_IN_USE)
+  - [**NIDCPOWER\_ATTRIBUTE\_AUXILIARY\_POWER\_SOURCE\_AVAILABLE**](#NIDCPOWER_ATTRIBUTE_AUXILIARY_POWER_SOURCE_AVAILABLE)
+  - [**NIDCPOWER\_ATTRIBUTE\_SELF\_CALIBRATION\_PERSISTENCE**](#NIDCPOWER_ATTRIBUTE_SELF_CALIBRATION_PERSISTENCE)
+  - [**NIDCPOWER\_ATTRIBUTE\_INTERLOCK\_INPUT\_OPEN**](#NIDCPOWER_ATTRIBUTE_INTERLOCK_INPUT_OPEN)
+# **NIDCPOWER\_ATTRIBUTE\_SOURCE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -39,7 +39,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
+# **NIDCPOWER\_ATTRIBUTE\_SOURCE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -62,7 +62,7 @@ Specifies the behavior of the Source Complete event.
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
-# **NIDCPOWER\_ATTR\_SOURCE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
+# **NIDCPOWER\_ATTRIBUTE\_SOURCE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -84,7 +84,7 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 **Valid Values:** 1.5e-7 to 1.6e-6 seconds
 
 **Default Value**: The default value for PXI Express devices is 250 ns.
-# **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -100,7 +100,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_DELAY**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_DELAY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -118,7 +118,7 @@ Specifies the amount of time to delay the generation of the Measure Complete eve
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -141,7 +141,7 @@ Specifies the behavior of the Measure Complete event.
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
-# **NIDCPOWER\_ATTR\_MEASURE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
+# **NIDCPOWER\_ATTRIBUTE\_MEASURE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -163,7 +163,7 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 **Valid Values:** 1.5e-7 to 1.6e-6
 
 **Default Value:** The default value for PXI Express devices is 250 ns.
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -179,7 +179,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_POLARITY**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_POLARITY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -202,7 +202,7 @@ Specifies the behavior of the Sequence Iteration Complete event.
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_WIDTH**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ITERATION\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -224,7 +224,7 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 **Valid Values:** 1.5e-7 to 1.6e-6 seconds
 
 **Default Value:** The default value for PXI Express devices is 250 ns.
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ENGINE\_DONE\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -240,7 +240,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_POLARITY**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_POLARITY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -263,7 +263,7 @@ Specifies the behavior of the Sequence Engine Done event.
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
-# **NIDCPOWER\_ATTR\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_WIDTH**
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_ENGINE\_DONE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -285,7 +285,7 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 **Valid Values:** 1.5e-7 to 1.5e-6 seconds
 
 **Default Value:** The default value for PXI Express devices is 250 ns.
-# **NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_COMPLETE\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -301,7 +301,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_COMPLETE\_EVENT\_PULSE\_POLARITY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -324,7 +324,7 @@ Specifies the behavior of the Pulse Complete event.
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
-# **NIDCPOWER\_ATTR\_PULSE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_COMPLETE\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -344,7 +344,7 @@ The maximum event pulse width value for PXI Express devices is 1.6 microseconds.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_OUTPUT\_TERMINAL**
+# **NIDCPOWER\_ATTRIBUTE\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_OUTPUT\_TERMINAL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -360,7 +360,7 @@ Specify the output terminal using the form /Dev1/PXI\_Trig0, where Dev1 is the i
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_POLARITY**
+# **NIDCPOWER\_ATTRIBUTE\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_POLARITY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -383,7 +383,7 @@ Specifies the behavior of the Ready For Pulse Trigger event.
 |NIDCPOWER\_VAL\_ACTIVE\_LOW (1019)|A low pulse occurs when the event is generated. The exported signal is high level both before and after the event is generated.
 
 **Default Value:** NIDCPOWER\_VAL\_ACTIVE\_HIGH
-# **NIDCPOWER\_ATTR\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_WIDTH**
+# **NIDCPOWER\_ATTRIBUTE\_READY\_FOR\_PULSE\_TRIGGER\_EVENT\_PULSE\_WIDTH**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -403,7 +403,7 @@ The maximum event pulse width value for all devices is 1.6 microseconds.
 **Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_POWER\_SOURCE**
+# **NIDCPOWER\_ATTRIBUTE\_POWER\_SOURCE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -430,7 +430,7 @@ This attribute is not supported in sessions initialized with the niDCPower\_Init
 NI PXI-4110 Internal and Auxiliary Power
 
 NI PXI-4130 Internal and Auxiliary Power 
-# **NIDCPOWER\_ATTR\_POWER\_SOURCE\_IN\_USE**
+# **NIDCPOWER\_ATTRIBUTE\_POWER\_SOURCE\_IN\_USE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -452,7 +452,7 @@ Indicates whether the device is using the internal or auxiliary power source to 
 NI PXI-4110 Internal and Auxiliary Power
 
 NI PXI-4130 Internal and Auxiliary Power 
-# **NIDCPOWER\_ATTR\_AUXILIARY\_POWER\_SOURCE\_AVAILABLE**
+# **NIDCPOWER\_ATTRIBUTE\_AUXILIARY\_POWER\_SOURCE\_AVAILABLE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -465,14 +465,14 @@ Indicates whether an auxiliary power source is connected to the device.
 
 A value of VI\_FALSE may indicate that the auxiliary input fuse has blown. Refer to the Detecting Internal/Auxiliary Power topic in the *NI DC Power Supplies and SMUs Help* for more information about internal and auxiliary power.
 
-**Note**  This attribute does not necessarily indicate if the device is using the auxiliary power source to generate power. Use the NIDCPOWER_ATTR_POWER_SOURCE_IN_USE attribute to retrieve this information
+**Note**  This attribute does not necessarily indicate if the device is using the auxiliary power source to generate power. Use the NIDCPOWER_ATTRIBUTE_POWER_SOURCE_IN_USE attribute to retrieve this information
 
 **Related Topics:**
 
 NI PXI-4110 Internal and Auxiliary Power
 
 NI PXI-4130 Internal and Auxiliary Power 
-# **NIDCPOWER\_ATTR\_SELF\_CALIBRATION\_PERSISTENCE**
+# **NIDCPOWER\_ATTRIBUTE\_SELF\_CALIBRATION\_PERSISTENCE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -494,7 +494,7 @@ This attribute affects the behavior of the niDCPower_CalSelfCalibrate function. 
 | :- | :- |
 |NIDCPOWER\_VAL\_WRITE\_TO\_EEPROM (1046)|Write new self-calibration values to hardware. Refer to your device documentation for more information about the implications of frequent writes to the EEPROM.|
 **Default Value**: NIDCPOWER\_VAL\_KEEP\_IN\_MEMORY
-# **NIDCPOWER\_ATTR\_INTERLOCK\_INPUT\_OPEN**
+# **NIDCPOWER\_ATTRIBUTE\_INTERLOCK\_INPUT\_OPEN**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
