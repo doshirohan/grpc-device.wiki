@@ -1,27 +1,27 @@
 # Inherent Ivi Attributes
-  - [**NIDCPOWER\_ATTR\_RANGE\_CHECK**](#NIDCPOWER_ATTR_RANGE_CHECK)
-  - [**NIDCPOWER\_ATTR\_QUERY\_INSTRUMENT\_STATUS**](#NIDCPOWER_ATTR_QUERY_INSTRUMENT_STATUS)
-  - [**NIDCPOWER\_ATTR\_CACHE**](#NIDCPOWER_ATTR_CACHE)
-  - [**NIDCPOWER\_ATTR\_SIMULATE**](#NIDCPOWER_ATTR_SIMULATE)
-  - [**NIDCPOWER\_ATTR\_RECORD\_COERCIONS**](#NIDCPOWER_ATTR_RECORD_COERCIONS)
-  - [**NIDCPOWER\_ATTR\_INTERCHANGE\_CHECK**](#NIDCPOWER_ATTR_INTERCHANGE_CHECK)
-  - [**NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_DESCRIPTION**](#NIDCPOWER_ATTR_SPECIFIC_DRIVER_DESCRIPTION)
-  - [**NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_PREFIX**](#NIDCPOWER_ATTR_SPECIFIC_DRIVER_PREFIX)
-  - [**NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_VENDOR**](#NIDCPOWER_ATTR_SPECIFIC_DRIVER_VENDOR)
-  - [**NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_REVISION**](#NIDCPOWER_ATTR_SPECIFIC_DRIVER_REVISION)
-  - [**NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**](#NIDCPOWER_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION)
-  - [**NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**](#NIDCPOWER_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION)
-  - [**NIDCPOWER\_ATTR\_SUPPORTED\_INSTRUMENT\_MODELS**](#NIDCPOWER_ATTR_SUPPORTED_INSTRUMENT_MODELS)
-  - [**NIDCPOWER\_ATTR\_GROUP\_CAPABILITIES**](#NIDCPOWER_ATTR_GROUP_CAPABILITIES)
-  - [**NIDCPOWER\_ATTR\_CHANNEL\_COUNT**](#NIDCPOWER_ATTR_CHANNEL_COUNT)
-  - [**NIDCPOWER\_ATTR\_INSTRUMENT\_MANUFACTURER**](#NIDCPOWER_ATTR_INSTRUMENT_MANUFACTURER)
-  - [**NIDCPOWER\_ATTR\_INSTRUMENT\_MODEL**](#NIDCPOWER_ATTR_INSTRUMENT_MODEL)
-  - [**NIDCPOWER\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**](#NIDCPOWER_ATTR_INSTRUMENT_FIRMWARE_REVISION)
-  - [**NIDCPOWER\_ATTR\_SERIAL\_NUMBER**](#NIDCPOWER_ATTR_SERIAL_NUMBER)
-  - [**NIDCPOWER\_ATTR\_DRIVER\_SETUP**](#NIDCPOWER_ATTR_DRIVER_SETUP)
-  - [**NIDCPOWER\_ATTR\_LOGICAL\_NAME**](#NIDCPOWER_ATTR_LOGICAL_NAME)
-  - [**NIDCPOWER\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**](#NIDCPOWER_ATTR_IO_RESOURCE_DESCRIPTOR)
-# **NIDCPOWER\_ATTR\_RANGE\_CHECK**
+  - [**NIDCPOWER\_ATTRIBUTE\_RANGE\_CHECK**](#NIDCPOWER_ATTRIBUTE_RANGE_CHECK)
+  - [**NIDCPOWER\_ATTRIBUTE\_QUERY\_INSTRUMENT\_STATUS**](#NIDCPOWER_ATTRIBUTE_QUERY_INSTRUMENT_STATUS)
+  - [**NIDCPOWER\_ATTRIBUTE\_CACHE**](#NIDCPOWER_ATTRIBUTE_CACHE)
+  - [**NIDCPOWER\_ATTRIBUTE\_SIMULATE**](#NIDCPOWER_ATTRIBUTE_SIMULATE)
+  - [**NIDCPOWER\_ATTRIBUTE\_RECORD\_COERCIONS**](#NIDCPOWER_ATTRIBUTE_RECORD_COERCIONS)
+  - [**NIDCPOWER\_ATTRIBUTE\_INTERCHANGE\_CHECK**](#NIDCPOWER_ATTRIBUTE_INTERCHANGE_CHECK)
+  - [**NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_DESCRIPTION**](#NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION)
+  - [**NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_PREFIX**](#NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX)
+  - [**NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_VENDOR**](#NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR)
+  - [**NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_REVISION**](#NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_REVISION)
+  - [**NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**](#NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION)
+  - [**NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**](#NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION)
+  - [**NIDCPOWER\_ATTRIBUTE\_SUPPORTED\_INSTRUMENT\_MODELS**](#NIDCPOWER_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS)
+  - [**NIDCPOWER\_ATTRIBUTE\_GROUP\_CAPABILITIES**](#NIDCPOWER_ATTRIBUTE_GROUP_CAPABILITIES)
+  - [**NIDCPOWER\_ATTRIBUTE\_CHANNEL\_COUNT**](#NIDCPOWER_ATTRIBUTE_CHANNEL_COUNT)
+  - [**NIDCPOWER\_ATTRIBUTE\_INSTRUMENT\_MANUFACTURER**](#NIDCPOWER_ATTRIBUTE_INSTRUMENT_MANUFACTURER)
+  - [**NIDCPOWER\_ATTRIBUTE\_INSTRUMENT\_MODEL**](#NIDCPOWER_ATTRIBUTE_INSTRUMENT_MODEL)
+  - [**NIDCPOWER\_ATTRIBUTE\_INSTRUMENT\_FIRMWARE\_REVISION**](#NIDCPOWER_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION)
+  - [**NIDCPOWER\_ATTRIBUTE\_SERIAL\_NUMBER**](#NIDCPOWER_ATTRIBUTE_SERIAL_NUMBER)
+  - [**NIDCPOWER\_ATTRIBUTE\_DRIVER\_SETUP**](#NIDCPOWER_ATTRIBUTE_DRIVER_SETUP)
+  - [**NIDCPOWER\_ATTRIBUTE\_LOGICAL\_NAME**](#NIDCPOWER_ATTRIBUTE_LOGICAL_NAME)
+  - [**NIDCPOWER\_ATTRIBUTE\_IO\_RESOURCE\_DESCRIPTOR**](#NIDCPOWER_ATTRIBUTE_IO_RESOURCE_DESCRIPTOR)
+# **NIDCPOWER\_ATTRIBUTE\_RANGE\_CHECK**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -35,7 +35,7 @@ If this attribute is enabled, NI-DCPower validates the parameter values that you
 Use the niDCPower_InitializeWithIndependentChannels function to override the default value.
 
 **Default Value:** VI\_TRUE.
-# **NIDCPOWER\_ATTR\_QUERY\_INSTRUMENT\_STATUS**
+# **NIDCPOWER\_ATTRIBUTE\_QUERY\_INSTRUMENT\_STATUS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -51,7 +51,7 @@ NI-DCPower ignores status checking for particular attributes regardless of the s
 Use the niDCPower_InitializeWithIndependentChannels function to override this value.
 
 **Default Value:** VI\_TRUE
-# **NIDCPOWER\_ATTR\_CACHE**
+# **NIDCPOWER\_ATTRIBUTE\_CACHE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -68,7 +68,7 @@ Use the niDCPower\_InitializeWithIndependentChannels function to override this v
 
 **Default Value:**  VI\_TRUE
 
-# **NIDCPOWER\_ATTR\_SIMULATE**
+# **NIDCPOWER\_ATTRIBUTE\_SIMULATE**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -84,7 +84,7 @@ Specifies whether to simulate NI-DCPower I/O operations. VI\_TRUE specifies that
 |VI\_TRUE (1)|Simulate NI-DCPower I/O operations.|
 
 **Default Value:** VI\_FALSE
-# **NIDCPOWER\_ATTR\_RECORD\_COERCIONS**
+# **NIDCPOWER\_ATTRIBUTE\_RECORD\_COERCIONS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -94,7 +94,7 @@ Specifies whether to simulate NI-DCPower I/O operations. VI\_TRUE specifies that
 Specifies whether the IVI engine records the value coercions it makes for ViInt32 and ViReal64 attributes. Call the niDCPower_GetNextCoercionRecord function to read and delete the earliest coercion record from the list.
 
 **Default Value:** The default value is VI\_FALSE. Use the niDCPower_InitializeWithIndependentChannels function to override this value.
-# **NIDCPOWER\_ATTR\_INTERCHANGE\_CHECK**
+# **NIDCPOWER\_ATTRIBUTE\_INTERCHANGE\_CHECK**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -110,7 +110,7 @@ Call the niDCPower\_GetNextInterchangeWarning function to clear the list of inte
 Interchangeability checking examines the attributes in a capability group only if you specify a value for at least one attribute within that group. Interchangeability warnings can occur when an attribute affects the behavior of the instrument and you have not set that attribute or when the attribute has been invalidated since you set it.
 
 **Default Value:** VI\_FALSE
-# **NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_DESCRIPTION**
+# **NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_DESCRIPTION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -118,7 +118,7 @@ Interchangeability checking examines the attributes in a capability group only i
 |1050514|ViString|RO|Session|None|None|
 ## **Description**
 Contains a brief description of the specific driver.
-# **NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_PREFIX**
+# **NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_PREFIX**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -126,7 +126,7 @@ Contains a brief description of the specific driver.
 |1050302|ViString|RO|Session|None|None|
 ## **Description**
 Contains the prefix for NI-DCPower. The name of each user-callable function in NI-DCPower begins with this prefix.
-# **NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_VENDOR**
+# **NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_VENDOR**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -134,7 +134,7 @@ Contains the prefix for NI-DCPower. The name of each user-callable function in N
 |1050513|ViString|RO|Session|None|None|
 ## **Description**
 Contains the name of the vendor that supplies NI-DCPower.
-# **NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_REVISION**
+# **NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_REVISION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -142,7 +142,7 @@ Contains the name of the vendor that supplies NI-DCPower.
 |1050551|ViString|RO|Session|None|None|
 ## **Description**
 Contains additional version information about NI-DCPower.
-# **NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**
+# **NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -150,7 +150,7 @@ Contains additional version information about NI-DCPower.
 |1050515|ViInt32|RO|Session|None|None|
 ## **Description**
 Contains the major version number of the class specification with which NI-DCPower is compliant.
-# **NIDCPOWER\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
+# **NIDCPOWER\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -158,7 +158,7 @@ Contains the major version number of the class specification with which NI-DCPow
 |1050516|ViInt32|RO|Session|None|None|
 ## **Description**
 Contains the minor version number of the class specification with which NI-DCPower is compliant.
-# **NIDCPOWER\_ATTR\_SUPPORTED\_INSTRUMENT\_MODELS**
+# **NIDCPOWER\_ATTRIBUTE\_SUPPORTED\_INSTRUMENT\_MODELS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -166,7 +166,7 @@ Contains the minor version number of the class specification with which NI-DCPow
 |1050327|ViString|RO|Session|None|None|
 ## **Description**
 Contains a comma-separated (,) list of supported NI-DCPower instrument models.
-# **NIDCPOWER\_ATTR\_GROUP\_CAPABILITIES**
+# **NIDCPOWER\_ATTRIBUTE\_GROUP\_CAPABILITIES**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -174,7 +174,7 @@ Contains a comma-separated (,) list of supported NI-DCPower instrument models.
 |1050401|ViString|RO|Session|None|None|
 ## **Description**
 Contains a comma-separated list of class-extension groups that NI-DCPower implements.
-# **NIDCPOWER\_ATTR\_CHANNEL\_COUNT**
+# **NIDCPOWER\_ATTRIBUTE\_CHANNEL\_COUNT**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -182,7 +182,7 @@ Contains a comma-separated list of class-extension groups that NI-DCPower implem
 |1050203|ViInt32|RO|Session|None|None|
 ## **Description**
 Indicates the number of channels in the session. For channel-based attributes, the IVI engine maintains a separate cache value for each channel.
-# **NIDCPOWER\_ATTR\_INSTRUMENT\_MANUFACTURER**
+# **NIDCPOWER\_ATTRIBUTE\_INSTRUMENT\_MANUFACTURER**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -194,7 +194,7 @@ Contains the name of the manufacturer for the instrument you are currently using
 **Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_INSTRUMENT\_MODEL**
+# **NIDCPOWER\_ATTRIBUTE\_INSTRUMENT\_MODEL**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -206,7 +206,7 @@ Contains the model number or name of the instrument that you are currently using
 **Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**
+# **NIDCPOWER\_ATTRIBUTE\_INSTRUMENT\_FIRMWARE\_REVISION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -218,7 +218,7 @@ Contains the firmware revision information for the device you are currently usin
 **Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_SERIAL\_NUMBER**
+# **NIDCPOWER\_ATTRIBUTE\_SERIAL\_NUMBER**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -230,7 +230,7 @@ Contains the serial number for the instrument you are currently using.
 **Note**  To specify an instrument name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
 
 
-# **NIDCPOWER\_ATTR\_DRIVER\_SETUP**
+# **NIDCPOWER\_ATTRIBUTE\_DRIVER\_SETUP**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -242,7 +242,7 @@ Indicates the Driver Setup string that you specified when initializing the drive
 Some cases exist where you must specify the instrument driver options at initialization time. An example of this case is specifying a particular device model from among a family of devices that the driver supports. This attribute is useful when simulating a device. You can specify the driver-specific options through the DriverSetup keyword in the **optionsString** parameter in the niDCPower\_InitializeWithIndependentChannels function or through the IVI Configuration Utility.
 
 If you do not specify a Driver Setup string, this attribute returns an empty string.
-# **NIDCPOWER\_ATTR\_LOGICAL\_NAME**
+# **NIDCPOWER\_ATTRIBUTE\_LOGICAL\_NAME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
@@ -254,7 +254,7 @@ Contains the logical name(s) you specified when opening the current IVI session.
 **Note**  IVI logical names are not supported in sessions created using the niDCPower\_InitializeWithIndependentChannels function
 
 You can pass a logical name to a deprecated initialize function. The IVI Configuration utility must contain an entry for the logical name. The logical name entry refers to a function section in the IVI Configuration file. The function section specifies a physical instrument and initial user options.
-# **NIDCPOWER\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**
+# **NIDCPOWER\_ATTRIBUTE\_IO\_RESOURCE\_DESCRIPTOR**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
