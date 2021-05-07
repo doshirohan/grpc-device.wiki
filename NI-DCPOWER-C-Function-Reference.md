@@ -170,7 +170,7 @@
   - [niDCPower\_FunctionsSupportedbythePXIe-4147](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4147)
   - [niDCPower\_FunctionsSupportedbythePXIe-4154](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4154)
   - [niDCPower\_FunctionsSupportedbythePXIe-4162/4163](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4162/4163)
-- [Source Functions](NI-DCPOWER-Source-Attributes)          
+- [Source Attributes](NI-DCPOWER-Source-Attributes)          
   - [niDCPower\_ATTR_SOURCE_MODE](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_SOURCE_MODE)
   - [niDCPower\_ATTR_OUTPUT_FUNCTION](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_FUNCTION)
   - [niDCPower\_ATTR_OUTPUT_ENABLED](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_ENABLED)
