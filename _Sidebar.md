@@ -417,14 +417,6 @@
           </ul>
         </details>
         <details>
-          <summary><a href="NI-DCPOWER-Setup-Functions">Setup Functions</a></summary>
-          <ul>
-            <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels">niDCPower_InitializeWithIndependentChannels</a></li>
-            <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels">niDCPower_InitializeWithChannels</a></li>
-            <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_close">niDCPower_close</a></li>
-          </ul>
-        </details>
-        <details>
           <summary><a href="NI-DCPOWER-Inherent-Ivi-Attributes">Inherent Ivi Attributes</a></summary>
           <ul>
             <li><a href="NI-DCPOWER-Inherent-Ivi-Attributes#NIDCPOWER_ATTR_RANGE_CHECK">NIDCPOWER_ATTR_RANGE_CHECK</a></li>
