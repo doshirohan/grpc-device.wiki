@@ -1,8 +1,8 @@
 # Instrument Capabilities Attributes
-  - [**NISCOPE\_ATTR\_MAX\_RIS\_RATE**](#NISCOPE_ATTR_MAX_RIS_RATE)
-  - [**NISCOPE\_ATTR\_MAX\_REAL\_TIME\_SAMPLING\_RATE**](#NISCOPE_ATTR_MAX_REAL_TIME_SAMPLING_RATE)
-  - [**NISCOPE\_ATTR\_ONBOARD\_MEMORY\_SIZE**](#NISCOPE_ATTR_ONBOARD_MEMORY_SIZE)
-# **NISCOPE\_ATTR\_MAX\_RIS\_RATE**
+  - [**NISCOPE\_ATTRIBUTE\_MAX\_RIS\_RATE**](#NISCOPE_ATTRIBUTE_MAX_RIS_RATE)
+  - [**NISCOPE\_ATTRIBUTE\_MAX\_REAL\_TIME\_SAMPLING\_RATE**](#NISCOPE_ATTRIBUTE_MAX_REAL_TIME_SAMPLING_RATE)
+  - [**NISCOPE\_ATTRIBUTE\_ONBOARD\_MEMORY\_SIZE**](#NISCOPE_ATTRIBUTE_ONBOARD_MEMORY_SIZE)
+# **NISCOPE\_ATTRIBUTE\_MAX\_RIS\_RATE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -16,7 +16,7 @@ Returns the maximum sample rate in RIS mode in Hz.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_MAX\_REAL\_TIME\_SAMPLING\_RATE**
+# **NISCOPE\_ATTRIBUTE\_MAX\_REAL\_TIME\_SAMPLING\_RATE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -27,7 +27,7 @@ Returns the maximum real time sample rate in Hz.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ONBOARD\_MEMORY\_SIZE**
+# **NISCOPE\_ATTRIBUTE\_ONBOARD\_MEMORY\_SIZE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
