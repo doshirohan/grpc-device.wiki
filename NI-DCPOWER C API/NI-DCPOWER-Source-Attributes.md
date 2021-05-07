@@ -1,205 +1,421 @@
-# Source Attributes
-  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_MODE**](#NIDCPOWER_ATTR_SOURCE_MODE)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_FUNCTION**](#NIDCPOWER_ATTR_OUTPUT_FUNCTION)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_ENABLED**](#NIDCPOWER_ATTR_OUTPUT_ENABLED)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_CONNECTED**](#NIDCPOWER_ATTR_OUTPUT_CONNECTED)
-  - [**NIDCPOWER\_ATTR\_OUTPUT\_RESISTANCE**](#NIDCPOWER_ATTR_OUTPUT_RESISTANCE)
-  - [**NIDCPOWER\_ATTR\_TRANSIENT\_RESPONSE**](#NIDCPOWER_ATTR_TRANSIENT_RESPONSE)
-# **NIDCPOWER\_ATTR\_SOURCE\_MODE**
+# Advanced Attributes
+  - [**NIDCPOWER\_ATTRIBUTE\_SOURCE\_DELAY**](#NIDCPOWER_ATTRIBUTE_SOURCE_DELAY)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_BIAS\_DELAY**](#NIDCPOWER_ATTRIBUTE_PULSE_BIAS_DELAY)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_ON\_TIME**](#NIDCPOWER_ATTRIBUTE_PULSE_ON_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_PULSE\_OFF\_TIME**](#NIDCPOWER_ATTRIBUTE_PULSE_OFF_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_OVERRANGING\_ENABLED**](#NIDCPOWER_ATTRIBUTE_OVERRANGING_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CAPACITANCE**](#NIDCPOWER_ATTRIBUTE_OUTPUT_CAPACITANCE)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT_IS_FINITE)
+  - [**NIDCPOWER\_ATTRIBUTE\_OVP\_ENABLED**](#NIDCPOWER_ATTRIBUTE_OVP_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_OVP\_LIMIT**](#NIDCPOWER_ATTRIBUTE_OVP_LIMIT)
+  - [**NIDCPOWER\_ATTRIBUTE\_COMPLIANCE\_LIMIT\_SYMMETRY**](#NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME)
+  - [**NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**](#NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME_ENABLED)
+  - [**NIDCPOWER\_ATTRIBUTE\_ACTUAL\_POWER\_ALLOCATION**](#NIDCPOWER_ATTRIBUTE_ACTUAL_POWER_ALLOCATION)
+  - [**NIDCPOWER\_ATTRIBUTE\_POWER\_ALLOCATION\_MODE**](#NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE)
+  - [**NIDCPOWER\_ATTRIBUTE\_REQUESTED\_POWER\_ALLOCATION**](#NIDCPOWER_ATTRIBUTE_REQUESTED_POWER_ALLOCATION)
+  - [**NIDCPOWER\_ATTRIBUTE\_MERGED\_CHANNELS**](#NIDCPOWER_ATTRIBUTE_MERGED_CHANNELS)
+# **NIDCPOWER\_ATTRIBUTE\_SOURCE\_DELAY**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150054|ViInt32|R/W|Channel|None|niDCPower\_ConfigureSourceModeWithChannels|
+|1150051|ViReal64|R/W|Channel|Yes|None|
 ## **Description**
-Specifies whether to run a single output point or a sequence. Refer to the Single Point Source Mode and Sequence Source Mode topics in the *NI DC Power Supplies and SMUs Help* for more information about source modes.
+Determines when, in seconds, the device generates the Source Complete event, potentially starting a measurement if the NIDCPOWER_ATTRIBUTE_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE.
 
-|!Note|**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function.|
-| :- | :- |
+Refer to the Single Point Source Mode and Sequence Source Mode topics for more information.
+
+**Note**  Refer to Supported Attributes by Device for information about supported devices
+
+**Valid Values:** For the PXIe-4147 and PXIe-4162/4163, 0-10 seconds. For all other supported instruments, 0 to 167 seconds.
+
+**Default Value:** 0.01667 seconds
+
+**Related Topics:**
+
+Settling Time
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_BIAS\_DELAY**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150092 |ViReal64|R/W|Channel|None|N/A|
+## **Description**
+Determines when, in seconds, the device generates the Pulse Complete event after generating the "off" level of a pulse.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+**Valid Values**: 0 to 167 seconds
+
+**Default Value**: 16.67 milliseconds
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_ON\_TIME**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150093 |ViReal64|R/W|Channel|None|N/A|
+## **Description**
+Determines the length, in seconds, of the on phase of a pulse.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+**Valid Values**: For the PXIe-4139 (40 W), 10 microseconds to 167 seconds. For all other supported devices, 50 microseconds to 167 microseconds.
+
+**Default Value**: 34 milliseconds
+# **NIDCPOWER\_ATTRIBUTE\_PULSE\_OFF\_TIME**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150094 |ViReal64|R/W|Channel|None|N/A|
+## **Description**
+Determines the length, in seconds, of the off phase of a pulse.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+**Valid Values**: 50 microseconds to 167 seconds
+
+**Default Value**: 34 milliseconds
+# **NIDCPOWER\_ATTRIBUTE\_OVERRANGING\_ENABLED**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150007|ViBoolean|R/W|Channel|None|None|
+## **Description**
+Specifies whether NI-DCPower allows setting the voltage level, current level, voltage limit and current limit outside the device specification limits. VI\_TRUE means that overranging is enabled.
+
+Refer to the Ranges topic for more information about overranging.
+
 **Defined Values:**
 
-|NIDCPOWER\_VAL\_SINGLE\_POINT (1020)|The source unit applies a single source configuration.|
+|VI\_TRUE (1)|Overranging is enabled.|
 | :- | :- |
-|NIDCPOWER\_VAL\_SEQUENCE (1021)|The source unit sequentially applies a list of voltage or current configurations.|
+|VI\_FALSE (0)|Overranging is disabled.|
+
+**Default Value:** VI\_FALSE
+
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
+**Related Topics:**
+
+Ranges
+# **NIDCPOWER\_ATTRIBUTE\_OUTPUT\_CAPACITANCE**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150014|ViInt32|R/W|Channel|None|None|
+## **Description**
+Specifies whether to use a low or high capacitance on the output for the specified channel(s).
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+Refer to the NI PXI-4130 Output Capacitance Selection topic in the *NI DC Power Supplies and SMUs Help* for more information about capacitance.
+
+**Defined Values:**
+
+|NIDCPOWER\_VAL\_LOW (1010)|Output capacitance is low.|
+| :- | :- |
+|NIDCPOWER\_VAL\_HIGH (1011)|Output capacitance is high.|
+
+**Related Topics:**
+Output Capacitance
+
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150025|ViInt32|R/W|Channel|None|None|
+## **Description**
+Specifies the number of times a sequence is run after initiation.
+
+Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs Help* for more information about the sequence loop count.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices. When the NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT_IS_FINITE attribute is set to VI\_FALSE, the NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT attribute is ignored
+
+**Valid Range**: For the PXIe-4147 and PXIe-4162/4163, 1 to 10000. For all other supported instruments, 1 to 134217727.
+
+**Default Value**: 1
+
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
+**Related Topics:**
+
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150078|ViBoolean|R/W|Channel|None|None|
+## **Description**
+Specifies whether a sequence should repeat indefinitely.
+
+Refer to the Sequence Source Mode topic in the *NI DC Power Supplies and SMUs Help* for more information about infinite sequencing.
+
+**Note**  This attribute is not supported by all devices. When the NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_LOOP\_COUNT\_IS\_FINITE attribute is set to VI\_FALSE, the NIDCPOWER_ATTRIBUTE_SEQUENCE_LOOP_COUNT attribute is ignored
+
+**Default Value**: VI\_TRUE
+
+**Note**  To specify a channel name when accessing this attribute, you must first initialize the session using the niDCPower\_InitializeWithIndependentChannels function
+
+**Related Topics:**
+# **NIDCPOWER\_ATTRIBUTE\_OVP\_ENABLED**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1250002|ViBoolean|R/W|Channel|None|None|
+## **Description**
+Enables (VI\_TRUE) or disables (VI\_FALSE) overvoltage protection (OVP).
+
+Refer to the Output Overvoltage Protection topic for more information about overvoltage protection.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+**Defined Values:** 
+
+|VI\_FALSE (0)|Overvoltage protection is disabled.|
+| :- | :- |
+|VI\_TRUE (1)|Overvoltage protection is enabled.|
+
 **Default Value:**
 
 Refer to Supported Attributes by Device for the default value by device.
 
 **Related Topics:**
-# **NIDCPOWER\_ATTR\_OUTPUT\_FUNCTION**
+
+Output Overvoltage Protection
+
+PXIe-4135 Protection
+
+NI PXIe-4136/4137 Protection
+
+NI PXIe-4154 Protection
+# **NIDCPOWER\_ATTRIBUTE\_OVP\_LIMIT**
+## **Specific Attribute** 
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1250003|ViReal64|R/W|Channel|None|N/A|
+## **Description**
+Determines the voltage limit, in volts, beyond which overvoltage protection (OVP) engages. The limit is specified as a positive value, but symmetric positive and negative limits are enforced simultaneously. For example, setting the OVP Limit to 65 will configure the OVP feature to trigger an OVP error if the output exceeds ±65 V.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+**Valid Values:**
+
+Valid values vary by device.
+
+**Default Value:**
+
+Refer to Supported Attributes by Device for the default value by device. 
+
+**Related Topics:**
+
+PXIe-4135 Protection
+
+NI PXIe-4136/4137 Protection
+# **NIDCPOWER\_ATTRIBUTE\_COMPLIANCE\_LIMIT\_SYMMETRY**
+## **Specific Attribute** 
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150184|ViInt32|R/W|Channel|None|None|
+## **Description**
+Specifies whether current generation limits and voltage generation limits for the device are applied symmetrically about 0 V and 0 A or asymmetrically with respect to 0 V and 0 A.
+
+When set to NIDCPOWER\_VAL\_SYMMETRIC, voltage limits and current limits are set using a single attribute with a positive value. The resulting range is bounded by this positive value and its opposite.
+
+When set to NIDCPOWER\_VAL\_ASYMMETRIC, you must separately set a limit high and a limit low using distinct attributes.
+
+For asymmetric limits, the range bounded by the limit high and limit low must include zero.
+
+**Note**  Refer to Supported Attributes by Device for information about supported devices
+
+**Defined Values:**
+
+|NIDCPOWER\_VAL\_SYMMETRIC (0)|Compliance limits are specified symmetrically about 0.|
+| :- | :- |
+|NIDCPOWER\_VAL\_ASYMMETRIC (1)|Compliance limits can be specified asymmetrically with respect to 0.|
+
+**Default Value:** NIDCPOWER\_VAL\_SYMMETRIC
+
+**Related Topics:**
+
+Compliance
+
+Ranges
+
+Changing Ranges
+
+Overranging
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150008|ViInt32|R/W|Channel|None|niDCPower_ConfigureOutputFunction|
+|1150198|ViReal64|R/W|Channel|Yes|N/A|
 ## **Description**
-Configures the function to generate on the specified channel(s).
+Specifies the amount of time, in seconds, between the start of two consecutive steps in a sequence.
 
-When NIDCPOWER\_VAL\_DC\_VOLTAGE is selected, the device generates the desired voltage level on the output as long as the output current is below the current limit. You can use the following attributes to configure the channel when NIDCPOWER\_VAL\_DC\_VOLTAGE is selected:
+You can specify this attribute as one of the **attributeIDs** when calling the niDCPower_CreateAdvancedSequenceWithChannels function. In this case, this attribute specifies the amount of time between the start of the active step and the start of the next step.
 
-- NIDCPOWER_ATTR_VOLTAGE_LEVEL
-- NIDCPOWER_ATTR_CURRENT_LIMIT
-- NIDCPOWER_ATTR_CURRENT_LIMIT_HIGH
-- NIDCPOWER_ATTR_CURRENT_LIMIT_LOW
-- NIDCPOWER_ATTR_VOLTAGE_LEVEL_RANGE
-- NIDCPOWER_ATTR_CURRENT_LIMIT_RANGE
-- NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
-When NIDCPOWER\_VAL\_DC\_CURRENT is selected, the device generates the desired current level on the output as long as the output voltage is below the voltage limit. You can use the following attributes to configure the channel when NIDCPOWER\_VAL\_DC\_CURRENT is selected:
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME_ENABLED attribute is set to VI\_TRUE. This attribute does not apply to the last step of the last iteration of a sequence.
 
-- NIDCPOWER_ATTR_CURRENT_LEVEL
-- NIDCPOWER_ATTR_VOLTAGE_LIMIT
-- NIDCPOWER_ATTR_VOLTAGE_LIMIT_HIGH
-- NIDCPOWER_ATTR_VOLTAGE_LIMIT_LOW
-- NIDCPOWER_ATTR_CURRENT_LEVEL_RANGE
-- NIDCPOWER_ATTR_VOLTAGE_LIMIT_RANGE
-- NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY
+**Note**You can set values for the NIDCPOWER_ATTRIBUTE_SOURCE_DELAY and Measure attributes in conjunction with this attribute. Values for NIDCPOWER\_ATTRIBUTE\_SOURCE\_DELAY may conflict with the value of this attribute; Measure attributes may conflict with the value of this attribute only if the NIDCPOWER_ATTRIBUTE_MEASURE_WHEN attribute is set to NIDCPOWER\_VAL\_AUTOMATICALLY\_AFTER\_SOURCE\_COMPLETE
 
-When NIDCPOWER\_VAL\_PULSE\_VOLTAGE is selected, the device generates pulses at the desired pulse voltage levels on the output as long as the output current is below the pulse current limit. The following attributes can be used to configure the channel when NIDCPOWER\_VAL\_PULSE\_VOLTAGE is selected:
+**Valid Values**
 
-- NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL
-- NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LEVEL
-- NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT
-- NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_HIGH
-- NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_LOW
-- NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT
-- NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_HIGH
-- NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LIMIT_LOW
-- NIDCPOWER_ATTR_PULSE_VOLTAGE_LEVEL_RANGE
-- NIDCPOWER_ATTR_PULSE_CURRENT_LIMIT_RANGE
-- NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY
+|**Device**|**Values**|
+| :-: | :-: |
+|PXIe4135<br>PXIe4136/4137<br>PXIe4138/4139|[12.5 μs, 60 s]|
+|PXIe4140/4141<br>PXIe4142/4143<br>PXIe4144/4145|[10 μs, 60 s]|
 
-When NIDCPOWER\_VAL\_PULSE\_CURRENT is selected, the device generates pulses at the desired pulse current levels on the output as long as the output voltage is below the pulse voltage limit. The following attributes can be used to configure the channel when NIDCPOWER\_VAL\_PULSE\_CURRENT is selected:
+**Default Value:** Refer to Supported Attributes by Device for the default value by device.
 
-- NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL
-- NIDCPOWER_ATTR_PULSE_BIAS_CURRENT_LEVEL
-- NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT
-- NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_HIGH
-- NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_LOW
-- NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT
-- NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_HIGH
-- NIDCPOWER_ATTR_PULSE_BIAS_VOLTAGE_LIMIT_LOW
-- NIDCPOWER_ATTR_PULSE_CURRENT_LEVEL_RANGE
-- NIDCPOWER_ATTR_PULSE_VOLTAGE_LIMIT_RANGE
-- NIDCPOWER_ATTR_COMPLIANCE_LIMIT_SYMMETRY
+**Note**  NIDCPower coerces the value you specify for this attribute to the nearest multiple of a device-specific resolution. You can read back the value of this attribute to determine the coerced value. |
+| :- | :- |
+
+|**Device**|**Selected Value**|**Resolution**|
+| :-: | :-: | :-: |
+|PXIe4135<br>PXIe4136/4137<br>PXIe4138/4139|[12.5 μs, 21.4748 s]|10 ns|
+||(21.4748 s, 60 s]|10 μs|
+|PXIe4140/4141<br>PXIe4142/4143<br>PXIe4144/4145|[10 μs, 233.0169 ms]|27.7778 ns|
+||(233.0169 ms, 60 s]|10 μs|
+
+
+**Related Topics:**
+
+Sequence Step Delta Time
+
+Sequence Source Mode
+
+Advanced Sequencing
+# **NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME\_ENABLED**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150199|ViBoolean|R/W|Channel|None|N/A|
+## **Description**
+Specifies whether the NIDCPOWER_ATTRIBUTE_SEQUENCE_STEP_DELTA_TIME attribute is enabled (VI\_TRUE) or disabled (VI\_FALSE).
+
+When this attribute is set to VI\_TRUE, you can set the NIDCPOWER\_ATTRIBUTE\_SEQUENCE\_STEP\_DELTA\_TIME attribute to control the time between consecutive steps in the sequence.
+
+**Note**  This attribute is notsupported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+This attribute is applicable only if the NIDCPOWER_ATTRIBUTE_SOURCE_MODE attribute is set to NIDCPOWER\_VAL\_SEQUENCE and may be set to VI\_TRUE only if:
+
+- The NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE;
+- The NIDCPOWER_ATTRIBUTE_SEQUENCE_ADVANCE_TRIGGER_TYPE attribute is set to NIDCPOWER\_VAL\_NONE; and
+- The NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION attribute is set to NIDCPOWER\_VAL\_DC\_VOLTAGE or NIDCPOWER\_VAL\_DC\_CURRENT.
+
+**Default Value:** Refer to Supported Attributes by Device for the default value by device.
+
+**Related Topics:**
+
+Sequence Step Delta Time
+
+Sequence Source Mode
+
+Advanced Sequencing
+# **NIDCPOWER\_ATTRIBUTE\_ACTUAL\_POWER\_ALLOCATION**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150205|ViReal64|RO|Channel|None|N/A|
+## **Description**
+Returns the power, in watts, the device is sourcing on the active channels if the NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC or NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
+
+**Valid Values**: [0, device per-channel maximum power]
+
+**Note**  This attribute returns 1 when the NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED
+
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
+# **NIDCPOWER\_ATTRIBUTE\_POWER\_ALLOCATION\_MODE**
+## **Specific Attribute**
+
+|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1150207|ViInt32|RW|Channel|None|N/A|
+## **Description**
+Determines whether the device sources the power its output configuration requires or a specific wattage you request; determines whether NIDCPower proactively checks that this sourcing power is within the maximum per-channel and overall sourcing power of the device.
+
+When this attribute configures NIDCPower to perform a sourcing power check, a device is not permitted to source power in excess of its maximum per-channel or overall sourcing power. If the check determines an output configuration or power request would require the device to do so, NIDCPower returns an error.
+
+When this attribute does not configure NIDCPower to perform a sourcing power check, a device complies with requests to source power in excess of its maximum per-channel or overall sourcing power and may shut down to prevent damage.
+
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices. Devices that do not support this attribute behave as if this attribute were set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED
 
 **Defined Values**:
 
-|NIDCPOWER\_VAL\_DC\_VOLTAGE (1006)|Sets the output function to DC voltage.|
+|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_DISABLED (1058)|The device attempts to source, on each active channel, the power that the present source configuration requires; NIDCPower does not perform a sourcing power check. If the required power is greater than the maximum sourcing power, the device attempts to source the required amount and may shut down to prevent damage.|
 | :- | :- |
-|NIDCPOWER\_VAL\_DC\_CURRENT (1007)|Sets the output function to DC current.|
-|NIDCPOWER\_VAL\_PULSE\_VOLTAGE (1049)|Sets the output function to pulse voltage.|
-|NIDCPOWER\_VAL\_PULSE\_CURRENT (1050)|Sets the output function to pulse current.|
-**Default Value**:
+|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_AUTOMATIC (1059)|The device attempts to source, on each active channel, the power that the present source configuration requires; NIDCPower performs a sourcing power check. If the required power is greater than the maximum sourcing power, the device does not exceed the maximum power, and NIDCPower returns an error.|
+|NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL (1060)|The device attempts to source, on each active channel, the power you request with the NIDCPOWER_ATTRIBUTE_REQUESTED_POWER_ALLOCATION attribute; NIDCPower performs a sourcing power check. If the requested power is either less than the required power for the present source configuration or greater than the maximum sourcing power, the device does not exceed the requested or allowed power, respectively, and NIDCPower returns an error
 
-Refer to Supported Attributes by Device for the default value by device.
-
-**Related Topics:**
-
-Constant Voltage Mode
-
-Constant Current Mode
-# **NIDCPOWER\_ATTR\_OUTPUT\_ENABLED**
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
+# **NIDCPOWER\_ATTRIBUTE\_REQUESTED\_POWER\_ALLOCATION**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1250006|ViBoolean|R/W|Channel|None|niDCPower_ConfigureOutputEnabled|
+|1150206|ViReal64|RW|Channel|None|N/A|
 ## **Description**
-Specifies whether the output is enabled (VI\_TRUE) or disabled (VI\_FALSE).
+Specifies the power, in watts, to request the device to source from each active channel.
 
-Depending on the value you specify for the NIDCPOWER_ATTR_OUTPUT_FUNCTION attribute, you also must set the voltage level or current level in addition to enabling the output.
+This attribute defines the power to source from the device only if the NIDCPOWER_ATTRIBUTE_POWER_ALLOCATION_MODE attribute is set to NIDCPOWER\_VAL\_POWER\_ALLOCATION\_MODE\_MANUAL.
 
-This attribute has no effect on the output disconnect relay. To toggle the relay, use the NIDCPOWER_ATTR_OUTPUT_CONNECTED attribute. 
+The power you request with this attribute may be incompatible with the power a given source configuration requires or the power the device can provide:
 
-|!Note|**Note**  If channels are in the Committed or Uncommitted states, enabling the output does not take effect until you call the niDCPower_InitiateWithChannels function. Refer to the Programming States topic in the *NI DC Power Supplies and SMUs Help* for more information about NI-DCPower programming states.|
-| :- | :- |
-**Defined Values**:
+|**Incompatibility**|**Behavior**|
+| :-: | :-: |
+|Requested power < power required for source configuration|Device does not exceed the requested power NIDCPower returns an error |
+|Requested power > maximum per-channel or overall sourcing power|Device does not exceed the allowed power NIDCPower returns an error |
 
-|VI\_FALSE (0)|Disables generation on the specified channels.|
-| :- | :- |
-|VI\_TRUE (1)|Enables generation on the specified channels.|
-**Default Value**: 
 
-Refer to Supported Attributes by Device for the default value by device.
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
-**Related Topics:**
-# **NIDCPOWER\_ATTR\_OUTPUT\_CONNECTED**
+**Valid Values**: [0, device per-channel maximum power]
+
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
+# **NIDCPOWER\_ATTRIBUTE\_MERGED\_CHANNELS**
 ## **Specific Attribute**
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
-|1150060|ViBoolean|R/W|Channel|None|None|
+|1150249|ViString|RW|Channel|None|N/A|
 ## **Description**
-Specifies whether the output relay is connected (closed) or disconnected (open). The NIDCPOWER_ATTR_OUTPUT_ENABLED attribute does not change based on this attribute; they are independent of each other.
+Specifies the channel(s) to merge with a designated primary channel of an SMU in order to increase the maximum current you can source from the SMU.
 
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
-Set this attribute to VI\_FALSE to disconnect the output terminal from the output.
+This attribute designates the merge channels to combine with a primary channel. To designate the primary channel, do the following:
 
-|!Note|**Note**  Only disconnect the output when disconnecting is necessary for your application. For example, a battery connected to the output terminal might discharge unless the relay is disconnected. Excessive connecting and disconnecting of the output can cause premature wear on electromechanical relays, such as those used by the PXIe-4147, PXI-4132, or PXIe-4138/39.|
-| :- | :- |
-**Defined Values:**
+- Initialize the session to the primary channel only
+- Pass the primary channel to the **channelName** control of the appropriate set function
 
-|VI\_FALSE (0)|The output relay is disconnected (open).|
-| :- | :- |
-|VI\_TRUE (1)|The output relay is connected (closed).|
-**Default Value:**
+**Note**  You cannot change the merge configuration with this property when channels are in the Running state
 
-Refer to Supported Attributes by Device for the default value by device.
+For complete information on using merged channels with this property, including valid merge configurations, refer to Merged Channels in the *NI DC Power Supplies and SMUs Help*.
 
-**Related Topics:**
-# **NIDCPOWER\_ATTR\_OUTPUT\_RESISTANCE**
-## **Specific Attribute**
+**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices
 
-|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
-| :- | :- | :- | :- | :- | :- |
-|1150061|ViReal64|R/W|Channel|None|niDCPower_ConfigureOutputResistance|
-## **Description**
-Specifies the output resistance that the device attempts to generate for the specified channel(s).
+**Default Value**: Refer to Supported Attributes by Device for the default value by device.
+### **Related Topics**
+Increasing SMU Output Current by Merging Channels
 
-Depending on the instrument, output resistance is configurable only if you set the output function of the channel using the niDCPower_ConfigureOutputFunction function as follows:
+Effect of Merging Channels on Other Functions and Properties
 
-- PXIe-4141, PXIe-4143, PXIe-4145: NIDCPOWER\_VAL\_DC\_VOLTAGE
-- PXIe-4135, PXIe-4137, PXIe-4139, PXIe-4147: NIDCPOWER\_VAL\_DC\_CURRENT or NIDCPOWER\_VAL\_DC\_VOLTAGE
+Unmerging Merged Channels
 
-**Valid Values**: Vary by device. Refer to the device specifications or the Programmable Output Resistance topic for your device for more information about supported values.
+Programming States
 
-|!Note|**Note**  Using the Merged Channels attribute to merge SMU outputs affects the valid output resistance range you can program. Refer to Effect of Merging Channels on Other Functions and Properties for details.|
-| :- | :- |
-
-
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
-**Default Value**: 
-
-Refer to Supported Attributes by Device for the default value by device.
-
-**Related Topics:**
-
-**Output Resistance -
-# **NIDCPOWER\_ATTR\_TRANSIENT\_RESPONSE**
-## **Specific Attribute**
-
-|**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
-| :- | :- | :- | :- | :- | :- |
-|1150062|ViInt32|R/W|Channel|None|None|
-## **Description**
-Specifies the transient response.
-
-|!Note|**Note**  This attribute is not supported by all devices. Refer to Supported Attributes by Device for information about supported devices.|
-| :- | :- |
-**Defined Values:**
-
-|NIDCPOWER\_VAL\_SLOW (1041)|Slow transient response time. Refer to Configuring Transient Response for supported devices.|
-| :- | :- |
-|NIDCPOWER\_VAL\_NORMAL (1038)|Normal transient response time.|
-|NIDCPOWER\_VAL\_FAST (1039)|Fast transient response time.|
-|NIDCPOWER\_VAL\_CUSTOM (1042)|Custom transient response time. If you select this value, you can then specify values for the NIDCPOWER_ATTR_VOLTAGE_GAIN_BANDWIDTH, NIDCPOWER_ATTR_VOLTAGE_COMPENSATION_FREQUENCY, NIDCPOWER_ATTR_VOLTAGE_POLE_ZERO_RATIO, NIDCPOWER_ATTR_CURRENT_GAIN_BANDWIDTH, NIDCPOWER_ATTR_CURRENT_COMPENSATION_FREQUENCY, and NIDCPOWER_ATTR_CURRENT_POLE_ZERO_RATIO attributes. Refer to Configuring Transient Response for supported devices.|
-**Default Value:**
-
-Refer to Supported Attributes by Device for the default value by device.
-
-**Related Topics:**
-
-Transient Response
+Remote Sense
