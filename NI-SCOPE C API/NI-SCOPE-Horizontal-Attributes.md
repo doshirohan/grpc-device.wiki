@@ -1,27 +1,27 @@
 # Horizontal Attributes
-  - [**NISCOPE\_ATTR\_MIN\_SAMPLE\_RATE**](#NISCOPE_ATTR_MIN_SAMPLE_RATE)
-  - [**NISCOPE\_ATTR\_HORZ\_MIN\_NUM\_PTS**](#NISCOPE_ATTR_HORZ_MIN_NUM_PTS)
-  - [**NISCOPE\_ATTR\_HORZ\_NUM\_RECORDS**](#NISCOPE_ATTR_HORZ_NUM_RECORDS)
-  - [**NISCOPE\_ATTR\_HORZ\_RECORD\_REF\_POSITION**](#NISCOPE_ATTR_HORZ_RECORD_REF_POSITION)
-  - [**NISCOPE\_ATTR\_HORZ\_SAMPLE\_RATE**](#NISCOPE_ATTR_HORZ_SAMPLE_RATE)
-  - [**NISCOPE\_ATTR\_HORZ\_RECORD\_LENGTH**](#NISCOPE_ATTR_HORZ_RECORD_LENGTH)
-  - [**NISCOPE\_ATTR\_ENABLE\_TIME\_INTERLEAVED\_SAMPLING**](#NISCOPE_ATTR_ENABLE_TIME_INTERLEAVED_SAMPLING)
-  - [**NISCOPE\_ATTR\_HORZ\_ENFORCE\_REALTIME**](#NISCOPE_ATTR_HORZ_ENFORCE_REALTIME)
-  - [**NISCOPE\_ATTR\_ALLOW\_MORE\_RECORDS\_THAN\_MEMORY**](#NISCOPE_ATTR_ALLOW_MORE_RECORDS_THAN_MEMORY)
-  - [**NISCOPE\_ATTR\_RIS\_NUM\_AVERAGES**](#NISCOPE_ATTR_RIS_NUM_AVERAGES)
-  - [**NISCOPE\_ATTR\_RIS\_METHOD**](#NISCOPE_ATTR_RIS_METHOD)
-  - [**NISCOPE\_ATTR\_POLL\_INTERVAL**](#NISCOPE_ATTR_POLL_INTERVAL)
-  - [**NISCOPE\_ATTR\_REF\_TRIG\_TDC\_ENABLE**](#NISCOPE_ATTR_REF_TRIG_TDC_ENABLE)
-  - [**NISCOPE\_ATTR\_HORZ\_TIME\_PER\_RECORD**](#NISCOPE_ATTR_HORZ_TIME_PER_RECORD)
-  - [**NISCOPE\_ATTR\_ACQUISITION\_START\_TIME**](#NISCOPE_ATTR_ACQUISITION_START_TIME)
-# **NISCOPE\_ATTR\_MIN\_SAMPLE\_RATE**
+  - [**NISCOPE\_ATTRIBUTE\_MIN\_SAMPLE\_RATE**](#NISCOPE_ATTRIBUTE_MIN_SAMPLE_RATE)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_MIN\_NUM\_PTS**](#NISCOPE_ATTRIBUTE_HORZ_MIN_NUM_PTS)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_NUM\_RECORDS**](#NISCOPE_ATTRIBUTE_HORZ_NUM_RECORDS)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_RECORD\_REF\_POSITION**](#NISCOPE_ATTRIBUTE_HORZ_RECORD_REF_POSITION)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_SAMPLE\_RATE**](#NISCOPE_ATTRIBUTE_HORZ_SAMPLE_RATE)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_RECORD\_LENGTH**](#NISCOPE_ATTRIBUTE_HORZ_RECORD_LENGTH)
+  - [**NISCOPE\_ATTRIBUTE\_ENABLE\_TIME\_INTERLEAVED\_SAMPLING**](#NISCOPE_ATTRIBUTE_ENABLE_TIME_INTERLEAVED_SAMPLING)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_ENFORCE\_REALTIME**](#NISCOPE_ATTRIBUTE_HORZ_ENFORCE_REALTIME)
+  - [**NISCOPE\_ATTRIBUTE\_ALLOW\_MORE\_RECORDS\_THAN\_MEMORY**](#NISCOPE_ATTRIBUTE_ALLOW_MORE_RECORDS_THAN_MEMORY)
+  - [**NISCOPE\_ATTRIBUTE\_RIS\_NUM\_AVERAGES**](#NISCOPE_ATTRIBUTE_RIS_NUM_AVERAGES)
+  - [**NISCOPE\_ATTRIBUTE\_RIS\_METHOD**](#NISCOPE_ATTRIBUTE_RIS_METHOD)
+  - [**NISCOPE\_ATTRIBUTE\_POLL\_INTERVAL**](#NISCOPE_ATTRIBUTE_POLL_INTERVAL)
+  - [**NISCOPE\_ATTRIBUTE\_REF\_TRIG\_TDC\_ENABLE**](#NISCOPE_ATTRIBUTE_REF_TRIG_TDC_ENABLE)
+  - [**NISCOPE\_ATTRIBUTE\_HORZ\_TIME\_PER\_RECORD**](#NISCOPE_ATTRIBUTE_HORZ_TIME_PER_RECORD)
+  - [**NISCOPE\_ATTRIBUTE\_ACQUISITION\_START\_TIME**](#NISCOPE_ATTRIBUTE_ACQUISITION_START_TIME)
+# **NISCOPE\_ATTRIBUTE\_MIN\_SAMPLE\_RATE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|niScope_ConfigureHorizontalTiming|
 ## **Description**
-Specifies the sampling rate (in Samples/second) for the acquisition. This attribute is invalid when the device is configured to use an external sample clock timebase. When a DDC is enabled, this attribute specifices the IQ rate. When both the NISCOPE\_ATTR\_HORZ\_TIME\_PER\_RECORD and NISCOPE\_ATTR\_MIN\_SAMPLE\_RATE are set, the attribute that was set first is ignored.
+Specifies the sampling rate (in Samples/second) for the acquisition. This attribute is invalid when the device is configured to use an external sample clock timebase. When a DDC is enabled, this attribute specifices the IQ rate. When both the NISCOPE\_ATTRIBUTE\_HORZ\_TIME\_PER\_RECORD and NISCOPE\_ATTRIBUTE\_MIN\_SAMPLE\_RATE are set, the attribute that was set first is ignored.
 
 Valid Values: The combination of sampling rate and minimum record length must allow the digitizer to sample at a valid sampling rate for the acquisition type specified in niScope_ConfigureAcquisition and not require more memory than the onboard memory module allows.
 ## **Related topics:**
@@ -30,14 +30,14 @@ Valid Values: The combination of sampling rate and minimum record length must al
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_MIN\_NUM\_PTS**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_MIN\_NUM\_PTS**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Specifies the minimum number of points you require in the waveform record for each channel. NI-SCOPE uses the value you specify to configure the record length that the digitizer uses for waveform acquisition. NISCOPE_ATTR_HORZ_RECORD_LENGTH returns the actual record length.
+Specifies the minimum number of points you require in the waveform record for each channel. NI-SCOPE uses the value you specify to configure the record length that the digitizer uses for waveform acquisition. NISCOPE_ATTRIBUTE_HORZ_RECORD_LENGTH returns the actual record length.
 
 Valid Values: 1 – available onboard memory
 ## **Related topics:**
@@ -45,7 +45,7 @@ Valid Values: 1 – available onboard memory
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_NUM\_RECORDS**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_NUM\_RECORDS**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -58,20 +58,20 @@ Specifies the number of records to acquire. Can be used for multirecord acquisit
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_RECORD\_REF\_POSITION**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_RECORD\_REF\_POSITION**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|None|
 ## **Description**
-Specifies the position of the Reference Event in the waveform record. When the digitizer detects a trigger, it waits the length of time the NISCOPE_ATTR_TRIGGER_DELAY_TIME attribute specifies. The event that occurs when the delay time elapses is the Reference Event. The Reference Event is relative to the start of the record and is a percentage of the record length. For example, the value 50.0 corresponds to the center of the waveform record and 0.0 corresponds to the first element in the waveform record.
+Specifies the position of the Reference Event in the waveform record. When the digitizer detects a trigger, it waits the length of time the NISCOPE_ATTRIBUTE_TRIGGER_DELAY_TIME attribute specifies. The event that occurs when the delay time elapses is the Reference Event. The Reference Event is relative to the start of the record and is a percentage of the record length. For example, the value 50.0 corresponds to the center of the waveform record and 0.0 corresponds to the first element in the waveform record.
 
 Valid Values: 0.0 – 100.0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_SAMPLE\_RATE**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_SAMPLE\_RATE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -86,14 +86,14 @@ Units: hertz (Samples / Second)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_RECORD\_LENGTH**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_RECORD\_LENGTH**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|RO|N/A|None|niScope_ActualRecordLength|
 ## **Description**
-Returns the actual number of points the digitizer acquires for each channel. The value is equal to or greater than the minimum number of points you specify with NISCOPE_ATTR_HORZ_MIN_NUM_PTS.
+Returns the actual number of points the digitizer acquires for each channel. The value is equal to or greater than the minimum number of points you specify with NISCOPE_ATTRIBUTE_HORZ_MIN_NUM_PTS.
 
 Allocate a ViReal64 array of this size or greater to pass as the WaveformArray parameter of the Read and Fetch functions. This attribute is only valid after a call to the one of the Configure Horizontal functions. The value is equal to or greater than the minimum number of points you specify in niScope_ConfigureHorizontalTiming functions.
 ## **Related topics:**
@@ -101,7 +101,7 @@ Allocate a ViReal64 array of this size or greater to pass as the WaveformArray p
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ENABLE\_TIME\_INTERLEAVED\_SAMPLING**
+# **NISCOPE\_ATTRIBUTE\_ENABLE\_TIME\_INTERLEAVED\_SAMPLING**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -121,7 +121,7 @@ VI\_FALSE (0)—Use only this channel's ADC to acquire data for this channel.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_ENFORCE\_REALTIME**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_ENFORCE\_REALTIME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -140,7 +140,7 @@ VI\_FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ALLOW\_MORE\_RECORDS\_THAN\_MEMORY**
+# **NISCOPE\_ATTRIBUTE\_ALLOW\_MORE\_RECORDS\_THAN\_MEMORY**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -157,7 +157,7 @@ VI\_FALSE (0)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RIS\_NUM\_AVERAGES**
+# **NISCOPE\_ATTRIBUTE\_RIS\_NUM\_AVERAGES**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -170,14 +170,14 @@ The number of averages for each bin in an RIS acquisition. The number of average
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_RIS\_METHOD**
+# **NISCOPE\_ATTRIBUTE\_RIS\_METHOD**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViInt32|R/W|N/A|None|None|
 ## **Description**
-Specifies the algorithm for random-interleaved sampling, which is used if the sample rate exceeds the value of NISCOPE_ATTR_MAX_REAL_TIME_SAMPLING_RATE. 
+Specifies the algorithm for random-interleaved sampling, which is used if the sample rate exceeds the value of NISCOPE_ATTRIBUTE_MAX_REAL_TIME_SAMPLING_RATE. 
 ### **Defined Values**
 
 |NISCOPE\_VAL\_RIS\_EXACT\_NUM\_AVERAGES |(1)|Acquires exactly the specified number of records for each bin in the RIS acquisition. An error is returned from the fetch function if the RIS acquisition does not successfully acquire the specified number of waveforms within the timeout period. You may call the fetch function again to allow more time for the acquisition to finish. |
@@ -191,7 +191,7 @@ Specifies the algorithm for random-interleaved sampling, which is used if the sa
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_POLL\_INTERVAL**
+# **NISCOPE\_ATTRIBUTE\_POLL\_INTERVAL**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -202,7 +202,7 @@ Specifies the poll interval in milliseconds to use during RIS acquisitions to ch
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_REF\_TRIG\_TDC\_ENABLE**
+# **NISCOPE\_ATTRIBUTE\_REF\_TRIG\_TDC\_ENABLE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -219,14 +219,14 @@ VI\_FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_HORZ\_TIME\_PER\_RECORD**
+# **NISCOPE\_ATTRIBUTE\_HORZ\_TIME\_PER\_RECORD**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|None|
 ## **Description**
-Specifies the length of time (in seconds) that corresponds to the record length. This attribute is invalid when the device is configured to use an external sample clock timebase. This attribute is also invalid when a DDC is enabled. When both NISCOPE\_ATTR\_HORZ\_TIME\_PER\_RECORD and NISCOPE\_ATTR\_MIN\_SAMPLE\_RATE are set, the attribute that was set first is ignored.
+Specifies the length of time (in seconds) that corresponds to the record length. This attribute is invalid when the device is configured to use an external sample clock timebase. This attribute is also invalid when a DDC is enabled. When both NISCOPE\_ATTRIBUTE\_HORZ\_TIME\_PER\_RECORD and NISCOPE\_ATTRIBUTE\_MIN\_SAMPLE\_RATE are set, the attribute that was set first is ignored.
 
 Units: Seconds
 ## **Related topics:**
@@ -234,14 +234,14 @@ Units: Seconds
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_ACQUISITION\_START\_TIME**
+# **NISCOPE\_ATTRIBUTE\_ACQUISITION\_START\_TIME**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|N/A|None|None|
 ## **Description**
-Specifies the length of time from the trigger event to the first point in the waveform record in seconds. If the value is positive, the first point in the waveform record occurs after the trigger event (same as specifying NISCOPE_ATTR_TRIGGER_DELAY_TIME. If the value is negative, the first point in the waveform record occurs before the trigger event (same as specifying NISCOPE_ATTR_HORZ_RECORD_REF_POSITION.
+Specifies the length of time from the trigger event to the first point in the waveform record in seconds. If the value is positive, the first point in the waveform record occurs after the trigger event (same as specifying NISCOPE_ATTRIBUTE_TRIGGER_DELAY_TIME. If the value is negative, the first point in the waveform record occurs before the trigger event (same as specifying NISCOPE_ATTRIBUTE_HORZ_RECORD_REF_POSITION.
 <br/>
 <br/>
 
