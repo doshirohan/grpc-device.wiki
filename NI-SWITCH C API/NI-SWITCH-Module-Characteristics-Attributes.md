@@ -1,24 +1,24 @@
 # Module Characteristics Attributes
-  - [**NISWITCH\_ATTR\_MAX\_SWITCHING\_DC\_CURRENT**](#NISWITCH_ATTR_MAX_SWITCHING_DC_CURRENT)
-  - [**NISWITCH\_ATTR\_CHARACTERISTIC\_IMPEDANCE**](#NISWITCH_ATTR_CHARACTERISTIC_IMPEDANCE)
-  - [**NISWITCH\_ATTR\_MAX\_CARRY\_AC\_POWER**](#NISWITCH_ATTR_MAX_CARRY_AC_POWER)
-  - [**NISWITCH\_ATTR\_IS\_DEBOUNCED**](#NISWITCH_ATTR_IS_DEBOUNCED)
-  - [**NISWITCH\_ATTR\_MAX\_CARRY\_DC\_CURRENT**](#NISWITCH_ATTR_MAX_CARRY_DC_CURRENT)
-  - [**NISWITCH\_ATTR\_BANDWIDTH**](#NISWITCH_ATTR_BANDWIDTH)
-  - [**NISWITCH\_ATTR\_POWER\_DOWN\_LATCHING\_RELAYS\_AFTER\_DEBOUNCE**](#NISWITCH_ATTR_POWER_DOWN_LATCHING_RELAYS_AFTER_DEBOUNCE)
-  - [**NISWITCH\_ATTR\_TEMPERATURE**](#NISWITCH_ATTR_TEMPERATURE)
-  - [**NISWITCH\_ATTR\_MAX\_AC\_VOLTAGE**](#NISWITCH_ATTR_MAX_AC_VOLTAGE)
-  - [**NISWITCH\_ATTR\_MAX\_CARRY\_AC\_CURRENT**](#NISWITCH_ATTR_MAX_CARRY_AC_CURRENT)
-  - [**NISWITCH\_ATTR\_SETTLING\_TIME**](#NISWITCH_ATTR_SETTLING_TIME)
-  - [**NISWITCH\_ATTR\_MAX\_DC\_VOLTAGE**](#NISWITCH_ATTR_MAX_DC_VOLTAGE)
-  - [**NISWITCH\_ATTR\_SERIAL\_NUMBER**](#NISWITCH_ATTR_SERIAL_NUMBER)
-  - [**NISWITCH\_ATTR\_WIRE\_MODE**](#NISWITCH_ATTR_WIRE_MODE)
-  - [**NISWITCH\_ATTR\_MAX\_SWITCHING\_AC\_CURRENT**](#NISWITCH_ATTR_MAX_SWITCHING_AC_CURRENT)
-  - [**NISWITCH\_ATTR\_MAX\_SWITCHING\_AC\_POWER**](#NISWITCH_ATTR_MAX_SWITCHING_AC_POWER)
-  - [**NISWITCH\_ATTR\_MAX\_CARRY\_DC\_POWER**](#NISWITCH_ATTR_MAX_CARRY_DC_POWER)
-  - [**NISWITCH\_ATTR\_NUMBER\_OF\_RELAYS**](#NISWITCH_ATTR_NUMBER_OF_RELAYS)
-  - [**NISWITCH\_ATTR\_MAX\_SWITCHING\_DC\_POWER**](#NISWITCH_ATTR_MAX_SWITCHING_DC_POWER)
-# **NISWITCH\_ATTR\_BANDWIDTH**
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_DC\_CURRENT**](#NISWITCH_ATTRIBUTE_MAX_SWITCHING_DC_CURRENT)
+  - [**NISWITCH\_ATTRIBUTE\_CHARACTERISTIC\_IMPEDANCE**](#NISWITCH_ATTRIBUTE_CHARACTERISTIC_IMPEDANCE)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_AC\_POWER**](#NISWITCH_ATTRIBUTE_MAX_CARRY_AC_POWER)
+  - [**NISWITCH\_ATTRIBUTE\_IS\_DEBOUNCED**](#NISWITCH_ATTRIBUTE_IS_DEBOUNCED)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_DC\_CURRENT**](#NISWITCH_ATTRIBUTE_MAX_CARRY_DC_CURRENT)
+  - [**NISWITCH\_ATTRIBUTE\_BANDWIDTH**](#NISWITCH_ATTRIBUTE_BANDWIDTH)
+  - [**NISWITCH\_ATTRIBUTE\_POWER\_DOWN\_LATCHING\_RELAYS\_AFTER\_DEBOUNCE**](#NISWITCH_ATTRIBUTE_POWER_DOWN_LATCHING_RELAYS_AFTER_DEBOUNCE)
+  - [**NISWITCH\_ATTRIBUTE\_TEMPERATURE**](#NISWITCH_ATTRIBUTE_TEMPERATURE)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_AC\_VOLTAGE**](#NISWITCH_ATTRIBUTE_MAX_AC_VOLTAGE)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_AC\_CURRENT**](#NISWITCH_ATTRIBUTE_MAX_CARRY_AC_CURRENT)
+  - [**NISWITCH\_ATTRIBUTE\_SETTLING\_TIME**](#NISWITCH_ATTRIBUTE_SETTLING_TIME)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_DC\_VOLTAGE**](#NISWITCH_ATTRIBUTE_MAX_DC_VOLTAGE)
+  - [**NISWITCH\_ATTRIBUTE\_SERIAL\_NUMBER**](#NISWITCH_ATTRIBUTE_SERIAL_NUMBER)
+  - [**NISWITCH\_ATTRIBUTE\_WIRE\_MODE**](#NISWITCH_ATTRIBUTE_WIRE_MODE)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_AC\_CURRENT**](#NISWITCH_ATTRIBUTE_MAX_SWITCHING_AC_CURRENT)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_AC\_POWER**](#NISWITCH_ATTRIBUTE_MAX_SWITCHING_AC_POWER)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_DC\_POWER**](#NISWITCH_ATTRIBUTE_MAX_CARRY_DC_POWER)
+  - [**NISWITCH\_ATTRIBUTE\_NUMBER\_OF\_RELAYS**](#NISWITCH_ATTRIBUTE_NUMBER_OF_RELAYS)
+  - [**NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_DC\_POWER**](#NISWITCH_ATTRIBUTE_MAX_SWITCHING_DC_POWER)
+# **NISWITCH\_ATTRIBUTE\_BANDWIDTH**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -31,7 +31,7 @@ The units are hertz.
 - Bandwidth and Insertion Loss
 - niSwitch Properties
 - RF Switching Considerations
-# **NISWITCH\_ATTR\_CHARACTERISTIC\_IMPEDANCE**
+# **NISWITCH\_ATTRIBUTE\_CHARACTERISTIC\_IMPEDANCE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -44,7 +44,7 @@ The units are ohms.
 - Characteristic Impedance
 - niSwitch Properties
 - RF Switching Considerations
-# **NISWITCH\_ATTR\_IS\_DEBOUNCED**
+# **NISWITCH\_ATTRIBUTE\_IS\_DEBOUNCED**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -61,7 +61,7 @@ VI_FALSE
 - Electromechanical Relays
 - niSwitch Properties
 - Settling Time
-# **NISWITCH\_ATTR\_MAX\_AC\_VOLTAGE**
+# **NISWITCH\_ATTRIBUTE\_MAX\_AC\_VOLTAGE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -73,7 +73,7 @@ The units are volts RMS.
 ## **Related Information**
 - General Switching Considerations
 - niSwitch Properties
-# **NISWITCH\_ATTR\_MAX\_CARRY\_AC\_CURRENT**
+# **NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_AC\_CURRENT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -85,7 +85,7 @@ The units are amperes RMS.
 ## **Related Information**
 - General Switching Considerations
 - niSwitch Properties
-# **NISWITCH\_ATTR\_MAX\_CARRY\_AC\_POWER**
+# **NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_AC\_POWER**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -97,7 +97,7 @@ The units are volt-amperes.
 ## **Related Information**
 - General Switching Considerations
 - niSwitch Properties
-# **NISWITCH\_ATTR\_MAX\_CARRY\_DC\_CURRENT**
+# **NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_DC\_CURRENT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -109,7 +109,7 @@ The units are amperes.
 ## **Related Information**
 - General Switching Considerations
 - niSwitch Properties
-# **NISWITCH\_ATTR\_MAX\_CARRY\_DC\_POWER**
+# **NISWITCH\_ATTRIBUTE\_MAX\_CARRY\_DC\_POWER**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -121,7 +121,7 @@ The units are watts.
 ## **Related Information**
 - General Switching Considerations
 - niSwitch Properties
-# **NISWITCH\_ATTR\_MAX\_DC\_VOLTAGE**
+# **NISWITCH\_ATTRIBUTE\_MAX\_DC\_VOLTAGE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -133,7 +133,7 @@ The units are volts.
 ## **Related Information**
 - General Switching Considerations
 - niSwitch Properties
-# **NISWITCH\_ATTR\_MAX\_SWITCHING\_AC\_CURRENT**
+# **NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_AC\_CURRENT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -145,7 +145,7 @@ The units are amperes RMS.
 ## **Related Information**
 - niSwitch Properties
 - Switching Current
-# **NISWITCH\_ATTR\_MAX\_SWITCHING\_AC\_POWER**
+# **NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_AC\_POWER**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -157,7 +157,7 @@ The units are volt-amperes.
 ## **Related Information**
 - niSwitch Properties
 - Switching Power
-# **NISWITCH\_ATTR\_MAX\_SWITCHING\_DC\_CURRENT**
+# **NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_DC\_CURRENT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -169,7 +169,7 @@ The units are amperes.
 ## **Related Information**
 - niSwitch Properties
 - Switching Current
-# **NISWITCH\_ATTR\_MAX\_SWITCHING\_DC\_POWER**
+# **NISWITCH\_ATTRIBUTE\_MAX\_SWITCHING\_DC\_POWER**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -181,7 +181,7 @@ The units are watts.
 ## **Related Information**
 - niSwitch Properties
 - Switching Power
-# **NISWITCH\_ATTR\_NUMBER\_OF\_RELAYS**
+# **NISWITCH\_ATTRIBUTE\_NUMBER\_OF\_RELAYS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -192,7 +192,7 @@ This attribute returns the number of relays.
 ## **Related Information**
 - niSwitch Get Relay Name
 - niSwitch Properties
-# **NISWITCH\_ATTR\_POWER\_DOWN\_LATCHING\_RELAYS\_AFTER\_DEBOUNCE**
+# **NISWITCH\_ATTRIBUTE\_POWER\_DOWN\_LATCHING\_RELAYS\_AFTER\_DEBOUNCE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -208,7 +208,7 @@ VI_FALSE
 ## **Related Information**
 - Armature Relays
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SERIAL\_NUMBER**
+# **NISWITCH\_ATTRIBUTE\_SERIAL\_NUMBER**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -219,7 +219,7 @@ This read-only attribute returns the serial number for the switch controlled by 
 ## **Related Information**
 - Characteristic Impedance
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SETTLING\_TIME**
+# **NISWITCH\_ATTRIBUTE\_SETTLING\_TIME**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -233,7 +233,7 @@ This channel-based attribute returns the maximum length of time from after you m
 ## **Related Information**
 - niSwitch Properties
 - Settling Time
-# **NISWITCH\_ATTR\_TEMPERATURE**
+# **NISWITCH\_ATTRIBUTE\_TEMPERATURE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -244,7 +244,7 @@ This attribute returns the temperature for the switch module.
 The units are degrees Celsius.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_WIRE\_MODE**
+# **NISWITCH\_ATTRIBUTE\_WIRE\_MODE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -252,7 +252,7 @@ The units are degrees Celsius.
 |1250017|ViInt32|RO|N/A|None|None|
 ## **Description**
 This attribute returns the wire mode of the switch.
-This attribute affects the values of the NISWITCH_ATTR_NUM_OF_ROWS and NISWITCH_ATTR_NUM_OF_COLUMNS attributes. The actual number of input and output lines on the switch is fixed, but the number of channels depends on how many lines constitute each channel.
+This attribute affects the values of the NISWITCH_ATTRIBUTE_NUM_OF_ROWS and NISWITCH_ATTRIBUTE_NUM_OF_COLUMNS attributes. The actual number of input and output lines on the switch is fixed, but the number of channels depends on how many lines constitute each channel.
 ## **Related Information**
 - N-Wire Switching Modes
 - niSwitch Properties
