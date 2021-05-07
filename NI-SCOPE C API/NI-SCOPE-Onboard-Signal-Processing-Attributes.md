@@ -1,17 +1,17 @@
 # Onboard Signal Processing Attributes
-  - [**NISCOPE\_ATTR\_DDC\_ENABLED**](#NISCOPE_ATTR_DDC_ENABLED)
-  - [**NISCOPE\_ATTR\_DDC\_DATA\_PROCESSING\_MODE**](#NISCOPE_ATTR_DDC_DATA_PROCESSING_MODE)
-  - [**NISCOPE\_ATTR\_DDC\_FREQUENCY\_TRANSLATION\_ENABLED**](#NISCOPE_ATTR_DDC_FREQUENCY_TRANSLATION_ENABLED)
-  - [**NISCOPE\_ATTR\_DDC\_CENTER\_FREQUENCY**](#NISCOPE_ATTR_DDC_CENTER_FREQUENCY)
-  - [**NISCOPE\_ATTR\_FETCH\_INTERLEAVED\_IQ\_DATA**](#NISCOPE_ATTR_FETCH_INTERLEAVED_IQ_DATA)
-  - [**NISCOPE\_ATTR\_DDC\_Q\_SOURCE**](#NISCOPE_ATTR_DDC_Q_SOURCE)
-  - [**NISCOPE\_ATTR\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_I**](#NISCOPE_ATTR_DDC_FREQUENCY_TRANSLATION_PHASE_I)
-  - [**NISCOPE\_ATTR\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_Q**](#NISCOPE_ATTR_DDC_FREQUENCY_TRANSLATION_PHASE_Q)
-  - [**NISCOPE\_ATTR\_EQUALIZATION\_FILTER\_ENABLED**](#NISCOPE_ATTR_EQUALIZATION_FILTER_ENABLED)
-  - [**NISCOPE\_ATTR\_EQUALIZATION\_NUM\_COEFFICIENTS**](#NISCOPE_ATTR_EQUALIZATION_NUM_COEFFICIENTS)
-  - [**NISCOPE\_ATTR\_FRACTIONAL\_RESAMPLE\_ENABLED**](#NISCOPE_ATTR_FRACTIONAL_RESAMPLE_ENABLED)
-  - [**NISCOPE\_ATTR\_OVERFLOW\_ERROR\_REPORTING**](#NISCOPE_ATTR_OVERFLOW_ERROR_REPORTING)
-# **NISCOPE\_ATTR\_DDC\_ENABLED**
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_ENABLED**](#NISCOPE_ATTRIBUTE_DDC_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_DATA\_PROCESSING\_MODE**](#NISCOPE_ATTRIBUTE_DDC_DATA_PROCESSING_MODE)
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_FREQUENCY\_TRANSLATION\_ENABLED**](#NISCOPE_ATTRIBUTE_DDC_FREQUENCY_TRANSLATION_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_CENTER\_FREQUENCY**](#NISCOPE_ATTRIBUTE_DDC_CENTER_FREQUENCY)
+  - [**NISCOPE\_ATTRIBUTE\_FETCH\_INTERLEAVED\_IQ\_DATA**](#NISCOPE_ATTRIBUTE_FETCH_INTERLEAVED_IQ_DATA)
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_Q\_SOURCE**](#NISCOPE_ATTRIBUTE_DDC_Q_SOURCE)
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_I**](#NISCOPE_ATTRIBUTE_DDC_FREQUENCY_TRANSLATION_PHASE_I)
+  - [**NISCOPE\_ATTRIBUTE\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_Q**](#NISCOPE_ATTRIBUTE_DDC_FREQUENCY_TRANSLATION_PHASE_Q)
+  - [**NISCOPE\_ATTRIBUTE\_EQUALIZATION\_FILTER\_ENABLED**](#NISCOPE_ATTRIBUTE_EQUALIZATION_FILTER_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_EQUALIZATION\_NUM\_COEFFICIENTS**](#NISCOPE_ATTRIBUTE_EQUALIZATION_NUM_COEFFICIENTS)
+  - [**NISCOPE\_ATTRIBUTE\_FRACTIONAL\_RESAMPLE\_ENABLED**](#NISCOPE_ATTRIBUTE_FRACTIONAL_RESAMPLE_ENABLED)
+  - [**NISCOPE\_ATTRIBUTE\_OVERFLOW\_ERROR\_REPORTING**](#NISCOPE_ATTRIBUTE_OVERFLOW_ERROR_REPORTING)
+# **NISCOPE\_ATTRIBUTE\_DDC\_ENABLED**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -38,7 +38,7 @@ DDC Enabled Overview
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DDC\_DATA\_PROCESSING\_MODE**
+# **NISCOPE\_ATTRIBUTE\_DDC\_DATA\_PROCESSING\_MODE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -57,7 +57,7 @@ NISCOPE\_VAL\_COMPLEX—The waveform data points are complex numbers (IQ data)
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DDC\_FREQUENCY\_TRANSLATION\_ENABLED**
+# **NISCOPE\_ATTRIBUTE\_DDC\_FREQUENCY\_TRANSLATION\_ENABLED**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -76,7 +76,7 @@ VI\_FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DDC\_CENTER\_FREQUENCY**
+# **NISCOPE\_ATTRIBUTE\_DDC\_CENTER\_FREQUENCY**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -95,7 +95,7 @@ Default Value: 10 MHz
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FETCH\_INTERLEAVED\_IQ\_DATA**
+# **NISCOPE\_ATTRIBUTE\_FETCH\_INTERLEAVED\_IQ\_DATA**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -116,7 +116,7 @@ VI\_FALSE—A scalar fetch returns an array of waveforms in the following format
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DDC\_Q\_SOURCE**
+# **NISCOPE\_ATTRIBUTE\_DDC\_Q\_SOURCE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -137,7 +137,7 @@ Specifies the channel that is the input to the Q data stream of the DDC.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_I**
+# **NISCOPE\_ATTRIBUTE\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_I**
 ## **Specific Attribute** 
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -156,14 +156,14 @@ Default Value: 0
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_Q**
+# **NISCOPE\_ATTRIBUTE\_DDC\_FREQUENCY\_TRANSLATION\_PHASE\_Q**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
 | :- | :- | :- | :- | :- |
 |ViReal64|R/W|Channel|None|None|
 ## **Description**
-The Q oscillator phase in degrees at the first point acquired. Use this attribute only when NISCOPE_ATTR_DDC_DATA_PROCESSING_MODE is set to Complex.
+The Q oscillator phase in degrees at the first point acquired. Use this attribute only when NISCOPE_ATTRIBUTE_DDC_DATA_PROCESSING_MODE is set to Complex.
 
 |![](notes.png)|**Note**  This attribute can be used only with high-speed digitizers that support onboard signal processing (OSP). NI-SCOPE returns an error if you use this attribute with a device that does not support OSP.|
 | :- | :- |
@@ -175,7 +175,7 @@ Default Value: 90
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_EQUALIZATION\_FILTER\_ENABLED**
+# **NISCOPE\_ATTRIBUTE\_EQUALIZATION\_FILTER\_ENABLED**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -197,7 +197,7 @@ VI\_FALSE
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_EQUALIZATION\_NUM\_COEFFICIENTS**
+# **NISCOPE\_ATTRIBUTE\_EQUALIZATION\_NUM\_COEFFICIENTS**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -214,7 +214,7 @@ Returns the number of coefficients that the equalization FIR filter can accept. 
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_FRACTIONAL\_RESAMPLE\_ENABLED**
+# **NISCOPE\_ATTRIBUTE\_FRACTIONAL\_RESAMPLE\_ENABLED**
 ## **Specific Attribute** 
 
 |**Datatype**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -231,7 +231,7 @@ Enables the onboard signal processing block that resamples the input waveform to
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_OVERFLOW\_ERROR\_REPORTING**
+# **NISCOPE\_ATTRIBUTE\_OVERFLOW\_ERROR\_REPORTING**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
