@@ -238,7 +238,7 @@
           </ul>
         </details>
         <details>
-          <summary><a href="NI-DCPOWER-Source-Functions">Source Attributes</a></summary>
+          <summary><a href="NI-DCPOWER-Source-Attributes">Source Attributes</a></summary>
           <ul>
             <li><a href="NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_SOURCE_MODE">NIDCPOWER_ATTR_SOURCE_MODE</a></li>
             <li><a href="NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTR_OUTPUT_FUNCTION">NIDCPOWER_ATTR_OUTPUT_FUNCTION</a></li>
