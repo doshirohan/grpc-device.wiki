@@ -1,8 +1,8 @@
 # Channel Configuration Attributes
-  - [**NISWITCH\_ATTR\_ANALOG\_BUS\_SHARING\_ENABLE**](#NISWITCH_ATTR_ANALOG_BUS_SHARING_ENABLE)
-  - [**NISWITCH\_ATTR\_IS\_SOURCE\_CHANNEL**](#NISWITCH_ATTR_IS_SOURCE_CHANNEL)
-  - [**NISWITCH\_ATTR\_IS\_CONFIGURATION\_CHANNEL**](#NISWITCH_ATTR_IS_CONFIGURATION_CHANNEL)
-# **NISWITCH\_ATTR\_IS\_CONFIGURATION\_CHANNEL**
+  - [**NISWITCH\_ATTRIBUTE\_ANALOG\_BUS\_SHARING\_ENABLE**](#NISWITCH_ATTRIBUTE_ANALOG_BUS_SHARING_ENABLE)
+  - [**NISWITCH\_ATTRIBUTE\_IS\_SOURCE\_CHANNEL**](#NISWITCH_ATTRIBUTE_IS_SOURCE_CHANNEL)
+  - [**NISWITCH\_ATTRIBUTE\_IS\_CONFIGURATION\_CHANNEL**](#NISWITCH_ATTRIBUTE_IS_CONFIGURATION_CHANNEL)
+# **NISWITCH\_ATTRIBUTE\_IS\_CONFIGURATION\_CHANNEL**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -20,7 +20,7 @@ VI_FALSE
 ## **Related Information**
 - niSwitch Properties
 - Setting Source and Configuration Channels
-# **NISWITCH\_ATTR\_IS\_SOURCE\_CHANNEL**
+# **NISWITCH\_ATTRIBUTE\_IS\_SOURCE\_CHANNEL**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -36,7 +36,7 @@ VI_FALSE
 ## **Related Information**
 - niSwitch Properties
 - Setting Source and Configuration Channels
-# **NISWITCH\_ATTR\_ANALOG\_BUS\_SHARING\_ENABLE**
+# **NISWITCH\_ATTRIBUTE\_ANALOG\_BUS\_SHARING\_ENABLE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
