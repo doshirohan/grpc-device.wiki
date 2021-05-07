@@ -1,11 +1,11 @@
 # Device Attributes
-  - [**NISCOPE\_ATTR\_DEVICE\_TEMPERATURE**](#NISCOPE_ATTR_DEVICE_TEMPERATURE)
-  - [**NISCOPE\_ATTR\_SERIAL\_NUMBER**](#NISCOPE_ATTR_SERIAL_NUMBER)
-  - [**NISCOPE\_ATTR\_SIGNAL\_COND\_GAIN**](#NISCOPE_ATTR_SIGNAL_COND_GAIN)
-  - [**NISCOPE\_ATTR\_SIGNAL\_COND\_OFFSET**](#NISCOPE_ATTR_SIGNAL_COND_OFFSET)
-  - [**NISCOPE\_ATTR\_CABLE\_SENSE\_MODE**](#NISCOPE_ATTR_CABLE_SENSE_MODE)
-  - [**NISCOPE\_ATTR\_CABLE\_SENSE\_VOLTAGE**](#NISCOPE_ATTR_CABLE_SENSE_VOLTAGE)
-# **NISCOPE\_ATTR\_DEVICE\_TEMPERATURE**
+  - [**NISCOPE\_ATTRIBUTE\_DEVICE\_TEMPERATURE**](#NISCOPE_ATTRIBUTE_DEVICE_TEMPERATURE)
+  - [**NISCOPE\_ATTRIBUTE\_SERIAL\_NUMBER**](#NISCOPE_ATTRIBUTE_SERIAL_NUMBER)
+  - [**NISCOPE\_ATTRIBUTE\_SIGNAL\_COND\_GAIN**](#NISCOPE_ATTRIBUTE_SIGNAL_COND_GAIN)
+  - [**NISCOPE\_ATTRIBUTE\_SIGNAL\_COND\_OFFSET**](#NISCOPE_ATTRIBUTE_SIGNAL_COND_OFFSET)
+  - [**NISCOPE\_ATTRIBUTE\_CABLE\_SENSE\_MODE**](#NISCOPE_ATTRIBUTE_CABLE_SENSE_MODE)
+  - [**NISCOPE\_ATTRIBUTE\_CABLE\_SENSE\_VOLTAGE**](#NISCOPE_ATTRIBUTE_CABLE_SENSE_VOLTAGE)
+# **NISCOPE\_ATTRIBUTE\_DEVICE\_TEMPERATURE**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -20,7 +20,7 @@ Returns the temperature of the device in degrees Celsius from the onboard sensor
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SERIAL\_NUMBER**
+# **NISCOPE\_ATTRIBUTE\_SERIAL\_NUMBER**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -31,7 +31,7 @@ Returns the serial number of the device.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SIGNAL\_COND\_GAIN**
+# **NISCOPE\_ATTRIBUTE\_SIGNAL\_COND\_GAIN**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -46,7 +46,7 @@ Returns the calibration gain for the current device configuration.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_SIGNAL\_COND\_OFFSET**
+# **NISCOPE\_ATTRIBUTE\_SIGNAL\_COND\_OFFSET**
 ## **Specific Attribute** 
 
 |**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -61,7 +61,7 @@ Returns the calibration offset for the current device configuration.
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_CABLE\_SENSE\_MODE**
+# **NISCOPE\_ATTRIBUTE\_CABLE\_SENSE\_MODE**
 ## **Specific Attribute**
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -91,7 +91,7 @@ Specifies whether and how the oscilloscope is configured to generate a CableSens
 <br/>
 <br/>
 
-# **NISCOPE\_ATTR\_CABLE\_SENSE\_VOLTAGE**
+# **NISCOPE\_ATTRIBUTE\_CABLE\_SENSE\_VOLTAGE**
 ## **Specific Attribute**
 
 |**Data type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
