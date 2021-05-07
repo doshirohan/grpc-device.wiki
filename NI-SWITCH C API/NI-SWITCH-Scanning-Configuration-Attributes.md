@@ -1,23 +1,23 @@
 # Scanning Configuration Attributes
-  - [**NISWITCH\_ATTR\_CONTINUOUS\_SCAN**](#NISWITCH_ATTR_CONTINUOUS_SCAN)
-  - [**NISWITCH\_ATTR\_MASTER\_SLAVE\_SCAN\_ADVANCED\_BUS**](#NISWITCH_ATTR_MASTER_SLAVE_SCAN_ADVANCED_BUS)
-  - [**NISWITCH\_ATTR\_SCAN\_DELAY**](#NISWITCH_ATTR_SCAN_DELAY)
-  - [**NISWITCH\_ATTR\_IS\_WAITING\_FOR\_TRIG**](#NISWITCH_ATTR_IS_WAITING_FOR_TRIG)
-  - [**NISWITCH\_ATTR\_IS\_SCANNING**](#NISWITCH_ATTR_IS_SCANNING)
-  - [**NISWITCH\_ATTR\_TRIGGER\_MODE**](#NISWITCH_ATTR_TRIGGER_MODE)
-  - [**NISWITCH\_ATTR\_PARSED\_SCAN\_LIST**](#NISWITCH_ATTR_PARSED_SCAN_LIST)
-  - [**NISWITCH\_ATTR\_TRIGGER\_INPUT**](#NISWITCH_ATTR_TRIGGER_INPUT)
-  - [**NISWITCH\_ATTR\_SCAN\_ADVANCED\_POLARITY**](#NISWITCH_ATTR_SCAN_ADVANCED_POLARITY)
-  - [**NISWITCH\_ATTR\_SCAN\_ADVANCED\_OUTPUT**](#NISWITCH_ATTR_SCAN_ADVANCED_OUTPUT)
-  - [**NISWITCH\_ATTR\_CABLED\_MODULE\_SCAN\_ADVANCED\_BUS**](#NISWITCH_ATTR_CABLED_MODULE_SCAN_ADVANCED_BUS)
-  - [**NISWITCH\_ATTR\_HANDSHAKING\_INITIATION**](#NISWITCH_ATTR_HANDSHAKING_INITIATION)
-  - [**NISWITCH\_ATTR\_MASTER\_SLAVE\_TRIGGER\_BUS**](#NISWITCH_ATTR_MASTER_SLAVE_TRIGGER_BUS)
-  - [**NISWITCH\_ATTR\_CABLED\_MODULE\_TRIGGER\_BUS**](#NISWITCH_ATTR_CABLED_MODULE_TRIGGER_BUS)
-  - [**NISWITCH\_ATTR\_SCAN\_LIST**](#NISWITCH_ATTR_SCAN_LIST)
-  - [**NISWITCH\_ATTR\_DIGITAL\_FILTER\_ENABLE**](#NISWITCH_ATTR_DIGITAL_FILTER_ENABLE)
-  - [**NISWITCH\_ATTR\_TRIGGER\_INPUT\_POLARITY**](#NISWITCH_ATTR_TRIGGER_INPUT_POLARITY)
-  - [**NISWITCH\_ATTR\_SCAN\_MODE**](#NISWITCH_ATTR_SCAN_MODE)
-# **NISWITCH\_ATTR\_CABLED\_MODULE\_SCAN\_ADVANCED\_BUS**
+  - [**NISWITCH\_ATTRIBUTE\_CONTINUOUS\_SCAN**](#NISWITCH_ATTRIBUTE_CONTINUOUS_SCAN)
+  - [**NISWITCH\_ATTRIBUTE\_MASTER\_SLAVE\_SCAN\_ADVANCED\_BUS**](#NISWITCH_ATTRIBUTE_MASTER_SLAVE_SCAN_ADVANCED_BUS)
+  - [**NISWITCH\_ATTRIBUTE\_SCAN\_DELAY**](#NISWITCH_ATTRIBUTE_SCAN_DELAY)
+  - [**NISWITCH\_ATTRIBUTE\_IS\_WAITING\_FOR\_TRIG**](#NISWITCH_ATTRIBUTE_IS_WAITING_FOR_TRIG)
+  - [**NISWITCH\_ATTRIBUTE\_IS\_SCANNING**](#NISWITCH_ATTRIBUTE_IS_SCANNING)
+  - [**NISWITCH\_ATTRIBUTE\_TRIGGER\_MODE**](#NISWITCH_ATTRIBUTE_TRIGGER_MODE)
+  - [**NISWITCH\_ATTRIBUTE\_PARSED\_SCAN\_LIST**](#NISWITCH_ATTRIBUTE_PARSED_SCAN_LIST)
+  - [**NISWITCH\_ATTRIBUTE\_TRIGGER\_INPUT**](#NISWITCH_ATTRIBUTE_TRIGGER_INPUT)
+  - [**NISWITCH\_ATTRIBUTE\_SCAN\_ADVANCED\_POLARITY**](#NISWITCH_ATTRIBUTE_SCAN_ADVANCED_POLARITY)
+  - [**NISWITCH\_ATTRIBUTE\_SCAN\_ADVANCED\_OUTPUT**](#NISWITCH_ATTRIBUTE_SCAN_ADVANCED_OUTPUT)
+  - [**NISWITCH\_ATTRIBUTE\_CABLED\_MODULE\_SCAN\_ADVANCED\_BUS**](#NISWITCH_ATTRIBUTE_CABLED_MODULE_SCAN_ADVANCED_BUS)
+  - [**NISWITCH\_ATTRIBUTE\_HANDSHAKING\_INITIATION**](#NISWITCH_ATTRIBUTE_HANDSHAKING_INITIATION)
+  - [**NISWITCH\_ATTRIBUTE\_MASTER\_SLAVE\_TRIGGER\_BUS**](#NISWITCH_ATTRIBUTE_MASTER_SLAVE_TRIGGER_BUS)
+  - [**NISWITCH\_ATTRIBUTE\_CABLED\_MODULE\_TRIGGER\_BUS**](#NISWITCH_ATTRIBUTE_CABLED_MODULE_TRIGGER_BUS)
+  - [**NISWITCH\_ATTRIBUTE\_SCAN\_LIST**](#NISWITCH_ATTRIBUTE_SCAN_LIST)
+  - [**NISWITCH\_ATTRIBUTE\_DIGITAL\_FILTER\_ENABLE**](#NISWITCH_ATTRIBUTE_DIGITAL_FILTER_ENABLE)
+  - [**NISWITCH\_ATTRIBUTE\_TRIGGER\_INPUT\_POLARITY**](#NISWITCH_ATTRIBUTE_TRIGGER_INPUT_POLARITY)
+  - [**NISWITCH\_ATTRIBUTE\_SCAN\_MODE**](#NISWITCH_ATTRIBUTE_SCAN_MODE)
+# **NISWITCH\_ATTRIBUTE\_CABLED\_MODULE\_SCAN\_ADVANCED\_BUS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -43,7 +43,7 @@ NISWITCH_VAL_TTL5
 NISWITCH_VAL_TTL6
 
 NISWITCH_VAL_TTL7
-# **NISWITCH\_ATTR\_CABLED\_MODULE\_TRIGGER\_BUS**
+# **NISWITCH\_ATTRIBUTE\_CABLED\_MODULE\_TRIGGER\_BUS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -69,7 +69,7 @@ NISWITCH_VAL_TTL5
 NISWITCH_VAL_TTL6
 
 NISWITCH_VAL_TTL7
-# **NISWITCH\_ATTR\_CONTINUOUS\_SCAN**
+# **NISWITCH\_ATTRIBUTE\_CONTINUOUS\_SCAN**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -87,7 +87,7 @@ VI_FALSE
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_DIGITAL\_FILTER\_ENABLE**
+# **NISWITCH\_ATTRIBUTE\_DIGITAL\_FILTER\_ENABLE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -101,7 +101,7 @@ When this property is set to FALSE, noise on the PXI trigger lines might trigger
 VI_TRUE
 
 VI_FALSE
-# **NISWITCH\_ATTR\_HANDSHAKING\_INITIATION**
+# **NISWITCH\_ATTRIBUTE\_HANDSHAKING\_INITIATION**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -112,7 +112,7 @@ VI_FALSE
 - Handshaking
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_IS\_SCANNING**
+# **NISWITCH\_ATTRIBUTE\_IS\_SCANNING**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -128,7 +128,7 @@ VI_FALSE
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_IS\_WAITING\_FOR\_TRIG**
+# **NISWITCH\_ATTRIBUTE\_IS\_WAITING\_FOR\_TRIG**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -145,7 +145,7 @@ VI_FALSE
 - niSwitch_ConfigureScanList
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_PARSED\_SCAN\_LIST**
+# **NISWITCH\_ATTRIBUTE\_PARSED\_SCAN\_LIST**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -153,7 +153,7 @@ VI_FALSE
 |1150012|ViString|RO|N/A|None|None|
 ## **Description**
 This attribute has been deprecated and may be removed from a future release of NI-SWITCH.
-# **NISWITCH\_ATTR\_MASTER\_SLAVE\_SCAN\_ADVANCED\_BUS**
+# **NISWITCH\_ATTRIBUTE\_MASTER\_SLAVE\_SCAN\_ADVANCED\_BUS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -179,7 +179,7 @@ NISWITCH_VAL_TTL5
 NISWITCH_VAL_TTL6
 
 NISWITCH_VAL_TTL7
-# **NISWITCH\_ATTR\_SCAN\_ADVANCED\_OUTPUT**
+# **NISWITCH\_ATTRIBUTE\_SCAN\_ADVANCED\_OUTPUT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -267,7 +267,7 @@ NISWITCH_VAL_FRONTCONNECTOR_MODULE12
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_SCAN\_ADVANCED\_POLARITY**
+# **NISWITCH\_ATTRIBUTE\_SCAN\_ADVANCED\_POLARITY**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -282,7 +282,7 @@ NISWITCH_VAL_FALLING_EDGE
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_SCAN\_DELAY**
+# **NISWITCH\_ATTRIBUTE\_SCAN\_DELAY**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -296,7 +296,7 @@ This attribute specifies the minimum amount of time the switch waits before it a
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_SCAN\_LIST**
+# **NISWITCH\_ATTRIBUTE\_SCAN\_LIST**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -315,7 +315,7 @@ Refer to Scan Lists) for additional information.
 - niSwitch Properties
 - Scan Lists
 - Scanning
-# **NISWITCH\_ATTR\_SCAN\_MODE**
+# **NISWITCH\_ATTRIBUTE\_SCAN\_MODE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -335,7 +335,7 @@ NISWITCH_VAL_BREAK_AFTER_MAKE
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_MASTER\_SLAVE\_TRIGGER\_BUS**
+# **NISWITCH\_ATTRIBUTE\_MASTER\_SLAVE\_TRIGGER\_BUS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -363,7 +363,7 @@ NISWITCH_VAL_TTL6
 NISWITCH_VAL_TTL7
 
 NISWITCH_VAL_FRONTCONNECTOR
-# **NISWITCH\_ATTR\_TRIGGER\_INPUT**
+# **NISWITCH\_ATTRIBUTE\_TRIGGER\_INPUT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -454,7 +454,7 @@ NISWITCH_VAL_FRONTCONNECTOR_MODULE12
 - niSwitch_ConfigureScanList
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_TRIGGER\_INPUT\_POLARITY**
+# **NISWITCH\_ATTRIBUTE\_TRIGGER\_INPUT\_POLARITY**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -470,7 +470,7 @@ NISWITCH_VAL_FALLING_EDGE
 ## **Related Information**
 - niSwitch Properties
 - Scanning
-# **NISWITCH\_ATTR\_TRIGGER\_MODE**
+# **NISWITCH\_ATTRIBUTE\_TRIGGER\_MODE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
