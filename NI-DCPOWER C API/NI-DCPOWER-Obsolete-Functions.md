@@ -2,7 +2,7 @@
   - [**niDCPower\_init(Obsolete)**](#niDCPower_init(Obsolete))
   - [**niDCPower\_InitWithOptions(Obsolete)**](#niDCPower_InitWithOptions(Obsolete))
   - [**niDCPower\_ConfigureOutputRange(Obsolete)**](#niDCPower_ConfigureOutputRange(Obsolete))
-# **niDCPower\_init (Obsolete)**
+# **niDCPower\_init **
 ViStatus niDCPower\_init(ViRsrc resourceName, ViBoolean IDQuery, ViBoolean resetDevice, ViSession \*vi);
 ## **Purpose**
 This function is deprecated. Use niDCPower\_InitializeWithIndependentChannels instead.
@@ -43,7 +43,7 @@ To open a session and leave the device in its existing configuration without pas
 | :- | :- | :- |
 |Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 
-# **niDCPower\_InitWithOptions (Obsolete)**
+# **niDCPower\_InitWithOptions **
 ViStatus niDCPower\_InitWithOptions(ViRsrc resourceName, ViBoolean IDQuery, ViBoolean resetDevice, ViString optionString, ViSession \*vi);
 ## **Purpose**
 This function is deprecated. Use niDCPower\_InitializeWithIndependentChannels instead.
@@ -82,7 +82,7 @@ Refer to the deprecated programming state model for information about the specif
 | :- | :- | :- |
 |Status|ViStatus|Reports the status of this operation. To obtain a text description of the status code, call the niDCPower_error_message function. To obtain additional information concerning the error condition, call the niDCPower_GetError function. |
 
-# **niDCPower\_ConfigureOutputRange (Obsolete)**
+# **niDCPower\_ConfigureOutputRange **
 ViStatus niDCPower\_ConfigureOutputRange(ViSession vi, ViConstString channelName, ViInt32 rangeType, ViReal64 range);
 ## **Purpose**
 Configures either the voltage level range or the current limit range. If **range type** is Voltage, the voltage level range is configured. If **range type** is Current, the current limit range is configured. 
