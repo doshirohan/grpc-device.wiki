@@ -1,7 +1,7 @@
 # Obsolete Functions
-  - [**niDCPower\_init(Obsolete)**](#niDCPower_init(Obsolete))
-  - [**niDCPower\_InitWithOptions(Obsolete)**](#niDCPower_InitWithOptions(Obsolete))
-  - [**niDCPower\_ConfigureOutputRange(Obsolete)**](#niDCPower_ConfigureOutputRange(Obsolete))
+  - [**niDCPower\_init(Obsolete)**](#niDCPower_init)
+  - [**niDCPower\_InitWithOptions(Obsolete)**](#niDCPower_InitWithOptions)
+  - [**niDCPower\_ConfigureOutputRange(Obsolete)**](#niDCPower_ConfigureOutputRange)
 # niDCPower\_init 
 ViStatus niDCPower\_init(ViRsrc resourceName, ViBoolean IDQuery, ViBoolean resetDevice, ViSession \*vi);
 ## **Purpose**
