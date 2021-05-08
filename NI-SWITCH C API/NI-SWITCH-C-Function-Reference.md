@@ -115,6 +115,7 @@
   - [NISWITCH\_VAL\_REARCONNECTOR\_MODULE1](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE1)
   - [NISWITCH\_VAL\_FRONTCONNECTOR](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR)
   - [NISWITCH\_VAL\_IMMEDIATE](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_IMMEDIATE)
+## gRPC Attributes
 - [Channel Configuration Attributes](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes)
   - [NISWITCH\_ATTRIBUTE\_ANALOG\_BUS\_SHARING\_ENABLE](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTRIBUTE_ANALOG_BUS_SHARING_ENABLE)
   - [NISWITCH\_ATTRIBUTE\_IS\_SOURCE\_CHANNEL](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTRIBUTE_IS_SOURCE_CHANNEL)
