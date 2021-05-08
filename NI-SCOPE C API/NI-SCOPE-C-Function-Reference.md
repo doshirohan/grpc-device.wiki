@@ -137,6 +137,7 @@
   - [niScope\_ReadWaveformMeasurement](https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ReadWaveformMeasurement)
   - [niScope\_ResetInterchangeCheck](https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ResetInterchangeCheck)
   - [niScope\_SendSWTrigger](https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_SendSWTrigger)
+## gRPC Attributes
 - [Vertical Attributes](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Vertical-Attributes)
   - [NISCOPE\_ATTRIBUTE\_CHANNEL\_ENABLED](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Vertical-Attributes#NISCOPE_ATTRIBUTE_CHANNEL_ENABLED)
   - [NISCOPE\_ATTRIBUTE\_VERTICAL\_RANGE](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Vertical-Attributes#NISCOPE_ATTRIBUTE_VERTICAL_RANGE)
