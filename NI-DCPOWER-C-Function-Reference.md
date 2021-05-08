@@ -170,6 +170,7 @@
   - [niDCPower\_FunctionsSupportedbythePXIe-4147](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4147)
   - [niDCPower\_FunctionsSupportedbythePXIe-4154](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4154)
   - [niDCPower\_FunctionsSupportedbythePXIe-4162/4163](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4162/4163)
+## gRPC Attributes
 - [Source Attributes  ](NI-DCPOWER-Source-Attributes)          
   - [niDCPower\_ATTRIBUTE_SOURCE_MODE](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTRIBUTE_SOURCE_MODE)
   - [niDCPower\_ATTRIBUTE_OUTPUT_FUNCTION](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION)
