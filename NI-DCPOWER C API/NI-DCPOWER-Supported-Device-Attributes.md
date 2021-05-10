@@ -1,17 +1,17 @@
 # Supported Device Attributes
-  - [**AttributesSupportedbythePXI-4110**](#AttributesSupportedbythePXI-4110)
-  - [**AttributesSupportedbythePXIe-4112/4113**](#AttributesSupportedbythePXIe-4112/4113)
-  - [**AttributesSupportedbythePXI-4130**](#AttributesSupportedbythePXI-4130)
-  - [**AttributesSupportedbythePXI-4132**](#AttributesSupportedbythePXI-4132)
-  - [**AttributesSupportedbythePXIe-4135**](#AttributesSupportedbythePXIe-4135)
-  - [**AttributesSupportedbythePXIe-4136/4137**](#AttributesSupportedbythePXIe-4136/4137)
-  - [**AttributesSupportedbythePXIe-4138/4139**](#AttributesSupportedbythePXIe-4138/4139)
-  - [**AttributesSupportedbythePXIe-4140/4141**](#AttributesSupportedbythePXIe-4140/4141)
-  - [**AttributesSupportedbythePXIe-4142/4143**](#AttributesSupportedbythePXIe-4142/4143)
-  - [**AttributesSupportedbythePXIe-4144/4145**](#AttributesSupportedbythePXIe-4144/4145)
-  - [**AttributesSupportedbythePXIe-4147**](#AttributesSupportedbythePXIe-4147)
-  - [**AttributesSupportedbythePXIe-4154**](#AttributesSupportedbythePXIe-4154)
-  - [**AttributesSupportedbythePXIe-4162/4163**](#AttributesSupportedbythePXIe-4162/4163)
+  - [**AttributesSupportedbythePXI-4110**](#attributes-supported-by-the-pxi-4110)
+  - [**AttributesSupportedbythePXIe-4112/4113**](#attributes-supported-by-the-pxi-4112/4113)
+  - [**AttributesSupportedbythePXI-4130**](#attributes-supported-by-the-pxi-4130)
+  - [**AttributesSupportedbythePXI-4132**](#attributes-supported-by-the-pxi-4132)
+  - [**AttributesSupportedbythePXIe-4135**](#attributes-supported-by-the-pxi-4135)
+  - [**AttributesSupportedbythePXIe-4136/4137**](#attributes-supported-by-the-pxi-4136/4137)
+  - [**AttributesSupportedbythePXIe-4138/4139**](#attributes-supported-by-the-pxi-4138/4139)
+  - [**AttributesSupportedbythePXIe-4140/4141**](#attributes-supported-by-the-pxi-4140/4141)
+  - [**AttributesSupportedbythePXIe-4142/4143**](#attributes-supported-by-the-pxi-4142/4143)
+  - [**AttributesSupportedbythePXIe-4144/4145**](#attributes-supported-by-the-pxi-4144/4145)
+  - [**AttributesSupportedbythePXIe-4147**](#attributes-supported-by-the-pxi-4147)
+  - [**AttributesSupportedbythePXIe-4154**](#attributes-supported-by-the-pxi-4154)
+  - [**AttributesSupportedbythePXIe-4162/4163**](#attributes-supported-by-the-pxi-4162/4163)
 # **Attributes Supported by the PXI-4110**
 The following table lists the default values for each attribute you can configure for your device. An !X in a table cell indicates that the listed attribute is not supported for that device. N/A in a table cell indicates that there is not a default value for the listed attribute because it is a read only attribute.
 
@@ -29,7 +29,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY|NIDCPOWER\_VAL\_SYMMETRIC|
 |NIDCPOWER_ATTRIBUTE_CURRENT_COMPENSATION_FREQUENCY|No|
 |NIDCPOWER_ATTRIBUTE_CURRENT_GAIN_BANDWIDTH|No|
-|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL|Channel 0: 0.01<br>Channel 1: 0.01<br>Channel 2: 0.01 |
+|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL|Channel 0: 0.01<br>Channel 1: 0.01<br>Channel 2: 0.01 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_AUTORANGE|NIDCPOWER\_VAL\_OFF|
 |NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE|1 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT|0.1 |
@@ -150,7 +150,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|No|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|No|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|No|
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s5|
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s5|
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|No|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |
@@ -166,16 +166,16 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_GAIN_BANDWIDTH|No|
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL|0 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_RANGE|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_RANGE|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW|Channel 0: -6<br>Channel 1: -20<br>Channel 2: -20 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW|Channel 0: -6<br>Channel 1: -20<br>Channel 2: -20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE|Channel 0: 6<br>Channel 1: 20<br>Channel 2: 20 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -359,7 +359,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the Initialize With Channels VI to open the session, otherwise the default value is FALSE.
 
@@ -397,14 +397,14 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_COMPLIANCE_LIMIT_SYMMETRY|NIDCPOWER\_VAL\_SYMMETRIC|
 |NIDCPOWER_ATTRIBUTE_CURRENT_COMPENSATION_FREQUENCY|No|
 |NIDCPOWER_ATTRIBUTE_CURRENT_GAIN_BANDWIDTH|No|
-|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL|Channel 0: 0.02<br>Channel 1: 0.04 |
+|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL|Channel 0: 0.02<br>Channel 1: 0.04 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE|Channel 1: 1<br>Channel 2: 2 |
+|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE|Channel 1: 1<br>Channel 2: 2 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT|0.1 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_AUTORANGE|NIDCPOWER\_VAL\_OFF|
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_HIGH|0.1|
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_LOW|-0.1|
-|NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_RANGE|Channel 1: 1<br>Channel 2: 2 |
+|NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_RANGE|Channel 1: 1<br>Channel 2: 2 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_POLE_ZERO_RATIO|No|
 |NIDCPOWER_ATTRIBUTE_DC_NOISE_REJECTION|NIDCPOWER\_VAL\_NORMAL|
 |NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_MEASURE_TRIGGER_EDGE|No|
@@ -518,7 +518,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|No|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|No|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|No|
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s5|
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s5|
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|No|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |
@@ -534,16 +534,16 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_GAIN_BANDWIDTH|No|
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL|0 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_RANGE|Channel 0: 6<br>Channel 1: 20 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT|Channel 0: 6<br>Channel 1: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_RANGE|Channel 0: 6<br>Channel 1: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT|Channel 0: 6<br>Channel 1: 20 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH|Channel 0: 6<br>Channel 1: 20 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW|Channel 0: -6<br>Channel 1: -20 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE|Channel 0: 6<br>Channel 1: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH|Channel 0: 6<br>Channel 1: 20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW|Channel 0: -6<br>Channel 1: -20 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE|Channel 0: 6<br>Channel 1: 20 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -703,7 +703,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|150 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |
@@ -728,7 +728,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -895,7 +895,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |
@@ -920,7 +920,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|Determined by the value of the Normal setting of the Transient Response property. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -1089,7 +1089,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |N/A |
@@ -1114,7 +1114,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|Determined by the value of the Normal setting of the Transient Response property. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -1280,7 +1280,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |N/A |
@@ -1305,7 +1305,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|Determined by the value of the Normal setting of the Transient Response property. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -1468,7 +1468,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |N/A |
@@ -1493,7 +1493,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|Determined by the value of the Normal setting of the Transient Response attribute. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -1652,7 +1652,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |N/A |
@@ -1677,7 +1677,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|Determined by the value of the Normal setting of the Transient Response attribute. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -1838,7 +1838,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |N/A |
@@ -1863,7 +1863,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|Determined by the value of the Normal setting of the Transient Response attribute. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -2025,7 +2025,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns|
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A|
@@ -2050,7 +2050,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO attribute. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -2088,12 +2088,12 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_CURRENT_GAIN_BANDWIDTH|No|
 |NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL|0.1 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE|Channel 1: 3<br>Channel 2: 1.5 |
+|NIDCPOWER_ATTRIBUTE_CURRENT_LEVEL_RANGE|Channel 1: 3<br>Channel 2: 1.5 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT|0.1 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_AUTORANGE|NIDCPOWER\_VAL\_OFF|
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_HIGH|0.1|
 |NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_LOW|-0.1|
-|NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_RANGE|Channel 1: 3<br>Channel 2: 1.5 |
+|NIDCPOWER_ATTRIBUTE_CURRENT_LIMIT_RANGE|Channel 1: 3<br>Channel 2: 1.5 |
 |NIDCPOWER_ATTRIBUTE_CURRENT_POLE_ZERO_RATIO|No|
 |NIDCPOWER_ATTRIBUTE_DC_NOISE_REJECTION|NIDCPOWER\_VAL\_NORMAL|
 |NIDCPOWER_ATTRIBUTE_DIGITAL_EDGE_MEASURE_TRIGGER_EDGE|NIDCPOWER\_VAL\_RISING|
@@ -2207,7 +2207,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |
@@ -2223,16 +2223,16 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_GAIN_BANDWIDTH|No|
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL|0 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_RANGE|Channel 0: 6<br>Channel 1: 8 |
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT|Channel 0: 6<br>Channel 1: 8 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LEVEL_RANGE|Channel 0: 6<br>Channel 1: 8 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT|Channel 0: 6<br>Channel 1: 8 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_AUTORANGE|NIDCPOWER\_VAL\_OFF|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH|Channel 0: 6<br>Channel 1: 8|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW|Channel 0: -6<br>Channel 1: -8|
-|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE|Channel 0: 6<br>Channel 1: 8 |
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_HIGH|Channel 0: 6<br>Channel 1: 8|
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_LOW|Channel 0: -6<br>Channel 1: -8|
+|NIDCPOWER_ATTRIBUTE_VOLTAGE_LIMIT_RANGE|Channel 0: 6<br>Channel 1: 8 |
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|No|
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
@@ -2392,7 +2392,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_OUTPUT_TERMINAL|"" |
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_POLARITY|NIDCPOWER\_VAL\_ACTIVE\_HIGH|
 |NIDCPOWER_ATTRIBUTE_SOURCE_COMPLETE_EVENT_PULSE_WIDTH|250 ns |
-|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
+|NIDCPOWER_ATTRIBUTE_SOURCE_DELAY|0.01666666 s |
 |NIDCPOWER_ATTRIBUTE_SOURCE_MODE|NIDCPOWER\_VAL\_SINGLE\_POINT|
 |NIDCPOWER_ATTRIBUTE_SOURCE_TRIGGER_TYPE|NIDCPOWER\_VAL\_NONE|
 |NIDCPOWER_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION|N/A |
@@ -2417,7 +2417,7 @@ The following table lists the default values for each attribute you can configur
 |NIDCPOWER_ATTRIBUTE_VOLTAGE_POLE_ZERO_RATIO|Determined by the value of the Normal setting of the Transient Response attribute. |
 
 
-**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
+**Note**  Not all footnotes apply; refer only to those footnotes for which a number appears in the table
 
 1 The default value is VI\_TRUE if you use the niDCPower\_InitializeWithChannels function to open the session, otherwise the default value is VI\_FALSE.
 
