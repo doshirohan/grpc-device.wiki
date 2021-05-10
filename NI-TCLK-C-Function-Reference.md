@@ -17,7 +17,7 @@
   - [niDMM\_SetAttributeViReal64](NI-TCLK-Attribute-Functions#niTClk_SetAttributeViReal64)
   - [niDMM\_SetAttributeViSession](NI-TCLK-Attribute-Functions#niTClk_SetAttributeViSession)
   - [niDMM\_SetAttributeViString](NI-TCLK-Attribute-Functions#niTClk_SetAttributeViString)
-## gRPC Attributes
+## gRPC APIs that are different compared to C API
 - [Tclk Attributes](NI-TCLK-Tclk-Attributes)        
   - [niDMM\_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL](NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL)
   - [niDMM\_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL](NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL)
