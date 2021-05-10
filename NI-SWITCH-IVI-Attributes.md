@@ -1,26 +1,26 @@
 # IVI Attributes
-  - [**NISWITCH\_ATTR\_QUERY\_INSTRUMENT\_STATUS**](#NISWITCH_ATTR_QUERY_INSTRUMENT_STATUS)
-  - [**NISWITCH\_ATTR\_INTERCHANGE\_CHECK**](#NISWITCH_ATTR_INTERCHANGE_CHECK)
-  - [**NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_VENDOR**](#NISWITCH_ATTR_SPECIFIC_DRIVER_VENDOR)
-  - [**NISWITCH\_ATTR\_LOGICAL\_NAME**](#NISWITCH_ATTR_LOGICAL_NAME)
-  - [**NISWITCH\_ATTR\_GROUP\_CAPABILITIES**](#NISWITCH_ATTR_GROUP_CAPABILITIES)
-  - [**NISWITCH\_ATTR\_SIMULATE**](#NISWITCH_ATTR_SIMULATE)
-  - [**NISWITCH\_ATTR\_RECORD\_COERCIONS**](#NISWITCH_ATTR_RECORD_COERCIONS)
-  - [**NISWITCH\_ATTR\_DRIVER\_SETUP**](#NISWITCH_ATTR_DRIVER_SETUP)
-  - [**NISWITCH\_ATTR\_INSTRUMENT\_MODEL**](#NISWITCH_ATTR_INSTRUMENT_MODEL)
-  - [**NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION)
-  - [**NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_DESCRIPTION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_DESCRIPTION)
-  - [**NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_PREFIX**](#NISWITCH_ATTR_SPECIFIC_DRIVER_PREFIX)
-  - [**NISWITCH\_ATTR\_RANGE\_CHECK**](#NISWITCH_ATTR_RANGE_CHECK)
-  - [**NISWITCH\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**](#NISWITCH_ATTR_INSTRUMENT_FIRMWARE_REVISION)
-  - [**NISWITCH\_ATTR\_CACHE**](#NISWITCH_ATTR_CACHE)
-  - [**NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION)
-  - [**NISWITCH\_ATTR\_CHANNEL\_COUNT**](#NISWITCH_ATTR_CHANNEL_COUNT)
-  - [**NISWITCH\_ATTR\_SUPPORTED\_INSTRUMENT\_MODELS**](#NISWITCH_ATTR_SUPPORTED_INSTRUMENT_MODELS)
-  - [**NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_REVISION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_REVISION)
-  - [**NISWITCH\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**](#NISWITCH_ATTR_IO_RESOURCE_DESCRIPTOR)
-  - [**NISWITCH\_ATTR\_INSTRUMENT\_MANUFACTURER**](#NISWITCH_ATTR_INSTRUMENT_MANUFACTURER)
-# **NISWITCH\_ATTR\_DRIVER\_SETUP**
+  - [**NISWITCH\_ATTRIBUTE\_QUERY\_INSTRUMENT\_STATUS**](#NISWITCH_ATTR_QUERY_INSTRUMENT_STATUS)
+  - [**NISWITCH\_ATTRIBUTE\_INTERCHANGE\_CHECK**](#NISWITCH_ATTR_INTERCHANGE_CHECK)
+  - [**NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_VENDOR**](#NISWITCH_ATTR_SPECIFIC_DRIVER_VENDOR)
+  - [**NISWITCH\_ATTRIBUTE\_LOGICAL\_NAME**](#NISWITCH_ATTR_LOGICAL_NAME)
+  - [**NISWITCH\_ATTRIBUTE\_GROUP\_CAPABILITIES**](#NISWITCH_ATTR_GROUP_CAPABILITIES)
+  - [**NISWITCH\_ATTRIBUTE\_SIMULATE**](#NISWITCH_ATTR_SIMULATE)
+  - [**NISWITCH\_ATTRIBUTE\_RECORD\_COERCIONS**](#NISWITCH_ATTR_RECORD_COERCIONS)
+  - [**NISWITCH\_ATTRIBUTE\_DRIVER\_SETUP**](#NISWITCH_ATTR_DRIVER_SETUP)
+  - [**NISWITCH\_ATTRIBUTE\_INSTRUMENT\_MODEL**](#NISWITCH_ATTR_INSTRUMENT_MODEL)
+  - [**NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION)
+  - [**NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_DESCRIPTION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_DESCRIPTION)
+  - [**NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_PREFIX**](#NISWITCH_ATTR_SPECIFIC_DRIVER_PREFIX)
+  - [**NISWITCH\_ATTRIBUTE\_RANGE\_CHECK**](#NISWITCH_ATTR_RANGE_CHECK)
+  - [**NISWITCH\_ATTRIBUTE\_INSTRUMENT\_FIRMWARE\_REVISION**](#NISWITCH_ATTR_INSTRUMENT_FIRMWARE_REVISION)
+  - [**NISWITCH\_ATTRIBUTE\_CACHE**](#NISWITCH_ATTR_CACHE)
+  - [**NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION)
+  - [**NISWITCH\_ATTRIBUTE\_CHANNEL\_COUNT**](#NISWITCH_ATTR_CHANNEL_COUNT)
+  - [**NISWITCH\_ATTRIBUTE\_SUPPORTED\_INSTRUMENT\_MODELS**](#NISWITCH_ATTR_SUPPORTED_INSTRUMENT_MODELS)
+  - [**NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_REVISION**](#NISWITCH_ATTR_SPECIFIC_DRIVER_REVISION)
+  - [**NISWITCH\_ATTRIBUTE\_IO\_RESOURCE\_DESCRIPTOR**](#NISWITCH_ATTR_IO_RESOURCE_DESCRIPTOR)
+  - [**NISWITCH\_ATTRIBUTE\_INSTRUMENT\_MANUFACTURER**](#NISWITCH_ATTR_INSTRUMENT_MANUFACTURER)
+# **NISWITCH\_ATTRIBUTE\_DRIVER\_SETUP**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -35,7 +35,7 @@ If the user does not specify a Driver Setup string, this attribute returns an em
 ## **Related Information**
 - niSwitch_InitWithOptions
 - niSwitch Properties
-# **NISWITCH\_ATTR\_IO\_RESOURCE\_DESCRIPTOR**
+# **NISWITCH\_ATTRIBUTE\_IO\_RESOURCE\_DESCRIPTOR**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -48,7 +48,7 @@ If you initialize the instrument driver with the resource descriptor, this attri
 ## **Related Information**
 - Initialization
 - niSwitch Properties
-# **NISWITCH\_ATTR\_LOGICAL\_NAME**
+# **NISWITCH\_ATTRIBUTE\_LOGICAL\_NAME**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -61,7 +61,7 @@ You may pass a logical name to the niSwitch_init or niSwitch_InitWithOptions fun
 - Initialization
 - niSwitch Properties
 - Using NI Switches in IVI
-# **NISWITCH\_ATTR\_CHANNEL\_COUNT**
+# **NISWITCH\_ATTRIBUTE\_CHANNEL\_COUNT**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -72,7 +72,7 @@ Indicates the number of channels that the specific instrument driver supports.
 ## **Related Information**
 - niSwitch_GetChannelName
 - niSwitch Properties
-# **NISWITCH\_ATTR\_GROUP\_CAPABILITIES**
+# **NISWITCH\_ATTRIBUTE\_GROUP\_CAPABILITIES**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -82,7 +82,7 @@ Indicates the number of channels that the specific instrument driver supports.
 A string that contains a comma-separated list of class-extension groups that this driver implements.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SUPPORTED\_INSTRUMENT\_MODELS**
+# **NISWITCH\_ATTRIBUTE\_SUPPORTED\_INSTRUMENT\_MODELS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -92,7 +92,7 @@ A string that contains a comma-separated list of class-extension groups that thi
 Contains a comma-separated list of supported instrument models.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**
+# **NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -102,7 +102,7 @@ Contains a comma-separated list of supported instrument models.
 The major version number of the IviSwtch class specification.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
+# **NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -112,7 +112,7 @@ The major version number of the IviSwtch class specification.
 The minor version number of the class specification with which this driver is compliant.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_DESCRIPTION**
+# **NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_DESCRIPTION**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -122,7 +122,7 @@ The minor version number of the class specification with which this driver is co
 A string that contains a brief description of the specific driver.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_PREFIX**
+# **NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_PREFIX**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -132,7 +132,7 @@ A string that contains a brief description of the specific driver.
 A string that contains the prefix for the instrument driver. The name of each user-callable function in this driver starts with this prefix.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_VENDOR**
+# **NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_VENDOR**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -142,7 +142,7 @@ A string that contains the prefix for the instrument driver. The name of each us
 A string that contains the name of the vendor that supplies this driver.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SPECIFIC\_DRIVER\_REVISION**
+# **NISWITCH\_ATTRIBUTE\_SPECIFIC\_DRIVER\_REVISION**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -153,7 +153,7 @@ A string that contains additional version information about this instrument driv
 ## **Related Information**
 - niSwitch Properties
 - niSwitch_revision_query
-# **NISWITCH\_ATTR\_INSTRUMENT\_FIRMWARE\_REVISION**
+# **NISWITCH\_ATTRIBUTE\_INSTRUMENT\_FIRMWARE\_REVISION**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -164,7 +164,7 @@ A string that contains the firmware revision information for the instrument you 
 ## **Related Information**
 - niSwitch Properties
 - niSwitch_revision_query
-# **NISWITCH\_ATTR\_INSTRUMENT\_MANUFACTURER**
+# **NISWITCH\_ATTRIBUTE\_INSTRUMENT\_MANUFACTURER**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -174,7 +174,7 @@ A string that contains the firmware revision information for the instrument you 
 A string that contains the name of the instrument manufacturer you are currently using.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_INSTRUMENT\_MODEL**
+# **NISWITCH\_ATTRIBUTE\_INSTRUMENT\_MODEL**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -184,7 +184,7 @@ A string that contains the name of the instrument manufacturer you are currently
 A string that contains the model number or name of the instrument that you are currently using.
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_CACHE**
+# **NISWITCH\_ATTRIBUTE\_CACHE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -202,7 +202,7 @@ VI_FALSE
 ## **Related Information** 
 - niSwitch_InitWithOptions
 - niSwitch Properties
-# **NISWITCH\_ATTR\_INTERCHANGE\_CHECK**
+# **NISWITCH\_ATTRIBUTE\_INTERCHANGE\_CHECK**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -225,7 +225,7 @@ VI_FALSE
 - niSwitch_GetNextInterchangeWarning
 - niSwitch Properties
 - niSwitch_ResetInterchangeCheck
-# **NISWITCH\_ATTR\_QUERY\_INSTRUMENT\_STATUS**
+# **NISWITCH\_ATTRIBUTE\_QUERY\_INSTRUMENT\_STATUS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -242,7 +242,7 @@ VI_FALSE
 
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_RANGE\_CHECK**
+# **NISWITCH\_ATTRIBUTE\_RANGE\_CHECK**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -258,7 +258,7 @@ VI_FALSE
 
 ## **Related Information**
 - niSwitch Properties
-# **NISWITCH\_ATTR\_RECORD\_COERCIONS**
+# **NISWITCH\_ATTRIBUTE\_RECORD\_COERCIONS**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
@@ -275,7 +275,7 @@ VI_FALSE
 ## **Related Information**
 - niSwitch_GetNextCoercionRecord
 - niSwitch Properties
-# **NISWITCH\_ATTR\_SIMULATE**
+# **NISWITCH\_ATTRIBUTE\_SIMULATE**
 ## **Specific Attribute** 
 
 |**Numeric Value**|**Data<br>type**|**Access**|**Applies to**|**Coercion**|**High Level Functions**|
