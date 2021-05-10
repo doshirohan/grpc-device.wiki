@@ -1,6 +1,6 @@
 # Supported Device Attributes
   - [**AttributesSupportedbythePXI-4110**](#attributes-supported-by-the-pxi-4110)
-  - [**AttributesSupportedbythePXIe-4112/4113**](#attributes-supported-by-the-pxi-4112)
+  - [**AttributesSupportedbythePXIe-4112/4113**](#attributes-supported-by-the-pxi-4112/4113)
   - [**AttributesSupportedbythePXI-4130**](#attributes-supported-by-the-pxi-4130)
   - [**AttributesSupportedbythePXI-4132**](#attributes-supported-by-the-pxi-4132)
   - [**AttributesSupportedbythePXIe-4135**](#attributes-supported-by-the-pxi-4135)
