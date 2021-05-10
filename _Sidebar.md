@@ -466,19 +466,19 @@
         <details>
           <summary><a href="NI-DCPOWER-Supported-Device-Attributes">Supported Device Attributes</a></summary>
           <ul>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4110">AttributesSupportedbythePXI-4110</a></li>
-            <li><a href="NI-SCOPE-Supported-Device-Attributes#AttributesSupportedbythePXIe-4112/4113">AttributesSupportedbythePXIe-4112/4113</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4130">AttributesSupportedbythePXI-4130</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXI-4132">AttributesSupportedbythePXI-4132</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4135">AttributesSupportedbythePXIe-4135</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4136/4137">AttributesSupportedbythePXIe-4136/4137</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4138/4139">AttributesSupportedbythePXIe-4138/4139</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4140/4141">AttributesSupportedbythePXIe-4140/4141</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4142/4143">AttributesSupportedbythePXIe-4142/4143</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4144/4145">AttributesSupportedbythePXIe-4144/4145</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4147">AttributesSupportedbythePXIe-4147</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4154">AttributesSupportedbythePXIe-4154</a></li>
-            <li><a href="NI-DCPOWER-Supported-Device-Attributes#AttributesSupportedbythePXIe-4162/4163">AttributesSupportedbythePXIe-4162/4163</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-4110">AttributesSupportedbythePXI-4110</a></li>
+            <li><a href="NI-SCOPE-Supported-Device-Attributes#attributes-supported-by-the-pxie-41124113">AttributesSupportedbythePXIe-4112/4113</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxi-4130">AttributesSupportedbythePXI-4130</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxi-4132">AttributesSupportedbythePXI-4132</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-4135">AttributesSupportedbythePXIe-4135</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-41364137">AttributesSupportedbythePXIe-4136/4137</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-41384139">AttributesSupportedbythePXIe-4138/4139</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-41404141">AttributesSupportedbythePXIe-4140/4141</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-41424143">AttributesSupportedbythePXIe-4142/4143</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-41444145">AttributesSupportedbythePXIe-4144/4145</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-4147">AttributesSupportedbythePXIe-4147</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-4154">AttributesSupportedbythePXIe-4154</a></li>
+            <li><a href="NI-DCPOWER-Supported-Device-Attributes#attributes-supported-by-the-pxie-41624163">AttributesSupportedbythePXIe-4162/4163</a></li>
           </ul>
         </details>
       </blockquote>
