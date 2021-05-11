@@ -13,7 +13,7 @@
   - [**AttributesSupportedbythePXIe-4154**](#attributes-supported-by-the-pxie-4154)
   - [**AttributesSupportedbythePXIe-4162/4163**](#attributes-supported-by-the-pxie-41624163)
 # **Attributes Supported by the PXI-4110**
-The following table lists the default values for each attribute you can configure for your device. An !X in a table cell indicates that the listed attribute is not supported for that device. N/A in a table cell indicates that there is not a default value for the listed attribute because it is a read only attribute.
+The following table lists the default values for each attribute you can configure for your device. An 'No' in a table cell indicates that the listed attribute is not supported for that device. N/A in a table cell indicates that there is not a default value for the listed attribute because it is a read only attribute.
 
 |**Attribute**|**PXI-4110**|
 | :-: | :-: |
