@@ -1,3 +1,4 @@
+## C API Functions
 - [Setup Functions](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Setup-Functions)
   - [niScope\_init](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Setup-Functions#niScope_init)
   - [niScope\_InitWithOptions](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Setup-Functions#niScope_InitWithOptions)
@@ -137,7 +138,8 @@
   - [niScope\_ReadWaveformMeasurement](https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ReadWaveformMeasurement)
   - [niScope\_ResetInterchangeCheck](https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ResetInterchangeCheck)
   - [niScope\_SendSWTrigger](https://github.com/ni/grpc-device/wiki/NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_SendSWTrigger)
-## gRPC APIs that are different compared to C API
+## gRPC API Attributes
+**Note** C API attributes that used '\_ATTR\_' in their names have been updated in this gRPC release to use '\_ATTRIBUTE\_'.
 - [Vertical Attributes](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Vertical-Attributes)
   - [NISCOPE\_ATTRIBUTE\_CHANNEL\_ENABLED](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Vertical-Attributes#NISCOPE_ATTRIBUTE_CHANNEL_ENABLED)
   - [NISCOPE\_ATTRIBUTE\_VERTICAL\_RANGE](https://github.com/ni/grpc-device/wiki/NI-SCOPE-Vertical-Attributes#NISCOPE_ATTRIBUTE_VERTICAL_RANGE)
