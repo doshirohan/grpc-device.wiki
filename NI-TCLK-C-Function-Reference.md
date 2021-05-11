@@ -1,3 +1,4 @@
+## C API Functions
 - [Setup Functions](NI-TCLK-Setup-Functions)
   - [niTClk\_ConfigureForHomogeneousTriggers](NI-TCLK-Setup-Functions#niTClk_ConfigureForHomogeneousTriggers)
   - [niTClk\_Synchronize](NI-TCLK-Setup-Functions#niTClk_Synchronize)
@@ -17,7 +18,8 @@
   - [niTClk\_SetAttributeViReal64](NI-TCLK-Attribute-Functions#niTClk_SetAttributeViReal64)
   - [niTClk\_SetAttributeViSession](NI-TCLK-Attribute-Functions#niTClk_SetAttributeViSession)
   - [niTClk\_SetAttributeViString](NI-TCLK-Attribute-Functions#niTClk_SetAttributeViString)
-## gRPC APIs that are different compared to C API
+## gRPC API Attributes
+**Note** C API attributes that used '_ATTR_' in their names have been updated in this gRPC release to use 'ATTRIBUTE'.
 - [Tclk Attributes](NI-TCLK-Tclk-Attributes)        
   - [NITCLK\_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL](NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL)
   - [NITCLK\_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL](NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL)
