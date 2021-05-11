@@ -111,7 +111,8 @@
   - [niDMM\_GetNextCoercionRecord](NI-DMM-Utility-Functions#niDMM_GetNextCoercionRecord)
 - [Obsolete Functions](NI-DMM-Obsolete-Functions)
   - [niDMM\[OBSOLETE\]niDMM_error_message](NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_message)
-## gRPC APIs that are different compared to C API
+## gRPC API Attributes
+**Note** C API attributes that used '\_ATTR\_' in their names have been updated in this gRPC release to use '\_ATTRIBUTE\_'.
 - [Configuration Attributes](NI-DMM-Configuration-Attributes)          
   - [NIDMM\_ATTRIBUTE_RESOLUTION_ABSOLUTE](NI-DMM-Configuration-Attributes#NIDMM_ATTRIBUTE_RESOLUTION_ABSOLUTE)
   - [NIDMM\_ATTRIBUTE_APERTURE_TIME](NI-DMM-Configuration-Attributes#NIDMM_ATTRIBUTE_APERTURE_TIME)
