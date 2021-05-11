@@ -1,4 +1,4 @@
-# Setup Functions
+# High-Level Functions
   - [**niTClk\_ConfigureForHomogeneousTriggers**](#niTClk_ConfigureForHomogeneousTriggers)
   - [**niTClk\_Synchronize**](#niTClk_Synchronize)
   - [**niTClk\_Initiate**](#niTClk_Initiate)
