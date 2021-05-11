@@ -1449,13 +1449,13 @@
       <summary><a href="NI-TCLK-C-Function-Reference">NI-TCLK</a></summary>
       <blockquote>
         <details>
-          <summary><a href="NI-TCLK-Setup-Functions">Setup Functions</a></summary>
+          <summary><a href="NI-TClk-High-Level-Functions">High-Level Functions</a></summary>
           <ul>
-            <li><a href="NI-TCLK-Setup-Functions#niTClk_ConfigureForHomogeneousTriggers">niTClk_ConfigureForHomogeneousTriggers</a></li>
-            <li><a href="NI-TCLK-Setup-Functions#niTClk_Synchronize">niTClk_Synchronize</a></li>
-            <li><a href="NI-TCLK-Setup-Functions#niTClk_Initiate">niTClk_Initiate</a></li>
-            <li><a href="NI-TCLK-Setup-Functions#niTClk_WaitUntilDone">niTClk_WaitUntilDone</a></li>
-            <li><a href="NI-TCLK-Setup-Functions#niTClk_GetExtendedErrorInfo">niTClk_GetExtendedErrorInfo</a></li>
+            <li><a href="NI-TClk-High-Level-Functions#niTClk_ConfigureForHomogeneousTriggers">niTClk_ConfigureForHomogeneousTriggers</a></li>
+            <li><a href="NI-TClk-High-Level-Functions#niTClk_Synchronize">niTClk_Synchronize</a></li>
+            <li><a href="NI-TClk-High-Level-Functions#niTClk_Initiate">niTClk_Initiate</a></li>
+            <li><a href="NI-TClk-High-Level-Functions#niTClk_WaitUntilDone">niTClk_WaitUntilDone</a></li>
+            <li><a href="NI-TClk-High-Level-Functions#niTClk_GetExtendedErrorInfo">niTClk_GetExtendedErrorInfo</a></li>
           </ul>
         </details>
         <details>
