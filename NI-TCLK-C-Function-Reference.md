@@ -1,5 +1,5 @@
 ## C API Functions
-- [Setup Functions](NI-TCLK-Setup-Functions)
+- [High-Level Functions](NI-TCLK-Setup-Functions)
   - [niTClk\_ConfigureForHomogeneousTriggers](NI-TCLK-Setup-Functions#niTClk_ConfigureForHomogeneousTriggers)
   - [niTClk\_Synchronize](NI-TCLK-Setup-Functions#niTClk_Synchronize)
   - [niTClk\_Initiate](NI-TCLK-Setup-Functions#niTClk_Initiate)
