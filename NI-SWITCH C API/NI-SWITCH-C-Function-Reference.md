@@ -1,3 +1,4 @@
+## C API Functions
 - [Setup Functions](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions)
   - [niSwitch\_close](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions#niSwitch_close)
   - [niSwitch\_InitWithOptions](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Setup-Functions#niSwitch_InitWithOptions)
@@ -115,7 +116,8 @@
   - [NISWITCH\_VAL\_REARCONNECTOR\_MODULE1](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_REARCONNECTOR_MODULE1)
   - [NISWITCH\_VAL\_FRONTCONNECTOR](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_FRONTCONNECTOR)
   - [NISWITCH\_VAL\_IMMEDIATE](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Value-Constants#NISWITCH_VAL_IMMEDIATE)
-## gRPC APIs that are different compared to C API
+## gRPC API Attributes
+**Note** C API attributes that used '\_ATTR\_' in their names have been updated in this gRPC release to use '\_ATTRIBUTE\_'.
 - [Channel Configuration Attributes](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes)
   - [NISWITCH\_ATTRIBUTE\_ANALOG\_BUS\_SHARING\_ENABLE](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTRIBUTE_ANALOG_BUS_SHARING_ENABLE)
   - [NISWITCH\_ATTRIBUTE\_IS\_SOURCE\_CHANNEL](https://github.com/ni/grpc-device/wiki/NI-SWITCH-Channel-Configuration-Attributes#NISWITCH_ATTRIBUTE_IS_SOURCE_CHANNEL)
