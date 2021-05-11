@@ -1,3 +1,4 @@
+## C API Functions
 - [Setup Functions](NI-DCPOWER-Setup-Functions)
   - [niDCPower\_InitializeWithIndependentChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithIndependentChannels)
   - [niDCPower\_InitializeWithChannels](NI-DCPOWER-Setup-Functions#niDCPower_InitializeWithChannels)
@@ -170,7 +171,8 @@
   - [niDCPower\_FunctionsSupportedbythePXIe-4147](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4147)
   - [niDCPower\_FunctionsSupportedbythePXIe-4154](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4154)
   - [niDCPower\_FunctionsSupportedbythePXIe-4162/4163](NI-DCPOWER-Supported-Device-Functions#FunctionsSupportedbythePXIe-4162/4163)
-## gRPC APIs that are different compared to C API
+## gRPC API Attributes
+**Note** C API attributes that used '\_ATTR\_' in their names have been updated in this gRPC release to use '\_ATTRIBUTE\_'.
 - [Source Attributes  ](NI-DCPOWER-Source-Attributes)          
   - [NIDCPOWER\_ATTRIBUTE_SOURCE_MODE](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTRIBUTE_SOURCE_MODE)
   - [NIDCPOWER\_ATTRIBUTE_OUTPUT_FUNCTION](NI-DCPOWER-Source-Attributes#NIDCPOWER_ATTRIBUTE_OUTPUT_FUNCTION)
