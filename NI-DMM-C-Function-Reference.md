@@ -1,3 +1,4 @@
+## C API Functions
 - [Setup Functions](NI-DMM-Setup-Functions)
   - [niDMM\_init](NI-DMM-Setup-Functions#niDMM_init)
   - [niDMM\_InitWithOptions](NI-DMM-Setup-Functions#niDMM_InitWithOptions)
