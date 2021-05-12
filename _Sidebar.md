@@ -1461,7 +1461,6 @@
         <details>
           <summary><a href="NI-TCLK-Advanced-Functions">Advanced Functions</a></summary>
           <ul>
-            <li><a href="NI-TCLK-Advanced-Functions#niTClk_ConfigureForHomogeneousTriggers">niTClk_ConfigureForHomogeneousTriggers</a></li>
             <li><a href="NI-TCLK-Advanced-Functions#niTClk_IsDone">niTClk_IsDone</a></li>
             <li><a href="NI-TCLK-Advanced-Functions#niTClk_SetupForSyncPulseSenderSynchronize">niTClk_SetupForSyncPulseSenderSynchronize</a></li>
             <li><a href="NI-TCLK-Advanced-Functions#niTClk_SynchronizeToSyncPulseSender">niTClk_SynchronizeToSyncPulseSender</a></li>
