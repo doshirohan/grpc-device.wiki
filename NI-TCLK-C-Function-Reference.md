@@ -6,7 +6,6 @@
   - [niTClk\_WaitUntilDone](NI-TClk-High-Level-Functions#niTClk_WaitUntilDone)
   - [niTClk\_GetExtendedErrorInfo](NI-TClk-High-Level-Functions#niTClk_GetExtendedErrorInfo)
 - [Advanced Functions](NI-TCLK-Advanced-Functions)
-  - [niTClk\_ConfigureForHomogeneousTriggers](NI-TCLK-Advanced-Functions#niTClk_ConfigureForHomogeneousTriggers)
   - [niTClk\_IsDone](NI-TCLK-Advanced-Functions#niTClk_IsDone)
   - [niTClk\_SetupForSyncPulseSenderSynchronize](NI-TCLK-Advanced-Functions#niTClk_SetupForSyncPulseSenderSynchronize)
   - [niTClk\_SynchronizeToSyncPulseSender](NI-TCLK-Advanced-Functions#niTClk_SynchronizeToSyncPulseSender)
