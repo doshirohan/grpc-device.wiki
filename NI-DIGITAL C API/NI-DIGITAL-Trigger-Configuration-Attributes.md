@@ -137,8 +137,7 @@ Disables the conditional jump trigger or configures it for either hardware trigg
 |**Default Value:** |
 | :- |
 |NIDIGITAL\_VAL\_NONE (1700)|
-||
-||
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_DIGITAL\_EDGE\_CONDITIONAL\_JUMP\_TRIGGER\_SOURCE**
 ## **Specific Attribute:**
@@ -158,13 +157,12 @@ You can specify source terminals in one of two ways. If the digital pattern inst
 |**Valid Values:**|
 | :- |
 |String identifier to any valid terminal name|
-||
-||
 
 
 |**Default Value:** ||
 | :- | :- |
 |VI\_NULL ("")|Returns an empty string.|
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_DIGITAL\_EDGE\_CONDITIONAL\_JUMP\_TRIGGER\_EDGE**
 ## **Specific Attribute:**
@@ -188,8 +186,7 @@ Configures the active edge of the incoming trigger signal for the conditional ju
 |**Default Value:** |
 | :- |
 |NIDIGITAL\_VAL\_RISING\_EDGE (1800)|
-||
-||
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_EXPORTED\_CONDITIONAL\_JUMP\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute:**
@@ -220,8 +217,7 @@ Specifies the terminal to output the exported signal of the specified instance o
 |**Default Value:** |
 | :- |
 |VI\_NULL ("")|
-||
-||
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_CONDITIONAL\_JUMP\_TRIGGER\_TERMINAL\_NAME**
 ## **Specific Attribute:**

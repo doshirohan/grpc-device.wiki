@@ -74,7 +74,7 @@ Specifies the current limit, in amps, that the output cannot exceed while the PP
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_PPMU_ConfigureCurrentLimitRange
-|||
+
 ## **Description:**
 Specifies the valid range, in amps, to which the current limit can be set while the PPMU forces voltage to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Voltage. 
 

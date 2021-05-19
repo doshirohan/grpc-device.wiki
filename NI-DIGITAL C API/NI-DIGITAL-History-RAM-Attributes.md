@@ -155,8 +155,7 @@ The maximum number of samples that will be acquired when this property is set to
 |**Default Value:** |
 | :- |
 |VI\_TRUE|
-||
-||
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_HISTORY\_RAM\_BUFFER\_SIZE\_PER\_SITE**
 ## **Specific Attribute:**
@@ -174,13 +173,9 @@ Specifies the size, in samples, of the host memory buffer.
 |**Valid Values:**|
 | :- |
 |0-INT64\_MAX |
-||
-||
-||
-
 
 |**Default Value:** |
 | :- |
 |32,000 |
-||
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference

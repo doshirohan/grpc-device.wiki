@@ -13,13 +13,10 @@ C Function Prototype: ViStatus niDigital\_ConfigureDigitalEdgeConditionalJumpTri
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**triggerIdentifier**|<p>Specifies which instance of the conditional jump trigger you want to override. </p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER0 ("conditionalJumpTrigger0")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER1 ("conditionalJumpTrigger1")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER2 ("conditionalJumpTrigger2")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER3 ("conditionalJumpTrigger3")</p>|
-
-**Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
-
-|||
-|:-|:-|
 |**source**|The string identifier for a supported trigger source terminal to route into the instrument for the conditional jump trigger instance. The PXIe-6570/6571 supports triggering through the PXI trigger bus.|
 |**edge**|<p>Specifies the polarity of the incoming trigger signal that will assert this conditional jump trigger instance. </p><p>- NIDIGITAL\_VAL\_RISING\_EDGE (1800): Specifies the signal transition from low level to high level. </p><p>- NIDIGITAL\_VAL\_FALLING\_EDGE (1801): Specifies the signal transition from high level to low level. </p>|
+
+**Note** These defined values for **triggerIdentifier** are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
 Return value: Reports the status of the operation.
 

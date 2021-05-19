@@ -25,4 +25,7 @@ Terminals can be specified in one of two ways. If the digital pattern instrument
 |PXI\_Trig5|PXI trigger line 5|
 |PXI\_Trig6|PXI trigger line 6|
 |PXI\_Trig7|PXI trigger line 7|
+
+**Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
+
 **Parent topic:** NI-Digital Pattern Driver C Function Reference

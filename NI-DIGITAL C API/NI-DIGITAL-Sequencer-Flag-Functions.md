@@ -13,12 +13,10 @@ C Function Prototype: ViStatus niDigital\_WriteSequencerFlag (ViSession vi, ViCo
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**flag**|<p>The pattern sequencer flag to write. </p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG0 ("seqflag0"): Writes pattern sequencer flag 0.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG1 ("seqflag1"): Writes pattern sequencer flag 1.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG2 ("seqflag2"): Writes pattern sequencer flag 2.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG3 ("seqflag3"): Writes pattern sequencer flag 3.</p>|
+|**value**|A Boolean that assigns a state to the pattern sequencer flag you specify.|
+
 
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
-
-|||
-|:-|:-|
-|**value**|A Boolean that assigns a state to the pattern sequencer flag you specify.|
 
 Return value: Reports the status of the operation.
 
@@ -35,12 +33,10 @@ C Function Prototype: ViStatus niDigital\_WriteSequencerFlagSynchronized (ViUInt
 |**sessionCount**|Number of sessions.|
 |**sessions**|An array of niDigital sessions.|
 |**flag**|<p>The pattern sequencer flag to write. </p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG0 ("seqflag0"): Writes pattern sequencer flag 0.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG1 ("seqflag1"): Writes pattern sequencer flag 1.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG2 ("seqflag2"): Writes pattern sequencer flag 2.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG3 ("seqflag3"): Writes pattern sequencer flag 3.</p>|
+|**value**|A Boolean that assigns a state to the pattern sequencer flag you specify.|
+
 
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
-
-|||
-|:-|:-|
-|**value**|A Boolean that assigns a state to the pattern sequencer flag you specify.|
 
 Return value: Reports the status of the operation.
 
@@ -56,12 +52,10 @@ C Function Prototype: ViStatus niDigital\_ReadSequencerFlag (ViSession vi, ViCon
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**flag**|<p>The pattern sequencer flag you want to read. </p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG0 ("seqflag0"): Writes pattern sequencer flag 0.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG1 ("seqflag1"): Writes pattern sequencer flag 1.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG2 ("seqflag2"): Writes pattern sequencer flag 2.</p><p>- NIDIGITAL\_VAL\_SEQUENCER\_FLAG3 ("seqflag3"): Writes pattern sequencer flag 3.</p>|
+|**value**|A Boolean that indicates the state of the pattern sequencer flag you specify.|
+
 
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
-
-|||
-|:-|:-|
-|**value**|A Boolean that indicates the state of the pattern sequencer flag you specify.|
 
 Return value: Reports the status of the operation.
 
