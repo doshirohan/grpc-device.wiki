@@ -1092,845 +1092,845 @@
       <summary><a href="NI-DIGITAL-C-Function-Reference">NI-DIGITAL</a></summary>
       <blockquote>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Init-And-Close-Functions">Init And Close Functions</a>
+          <summary><a href="NI-DIGITAL-Init-And-Close-Functions">Init And Close Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Init-And-Close-Functions#niDigital_init">niDigital_init</a>
+                href="NI-DIGITAL-Init-And-Close-Functions#niDigital_init">niDigital_init</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Init-And-Close-Functions#niDigital_InitWithOptions">niDigital_InitWithOptions</a>
+                href="NI-DIGITAL-Init-And-Close-Functions#niDigital_InitWithOptions">niDigital_InitWithOptions</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Init-And-Close-Functions#niDigital_close">niDigital_close</a>
+                href="NI-DIGITAL-Init-And-Close-Functions#niDigital_close">niDigital_close</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Session-Locking-Functions">Session Locking Functions</a>
+          <summary><a href="NI-DIGITAL-Session-Locking-Functions">Session Locking Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Session-Locking-Functions#niDigital_LockSession">niDigital_LockSession</a>
+                href="NI-DIGITAL-Session-Locking-Functions#niDigital_LockSession">niDigital_LockSession</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Session-Locking-Functions#niDigital_UnlockSession">niDigital_UnlockSession</a>
+                href="NI-DIGITAL-Session-Locking-Functions#niDigital_UnlockSession">niDigital_UnlockSession</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Utility-Functions">Utility Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Utility-Functions">Utility Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Utility-Functions#niDigital_reset">niDigital_reset</a>
+            <li><a href="NI-DIGITAL-Utility-Functions#niDigital_reset">niDigital_reset</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Utility-Functions#niDigital_ResetDevice">niDigital_ResetDevice</a>
+                href="NI-DIGITAL-Utility-Functions#niDigital_ResetDevice">niDigital_ResetDevice</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Utility-Functions#niDigital_self_test">niDigital_self_test</a>
+                href="NI-DIGITAL-Utility-Functions#niDigital_self_test">niDigital_self_test</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Error-Handling-Functions">Error Handling Functions</a>
+          <summary><a href="NI-DIGITAL-Error-Handling-Functions">Error Handling Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Error-Handling-Functions#niDigital_GetError">niDigital_GetError</a>
+                href="NI-DIGITAL-Error-Handling-Functions#niDigital_GetError">niDigital_GetError</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Error-Handling-Functions#niDigital_ClearError">niDigital_ClearError</a>
+                href="NI-DIGITAL-Error-Handling-Functions#niDigital_ClearError">niDigital_ClearError</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Error-Handling-Functions#niDigital_error_message">niDigital_error_message</a>
+                href="NI-DIGITAL-Error-Handling-Functions#niDigital_error_message">niDigital_error_message</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Calibration-Functions">Calibration Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Calibration-Functions">Calibration Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Calibration-Functions#niDigital_SelfCalibrate">niDigital_SelfCalibrate</a>
+                href="NI-DIGITAL-Calibration-Functions#niDigital_SelfCalibrate">niDigital_SelfCalibrate</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions">Attributes Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Attributes-Functions">Attributes Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViInt32">niDigital_GetAttributeViInt32</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViInt32">niDigital_GetAttributeViInt32</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViInt64">niDigital_GetAttributeViInt64</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViInt64">niDigital_GetAttributeViInt64</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViReal64">niDigital_GetAttributeViReal64</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViReal64">niDigital_GetAttributeViReal64</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViString">niDigital_GetAttributeViString</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViString">niDigital_GetAttributeViString</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViSession">niDigital_GetAttributeViSession</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViSession">niDigital_GetAttributeViSession</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViBoolean">niDigital_GetAttributeViBoolean</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_GetAttributeViBoolean">niDigital_GetAttributeViBoolean</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViInt32">niDigital_SetAttributeViInt32</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViInt32">niDigital_SetAttributeViInt32</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViInt64">niDigital_SetAttributeViInt64</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViInt64">niDigital_SetAttributeViInt64</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViReal64">niDigital_SetAttributeViReal64</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViReal64">niDigital_SetAttributeViReal64</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViString">niDigital_SetAttributeViString</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViString">niDigital_SetAttributeViString</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViSession">niDigital_SetAttributeViSession</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViSession">niDigital_SetAttributeViSession</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViBoolean">niDigital_SetAttributeViBoolean</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_SetAttributeViBoolean">niDigital_SetAttributeViBoolean</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Attributes-Functions#niDigital_ResetAttribute">niDigital_ResetAttribute</a>
+                href="NI-DIGITAL-Attributes-Functions#niDigital_ResetAttribute">niDigital_ResetAttribute</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Map-Functions">Pin Map Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Pin-Map-Functions">Pin Map Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Map-Functions#niDigital_LoadPinMap">niDigital_LoadPinMap</a>
+                href="NI-DIGITAL-Pin-Map-Functions#niDigital_LoadPinMap">niDigital_LoadPinMap</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Map-Functions#niDigital_EnableSites">niDigital_EnableSites</a>
+                href="NI-DIGITAL-Pin-Map-Functions#niDigital_EnableSites">niDigital_EnableSites</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Map-Functions#niDigital_DisableSites">niDigital_DisableSites</a>
+                href="NI-DIGITAL-Pin-Map-Functions#niDigital_DisableSites">niDigital_DisableSites</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Map-Functions#niDigital_IsSiteEnabled">niDigital_IsSiteEnabled</a>
+                href="NI-DIGITAL-Pin-Map-Functions#niDigital_IsSiteEnabled">niDigital_IsSiteEnabled</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions">Low Level Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Low-Level-Functions">Low Level Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_CreatePinMap">niDigital_CreatePinMap</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_CreatePinMap">niDigital_CreatePinMap</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_CreatePinGroup">niDigital_CreatePinGroup</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_CreatePinGroup">niDigital_CreatePinGroup</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_CreateChannelMap">niDigital_CreateChannelMap</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_CreateChannelMap">niDigital_CreateChannelMap</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_MapPinToChannel">niDigital_MapPinToChannel</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_MapPinToChannel">niDigital_MapPinToChannel</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_EndChannelMap">niDigital_EndChannelMap</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_EndChannelMap">niDigital_EndChannelMap</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_GetPinName">niDigital_GetPinName</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_GetPinName">niDigital_GetPinName</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_GetChannelName">niDigital_GetChannelName</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_GetChannelName">niDigital_GetChannelName</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Functions#niDigital_GetChannelNameFromString">niDigital_GetChannelNameFromString</a>
+                href="NI-DIGITAL-Low-Level-Functions#niDigital_GetChannelNameFromString">niDigital_GetChannelNameFromString</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Control-Attributes">Pin Control Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Pin-Control-Attributes">Pin Control Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pin-Control-Attributes#NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION">NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION</a>
+                href="NI-DIGITAL-Pin-Control-Attributes#NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION">NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Static-IO-Functions">Static IO Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Static-IO-Functions">Static IO Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Static-IO-Functions#niDigital_ReadStatic">niDigital_ReadStatic</a></li>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Static-IO-Functions#niDigital_WriteStatic">niDigital_WriteStatic</a></li>
+            <li><a href="NI-DIGITAL-Static-IO-Functions#niDigital_ReadStatic">niDigital_ReadStatic</a></li>
+            <li><a href="NI-DIGITAL-Static-IO-Functions#niDigital_WriteStatic">niDigital_WriteStatic</a></li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Clock-Generator-Attributes">Clock Generator Attributes</a>
+          <summary><a href="NI-DIGITAL-Clock-Generator-Attributes">Clock Generator Attributes</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY</a>
+                href="NI-DIGITAL-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING</a>
+                href="NI-DIGITAL-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions">Levels And Timing Functions</a>
+          <summary><a href="NI-DIGITAL-Levels-And-Timing-Functions">Levels And Timing Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_LoadSpecifications">niDigital_LoadSpecifications</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_LoadSpecifications">niDigital_LoadSpecifications</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_UnloadSpecifications">niDigital_UnloadSpecifications</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_UnloadSpecifications">niDigital_UnloadSpecifications</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_LoadLevels">niDigital_LoadLevels</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_LoadLevels">niDigital_LoadLevels</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_LoadTiming">niDigital_LoadTiming</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_LoadTiming">niDigital_LoadTiming</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ApplyLevelsAndTiming">niDigital_ApplyLevelsAndTiming</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ApplyLevelsAndTiming">niDigital_ApplyLevelsAndTiming</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureVoltageLevels">niDigital_ConfigureVoltageLevels</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureVoltageLevels">niDigital_ConfigureVoltageLevels</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureActiveLoadLevels">niDigital_ConfigureActiveLoadLevels</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureActiveLoadLevels">niDigital_ConfigureActiveLoadLevels</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTerminationMode">niDigital_ConfigureTerminationMode</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTerminationMode">niDigital_ConfigureTerminationMode</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_CreateTimeSet">niDigital_CreateTimeSet</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_CreateTimeSet">niDigital_CreateTimeSet</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetPeriod">niDigital_ConfigureTimeSetPeriod</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetPeriod">niDigital_ConfigureTimeSetPeriod</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges">niDigital_ConfigureTimeSetDriveEdges</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges">niDigital_ConfigureTimeSetDriveEdges</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe">niDigital_ConfigureTimeSetCompareEdgesStrobe</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe">niDigital_ConfigureTimeSetCompareEdgesStrobe</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveFormat">niDigital_ConfigureTimeSetDriveFormat</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveFormat">niDigital_ConfigureTimeSetDriveFormat</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_DeleteAllTimeSets">niDigital_DeleteAllTimeSets</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_DeleteAllTimeSets">niDigital_DeleteAllTimeSets</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdgeMultiplier">niDigital_ConfigureTimeSetEdgeMultiplier</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdgeMultiplier">niDigital_ConfigureTimeSetEdgeMultiplier</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges2x">niDigital_ConfigureTimeSetDriveEdges2x</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges2x">niDigital_ConfigureTimeSetDriveEdges2x</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe2x">niDigital_ConfigureTimeSetCompareEdgesStrobe2x</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe2x">niDigital_ConfigureTimeSetCompareEdgesStrobe2x</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdge">niDigital_ConfigureTimeSetEdge</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdge">niDigital_ConfigureTimeSetEdge</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetPeriod">niDigital_GetTimeSetPeriod</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetPeriod">niDigital_GetTimeSetPeriod</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetEdge">niDigital_GetTimeSetEdge</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetEdge">niDigital_GetTimeSetEdge</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetEdgeMultiplier">niDigital_GetTimeSetEdgeMultiplier</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetEdgeMultiplier">niDigital_GetTimeSetEdgeMultiplier</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetDriveFormat">niDigital_GetTimeSetDriveFormat</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetDriveFormat">niDigital_GetTimeSetDriveFormat</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetName">niDigital_GetTimeSetName</a>
+                href="NI-DIGITAL-Levels-And-Timing-Functions#niDigital_GetTimeSetName">niDigital_GetTimeSetName</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-TDR-Functions">TDR Functions</a></summary>
+          <summary><a href="NI-DIGITAL-TDR-Functions">TDR Functions</a></summary>
           <ul>
-            <li><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-TDR-Functions#niDigital_TDR">niDigital_TDR</a></li>
+            <li><a href="NI-DIGITAL-TDR-Functions#niDigital_TDR">niDigital_TDR</a></li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-TDR-Functions#niDigital_ApplyTDROffsets">niDigital_ApplyTDROffsets</a>
+                href="NI-DIGITAL-TDR-Functions#niDigital_ApplyTDROffsets">niDigital_ApplyTDROffsets</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Configuration-Functions">PPMU Configuration Functions</a>
+          <summary><a href="NI-DIGITAL-PPMU-Configuration-Functions">PPMU Configuration Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureOutputFunction">niDigital_PPMU_ConfigureOutputFunction</a>
+                href="NI-DIGITAL-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureOutputFunction">niDigital_PPMU_ConfigureOutputFunction</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureApertureTime">niDigital_PPMU_ConfigureApertureTime</a>
+                href="NI-DIGITAL-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureApertureTime">niDigital_PPMU_ConfigureApertureTime</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Voltage-Functions">DC Voltage Functions</a></summary>
+          <summary><a href="NI-DIGITAL-DC-Voltage-Functions">DC Voltage Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Voltage-Functions#niDigital_PPMU_ConfigureVoltageLevel">niDigital_PPMU_ConfigureVoltageLevel</a>
+                href="NI-DIGITAL-DC-Voltage-Functions#niDigital_PPMU_ConfigureVoltageLevel">niDigital_PPMU_ConfigureVoltageLevel</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimit">niDigital_PPMU_ConfigureCurrentLimit</a>
+                href="NI-DIGITAL-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimit">niDigital_PPMU_ConfigureCurrentLimit</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimitRange">niDigital_PPMU_ConfigureCurrentLimitRange</a>
+                href="NI-DIGITAL-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimitRange">niDigital_PPMU_ConfigureCurrentLimitRange</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Current">DC Current</a></summary>
+          <summary><a href="NI-DIGITAL-DC-Current">DC Current</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevel">niDigital_PPMU_ConfigureCurrentLevel</a>
+                href="NI-DIGITAL-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevel">niDigital_PPMU_ConfigureCurrentLevel</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevelRange">niDigital_PPMU_ConfigureCurrentLevelRange</a>
+                href="NI-DIGITAL-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevelRange">niDigital_PPMU_ConfigureCurrentLevelRange</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-DC-Current-Functions#niDigital_PPMU_ConfigureVoltageLimits">niDigital_PPMU_ConfigureVoltageLimits</a>
+                href="NI-DIGITAL-DC-Current-Functions#niDigital_PPMU_ConfigureVoltageLimits">niDigital_PPMU_ConfigureVoltageLimits</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Action-Functions">PPMU Action Functions</a></summary>
+          <summary><a href="NI-DIGITAL-PPMU-Action-Functions">PPMU Action Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Action-Functions#niDigital_PPMU_Source">niDigital_PPMU_Source</a>
+                href="NI-DIGITAL-PPMU-Action-Functions#niDigital_PPMU_Source">niDigital_PPMU_Source</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Action-Functions#niDigital_PPMU_Measure">niDigital_PPMU_Measure</a>
+                href="NI-DIGITAL-PPMU-Action-Functions#niDigital_PPMU_Measure">niDigital_PPMU_Measure</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions">Pattern
+          <summary><a href="NI-DIGITAL-Pattern-Configuration-Functions">Pattern
               Configuration Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_LoadPattern">niDigital_LoadPattern</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_LoadPattern">niDigital_LoadPattern</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_UnloadAllPatterns">niDigital_UnloadAllPatterns</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_UnloadAllPatterns">niDigital_UnloadAllPatterns</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_ConfigureStartLabel">niDigital_ConfigureStartLabel</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_ConfigureStartLabel">niDigital_ConfigureStartLabel</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_ConfigurePatternBurstSites">niDigital_ConfigurePatternBurstSites</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_ConfigurePatternBurstSites">niDigital_ConfigurePatternBurstSites</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_GetPatternPinIndexes">niDigital_GetPatternPinIndexes</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_GetPatternPinIndexes">niDigital_GetPatternPinIndexes</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_GetPatternPinList">niDigital_GetPatternPinList</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_GetPatternPinList">niDigital_GetPatternPinList</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Configuration-Functions#niDigital_GetPatternName">niDigital_GetPatternName</a>
+                href="NI-DIGITAL-Pattern-Configuration-Functions#niDigital_GetPatternName">niDigital_GetPatternName</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Action-Functions">Pattern Action Functions</a>
+          <summary><a href="NI-DIGITAL-Pattern-Action-Functions">Pattern Action Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Action-Functions#niDigital_BurstPattern">niDigital_BurstPattern</a>
+                href="NI-DIGITAL-Pattern-Action-Functions#niDigital_BurstPattern">niDigital_BurstPattern</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Action-Functions#niDigital_BurstPatternSynchronized">niDigital_BurstPatternSynchronized</a>
+                href="NI-DIGITAL-Pattern-Action-Functions#niDigital_BurstPatternSynchronized">niDigital_BurstPatternSynchronized</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions">Low Level Action Functions</a>
+          <summary><a href="NI-DIGITAL-Low-Level-Action-Functions">Low Level Action Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions#niDigital_Commit">niDigital_Commit</a>
+                href="NI-DIGITAL-Low-Level-Action-Functions#niDigital_Commit">niDigital_Commit</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions#niDigital_Initiate">niDigital_Initiate</a>
+                href="NI-DIGITAL-Low-Level-Action-Functions#niDigital_Initiate">niDigital_Initiate</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions#niDigital_IsDone">niDigital_IsDone</a>
+                href="NI-DIGITAL-Low-Level-Action-Functions#niDigital_IsDone">niDigital_IsDone</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions#niDigital_WaitUntilDone">niDigital_WaitUntilDone</a>
+                href="NI-DIGITAL-Low-Level-Action-Functions#niDigital_WaitUntilDone">niDigital_WaitUntilDone</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions#niDigital_Abort">niDigital_Abort</a>
+                href="NI-DIGITAL-Low-Level-Action-Functions#niDigital_Abort">niDigital_Abort</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Low-Level-Action-Functions#niDigital_AbortKeepAlive">niDigital_AbortKeepAlive</a>
+                href="NI-DIGITAL-Low-Level-Action-Functions#niDigital_AbortKeepAlive">niDigital_AbortKeepAlive</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes">History RAM</a></summary>
+          <summary><a href="NI-DIGITAL-History-RAM-Attributes">History RAM</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER">NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER">NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE</a>
+                href="NI-DIGITAL-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions">Source Memory Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Source-Memory-Functions">Source Memory Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions#niDigital_CreateSourceWaveformParallel">niDigital_CreateSourceWaveformParallel</a>
+                href="NI-DIGITAL-Source-Memory-Functions#niDigital_CreateSourceWaveformParallel">niDigital_CreateSourceWaveformParallel</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions#niDigital_CreateSourceWaveformSerial">niDigital_CreateSourceWaveformSerial</a>
+                href="NI-DIGITAL-Source-Memory-Functions#niDigital_CreateSourceWaveformSerial">niDigital_CreateSourceWaveformSerial</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions#niDigital_CreateSourceWaveformFromFileTDMS">niDigital_CreateSourceWaveformFromFileTDMS</a>
+                href="NI-DIGITAL-Source-Memory-Functions#niDigital_CreateSourceWaveformFromFileTDMS">niDigital_CreateSourceWaveformFromFileTDMS</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions#niDigital_WriteSourceWaveformBroadcastU32">niDigital_WriteSourceWaveformBroadcastU32</a>
+                href="NI-DIGITAL-Source-Memory-Functions#niDigital_WriteSourceWaveformBroadcastU32">niDigital_WriteSourceWaveformBroadcastU32</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions#niDigital_WriteSourceWaveformSiteUniqueU32">niDigital_WriteSourceWaveformSiteUniqueU32</a>
+                href="NI-DIGITAL-Source-Memory-Functions#niDigital_WriteSourceWaveformSiteUniqueU32">niDigital_WriteSourceWaveformSiteUniqueU32</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Source-Memory-Functions#niDigital_WriteSourceWaveformDataFromFileTDMS">niDigital_WriteSourceWaveformDataFromFileTDMS</a>
+                href="NI-DIGITAL-Source-Memory-Functions#niDigital_WriteSourceWaveformDataFromFileTDMS">niDigital_WriteSourceWaveformDataFromFileTDMS</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Capture-Memory-Functions">Capture Memory Functions</a>
+          <summary><a href="NI-DIGITAL-Capture-Memory-Functions">Capture Memory Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Capture-Memory-Functions#niDigital_CreateCaptureWaveformParallel">niDigital_CreateCaptureWaveformParallel</a>
+                href="NI-DIGITAL-Capture-Memory-Functions#niDigital_CreateCaptureWaveformParallel">niDigital_CreateCaptureWaveformParallel</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Capture-Memory-Functions#niDigital_CreateCaptureWaveformSerial">niDigital_CreateCaptureWaveformSerial</a>
+                href="NI-DIGITAL-Capture-Memory-Functions#niDigital_CreateCaptureWaveformSerial">niDigital_CreateCaptureWaveformSerial</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Capture-Memory-Functions#niDigital_CreateCaptureWaveformFromFileDigicapture">niDigital_CreateCaptureWaveformFromFileDigicapture</a>
+                href="NI-DIGITAL-Capture-Memory-Functions#niDigital_CreateCaptureWaveformFromFileDigicapture">niDigital_CreateCaptureWaveformFromFileDigicapture</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Capture-Memory-Functions#niDigital_FetchCaptureWaveformU32">niDigital_FetchCaptureWaveformU32</a>
+                href="NI-DIGITAL-Capture-Memory-Functions#niDigital_FetchCaptureWaveformU32">niDigital_FetchCaptureWaveformU32</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Triggers-And-Events-Functions">Triggers And
+          <summary><a href="NI-DIGITAL-Triggers-And-Events-Functions">Triggers And
               Events Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Triggers-And-Events-Functions#niDigital_ExportSignal">niDigital_ExportSignal</a>
+                href="NI-DIGITAL-Triggers-And-Events-Functions#niDigital_ExportSignal">niDigital_ExportSignal</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger">niDigital_ConfigureDigitalEdgeStartTrigger</a>
+                href="NI-DIGITAL-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger">niDigital_ConfigureDigitalEdgeStartTrigger</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Triggers-And-Events-Functions#niDigital_ConfigureSoftwareEdgeStartTrigger">niDigital_ConfigureSoftwareEdgeStartTrigger</a>
+                href="NI-DIGITAL-Triggers-And-Events-Functions#niDigital_ConfigureSoftwareEdgeStartTrigger">niDigital_ConfigureSoftwareEdgeStartTrigger</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Triggers-And-Events-Functions#niDigital_DisableStartTrigger">niDigital_DisableStartTrigger</a>
+                href="NI-DIGITAL-Triggers-And-Events-Functions#niDigital_DisableStartTrigger">niDigital_DisableStartTrigger</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Triggers-And-Events-Functions#niDigital_SendSoftwareEdgeTrigger">niDigital_SendSoftwareEdgeTrigger</a>
+                href="NI-DIGITAL-Triggers-And-Events-Functions#niDigital_SendSoftwareEdgeTrigger">niDigital_SendSoftwareEdgeTrigger</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Conditional-Jump-Trigger-Functions">Conditional Jump
+          <summary><a href="NI-DIGITAL-Conditional-Jump-Trigger-Functions">Conditional Jump
               Trigger Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger">niDigital_ConfigureDigitalEdgeConditionalJumpTrigger</a>
+                href="NI-DIGITAL-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger">niDigital_ConfigureDigitalEdgeConditionalJumpTrigger</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Conditional-Jump-Trigger-Functions#niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger">niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger</a>
+                href="NI-DIGITAL-Conditional-Jump-Trigger-Functions#niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger">niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Conditional-Jump-Trigger-Functions#niDigital_DisableConditionalJumpTrigger">niDigital_DisableConditionalJumpTrigger</a>
+                href="NI-DIGITAL-Conditional-Jump-Trigger-Functions#niDigital_DisableConditionalJumpTrigger">niDigital_DisableConditionalJumpTrigger</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Flag-Functions">Sequencer Flag Functions</a>
+          <summary><a href="NI-DIGITAL-Sequencer-Flag-Functions">Sequencer Flag Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Flag-Functions#niDigital_WriteSequencerFlag">niDigital_WriteSequencerFlag</a>
+                href="NI-DIGITAL-Sequencer-Flag-Functions#niDigital_WriteSequencerFlag">niDigital_WriteSequencerFlag</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Flag-Functions#niDigital_WriteSequencerFlagSynchronized">niDigital_WriteSequencerFlagSynchronized</a>
+                href="NI-DIGITAL-Sequencer-Flag-Functions#niDigital_WriteSequencerFlagSynchronized">niDigital_WriteSequencerFlagSynchronized</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Flag-Functions#niDigital_ReadSequencerFlag">niDigital_ReadSequencerFlag</a>
+                href="NI-DIGITAL-Sequencer-Flag-Functions#niDigital_ReadSequencerFlag">niDigital_ReadSequencerFlag</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Register-Functions">Sequencer Register Functions</a>
+          <summary><a href="NI-DIGITAL-Sequencer-Register-Functions">Sequencer Register Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Register-Functions#niDigital_WriteSequencerRegister">niDigital_WriteSequencerRegister</a>
+                href="NI-DIGITAL-Sequencer-Register-Functions#niDigital_WriteSequencerRegister">niDigital_WriteSequencerRegister</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sequencer-Register-Functions#niDigital_ReadSequencerRegister">niDigital_ReadSequencerRegister</a>
+                href="NI-DIGITAL-Sequencer-Register-Functions#niDigital_ReadSequencerRegister">niDigital_ReadSequencerRegister</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Match-Fail-Combination-Functions">Match Fail
+          <summary><a href="NI-DIGITAL-Match-Fail-Combination-Functions">Match Fail
               Combination Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Match-Fail-Combination-Functions#niDigital_EnableMatchFailCombination">niDigital_EnableMatchFailCombination</a>
+                href="NI-DIGITAL-Match-Fail-Combination-Functions#niDigital_EnableMatchFailCombination">niDigital_EnableMatchFailCombination</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Results-Functions">Pattern Results Functions</a>
+          <summary><a href="NI-DIGITAL-Pattern-Results-Functions">Pattern Results Functions</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Results-Functions#niDigital_GetSitePassFail">niDigital_GetSitePassFail</a>
+                href="NI-DIGITAL-Pattern-Results-Functions#niDigital_GetSitePassFail">niDigital_GetSitePassFail</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Results-Functions#niDigital_GetFailCount">niDigital_GetFailCount</a>
+                href="NI-DIGITAL-Pattern-Results-Functions#niDigital_GetFailCount">niDigital_GetFailCount</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions">Sort Results Functions</a></summary>
+          <summary><a href="NI-DIGITAL-Sort-Results-Functions">Sort Results Functions</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_GetPinResultsPinInformation">niDigital_GetPinResultsPinInformation</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_GetPinResultsPinInformation">niDigital_GetPinResultsPinInformation</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_GetSiteResultsSiteNumbers">niDigital_GetSiteResultsSiteNumbers</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_GetSiteResultsSiteNumbers">niDigital_GetSiteResultsSiteNumbers</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_SortPinResultsBySiteViReal64">niDigital_SortPinResultsBySiteViReal64</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_SortPinResultsBySiteViReal64">niDigital_SortPinResultsBySiteViReal64</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_SortPinResultsBySiteViInt64">niDigital_SortPinResultsBySiteViInt64</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_SortPinResultsBySiteViInt64">niDigital_SortPinResultsBySiteViInt64</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_SortPinResultsBySiteViUInt8">niDigital_SortPinResultsBySiteViUInt8</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_SortPinResultsBySiteViUInt8">niDigital_SortPinResultsBySiteViUInt8</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_SortSiteResultsViBoolean">niDigital_SortSiteResultsViBoolean</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_SortSiteResultsViBoolean">niDigital_SortSiteResultsViBoolean</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Sort-Results-Functions#niDigital_SortSiteResultsViUInt32Waveform">niDigital_SortSiteResultsViUInt32Waveform</a>
+                href="NI-DIGITAL-Sort-Results-Functions#niDigital_SortSiteResultsViUInt32Waveform">niDigital_SortSiteResultsViUInt32Waveform</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Frequency-Measurement-Attributes">Frequency
+          <summary><a href="NI-DIGITAL-Frequency-Measurement-Attributes">Frequency
               Measurement Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Frequency-Measurement-Attributes#NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME">NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME</a>
+                href="NI-DIGITAL-Frequency-Measurement-Attributes#NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME">NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes">IVI Inherited
+          <summary><a href="NI-DIGITAL-IVI-Inherited-Attributes">IVI Inherited
               Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_CACHE">NIDIGITAL_ATTRIBUTE_CACHE</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_CACHE">NIDIGITAL_ATTRIBUTE_CACHE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_RANGE_CHECK">NIDIGITAL_ATTRIBUTE_RANGE_CHECK</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_RANGE_CHECK">NIDIGITAL_ATTRIBUTE_RANGE_CHECK</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS">NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS">NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS">NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS">NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_SIMULATE">NIDIGITAL_ATTRIBUTE_SIMULATE</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_SIMULATE">NIDIGITAL_ATTRIBUTE_SIMULATE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK">NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK">NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_LOGICAL_NAME">NIDIGITAL_ATTRIBUTE_LOGICAL_NAME</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_LOGICAL_NAME">NIDIGITAL_ATTRIBUTE_LOGICAL_NAME</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES">NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES">NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS">NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS</a>
+                href="NI-DIGITAL-IVI-Inherited-Attributes#NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS">NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes">Specific
+          <summary><a href="NI-DIGITAL-Specific-Driver-Information-Attributes">Specific
               Driver
               Information Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT">NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT">NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION">NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION">NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR</a>
+                href="NI-DIGITAL-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Driver-Setup-Information">Driver Setup
+          <summary><a href="NI-DIGITAL-Driver-Setup-Information">Driver Setup
               Information Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Driver-Setup-Information-Attributes#NIDIGITAL_ATTRIBUTE_DRIVER_SETUP">NIDIGITAL_ATTRIBUTE_DRIVER_SETUP</a>
+                href="NI-DIGITAL-Driver-Setup-Information-Attributes#NIDIGITAL_ATTRIBUTE_DRIVER_SETUP">NIDIGITAL_ATTRIBUTE_DRIVER_SETUP</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Device-Attributes-Attributes">Device Attributes</a>
+          <summary><a href="NI-DIGITAL-Device-Attributes-Attributes">Device Attributes</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Device-Attributes#NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER">NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER</a>
+                href="NI-DIGITAL-Device-Attributes#NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER">NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes">Level
+          <summary><a href="NI-DIGITAL-Level-Configuration-Attributes">Level
               Configuration Attributes</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIL">NIDIGITAL_ATTRIBUTE_VIL</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIL">NIDIGITAL_ATTRIBUTE_VIL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIH">NIDIGITAL_ATTRIBUTE_VIH</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIH">NIDIGITAL_ATTRIBUTE_VIH</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOL">NIDIGITAL_ATTRIBUTE_VOL</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOL">NIDIGITAL_ATTRIBUTE_VOL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOH">NIDIGITAL_ATTRIBUTE_VOH</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOH">NIDIGITAL_ATTRIBUTE_VOH</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VTERM">NIDIGITAL_ATTRIBUTE_VTERM</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VTERM">NIDIGITAL_ATTRIBUTE_VTERM</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_TERMINATION_MODE">NIDIGITAL_ATTRIBUTE_TERMINATION_MODE</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_TERMINATION_MODE">NIDIGITAL_ATTRIBUTE_TERMINATION_MODE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM</a>
+                href="NI-DIGITAL-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes">Trigger
+          <summary><a href="NI-DIGITAL-Trigger-Configuration-Attributes">Trigger
               Configuration Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME</a>
+                href="NI-DIGITAL-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes">PPMU Attributes</a></summary>
+          <summary><a href="NI-DIGITAL-PPMU-Attributes">PPMU Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION">NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION">NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-AttributesNIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS</a>
+                href="NI-DIGITAL-PPMU-AttributesNIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE</a>
+                href="NI-DIGITAL-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Patterns-Attributes">Patterns Attributes</a></summary>
+          <summary><a href="NI-DIGITAL-Patterns-Attributes">Patterns Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_START_LABEL">NIDIGITAL_ATTRIBUTE_START_LABEL</a>
+                href="NI-DIGITAL-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_START_LABEL">NIDIGITAL_ATTRIBUTE_START_LABEL</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_MASK_COMPARE">NIDIGITAL_ATTRIBUTE_MASK_COMPARE</a>
+                href="NI-DIGITAL-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_MASK_COMPARE">NIDIGITAL_ATTRIBUTE_MASK_COMPARE</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Opcode-Event-Attributes">Pattern Opcode
+          <summary><a href="NI-DIGITAL-Pattern-Opcode-Event-Attributes">Pattern Opcode
               Event Attributes</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Pattern-Opcode-Event-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL</a>
+                href="NI-DIGITAL-Pattern-Opcode-Event-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Timing-Offset-Attributes">Timing Offset Attributes</a></summary>
+          <summary><a href="NI-DIGITAL-Timing-Offset-Attributes">Timing Offset Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TDR_OFFSET">NIDIGITAL_ATTRIBUTE_TDR_OFFSET</a>
+                href="NI-DIGITAL-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TDR_OFFSET">NIDIGITAL_ATTRIBUTE_TDR_OFFSET</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED</a>
+                href="NI-DIGITAL-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY</a>
+                href="NI-DIGITAL-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Keep-Alive-Attributes">Keep Alive Attributes</a></summary>
+          <summary><a href="NI-DIGITAL-Keep-Alive-Attributes">Keep Alive Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE">NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE</a>
+                href="NI-DIGITAL-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE">NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE">NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE</a>
+                href="NI-DIGITAL-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE">NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Synchronization-Attributes">Synchronization Attributes</a>
+          <summary><a href="NI-DIGITAL-Synchronization-Attributes">Synchronization Attributes</a>
           </summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME</a>
+                href="NI-DIGITAL-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME</a>
+                href="NI-DIGITAL-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME</a>
             </li>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME</a>
+                href="NI-DIGITAL-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME</a>
             </li>
           </ul>
         </details>
         <details>
-          <summary><a href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-TDR-Endpoint-Termination-Attributes">TDR Endpoint
+          <summary><a href="NI-DIGITAL-TDR-Endpoint-Termination-Attributes">TDR Endpoint
               Termination Attributes</a></summary>
           <ul>
             <li><a
-                href="https://github.com/ni/grpc-device/wiki/NI-DIGITAL-TDR-Endpoint-Termination-Attributes#NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION">NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION</a>
+                href="NI-DIGITAL-TDR-Endpoint-Termination-Attributes#NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION">NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION</a>
             </li>
           </ul>
         </details>
