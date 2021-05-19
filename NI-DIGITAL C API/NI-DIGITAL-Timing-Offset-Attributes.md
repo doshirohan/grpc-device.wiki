@@ -12,8 +12,6 @@
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_ApplyTDROffsets|
-|||
-|||
 ## **Description:**
 Specifies the TDR Offset.
 
@@ -28,8 +26,6 @@ Specifies the TDR Offset.
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether the TIMING\_ABSOLUTE\_DELAY attribute should be applied to adjust the digital pattern instrument timing reference relative to other instruments in the system.
 
@@ -48,8 +44,6 @@ When set to VI\_TRUE, the digital pattern instrument automatically adjusts the t
 |**Applies to**|N/A|
 |**Coercion**|Yes|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies a timing delay, measured in seconds, and applies the delay to the digital pattern instrument in addition to TDR and calibration adjustments.
 

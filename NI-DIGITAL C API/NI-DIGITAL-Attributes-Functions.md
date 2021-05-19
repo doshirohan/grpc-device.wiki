@@ -42,7 +42,6 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViInt64 (ViSession vi, ViC
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The returned current value of the attribute; pass the address of a ViInt64 variable.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -60,7 +59,6 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViReal64 (ViSession vi, Vi
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The returned current value of the attribute; pass the address of a ViReal64 variable.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -81,7 +79,6 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViString (ViSession vi, Vi
 |**attribute**|The ID of an attribute.|
 |**bufferSize**|The number of elements in the ViChar array you specify for value.|
 |**value**|The buffer in which the function returns the current value of the attribute; the buffer must be of type ViChar and have at least as many bytes as indicated in the **bufferSize**.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -99,7 +96,6 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViSession (ViSession vi, V
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The returned current value of the attribute; pass the address of a ViSession variable.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -117,7 +113,6 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViBoolean (ViSession vi, V
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The returned current value of the attribute; pass the address of a ViBoolean variable.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -135,7 +130,6 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViInt32 (ViSession vi, ViC
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -153,7 +147,6 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViInt64 (ViSession vi, ViC
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -171,7 +164,6 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViReal64 (ViSession vi, Vi
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -189,7 +181,6 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViString (ViSession vi, Vi
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -207,7 +198,6 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViSession (ViSession vi, V
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -225,7 +215,6 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViBoolean (ViSession vi, V
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -242,7 +231,6 @@ C Function Prototype: ViStatus niDigital\_ResetAttribute (ViSession vi, ViConstS
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attributeId**|Pass the ID of an attribute.|
-|||
 
 Return value: Reports the status of the operation.
 

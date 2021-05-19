@@ -19,8 +19,6 @@
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string that contains a brief description of the NI-Digital Pattern driver.
 
@@ -35,8 +33,6 @@ Returns a string that contains a brief description of the NI-Digital Pattern dri
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string that contains the prefix for the NI-Digital Pattern driver.
 
@@ -51,8 +47,6 @@ Returns a string that contains the prefix for the NI-Digital Pattern driver.
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string ("National Instruments") that contains the name of the vendor that supplies the NI-Digital Pattern Driver.
 
@@ -67,8 +61,6 @@ Returns a string ("National Instruments") that contains the name of the vendor t
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string that contains additional version information about the NI-Digital Pattern Driver. For example, the driver can return Driver: NI-Digital 16.0 as the value of this attribute.
 
@@ -83,8 +75,6 @@ Returns a string that contains additional version information about the NI-Digit
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns the number of channels that the specific digital pattern instrument driver supports.
 
@@ -99,8 +89,6 @@ Returns the number of channels that the specific digital pattern instrument driv
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string ("National Instruments") that contains the name of the manufacturer of the digital pattern instrument.
 
@@ -115,8 +103,6 @@ Returns a string ("National Instruments") that contains the name of the manufact
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string that contains the model number or name of the digital pattern instrument.
 
@@ -131,8 +117,6 @@ Returns a string that contains the model number or name of the digital pattern i
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string that contains the firmware revision information for the digital pattern instrument.
 
@@ -147,8 +131,6 @@ Returns a string that contains the firmware revision information for the digital
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns the major version number of the class specification with which NI-Digital is compliant. This attribute is not supported.
 

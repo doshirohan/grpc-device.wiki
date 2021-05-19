@@ -10,8 +10,6 @@
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_FrequencyCounter_ConfigureMeasurementTime|
-|||
-|||
 ## **Description:**
 Specifies the measurement time for the frequency counter. 
 

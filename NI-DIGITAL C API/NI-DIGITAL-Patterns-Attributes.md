@@ -11,8 +11,6 @@
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_ConfigureStartLabel|
-|||
-|||
 ## **Description:**
 Specifies the pattern name or exported pattern label from which to start bursting the pattern.
 
@@ -27,8 +25,6 @@ Specifies the pattern name or exported pattern label from which to start burstin
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether the pattern comparisons are masked or not. When set to VI\_TRUE for a specified pin, failures on that pin will be masked. 
 

@@ -10,8 +10,6 @@
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 This attribute returns initial values for NI-Digital Pattern Driver attributes as a string.
 

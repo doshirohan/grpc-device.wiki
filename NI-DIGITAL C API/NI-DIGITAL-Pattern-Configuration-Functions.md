@@ -118,8 +118,6 @@ C Function Prototype: ViStatus niDigital\_GetPatternName (ViSession vi, ViInt32 
 |**patternIndex**|The specified pattern index.|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
 |**name**|Returns the pin name at the specified **pinIndex**.|
-|||
-|||
 
 Return value: Reports the status of the operation.
 

@@ -11,8 +11,6 @@
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether keep\_alive opcodes should behave like halt opcodes. 
 
@@ -27,8 +25,6 @@ Specifies whether keep\_alive opcodes should behave like halt opcodes.
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns VI\_TRUE if the digital pattern instrument is driving the keep alive pattern. 
 

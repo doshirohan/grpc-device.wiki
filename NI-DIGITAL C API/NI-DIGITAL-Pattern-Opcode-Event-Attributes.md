@@ -10,8 +10,6 @@
 |**Applies to**|Pattern Opcode Event instance|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies the destination terminal for exporting the Pattern Opcode Event.
 
@@ -27,5 +25,4 @@ Terminals can be specified in one of two ways. If the digital pattern instrument
 |PXI\_Trig5|PXI trigger line 5|
 |PXI\_Trig6|PXI trigger line 6|
 |PXI\_Trig7|PXI trigger line 7|
-|||
 **Parent topic:** NI-Digital Pattern Driver C Function Reference

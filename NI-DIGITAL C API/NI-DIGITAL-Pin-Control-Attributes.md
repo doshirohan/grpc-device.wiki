@@ -10,8 +10,6 @@
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_SelectFunction|
-|||
-|||
 ## **Description:**
 Specifies whether digital pattern instrument channels are controlled by the pattern sequencer or PPMU, disconnected, or off.
 
@@ -31,7 +29,6 @@ Specifies whether digital pattern instrument channels are controlled by the patt
 
 |||
 | :- | :- |
-|||
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 
 **Related reference**

@@ -10,8 +10,6 @@
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns the serial number of the device.
 

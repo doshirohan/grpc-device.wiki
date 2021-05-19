@@ -19,8 +19,6 @@
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|<p>niDigital_ConfigurePatternLabelHistoryRAMTrigger </p><p>niDigital_ConfigureCycleNumberHistoryRAMTrigger</p><p>niDigital_ConfigureFirstFailureHistoryRAMTrigger</p>|
-|||
-|||
 ## **Description:**
 Specifies the type of trigger condition on which History RAM starts acquiring pattern information. 
 
@@ -29,7 +27,6 @@ Specifies the type of trigger condition on which History RAM starts acquiring pa
 |NIDIGITAL\_VAL\_FIRST\_FAILURE (2200)|Starts acquiring pattern information in History RAM on the first failed cycle in a pattern burst.|
 |NIDIGITAL\_VAL\_CYCLE\_NUMBER (2201)|Starts acquiring pattern information in History RAM starting from a specified cycle number.|
 |NIDIGITAL\_VAL\_PATTERN\_LABEL (2202)|Starts acquiring pattern information in History RAM starting from a specified pattern label, augmented by vector and cycle offsets. |
-|||
 
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_CYCLE\_NUMBER\_HISTORY\_RAM\_TRIGGER\_CYCLE\_NUMBER**
@@ -42,8 +39,6 @@ Specifies the type of trigger condition on which History RAM starts acquiring pa
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|[niDigital_ConfigureCycleNumberHistoryRAMTrigger](#chmtopic96 "Triggers and Events Group")|
-|||
-|||
 ## **Description:**
 Specifies the cycle number on which History RAM starts acquiring pattern information when configured for a cycle number trigger. 
 
@@ -58,8 +53,6 @@ Specifies the cycle number on which History RAM starts acquiring pattern informa
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|[niDigital_ConfigurePatternLabelHistoryRAMTrigger](#chmtopic95 "Triggers and Events Group")|
-|||
-|||
 ## **Description:**
 Specifies the number of vectors that follow the specified pattern label, after which History RAM will start acquiring pattern information when configured for a pattern label trigger.
 
@@ -74,8 +67,6 @@ Specifies the number of vectors that follow the specified pattern label, after w
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_ConfigurePatternLabelHistoryRAMTrigger|
-|||
-|||
 ## **Description:**
 Specifies the number of cycles that follow the specified pattern label and vector offset, after which History RAM will start acquiring pattern information when configured for a pattern label trigger.
 
@@ -90,8 +81,6 @@ Specifies the number of cycles that follow the specified pattern label and vecto
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_ConfigurePatternLabelHistoryRAMTrigger|
-|||
-|||
 ## **Description:**
 Specifies the pattern label, augmented by the vector and cycle offset, to determine the point where History RAM will start acquiring pattern information when configured for a pattern label trigger. 
 
@@ -106,8 +95,6 @@ Specifies the pattern label, augmented by the vector and cycle offset, to determ
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_ConfigureHistoryRAMCyclesToAcquire|
-|||
-|||
 ## **Description:**
 Configures which cycles History RAM acquires after the trigger conditions are met. If you configure History RAM to only acquire failed cycles, you must set the pretrigger samples for History RAM to 0. 
 
@@ -115,7 +102,6 @@ Configures which cycles History RAM acquires after the trigger conditions are me
 | :- | :- |
 |NIDIGITAL\_VAL\_FAILED\_CYCLES (2303)|Only acquires cycles that fail a compare after the triggering conditions are met.|
 |NIDIGITAL\_VAL\_ALL\_CYCLES (2304)|Acquires all cycles after the triggering conditions are met.|
-|||
 **Parent topic:** NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **NIDIGITAL\_ATTRIBUTE\_HISTORY\_RAM\_PRETRIGGER\_SAMPLES**
 ## **Specific Attribute:**
@@ -127,8 +113,6 @@ Configures which cycles History RAM acquires after the trigger conditions are me
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|<p>niDigital_ConfigurePatternLabelHistoryRAMTrigger </p><p>niDigital_ConfigureCycleNumberHistoryRAMTrigger</p><p>niDigital_ConfigureFirstFailureHistoryRAMTrigger</p>|
-|||
-|||
 ## **Description:**
 Specifies the number of samples to acquire before the trigger conditions are met. If you configure History RAM to only acquire failed cycles, you must set the pretrigger samples for History RAM to 0. 
 
@@ -143,8 +127,6 @@ Specifies the number of samples to acquire before the trigger conditions are met
 |**Applies to**|N/A|
 |**Coercion**|Yes|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies the maximum number of History RAM samples to acquire per site. If the property is set to -1, it will acquire until the History RAM buffer is full.
 
@@ -159,8 +141,6 @@ Specifies the maximum number of History RAM samples to acquire per site. If the 
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether the instrument acquires a finite number of History RAM samples or acquires continuously.
 
@@ -170,8 +150,6 @@ The maximum number of samples that will be acquired when this property is set to
 | :- | :- |
 |VI\_TRUE|Specifies that History RAM results will not stream into the host buffer until a History RAM fetch API is called.|
 |VI\_FALSE|Specifies that History RAM results will automatically start streaming into a host buffer after a pattern is burst and the History RAM has triggered.|
-|||
-|||
 
 
 |**Default Value:** |
@@ -190,8 +168,6 @@ The maximum number of samples that will be acquired when this property is set to
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies the size, in samples, of the host memory buffer.
 

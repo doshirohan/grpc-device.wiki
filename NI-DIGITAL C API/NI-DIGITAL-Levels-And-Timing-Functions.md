@@ -244,7 +244,6 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetDriveFormat (ViSession
 |**pinList**|List of pin and pin group names for which to configure the time set edges.|
 |**timeSet**|The specified time set name.|
 |**driveFormat**|<p>Drive format of the time set. </p><p>- NIDIGITAL\_VAL\_NR (1500): Non-return.</p><p>- NIDIGITAL\_VAL\_RL (1501): Return to low.</p><p>- NIDIGITAL\_VAL\_RH (1502): Return to high.</p><p>- NIDIGITAL\_VAL\_SBC (1503): Surround by complement.</p>|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -276,7 +275,6 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetEdgeMultiplier (ViSess
 |**pinList**|List of pin and pin group names for which to configure the time set edges.|
 |**timeSet**|The specified time set name.|
 |**edgeMultiplier**|The specified edge multiplier for the pins in the pin list.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -316,7 +314,6 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetCompareEdgesStrobe2x (
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pinList**|List of pin and pin group names for which to configure the time set edges.|
 |**timeSet**|The specified time set name.|
-|||
 |**strobeEdge**|Time when the comparison happens within a vector period. |
 |**strobe2Edge**|Time when the comparison happens for the second DUT cycle within a vector period.|
 
@@ -337,7 +334,6 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetEdge (ViSession vi, Vi
 |**timeSet**|The specified time set name.|
 |**edge**|<p>Name of the edge. </p><p>- NIDIGITAL\_VAL\_DRIVE\_ON (2800)</p><p>- NIDIGITAL\_VAL\_DRIVE\_DATA (2801)</p><p>- NIDIGITAL\_VAL\_DRIVE\_RETURN (2802)</p><p>- NIDIGITAL\_VAL\_DRIVE\_OFF (2803)</p><p>- NIDIGITAL\_VAL\_COMPARE\_STROBE (2804)</p><p>- NIDIGITAL\_VAL\_DRIVE\_DATA\_2 (2805)</p><p>- NIDIGITAL\_VAL\_DRIVE\_RETURN\_2 (2806)</p><p>- NIDIGITAL\_VAL\_COMPARE\_STROBE\_2 (2807)</p>|
 |**time**|The time from the beginning of the vector period in which to place the edge.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -354,9 +350,6 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetPeriod (ViSession vi, ViCons
 |**vi**|The specified digital pattern instrument handle|
 |**timeSet**|The specified time set name.|
 |**period**|Returned period, in seconds, that the edge is configured to.|
-|||
-|||
-|||
 
 Return value: Reports the status of the operation.
 
@@ -375,9 +368,6 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetEdge (ViSession vi, ViConstS
 |**timeSet**|The specified time set name.|
 |**edge**|<p>Name of the edge. </p><p>- NIDIGITAL\_VAL\_DRIVE\_ON (2800)</p><p>- NIDIGITAL\_VAL\_DRIVE\_DATA (2801)</p><p>- NIDIGITAL\_VAL\_DRIVE\_RETURN (2802)</p><p>- NIDIGITAL\_VAL\_DRIVE\_OFF (2803)</p><p>- NIDIGITAL\_VAL\_COMPARE\_STROBE (2804)</p><p>- NIDIGITAL\_VAL\_DRIVE\_DATA\_2 (2805)</p><p>- NIDIGITAL\_VAL\_DRIVE\_RETURN\_2 (2806)</p><p>- NIDIGITAL\_VAL\_COMPARE\_STROBE\_2 (2807)</p>|
 |**time**|Time from the beginning of the vector period in which to place the edge.|
-|||
-|||
-|||
 
 Return value: Reports the status of the operation.
 
@@ -394,11 +384,7 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetEdgeMultiplier (ViSession vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pin**|Name of the specified pin.|
 |**timeSet**|The specified time set name.|
-|||
 |**edgeMultiplier**|Returned edge multiplier of the time set for the specified pin.|
-|||
-|||
-|||
 
 Return value: Reports the status of the operation.
 
@@ -416,9 +402,6 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetDriveFormat (ViSession vi, V
 |**pin**|Name of the specified pin.|
 |**timeSet**|The specified time set name.|
 |**format**|Returned drive format of the time set for the specified pin. |
-|||
-|||
-|||
 
 Return value: Reports the status of the operation.
 
@@ -438,8 +421,6 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetName (ViSession vi, ViInt32 
 |**timeSetIndex**|The specified time set index.|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
 |**name**|The returned time set name at the specified **timeSetIndex**.|
-|||
-|||
 
 Return value: Reports the status of the operation.
 

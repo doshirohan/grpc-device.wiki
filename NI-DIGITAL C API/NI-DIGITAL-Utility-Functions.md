@@ -19,7 +19,6 @@ C Function Prototype: ViStatus niDigital\_reset (ViSession vi)
 |**Parameter** |**Description**|
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -42,7 +41,6 @@ C Function Prototype: ViStatus niDigital\_ResetDevice (ViSession vi)
 |**Parameter** |**Description**|
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -59,7 +57,6 @@ C Function Prototype: ViStatus niDigital\_self\_test (ViSession vi, ViInt16\* te
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**testResult**|A parameter that indicates if the self test passed (0) or failed (!=0).|
 |**testMessage**|The returned self test status message. The array must contain at least 256 characters.|
-|||
 
 Return value: Reports the status of the operation.
 

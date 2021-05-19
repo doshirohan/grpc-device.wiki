@@ -22,8 +22,6 @@
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|[niDigital_PPMU_ConfigureOutputFunction](#chmtopic70 "PPMU Configuration Group")|
-|||
-|||
 ## **Description:**
 Specifies whether the PPMU forces voltage or current to the DUT.
 
@@ -31,7 +29,6 @@ Specifies whether the PPMU forces voltage or current to the DUT.
 | :- | :- |
 |NIDIGITAL\_VAL\_DC\_VOLTAGE (1300)|Specifies the output function to DC Voltage.|
 |NIDIGITAL\_VAL\_DC\_CURRENT (1301)|Specifies the output function to DC Current.|
-|||
 **Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **NIDIGITAL\_ATTRIBUTE\_PPMU\_VOLTAGE\_LEVEL**
 ## **Specific Attribute:**
@@ -43,8 +40,6 @@ Specifies whether the PPMU forces voltage or current to the DUT.
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|[niDigital_PPMU_ConfigureVoltageLevel](#chmtopic72 "DC Voltage Group")|
-|||
-|||
 ## **Description:**
 Specifies the voltage level, in volts, that the PPMU forces to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Voltage. 
 
@@ -65,8 +60,6 @@ Specifies the voltage level, in volts, that the PPMU forces to the DUT. This att
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|[niDigital_PPMU_ConfigureCurrentLimit](#chmtopic73 "DC Voltage Group")|
-|||
-|||
 ## **Description:**
 Specifies the current limit, in amps, that the output cannot exceed while the PPMU forces voltage to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Voltage. The PXIe-6570/6571 does not support the PPMU\_CURRENT\_LIMIT attribute and only allows configuration of the PPMU\_CURRENT\_LIMIT\_RANGE attribute. 
 
@@ -81,7 +74,6 @@ Specifies the current limit, in amps, that the output cannot exceed while the PP
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_PPMU_ConfigureCurrentLimitRange
-|||
 |||
 ## **Description:**
 Specifies the valid range, in amps, to which the current limit can be set while the PPMU forces voltage to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Voltage. 
@@ -101,8 +93,6 @@ niDigital_PPMU_ConfigureVoltageLevel
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns whether the device supports configuration of a current limit when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Voltage. 
 
@@ -117,17 +107,12 @@ Returns whether the device supports configuration of a current limit when you se
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_PPMU_ConfigureCurrentLimit|
-|||
-|||
 ## **Description:**
 Specifies how the output should behave when the current limit is reached.
 
 |**Defined Values:**||
 | :- | :- |
 |NIDIGITAL\_VAL\_CURRENT\_REGULATE (3100)|Controls output current so that it does not exceed the current limit. Power continues to generate even if the current limit is reached.|
-|||
-|||
-|||
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_PPMU\_CURRENT\_LEVEL**
 ## **Specific Attribute:**
@@ -139,8 +124,6 @@ Specifies how the output should behave when the current limit is reached.
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_PPMU_ConfigureCurrentLevel|
-|||
-|||
 ## **Description:**
 Specifies the current level, in amps, that the PPMU forces to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Current. 
 
@@ -169,8 +152,6 @@ NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_PPMU_ConfigureCurrentLevelRange|
-|||
-|||
 ## **Description:**
 Specifies the range of valid values for the current level, in amps, that the PPMU forces to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Current. 
 
@@ -189,8 +170,6 @@ NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_PPMU_ConfigureVoltageLimits|
-|||
-|||
 ## **Description:**
 Specifies the minimum voltage limit, or low clamp voltage (V CL ), in volts, at the pin when the PPMU forces current to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Current. 
 
@@ -209,8 +188,6 @@ NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_PPMU_ConfigureVoltageLimits|
-|||
-|||
 ## **Description:**
 Specifies the maximum voltage limit, or high clamp voltage (V CH ), in volts, at the pin when the PPMU forces current to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Current.
 
@@ -229,8 +206,6 @@ NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_PPMU_ConfigureApertureTime|
-|||
-|||
 ## **Description:**
 Specifies the measurement aperture time for the PPMU.
 
@@ -251,16 +226,12 @@ NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_PPMU_ConfigureApertureTime|
-|||
-|||
 ## **Description:**
 Specifies the units of the measurement aperture time for the PPMU.
 
 |**Defined Values:**||
 | :- | :- |
 |NIDIGITAL\_VAL\_SECONDS (2100)|Specifies the aperture time in seconds.|
-|||
-|||
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
 
 **Related reference**
@@ -276,8 +247,6 @@ NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Enables the instrument to operate in additional voltage ranges where instrument specifications may differ from standard ranges. When set to VI\_TRUE, this attribute enables extended voltage range operation. Review specification deviations for application suitability before using this attribute. NI recommends setting this attribute to VI\_FALSE when not using the extended voltage range to avoid unintentional use of this range.
 

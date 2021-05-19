@@ -15,7 +15,6 @@ C Function Prototype: ViStatus niDigital\_CreateCaptureWaveformParallel (ViSessi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pinList**|List of capture pins from the waveform. The **pinList** must match the capture pins in the pattern that references the waveform. The pin order in the **pinList** determines the bit positions of the data captured by the niDigital\_FetchCaptureWaveform function. |
 |**waveformName**|Waveform name you want to use. Use the **waveformName** with the capture\_start opcode in your pattern. |
-|||
 
 Return value: Reports the status of the operation.
 
@@ -34,7 +33,6 @@ C Function Prototype: ViStatus niDigital\_CreateCaptureWaveformSerial (ViSession
 |**waveformName**|Waveform name you want to use. Use the **waveformName** with the capture\_start opcode in your pattern. |
 |**sampleWidth**|Width in bits of each serial sample. Valid values are between 1 and 32.|
 |**bitOrder**|<p>Order in which to shift the bits. </p><p>- NIDIGITAL\_VAL\_MSB\_FIRST (2500): Specifies the bit order by most significant bit first.</p><p>- NIDIGITAL\_VAL\_LSB\_FIRST (2501): Specifies the bit order by least significant bit first.</p>|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -51,7 +49,6 @@ C Function Prototype: ViStatus niDigital\_CreateCaptureWaveformFromFileDigicaptu
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**waveformName**|Waveform name you want to use. You must specify **waveformName** if the file contains multiple waveforms. Use the **waveformName** with the capture\_start opcode in your pattern. |
 |**waveformFilePath**|Absolute file path to the capture waveform file (.digicapture) you want to load.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -74,7 +71,6 @@ C Function Prototype: ViStatus niDigital\_FetchCaptureWaveformU32 (ViSession vi,
 |**data**|An array of digital states read from the sites in the **siteList**. Each row in the array corresponds to a site in the list. If a site is disabled, not enabled for burst, or the current instrument does not include any capture pins, the function does not return data for that site. Data for each site in the **siteList** are returned sequentially (non-interleaved). If you are using a list of pin names to read data from multiple instruments, use the niDigital\_SortSiteResultsViUInt32Waveform function to order and combine the data to match the **siteList**. You can also use the niDigital\_GetSiteResultsSiteNumbers function to obtain a list of returned sites.|
 |**actualNumWaveforms**|Number of waveforms written to the data array.|
 |**actualSamplesPerWaveform**|Number of samples per waveform written to the data array.|
-|||
 
 Return value: Reports the status of the operation.
 

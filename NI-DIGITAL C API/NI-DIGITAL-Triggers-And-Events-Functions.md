@@ -84,7 +84,6 @@ C Function Prototype: ViStatus niDigital\_SendSoftwareEdgeTrigger (ViSession vi,
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**trigger**|<p>The trigger you want to override. </p><p>- NIDIGITAL\_VAL\_START\_TRIGGER (2000): Overrides the Start trigger. You must specify an empty string in the **triggerIdentifier** parameter.</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER (2001): Overrides the conditional jump trigger. You must specify a conditional jump trigger instance in the **triggerIdentifier** parameter.</p>|
 |**triggerIdentifier**|<p>Specifies which instance of the conditional jump trigger you want to override. </p><p>- VI\_NULL ("")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER0 ("conditionalJumpTrigger0")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER1 ("conditionalJumpTrigger1")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER2 ("conditionalJumpTrigger2")</p><p>- NIDIGITAL\_VAL\_CONDITIONAL\_JUMP\_TRIGGER3 ("conditionalJumpTrigger3")</p>|
-|||
 
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 

@@ -39,7 +39,6 @@ C Function Prototype: ViStatus niDigital\_ReadSequencerRegister (ViSession vi, V
 |||
 |:-|:-|
 |**value**|Value read from the sequencer register.|
-|||
 
 Return value: Reports the status of the operation.
 

@@ -14,7 +14,6 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureVoltageLevel (ViSession
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**voltageLevel**|Voltage level that the PPMU forces to the DUT pin.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -42,7 +41,6 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureCurrentLimit (ViSession
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**behavior**|<p>Behavior of the output current when the current limit is reached. </p><p>- NIDIGITAL\_VAL\_CURRENT\_REGULATE (3100): Controls output current so that it does not exceed the current limit. Power continues to generate even if the current limit is reached.</p>|
 |**limit**|Current limit, in amps, on the pins in the **channelList** parameter.The valid values for this parameter are defined by the current limit range.|
-|||
 
 Return value: Reports the status of the operation.
 
@@ -65,7 +63,6 @@ C Function Prototype: ViStatus niDigital\_ConfigureCurrentLimitRange (ViSession 
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**range**|Current range, in amps, to use when forcing a voltage from the PPMU to a DUT.|
-|||
 
 Return value: Reports the status of the operation.
 

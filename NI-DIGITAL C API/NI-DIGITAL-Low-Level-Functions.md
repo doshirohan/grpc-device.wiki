@@ -137,7 +137,6 @@ C Function Prototype: ViStatus niDigital\_GetChannelNameFromString (ViSession vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**index**|<p>Index list for the channels in the session. Valid values are from zero to the total number of channels in the session minus one. The index string can be one of the following formats: </p><p>- A comma-separated list—for example, "0,2,3,1" </p><p>- A range using a hyphen—for example, "0-3" </p><p>- A range using a colon—for example, "0:3 " </p><p>You can combine comma-separated lists and ranges that use a hyphen or colon. Both out-of-order and repeated indices are supported ("2,3,0," "1,2,2,3"). White space characters, including spaces, tabs, feeds, and carriage returns, are allowed between characters. Ranges can be incrementing or decrementing. </p>|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
-|||
 |**name**|The returned channel name(s) at the specified index.|
 
 Return value: Reports the status of the operation. If the buffer size is 0 or too small for the error description, the buffer size needed for the full description is returned.

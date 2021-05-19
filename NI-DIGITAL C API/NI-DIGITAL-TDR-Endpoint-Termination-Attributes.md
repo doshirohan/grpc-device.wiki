@@ -10,8 +10,6 @@
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|niDigital_ApplyTDROffsets|
-|||
-|||
 ## **Description:**
 Specifies whether TDR Channels are connected to an open circuit or a short to ground.
 

@@ -18,8 +18,6 @@
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether to cache the value of attributes. When caching is enabled, the instrument driver keeps track of the current instrument settings and avoids sending redundant commands to the instrument. This significantly increases execution speed. Caching is always enabled in the driver, regardless of the value of this attribute.
 
@@ -38,8 +36,6 @@ niDigital_BurstPatternSynchronized
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Checks the range and validates parameter and attribute values you pass to NI-Digital Pattern Driver functions.
 
@@ -56,8 +52,6 @@ Ranges are always checked, regardless of the attribute setting.
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether the NI-Digital Pattern Driver queries the digital pattern instrument status after each operation.
 
@@ -74,8 +68,6 @@ The instrument status is always queried, regardless of the attribute setting.
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies whether the IVI engine keeps a list of the value coercions it makes for integer and real type attributes. Enabling record value coercions is not supported.
 
@@ -90,8 +82,6 @@ Specifies whether the IVI engine keeps a list of the value coercions it makes fo
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Simulates I/O operations. After you open a session, you cannot change the simulation state. Use the niDigital\_InitWithOptions function to enable simulation.
 
@@ -106,8 +96,6 @@ Simulates I/O operations. After you open a session, you cannot change the simula
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 This attribute is not supported.
 
@@ -122,8 +110,6 @@ This attribute is not supported.
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string containing the logical name that you specified when opening the current IVI session. This attribute is not supported.
 
@@ -138,8 +124,6 @@ Returns a string containing the logical name that you specified when opening the
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a string that contains a comma-separated list of class-extension groups that the driver implements.
 
@@ -154,8 +138,6 @@ Returns a string that contains a comma-separated list of class-extension groups 
 |**Applies to**|Device|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Returns a comma delimited string that contains the supported digital pattern instrument models for the specific driver.
 

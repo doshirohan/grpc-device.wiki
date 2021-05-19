@@ -11,8 +11,6 @@
 |**Applies to**|Channel|
 |**Coercion**|Yes|
 |**High-level Functions**|niDigital_ClockGenerator_GenerateClock|
-|||
-|||
 ## **Description:**
 Specifies the frequency for the clock generator. 
 
@@ -27,8 +25,6 @@ Specifies the frequency for the clock generator.
 |**Applies to**|Channel|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Indicates whether the clock generator is running. 
 

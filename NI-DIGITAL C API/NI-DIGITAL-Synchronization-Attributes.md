@@ -12,8 +12,6 @@
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies the terminal name for the output trigger signal of the Start trigger. 
 
@@ -30,8 +28,6 @@ You can use this terminal name as an input signal source for another trigger.
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies the terminal name for the output trigger signal of the Sequencer Flags trigger. 
 
@@ -48,8 +44,6 @@ You can use this terminal name as an input signal source for another trigger.
 |**Applies to**|N/A|
 |**Coercion**|None|
 |**High-level Functions**|N/A|
-|||
-|||
 ## **Description:**
 Specifies the terminal name for the output trigger signal of the specified instance of a Pattern Opcode Event. 
 
