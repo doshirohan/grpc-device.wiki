@@ -123,3 +123,9 @@ NI-TClk contains high-level functions that set most of the attributes. NI recomm
 |**attributeId**|ViAttr |Specifies the ID of the attribute that you want to set. **Supported Attributes** |NITCLK_ATTR_SYNC_PULSE_SOURCE NITCLK_ATTR_SYNC_PULSE_CLOCK_SOURCE NITCLK_ATTR_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL|
 |**value**|ViConstString |Specifies the value of the attribute. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
