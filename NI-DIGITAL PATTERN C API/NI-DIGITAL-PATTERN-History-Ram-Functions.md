@@ -21,10 +21,10 @@ C Function Prototype: ViStatus niDigital\_ConfigurePatternLabelHistoryRAMTrigger
 |**vectorOffset**|Number of vectors following the specified pattern label after which History RAM will start acquiring pattern information |
 |**cycleOffset**|The number of cycles following the specified pattern label and vector offset after which History RAM will start acquiring pattern information.|
 |**pretriggerSamples**|The number of samples to acquire before the trigger conditions are met. The digital pattern instrument may capture up to 15 pretrigger samples.|
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureCycleNumberHistoryRAMTrigger**
 Triggers and Events Group 
 
@@ -37,10 +37,10 @@ C Function Prototype: ViStatus niDigital\_ConfigureCycleNumberHistoryRAMTrigger 
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**cycleNumber**|Number of cycles to execute in the current pattern burst before triggering History RAM.|
 |**preTriggerSamples**|The number of samples to acquire before the trigger conditions are met. The digital pattern instrument may capture up to 15 pretrigger samples.|
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureFirstFailureHistoryRAMTrigger**
 Triggers and Events Group 
 
@@ -52,11 +52,10 @@ C Function Prototype: ViStatus niDigital\_ConfigureFirstFailureHistoryRAMTrigger
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pretriggerSamples**|The number of samples to acquire before the trigger conditions are met. The digital pattern instrument may capture up to 15 pretrigger samples.|
-|||
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureHistoryRAMCyclesToAcquire**
 History RAM Configuration Group 
 
@@ -68,11 +67,10 @@ C Function Prototype: ViStatus niDigital\_ConfigureHistoryRAMCyclesToAcquire (Vi
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**cyclesToAcquire**|<p>Cycles History RAM will acquire after triggering conditions are met. </p><p>- NIDIGITAL\_VAL\_FAILED\_CYCLES (2303)</p><p>- NIDIGITAL\_VAL\_ALL\_CYCLES (2304)</p>|
-|||
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetHistoryRAMSampleCount**
 History RAM Action Group 
 
@@ -85,11 +83,10 @@ C Function Prototype: ViStatus niDigital\_GetHistoryRAMSampleCount (ViSession vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**site**|Site specified as a string in the form of *siteN*, where *N* is the site number. The function returns an error if more than one site is specified.|
 |**sampleCount**|The returned number of samples that History RAM acquired.|
-|||
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_FetchHistoryRAMCycleInformation**
 History RAM Action Group 
 
@@ -107,11 +104,10 @@ C Function Prototype: ViStatus niDigital\_FetchHistoryRAMCycleInformation (ViSes
 |**vectorNumber**|The returned vector number within the pattern for the acquired cycle. Vector numbers start at 0 from the beginning of the pattern.|
 |**cycleNumber**|Returns the cycle number acquired by this History RAM sample. Cycle numbers start at 0 from the beginning of the pattern burst.|
 |**numDutCycles**|The returned number of DUT cycles contained in the cycle acquired by this History RAM sample. This is only needed if the pattern uses the edge multiplier feature.|
-|||
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_FetchHistoryRAMCyclePinData**
 History RAM Action Group 
 
@@ -131,11 +127,10 @@ C Function Prototype: ViStatus niDigital\_FetchHistoryRAMCyclePinData (ViSession
 |**actualPinStates**|The returned pin state acquired by History RAM in the order specified in **pinList**. Pins without defined edges in the specified DUT cycle will return NIDIGITAL\_VAL\_NOT\_A\_PIN\_STATE (254).|
 |**perPinPassFail**|The returned pass fail information for pins in the order specified in **pinList**. Pins without defined edges in the specified DUT cycle will return pass (VI\_TRUE).|
 |**actualNumPinData**|Number of values written to the array parameters.|
-|||
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_FetchHistoryRAMScanCycleNumber**
 History RAM Action Group 
 
@@ -147,12 +142,9 @@ C Function Prototype: ViStatus niDigital\_FetchHistoryRAMScanCycleNumber (ViSess
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**site**|Site specified as a string in the form of *siteN*, where *N* is the site number. The function returns an error if more than one site is specified.|
-|||
 |**sampleIndex**|The index of the History RAM sample to fetch. Each History RAM sample contains information about a single cycle in the pattern burst.|
-|||
 |**scanCycleNumber**|Returns the scan cycle number acquired by this History RAM sample. Scan cycle numbers start at 0 from the first cycle of the scan vector. Scan cycle numbers are -1 for cycles that do not have a scan opcode.|
-|||
-|||
+
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
