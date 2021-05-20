@@ -60,6 +60,12 @@ If the Pause Triggers are configured for all generation sessions that support Pa
 |**sessionCount**|ViUInt32 |Specifies the number of elements in the **sessions** array.|
 |**sessions**|ViSession [] |Specifies the array of session references that are being synchronized. Obtain session references from the instrument driver by using the *<driver name>* Get Session Reference function, where *<driver name>* is the name of the instrument driver. Example: niScope\_GetSessionReference. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_Synchronize**
 ViStatus niTClk\_Synchronize (ViUInt32 sessionCount, ViSession sessions [], ViReal64 minTime);
 ## **Purpose**
@@ -79,6 +85,12 @@ Synchronizes the TClk signals on the given sessions. After the niTClk\_Synchroni
 |**sessions**|ViSession [] |Specifies the array of session references that are being synchronized. Obtain session references from the instrument driver by using the *<driver name>* Get Session Reference function, where *<driver name>* is the name of the instrument driver. Example: niScope\_GetSessionReference. |
 |**minTime**|ViReal64 |Specifies the minimum TClk period, in seconds. Valid values are 0.0 s to 0.050 s (50 ms), inclusive. The minimum period for a single chassis/PC is 200 ns. If the specified value is less than 200 ns, NI-TClk automatically coerces the minimum TClk period to 200 ns. For multichassis synchronization, adjust this value to account for the propagation delays through the various devices and cables. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_Initiate**
 ## **Specific Function** 
 ViStatus niTClk\_Initiate (ViUInt32 sessionCount, ViSession sessions []);
@@ -97,6 +109,12 @@ For example, the session that exports the TClk-synchronized Start Trigger is not
 |**sessionCount**|ViUInt32 |Specifies the number of elements in the **sessions** array. |
 |**sessions**|ViSession [] |Specifies the array of session references that are being synchronized. Obtain session references from the instrument driver by using the *<driver name>* Get Session Reference function, where *<driver name>* is the name of the instrument driver. Example: niScope\_GetSessionReference. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_WaitUntilDone**
 ViStatus niTClk\_WaitUntilDone (ViUInt32 sessionCount, ViSession sessions [], ViReal64 timeout);
 ## **Purpose**
@@ -118,6 +136,12 @@ This function is most useful for finite data operations that you want to complet
 |**sessions**|ViSession [] |Specifies the array of session references that are being synchronized. Obtain session references from the instrument driver by using the *<driver name>* Get Session Reference function, where *<driver name>* is the name of the instrument driver. Example: niScope\_GetSessionReference. |
 |**timeout**|ViReal64 |Specifies the amount of time, in seconds, that the niTClk\_WaitUntilDone function waits, for the sessions to complete. If the **timeout** parameter is exceeded, the niTClk\_WaitUntilDone function returns an error. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_GetExtendedErrorInfo**
 ## **Specific Function** 
 ViStatus niTClk\_GetExtendedErrorInfo (ViChar errorString [], ViUInt32 errorStringSize);
@@ -136,3 +160,9 @@ To determine the function that returned an error, use the return values of the i
 |**errorString**|ViChar [] |Extended error description. If **errorString** is NULL, then the string is not large enough to hold the entire error description. In this case, niTClk\_GetExtendedErrorInfo returns the size of the full error string, which can be used with niTClk\_GetExtendedErrorInfo to retrieve the full error string. |
 |**errorStringSize**|ViUInt32 |Size of **errorString**. If **errorStringSize** is 0, then it is not large enough to hold the entire error description. In this case, niTClk\_GetExtendedErrorInfo returns the size of the full error string, which can be used with niTClk\_GetExtendedErrorInfo to retrieve the full error string.|
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
