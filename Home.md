@@ -25,4 +25,3 @@ Additional benefits of this client/server architecture are:
 | NI-DMM | 20.0.0 |20.1.0|20.5.0|
 | NI-SCOPE | 20.7.0 |20.1.0|20.7.0|
 | NI-SWITCH | 20.0.0 |20.1.0|20.5.0|
-| NI-TCLK| 20.7.0 |20.0.0|20.7.0|
