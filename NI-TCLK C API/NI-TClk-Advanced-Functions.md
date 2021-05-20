@@ -67,3 +67,9 @@ Finishes synchronizing the Sync Pulse Sender.
 |**sessions**|ViSession [] |Specifies the array of session references that are being synchronized. Obtain session references from the instrument driver by using the *<driver name>* Get Session Reference function, where *<driver name>* is the name of the instrument driver. Example: niScope\_GetSessionReference. |
 |**minTime**|ViReal64 |Specifies the minimum TClk period, in seconds. Valid values are 0.0 to 0.050 s (50 ms), inclusive. The minimum period for a single chassis/PC is 200 ns. If the specified value is less than 200 ns, NI-TClk automatically coerces the minimum TClk period to 200 ns. For multichassis synchronization, adjust this value to account for the propagation delays through the various devices and cables. |
 ## Return Value
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
