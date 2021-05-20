@@ -136,3 +136,9 @@ To determine the function that returned an error, use the return values of the i
 |**errorString**|ViChar [] |Extended error description. If **errorString** is NULL, then the string is not large enough to hold the entire error description. In this case, niTClk\_GetExtendedErrorInfo returns the size of the full error string, which can be used with niTClk\_GetExtendedErrorInfo to retrieve the full error string. |
 |**errorStringSize**|ViUInt32 |Size of **errorString**. If **errorStringSize** is 0, then it is not large enough to hold the entire error description. In this case, niTClk\_GetExtendedErrorInfo returns the size of the full error string, which can be used with niTClk\_GetExtendedErrorInfo to retrieve the full error string.|
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
