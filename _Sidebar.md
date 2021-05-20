@@ -1089,7 +1089,7 @@
     </details>
     <!--  --------------NI-DIGITAL details block------------------- -->
     <details>
-      <summary><a href="NI-DIGITAL-C-Function-Reference">NI-DIGITAL</a></summary>
+      <summary><a href="NI-DIGITAL-C-Function-Reference">NI-DIGITAL PATTERN</a></summary>
       <blockquote>
         <details>
           <summary><a href="NI-DIGITAL-Init-And-Close-Functions">Init And Close Functions</a>
