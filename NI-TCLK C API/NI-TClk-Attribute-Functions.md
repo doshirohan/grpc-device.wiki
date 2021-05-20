@@ -20,6 +20,18 @@ Queries the value of an NI-TClk ViReal64 attribute.
 |*Output*|||
 |**value**|ViReal64 |Returns the value of the attribute. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_GetAttributeViSession**
 ViStatus niTClk\_GetAttributeViSession (ViSession session, ViConstString channelName, ViAttr attributeId, ViSession \*value);
 ## **Purpose**
@@ -35,6 +47,12 @@ Queries the value of an NI-TClk ViSession attribute.
 |*Output*|||
 |**value**|ViSession|Returns the value of the attribute.|
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_GetAttributeViString**
 ViStatus niTClk\_GetAttributeViString (ViSession session, ViConstString channelName, ViAttr attributeId, ViInt32 bufSize, ViChar value []);
 ## **Purpose**
@@ -59,6 +77,12 @@ If you want to call the niTClk\_GetAttributeViString function only to get the re
 |*Output*|||
 |**value**|ViChar [] |Returns the value for the attribute. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 If you pass NULL for the value or 0 for the buffer size, or if the size of value prevents the function from reporting the entire value, this function returns the number of characters needed to report the value. 
 # **niTClk\_SetAttributeViReal64**
 ViStatus niTClk\_SetAttributeViReal64 (ViSession session, ViConstString channelName, ViAttr attributeId, ViReal64 value); 
@@ -81,6 +105,12 @@ NI-TClk contains high-level functions that set most of the attributes. NI recomm
 |**attributeId**|ViAttr |Specifies the ID of the attribute that you want to set. **Supported Attribute** |NITCLK_ATTR_SAMPLE_CLOCK_DELAY|
 |**value**|ViReal64 |Specifies the value of the attribute. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_SetAttributeViSession**
 ViStatus niTClk\_SetAttributeViSession (ViSession session, ViConstString channelName, ViAttr attributeId, ViSession value);
 ## **Purpose**
@@ -102,6 +132,12 @@ NI-TClk contains high-level functions that set most of the attributes. NI recomm
 |**attributeId**|ViAttr |Specifies the ID of the attribute that you want to set. **Supported Attributes** |NITCLK_ATTR_START_TRIGGER_MASTER_SESSION NITCLK_ATTR_SEQUENCER_FLAG_MASTER_SESSION NITCLK_ATTR_REF_TRIGGER_MASTER_SESSION NITCLK_ATTR_SCRIPT_TRIGGER_MASTER_SESSION NITCLK_ATTR_PAUSE_TRIGGER_MASTER_SESSION|
 |**value**|ViSession |Specifies the value of the attribute. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 # **niTClk\_SetAttributeViString**
 ViStatus niTClk\_SetAttributeViString (ViSession session, ViConstString channelName, ViAttr attributeId, ViConstString value);
 ## **Purpose**
@@ -123,6 +159,18 @@ NI-TClk contains high-level functions that set most of the attributes. NI recomm
 |**attributeId**|ViAttr |Specifies the ID of the attribute that you want to set. **Supported Attributes** |NITCLK_ATTR_SYNC_PULSE_SOURCE NITCLK_ATTR_SYNC_PULSE_CLOCK_SOURCE NITCLK_ATTR_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL|
 |**value**|ViConstString |Specifies the value of the attribute. |
 ## **Return Value**
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
+The status code returned by the function.
+- A value of 0 indicates success.
+- A negative value indicates an error.
+- A value greater than 0 indicates a warning.
+
+Use niTClk_GetExtendedErrorInfo to get detailed information about individual errors and warnings.
 The status code returned by the function.
 - A value of 0 indicates success.
 - A negative value indicates an error.
