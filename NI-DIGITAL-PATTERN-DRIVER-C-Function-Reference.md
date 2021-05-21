@@ -159,8 +159,8 @@
   - [niDigital\_GetPinResultsPinInformation](NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_GetPinResultsPinInformation)
   - [niDigital\_GetSiteResultsSiteNumbers](NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_GetSiteResultsSiteNumbers)
 - [Frequency Measurement Functions](NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions)
-  - [**niDigital\_FrequencyCounter\_ConfigureMeasurementTime**](NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions#niDigital_FrequencyCounter_ConfigureMeasurementTime)
-  - [**niDigital\_FrequencyCounter\_MeasureFrequency**](NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions#niDigital_FrequencyCounter_MeasureFrequency)
+  - [niDigital\_FrequencyCounter\_ConfigureMeasurementTime](NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions#niDigital_FrequencyCounter_ConfigureMeasurementTime)
+  - [niDigital\_FrequencyCounter\_MeasureFrequency](NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions#niDigital_FrequencyCounter_MeasureFrequency)
 # gRPC API Attributes
 **Note** C API attributes that used '_ATTR_' in their names have been updated in this gRPC release to use '_ATTRIBUTE_'.
 - [IVI Inherent Attributes](NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes)
