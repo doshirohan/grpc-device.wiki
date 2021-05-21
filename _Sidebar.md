@@ -1132,911 +1132,911 @@
         </details>
         <!--  --------------NI-DIGITAL details block------------------- -->
         <details>
-            <summary><a href="NI-DIGITAL-PATTERN-C-Function-Reference">NI-DIGITAL PATTERN</a></summary>
+            <summary><a href="NI-DIGITAL-PATTERN-DRIVER-C-Function-Reference">NI-DIGITAL PATTERN DRIVER</a></summary>
             <blockquote>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Init-And-Close-Functions">Init And Close Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Init-And-Close-Functions">Init And Close Functions</a>
                     </summary>
                     <ul>
-                        <li><a href="NI-DIGITAL-PATTERN-Init-And-Close-Functions#niDigital_init">niDigital_init</a>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-Init-And-Close-Functions#niDigital_init">niDigital_init</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Init-And-Close-Functions#niDigital_InitWithOptions">niDigital_InitWithOptions</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Init-And-Close-Functions#niDigital_InitWithOptions">niDigital_InitWithOptions</a>
                         </li>
-                        <li><a href="NI-DIGITAL-PATTERN-Init-And-Close-Functions#niDigital_close">niDigital_close</a>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-Init-And-Close-Functions#niDigital_close">niDigital_close</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Session-Locking-Functions">Session Locking Functions</a>
-                    </summary>
-                    <ul>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Session-Locking-Functions#niDigital_LockSession">niDigital_LockSession</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Session-Locking-Functions#niDigital_UnlockSession">niDigital_UnlockSession</a>
-                        </li>
-                    </ul>
-                </details>
-                <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Utility-Functions">Utility Functions</a></summary>
-                    <ul>
-                        <li><a href="NI-DIGITAL-PATTERN-Utility-Functions#niDigital_reset">niDigital_reset</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Utility-Functions#niDigital_ResetDevice">niDigital_ResetDevice</a>
-                        </li>
-                        <li><a href="NI-DIGITAL-PATTERN-Utility-Functions#niDigital_self_test">niDigital_self_test</a>
-                        </li>
-                    </ul>
-                </details>
-                <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Error-Handling-Functions">Error Handling Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Session-Locking-Functions">Session Locking Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Error-Handling-Functions#niDigital_GetError">niDigital_GetError</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Session-Locking-Functions#niDigital_LockSession">niDigital_LockSession</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Error-Handling-Functions#niDigital_ClearError">niDigital_ClearError</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Error-Handling-Functions#niDigital_error_message">niDigital_error_message</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Session-Locking-Functions#niDigital_UnlockSession">niDigital_UnlockSession</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Calibration-Functions">Calibration Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Utility-Functions">Utility Functions</a></summary>
+                    <ul>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-Utility-Functions#niDigital_reset">niDigital_reset</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Utility-Functions#niDigital_ResetDevice">niDigital_ResetDevice</a>
+                        </li>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-Utility-Functions#niDigital_self_test">niDigital_self_test</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Error-Handling-Functions">Error Handling Functions</a>
+                    </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Calibration-Functions#niDigital_SelfCalibrate">niDigital_SelfCalibrate</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Error-Handling-Functions#niDigital_GetError">niDigital_GetError</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Error-Handling-Functions#niDigital_ClearError">niDigital_ClearError</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Error-Handling-Functions#niDigital_error_message">niDigital_error_message</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Attributes-Functions">Attributes Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Calibration-Functions">Calibration Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_GetAttributeViInt32">niDigital_GetAttributeViInt32</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_GetAttributeViInt64">niDigital_GetAttributeViInt64</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_GetAttributeViReal64">niDigital_GetAttributeViReal64</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_GetAttributeViString">niDigital_GetAttributeViString</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_GetAttributeViSession">niDigital_GetAttributeViSession</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_GetAttributeViBoolean">niDigital_GetAttributeViBoolean</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_SetAttributeViInt32">niDigital_SetAttributeViInt32</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_SetAttributeViInt64">niDigital_SetAttributeViInt64</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_SetAttributeViReal64">niDigital_SetAttributeViReal64</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_SetAttributeViString">niDigital_SetAttributeViString</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_SetAttributeViSession">niDigital_SetAttributeViSession</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_SetAttributeViBoolean">niDigital_SetAttributeViBoolean</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Attributes-Functions#niDigital_ResetAttribute">niDigital_ResetAttribute</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Calibration-Functions#niDigital_SelfCalibrate">niDigital_SelfCalibrate</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pin-Map-Functions">Pin Map Functions</a></summary>
-                    <ul>
-                        <li><a href="NI-DIGITAL-PATTERN-Pin-Map-Functions#niDigital_LoadPinMap">niDigital_LoadPinMap</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Pin-Map-Functions#niDigital_EnableSites">niDigital_EnableSites</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Pin-Map-Functions#niDigital_DisableSites">niDigital_DisableSites</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-Pin-Map-Functions#niDigital_IsSiteEnabled">niDigital_IsSiteEnabled</a>
-                        </li>
-                    </ul>
-                </details>
-                <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Low-Level-Functions">Low Level Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions">Attributes Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_CreatePinMap">niDigital_CreatePinMap</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_GetAttributeViInt32">niDigital_GetAttributeViInt32</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_CreatePinGroup">niDigital_CreatePinGroup</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_GetAttributeViInt64">niDigital_GetAttributeViInt64</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_CreateChannelMap">niDigital_CreateChannelMap</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_GetAttributeViReal64">niDigital_GetAttributeViReal64</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_MapPinToChannel">niDigital_MapPinToChannel</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_GetAttributeViString">niDigital_GetAttributeViString</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_EndChannelMap">niDigital_EndChannelMap</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_GetAttributeViSession">niDigital_GetAttributeViSession</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_GetPinName">niDigital_GetPinName</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_GetAttributeViBoolean">niDigital_GetAttributeViBoolean</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_GetChannelName">niDigital_GetChannelName</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_SetAttributeViInt32">niDigital_SetAttributeViInt32</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Functions#niDigital_GetChannelNameFromString">niDigital_GetChannelNameFromString</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_SetAttributeViInt64">niDigital_SetAttributeViInt64</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_SetAttributeViReal64">niDigital_SetAttributeViReal64</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_SetAttributeViString">niDigital_SetAttributeViString</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_SetAttributeViSession">niDigital_SetAttributeViSession</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_SetAttributeViBoolean">niDigital_SetAttributeViBoolean</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Attributes-Functions#niDigital_ResetAttribute">niDigital_ResetAttribute</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pin-Control-Functions">Pin
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pin-Map-Functions">Pin Map Functions</a></summary>
+                    <ul>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-Pin-Map-Functions#niDigital_LoadPinMap">niDigital_LoadPinMap</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pin-Map-Functions#niDigital_EnableSites">niDigital_EnableSites</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pin-Map-Functions#niDigital_DisableSites">niDigital_DisableSites</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pin-Map-Functions#niDigital_IsSiteEnabled">niDigital_IsSiteEnabled</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions">Low Level Functions</a></summary>
+                    <ul>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_CreatePinMap">niDigital_CreatePinMap</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_CreatePinGroup">niDigital_CreatePinGroup</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_CreateChannelMap">niDigital_CreateChannelMap</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_MapPinToChannel">niDigital_MapPinToChannel</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_EndChannelMap">niDigital_EndChannelMap</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_GetPinName">niDigital_GetPinName</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_GetChannelName">niDigital_GetChannelName</a>
+                        </li>
+                        <li><a
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Functions#niDigital_GetChannelNameFromString">niDigital_GetChannelNameFromString</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pin-Control-Functions">Pin
                             Control Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pin-Control-Functions#niDigital_SelectFunction">niDigital_SelectFunction</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pin-Control-Functions#niDigital_SelectFunction">niDigital_SelectFunction</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Static-IO-Functions">Static IO Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Static-IO-Functions">Static IO Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Static-IO-Functions#niDigital_ReadStatic">niDigital_ReadStatic</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Static-IO-Functions#niDigital_ReadStatic">niDigital_ReadStatic</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Static-IO-Functions#niDigital_WriteStatic">niDigital_WriteStatic</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Static-IO-Functions#niDigital_WriteStatic">niDigital_WriteStatic</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Clock-Generator-Functions">Clock
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Functions">Clock
                             Generator Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Clock-Generator-Functions#niDigital_ClockGenerator_GenerateClock">niDigital_ClockGenerator_GenerateClock</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Functions#niDigital_ClockGenerator_GenerateClock">niDigital_ClockGenerator_GenerateClock</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Clock-Generator-Functions#niDigital_ClockGenerator_Initiate">niDigital_ClockGenerator_Initiate</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Functions#niDigital_ClockGenerator_Initiate">niDigital_ClockGenerator_Initiate</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Clock-Generator-Functions#niDigital_ClockGenerator_Abort">niDigital_ClockGenerator_Abort</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Functions#niDigital_ClockGenerator_Abort">niDigital_ClockGenerator_Abort</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions">Levels And Timing Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions">Levels And Timing Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_LoadSpecifications">niDigital_LoadSpecifications</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_LoadSpecifications">niDigital_LoadSpecifications</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_UnloadSpecifications">niDigital_UnloadSpecifications</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_UnloadSpecifications">niDigital_UnloadSpecifications</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_LoadLevels">niDigital_LoadLevels</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_LoadLevels">niDigital_LoadLevels</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_LoadTiming">niDigital_LoadTiming</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_LoadTiming">niDigital_LoadTiming</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ApplyLevelsAndTiming">niDigital_ApplyLevelsAndTiming</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ApplyLevelsAndTiming">niDigital_ApplyLevelsAndTiming</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureVoltageLevels">niDigital_ConfigureVoltageLevels</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureVoltageLevels">niDigital_ConfigureVoltageLevels</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureActiveLoadLevels">niDigital_ConfigureActiveLoadLevels</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureActiveLoadLevels">niDigital_ConfigureActiveLoadLevels</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTerminationMode">niDigital_ConfigureTerminationMode</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTerminationMode">niDigital_ConfigureTerminationMode</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_CreateTimeSet">niDigital_CreateTimeSet</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_CreateTimeSet">niDigital_CreateTimeSet</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetPeriod">niDigital_ConfigureTimeSetPeriod</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetPeriod">niDigital_ConfigureTimeSetPeriod</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges">niDigital_ConfigureTimeSetDriveEdges</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges">niDigital_ConfigureTimeSetDriveEdges</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe">niDigital_ConfigureTimeSetCompareEdgesStrobe</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe">niDigital_ConfigureTimeSetCompareEdgesStrobe</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveFormat">niDigital_ConfigureTimeSetDriveFormat</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveFormat">niDigital_ConfigureTimeSetDriveFormat</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_DeleteAllTimeSets">niDigital_DeleteAllTimeSets</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_DeleteAllTimeSets">niDigital_DeleteAllTimeSets</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdgeMultiplier">niDigital_ConfigureTimeSetEdgeMultiplier</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdgeMultiplier">niDigital_ConfigureTimeSetEdgeMultiplier</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges2x">niDigital_ConfigureTimeSetDriveEdges2x</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetDriveEdges2x">niDigital_ConfigureTimeSetDriveEdges2x</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe2x">niDigital_ConfigureTimeSetCompareEdgesStrobe2x</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetCompareEdgesStrobe2x">niDigital_ConfigureTimeSetCompareEdgesStrobe2x</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdge">niDigital_ConfigureTimeSetEdge</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_ConfigureTimeSetEdge">niDigital_ConfigureTimeSetEdge</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_GetTimeSetPeriod">niDigital_GetTimeSetPeriod</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_GetTimeSetPeriod">niDigital_GetTimeSetPeriod</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_GetTimeSetEdge">niDigital_GetTimeSetEdge</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_GetTimeSetEdge">niDigital_GetTimeSetEdge</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_GetTimeSetEdgeMultiplier">niDigital_GetTimeSetEdgeMultiplier</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_GetTimeSetEdgeMultiplier">niDigital_GetTimeSetEdgeMultiplier</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_GetTimeSetDriveFormat">niDigital_GetTimeSetDriveFormat</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_GetTimeSetDriveFormat">niDigital_GetTimeSetDriveFormat</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Levels-And-Timing-Functions#niDigital_GetTimeSetName">niDigital_GetTimeSetName</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Levels-And-Timing-Functions#niDigital_GetTimeSetName">niDigital_GetTimeSetName</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-TDR-Functions">TDR Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-TDR-Functions">TDR Functions</a></summary>
                     <ul>
-                        <li><a href="NI-DIGITAL-PATTERN-TDR-Functions#niDigital_TDR">niDigital_TDR</a></li>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-TDR-Functions#niDigital_TDR">niDigital_TDR</a></li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-TDR-Functions#niDigital_ApplyTDROffsets">niDigital_ApplyTDROffsets</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-TDR-Functions#niDigital_ApplyTDROffsets">niDigital_ApplyTDROffsets</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-PPMU-Configuration-Functions">PPMU Configuration Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Configuration-Functions">PPMU Configuration Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureOutputFunction">niDigital_PPMU_ConfigureOutputFunction</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureOutputFunction">niDigital_PPMU_ConfigureOutputFunction</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureApertureTime">niDigital_PPMU_ConfigureApertureTime</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Configuration-Functions#niDigital_PPMU_ConfigureApertureTime">niDigital_PPMU_ConfigureApertureTime</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-DC-Voltage-Functions">DC Voltage Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-DC-Voltage-Functions">DC Voltage Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-DC-Voltage-Functions#niDigital_PPMU_ConfigureVoltageLevel">niDigital_PPMU_ConfigureVoltageLevel</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-DC-Voltage-Functions#niDigital_PPMU_ConfigureVoltageLevel">niDigital_PPMU_ConfigureVoltageLevel</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimit">niDigital_PPMU_ConfigureCurrentLimit</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimit">niDigital_PPMU_ConfigureCurrentLimit</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimitRange">niDigital_PPMU_ConfigureCurrentLimitRange</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-DC-Voltage-Functions#niDigital_PPMU_ConfigureCurrentLimitRange">niDigital_PPMU_ConfigureCurrentLimitRange</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-DC-Current">DC Current</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-DC-Current">DC Current</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevel">niDigital_PPMU_ConfigureCurrentLevel</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevel">niDigital_PPMU_ConfigureCurrentLevel</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevelRange">niDigital_PPMU_ConfigureCurrentLevelRange</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevelRange">niDigital_PPMU_ConfigureCurrentLevelRange</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-DC-Current-Functions#niDigital_PPMU_ConfigureVoltageLimits">niDigital_PPMU_ConfigureVoltageLimits</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-DC-Current-Functions#niDigital_PPMU_ConfigureVoltageLimits">niDigital_PPMU_ConfigureVoltageLimits</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-PPMU-Action-Functions">PPMU Action Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Action-Functions">PPMU Action Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Action-Functions#niDigital_PPMU_Source">niDigital_PPMU_Source</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Action-Functions#niDigital_PPMU_Source">niDigital_PPMU_Source</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Action-Functions#niDigital_PPMU_Measure">niDigital_PPMU_Measure</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Action-Functions#niDigital_PPMU_Measure">niDigital_PPMU_Measure</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions">Pattern
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions">Pattern
                             Configuration Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_LoadPattern">niDigital_LoadPattern</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_LoadPattern">niDigital_LoadPattern</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_UnloadAllPatterns">niDigital_UnloadAllPatterns</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_UnloadAllPatterns">niDigital_UnloadAllPatterns</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_ConfigureStartLabel">niDigital_ConfigureStartLabel</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_ConfigureStartLabel">niDigital_ConfigureStartLabel</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_ConfigurePatternBurstSites">niDigital_ConfigurePatternBurstSites</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_ConfigurePatternBurstSites">niDigital_ConfigurePatternBurstSites</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_GetPatternPinIndexes">niDigital_GetPatternPinIndexes</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_GetPatternPinIndexes">niDigital_GetPatternPinIndexes</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_GetPatternPinList">niDigital_GetPatternPinList</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_GetPatternPinList">niDigital_GetPatternPinList</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Configuration-Functions#niDigital_GetPatternName">niDigital_GetPatternName</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_GetPatternName">niDigital_GetPatternName</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pattern-Action-Functions">Pattern Action Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Action-Functions">Pattern Action Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Action-Functions#niDigital_BurstPattern">niDigital_BurstPattern</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Action-Functions#niDigital_BurstPattern">niDigital_BurstPattern</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Action-Functions#niDigital_BurstPatternSynchronized">niDigital_BurstPatternSynchronized</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Action-Functions#niDigital_BurstPatternSynchronized">niDigital_BurstPatternSynchronized</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions">Low Level Action Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions">Low Level Action Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions#niDigital_Commit">niDigital_Commit</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Commit">niDigital_Commit</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions#niDigital_Initiate">niDigital_Initiate</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Initiate">niDigital_Initiate</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions#niDigital_IsDone">niDigital_IsDone</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_IsDone">niDigital_IsDone</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions#niDigital_WaitUntilDone">niDigital_WaitUntilDone</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_WaitUntilDone">niDigital_WaitUntilDone</a>
                         </li>
-                        <li><a href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions#niDigital_Abort">niDigital_Abort</a>
+                        <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Abort">niDigital_Abort</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Low-Level-Action-Functions#niDigital_AbortKeepAlive">niDigital_AbortKeepAlive</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_AbortKeepAlive">niDigital_AbortKeepAlive</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-History-Ram-Functions">History
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions">History
                             Ram Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_ConfigurePatternLabelHistoryRAMTrigger">niDigital_ConfigurePatternLabelHistoryRAMTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigurePatternLabelHistoryRAMTrigger">niDigital_ConfigurePatternLabelHistoryRAMTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_ConfigureCycleNumberHistoryRAMTrigger">niDigital_ConfigureCycleNumberHistoryRAMTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigureCycleNumberHistoryRAMTrigger">niDigital_ConfigureCycleNumberHistoryRAMTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_ConfigureFirstFailureHistoryRAMTrigger">niDigital_ConfigureFirstFailureHistoryRAMTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigureFirstFailureHistoryRAMTrigger">niDigital_ConfigureFirstFailureHistoryRAMTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_ConfigureHistoryRAMCyclesToAcquire">niDigital_ConfigureHistoryRAMCyclesToAcquire</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigureHistoryRAMCyclesToAcquire">niDigital_ConfigureHistoryRAMCyclesToAcquire</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_GetHistoryRAMSampleCount">niDigital_GetHistoryRAMSampleCount</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_GetHistoryRAMSampleCount">niDigital_GetHistoryRAMSampleCount</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_FetchHistoryRAMCycleInformation">niDigital_FetchHistoryRAMCycleInformation</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_FetchHistoryRAMCycleInformation">niDigital_FetchHistoryRAMCycleInformation</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_FetchHistoryRAMCyclePinData">niDigital_FetchHistoryRAMCyclePinData</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_FetchHistoryRAMCyclePinData">niDigital_FetchHistoryRAMCyclePinData</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-Ram-Functions#niDigital_FetchHistoryRAMScanCycleNumber">niDigital_FetchHistoryRAMScanCycleNumber</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_FetchHistoryRAMScanCycleNumber">niDigital_FetchHistoryRAMScanCycleNumber</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Source-Memory-Functions">Source Memory Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions">Source Memory Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Source-Memory-Functions#niDigital_CreateSourceWaveformParallel">niDigital_CreateSourceWaveformParallel</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions#niDigital_CreateSourceWaveformParallel">niDigital_CreateSourceWaveformParallel</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Source-Memory-Functions#niDigital_CreateSourceWaveformSerial">niDigital_CreateSourceWaveformSerial</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions#niDigital_CreateSourceWaveformSerial">niDigital_CreateSourceWaveformSerial</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Source-Memory-Functions#niDigital_CreateSourceWaveformFromFileTDMS">niDigital_CreateSourceWaveformFromFileTDMS</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions#niDigital_CreateSourceWaveformFromFileTDMS">niDigital_CreateSourceWaveformFromFileTDMS</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Source-Memory-Functions#niDigital_WriteSourceWaveformBroadcastU32">niDigital_WriteSourceWaveformBroadcastU32</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions#niDigital_WriteSourceWaveformBroadcastU32">niDigital_WriteSourceWaveformBroadcastU32</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Source-Memory-Functions#niDigital_WriteSourceWaveformSiteUniqueU32">niDigital_WriteSourceWaveformSiteUniqueU32</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions#niDigital_WriteSourceWaveformSiteUniqueU32">niDigital_WriteSourceWaveformSiteUniqueU32</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Source-Memory-Functions#niDigital_WriteSourceWaveformDataFromFileTDMS">niDigital_WriteSourceWaveformDataFromFileTDMS</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Source-Memory-Functions#niDigital_WriteSourceWaveformDataFromFileTDMS">niDigital_WriteSourceWaveformDataFromFileTDMS</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Capture-Memory-Functions">Capture Memory Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Capture-Memory-Functions">Capture Memory Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Capture-Memory-Functions#niDigital_CreateCaptureWaveformParallel">niDigital_CreateCaptureWaveformParallel</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Capture-Memory-Functions#niDigital_CreateCaptureWaveformParallel">niDigital_CreateCaptureWaveformParallel</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Capture-Memory-Functions#niDigital_CreateCaptureWaveformSerial">niDigital_CreateCaptureWaveformSerial</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Capture-Memory-Functions#niDigital_CreateCaptureWaveformSerial">niDigital_CreateCaptureWaveformSerial</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Capture-Memory-Functions#niDigital_CreateCaptureWaveformFromFileDigicapture">niDigital_CreateCaptureWaveformFromFileDigicapture</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Capture-Memory-Functions#niDigital_CreateCaptureWaveformFromFileDigicapture">niDigital_CreateCaptureWaveformFromFileDigicapture</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Capture-Memory-Functions#niDigital_FetchCaptureWaveformU32">niDigital_FetchCaptureWaveformU32</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Capture-Memory-Functions#niDigital_FetchCaptureWaveformU32">niDigital_FetchCaptureWaveformU32</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Triggers-And-Events-Functions">Triggers And
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions">Triggers And
                             Events Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Triggers-And-Events-Functions#niDigital_ExportSignal">niDigital_ExportSignal</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ExportSignal">niDigital_ExportSignal</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger">niDigital_ConfigureDigitalEdgeStartTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger">niDigital_ConfigureDigitalEdgeStartTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Triggers-And-Events-Functions#niDigital_ConfigureSoftwareEdgeStartTrigger">niDigital_ConfigureSoftwareEdgeStartTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ConfigureSoftwareEdgeStartTrigger">niDigital_ConfigureSoftwareEdgeStartTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Triggers-And-Events-Functions#niDigital_DisableStartTrigger">niDigital_DisableStartTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_DisableStartTrigger">niDigital_DisableStartTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Triggers-And-Events-Functions#niDigital_SendSoftwareEdgeTrigger">niDigital_SendSoftwareEdgeTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_SendSoftwareEdgeTrigger">niDigital_SendSoftwareEdgeTrigger</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Conditional-Jump-Trigger-Functions">Conditional Jump
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions">Conditional Jump
                             Trigger Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger">niDigital_ConfigureDigitalEdgeConditionalJumpTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger">niDigital_ConfigureDigitalEdgeConditionalJumpTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Conditional-Jump-Trigger-Functions#niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger">niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger">niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Conditional-Jump-Trigger-Functions#niDigital_DisableConditionalJumpTrigger">niDigital_DisableConditionalJumpTrigger</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_DisableConditionalJumpTrigger">niDigital_DisableConditionalJumpTrigger</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Sequencer-Flag-Functions">Sequencer Flag Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Flag-Functions">Sequencer Flag Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sequencer-Flag-Functions#niDigital_WriteSequencerFlag">niDigital_WriteSequencerFlag</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Flag-Functions#niDigital_WriteSequencerFlag">niDigital_WriteSequencerFlag</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sequencer-Flag-Functions#niDigital_WriteSequencerFlagSynchronized">niDigital_WriteSequencerFlagSynchronized</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Flag-Functions#niDigital_WriteSequencerFlagSynchronized">niDigital_WriteSequencerFlagSynchronized</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sequencer-Flag-Functions#niDigital_ReadSequencerFlag">niDigital_ReadSequencerFlag</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Flag-Functions#niDigital_ReadSequencerFlag">niDigital_ReadSequencerFlag</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Sequencer-Register-Functions">Sequencer Register Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Register-Functions">Sequencer Register Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sequencer-Register-Functions#niDigital_WriteSequencerRegister">niDigital_WriteSequencerRegister</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Register-Functions#niDigital_WriteSequencerRegister">niDigital_WriteSequencerRegister</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sequencer-Register-Functions#niDigital_ReadSequencerRegister">niDigital_ReadSequencerRegister</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sequencer-Register-Functions#niDigital_ReadSequencerRegister">niDigital_ReadSequencerRegister</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Match-Fail-Combination-Functions">Match Fail
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Match-Fail-Combination-Functions">Match Fail
                             Combination Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Match-Fail-Combination-Functions#niDigital_EnableMatchFailCombination">niDigital_EnableMatchFailCombination</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Match-Fail-Combination-Functions#niDigital_EnableMatchFailCombination">niDigital_EnableMatchFailCombination</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pattern-Results-Functions">Pattern Results Functions</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Results-Functions">Pattern Results Functions</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Results-Functions#niDigital_GetSitePassFail">niDigital_GetSitePassFail</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Results-Functions#niDigital_GetSitePassFail">niDigital_GetSitePassFail</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Results-Functions#niDigital_GetFailCount">niDigital_GetFailCount</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Results-Functions#niDigital_GetFailCount">niDigital_GetFailCount</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Sort-Results-Functions">Sort Results Functions</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions">Sort Results Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_GetPinResultsPinInformation">niDigital_GetPinResultsPinInformation</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_GetPinResultsPinInformation">niDigital_GetPinResultsPinInformation</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_GetSiteResultsSiteNumbers">niDigital_GetSiteResultsSiteNumbers</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_GetSiteResultsSiteNumbers">niDigital_GetSiteResultsSiteNumbers</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_SortPinResultsBySiteViReal64">niDigital_SortPinResultsBySiteViReal64</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortPinResultsBySiteViReal64">niDigital_SortPinResultsBySiteViReal64</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_SortPinResultsBySiteViInt64">niDigital_SortPinResultsBySiteViInt64</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortPinResultsBySiteViInt64">niDigital_SortPinResultsBySiteViInt64</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_SortPinResultsBySiteViUInt8">niDigital_SortPinResultsBySiteViUInt8</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortPinResultsBySiteViUInt8">niDigital_SortPinResultsBySiteViUInt8</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_SortSiteResultsViBoolean">niDigital_SortSiteResultsViBoolean</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortSiteResultsViBoolean">niDigital_SortSiteResultsViBoolean</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Sort-Results-Functions#niDigital_SortSiteResultsViUInt32Waveform">niDigital_SortSiteResultsViUInt32Waveform</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortSiteResultsViUInt32Waveform">niDigital_SortSiteResultsViUInt32Waveform</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Frequency-Measurement-Functions">Frequency
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions">Frequency
                             Measurement Functions</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Frequency-Measurement-Functions#niDigital_FrequencyCounter_ConfigureMeasurementTimeniDigital_FrequencyCounter_MeasureFrequency">niDigital_FrequencyCounter_ConfigureMeasurementTimeniDigital_FrequencyCounter_MeasureFrequency</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions#niDigital_FrequencyCounter_ConfigureMeasurementTimeniDigital_FrequencyCounter_MeasureFrequency">niDigital_FrequencyCounter_ConfigureMeasurementTimeniDigital_FrequencyCounter_MeasureFrequency</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes">IVI Inherent
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes">IVI Inherent
                             Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_CACHE">NIDIGITAL_ATTRIBUTE_CACHE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_CACHE">NIDIGITAL_ATTRIBUTE_CACHE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_RANGE_CHECK">NIDIGITAL_ATTRIBUTE_RANGE_CHECK</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_RANGE_CHECK">NIDIGITAL_ATTRIBUTE_RANGE_CHECK</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS">NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS">NIDIGITAL_ATTRIBUTE_QUERY_INSTRUMENT_STATUS</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS">NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS">NIDIGITAL_ATTRIBUTE_RECORD_COERCIONS</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_SIMULATE">NIDIGITAL_ATTRIBUTE_SIMULATE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_SIMULATE">NIDIGITAL_ATTRIBUTE_SIMULATE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK">NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK">NIDIGITAL_ATTRIBUTE_INTERCHANGE_CHECK</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_LOGICAL_NAME">NIDIGITAL_ATTRIBUTE_LOGICAL_NAME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_LOGICAL_NAME">NIDIGITAL_ATTRIBUTE_LOGICAL_NAME</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES">NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES">NIDIGITAL_ATTRIBUTE_GROUP_CAPABILITIES</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS">NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-IVI-Inherent-Attributes#NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS">NIDIGITAL_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes">Specific
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes">Specific
                             Driver
                             Information Attributes, Read Only</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_REVISION</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT">NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT">NIDIGITAL_ATTRIBUTE_CHANNEL_COUNT</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MANUFACTURER</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL">NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION">NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION">NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Driver-Setup-Information">Driver Setup
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Driver-Setup-Information">Driver Setup
                             Information Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Driver-Setup-Information-Attributes#NIDIGITAL_ATTRIBUTE_DRIVER_SETUP">NIDIGITAL_ATTRIBUTE_DRIVER_SETUP</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Driver-Setup-Information-Attributes#NIDIGITAL_ATTRIBUTE_DRIVER_SETUP">NIDIGITAL_ATTRIBUTE_DRIVER_SETUP</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Device-Attributes-Attributes">Device Attributes</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Device-Attributes-Attributes">Device Attributes</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Device-Attributes#NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER">NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Device-Attributes#NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER">NIDIGITAL_ATTRIBUTE_SERIAL_NUMBER</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pin-Control-Attributes">Pin Control Attributes</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pin-Control-Attributes">Pin Control Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pin-Control-Attributes#NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION">NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pin-Control-Attributes#NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION">NIDIGITAL_ATTRIBUTE_SELECTED_FUNCTION</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes">Level
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes">Level
                             Configuration Attributes</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIL">NIDIGITAL_ATTRIBUTE_VIL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIL">NIDIGITAL_ATTRIBUTE_VIL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIH">NIDIGITAL_ATTRIBUTE_VIH</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VIH">NIDIGITAL_ATTRIBUTE_VIH</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOL">NIDIGITAL_ATTRIBUTE_VOL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOL">NIDIGITAL_ATTRIBUTE_VOL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOH">NIDIGITAL_ATTRIBUTE_VOH</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VOH">NIDIGITAL_ATTRIBUTE_VOH</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VTERM">NIDIGITAL_ATTRIBUTE_VTERM</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_VTERM">NIDIGITAL_ATTRIBUTE_VTERM</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_TERMINATION_MODE">NIDIGITAL_ATTRIBUTE_TERMINATION_MODE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_TERMINATION_MODE">NIDIGITAL_ATTRIBUTE_TERMINATION_MODE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_IOH</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Level-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM">NIDIGITAL_ATTRIBUTE_ACTIVE_LOAD_VCOM</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes">Trigger
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes">Trigger
                             Configuration Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_SOURCE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_START_TRIGGER_EDGE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TYPE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_SOURCE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE">NIDIGITAL_ATTRIBUTE_DIGITAL_EDGE_CONDITIONAL_JUMP_TRIGGER_EDGE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_CONDITIONAL_JUMP_TRIGGER_OUTPUT_TERMINAL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Trigger-Configuration-Attributes#NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_CONDITIONAL_JUMP_TRIGGER_TERMINAL_NAME</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-PPMU-Attributes">PPMU Attributes</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes">PPMU Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION">NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION">NIDIGITAL_ATTRIBUTE_PPMU_OUTPUT_FUNCTION</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_SUPPORTED</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_BEHAVIOR</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL_RANGE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_LOW</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH">NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LIMIT_HIGH</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-AttributesNIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-AttributesNIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS">NIDIGITAL_ATTRIBUTE_PPMU_APERTURE_TIME_UNITS</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-PPMU-Attributes#NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE">NIDIGITAL_ATTRIBUTE_PPMU_ALLOW_EXTENDED_VOLTAGE_RANGE</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Patterns-Attributes">Patterns Attributes</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Patterns-Attributes">Patterns Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_START_LABEL">NIDIGITAL_ATTRIBUTE_START_LABEL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_START_LABEL">NIDIGITAL_ATTRIBUTE_START_LABEL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_MASK_COMPARE">NIDIGITAL_ATTRIBUTE_MASK_COMPARE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Patterns-Attributes#NIDIGITAL_ATTRIBUTE_MASK_COMPARE">NIDIGITAL_ATTRIBUTE_MASK_COMPARE</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Pattern-Opcode-Event-Attributes">Pattern Opcode
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Opcode-Event-Attributes">Pattern Opcode
                             Event Attributes</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Pattern-Opcode-Event-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Opcode-Event-Attributes#NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL">NIDIGITAL_ATTRIBUTE_EXPORTED_PATTERN_OPCODE_EVENT_OUTPUT_TERMINAL</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Timing-Offset-Attributes">Timing Offset Attributes</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Timing-Offset-Attributes">Timing Offset Attributes</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TDR_OFFSET">NIDIGITAL_ATTRIBUTE_TDR_OFFSET</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TDR_OFFSET">NIDIGITAL_ATTRIBUTE_TDR_OFFSET</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY_ENABLED</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Timing-Offset-Attributes#NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY">NIDIGITAL_ATTRIBUTE_TIMING_ABSOLUTE_DELAY</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Keep-Alive-Attributes">Keep Alive Attributes</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Keep-Alive-Attributes">Keep Alive Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE">NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE">NIDIGITAL_ATTRIBUTE_HALT_ON_KEEP_ALIVE_OPCODE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE">NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Keep-Alive-Attributes#NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE">NIDIGITAL_ATTRIBUTE_IS_KEEP_ALIVE_ACTIVE</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Frequency-Measurement-Attributes">Frequency
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Attributes">Frequency
                             Measurement Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Frequency-Measurement-Attributes#NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME">NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Attributes#NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME">NIDIGITAL_ATTRIBUTE_FREQUENCY_COUNTER_MEASUREMENT_TIME</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Clock-Generator-Attributes">Clock Generator Attributes</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Attributes">Clock Generator Attributes</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_FREQUENCY</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Attributes#NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING">NIDIGITAL_ATTRIBUTE_CLOCK_GENERATOR_IS_RUNNING</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-History-RAM-Attributes">History RAM</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes">History RAM</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_TRIGGER_TYPE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER">NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER">NIDIGITAL_ATTRIBUTE_CYCLE_NUMBER_HISTORY_RAM_TRIGGER_CYCLE_NUMBER</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_VECTOR_OFFSET</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_CYCLE_OFFSET</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL">NIDIGITAL_ATTRIBUTE_PATTERN_LABEL_HISTORY_RAM_TRIGGER_LABEL</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_CYCLES_TO_ACQUIRE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_PRETRIGGER_SAMPLES</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_MAX_SAMPLES_TO_ACQUIRE_PER_SITE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_NUMBER_OF_SAMPLES_IS_FINITE</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-History-RAM-Attributes#NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE">NIDIGITAL_ATTRIBUTE_HISTORY_RAM_BUFFER_SIZE_PER_SITE</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-Synchronization-Attributes">Synchronization Attributes</a>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Synchronization-Attributes">Synchronization Attributes</a>
                     </summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_START_TRIGGER_TERMINAL_NAME</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_SEQUENCER_FLAG_TERMINAL_NAME</a>
                         </li>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-Synchronization-Attributes#NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME">NIDIGITAL_ATTRIBUTE_PATTERN_OPCODE_EVENT_TERMINAL_NAME</a>
                         </li>
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-TDR-Endpoint-Termination-Attributes">TDR Endpoint
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-TDR-Endpoint-Termination-Attributes">TDR Endpoint
                             Termination Attributes</a></summary>
                     <ul>
                         <li><a
-                                href="NI-DIGITAL-PATTERN-TDR-Endpoint-Termination-Attributes#NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION">NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION</a>
+                                href="NI-DIGITAL-PATTERN-DRIVER-TDR-Endpoint-Termination-Attributes#NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION">NIDIGITAL_ATTRIBUTE_TDR_ENDPOINT_TERMINATION</a>
                         </li>
                     </ul>
                 </details>
