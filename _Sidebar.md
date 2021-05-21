@@ -1429,7 +1429,7 @@
                     </ul>
                 </details>
                 <details>
-                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-DC-Current">DC Current</a></summary>
+                    <summary><a href="NI-DIGITAL-PATTERN-DRIVER-DC-Current-Functions">DC Current Functions</a></summary>
                     <ul>
                         <li><a
                                 href="NI-DIGITAL-PATTERN-DRIVER-DC-Current-Functions#niDigital_PPMU_ConfigureCurrentLevel">niDigital_PPMU_ConfigureCurrentLevel</a>
