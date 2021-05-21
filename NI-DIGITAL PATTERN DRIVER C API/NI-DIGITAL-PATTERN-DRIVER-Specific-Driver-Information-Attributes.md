@@ -8,7 +8,8 @@
   - [**NIDIGITAL\_ATTRIBUTE\_INSTRUMENT\_MODEL**](#NIDIGITAL_ATTRIBUTE_INSTRUMENT_MODEL)
   - [**NIDIGITAL\_ATTRIBUTE\_INSTRUMENT\_FIRMWARE\_REVISION**](#NIDIGITAL_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION)
   - [**NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**](#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION)
-  - [**NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSIONNIDIGITAL\_ATTRIBUTE\_I/O\_RESOURCE\_DESCRIPTOR**](#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIONNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR)
+  - [**NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**](#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION)
+  - [**NIDIGITAL\_ATTRIBUTE\_I/O\_RESOURCE\_DESCRIPTOR**](#NIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR)
 # **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_DESCRIPTION**
 ## **Specific Attribute:**
 
@@ -133,5 +134,35 @@ Returns a string that contains the firmware revision information for the digital
 |**High-level Functions**|N/A|
 ## **Description:**
 Returns the major version number of the class specification with which NI-Digital is compliant. This attribute is not supported.
+
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
+# **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
+## **Specific Attribute:**
+
+|**Numeric Value**|1050516|
+| :- | :- |
+|**Datatype**|ViInt32|
+|**Access**|R|
+|**Applies to**|Device|
+|**Coercion**|None|
+|**High-level Functions**|N/A|
+
+## **Description:**
+Returns the minor version number of the class specification with which NI-Digital is compliant. This attribute is not supported.
+
+**Parent topic:** NI-Digital Pattern Driver C Function Reference
+# **NIDIGITAL\_ATTRIBUTE\_I/O\_RESOURCE\_DESCRIPTOR**
+## **Specific Attribute:**
+
+|**Numeric Value**|1050304|
+| :- | :- |
+|**Datatype**|ViString|
+|**Access**|R|
+|**Applies to**|Device|
+|**Coercion**|None|
+|**High-level Functions**|N/A|
+
+## **Description:**
+Returns a string that contains the resource descriptor that the NI-Digital Pattern Driver uses to identify the digital pattern instrument.
 
 **Parent topic:** NI-Digital Pattern Driver C Function Reference
