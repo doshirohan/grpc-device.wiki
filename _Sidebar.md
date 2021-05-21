@@ -1356,7 +1356,7 @@
                                                 </li>
                                                 <li><a href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NIDIGITAL_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSIO</a>
                                                 </li>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR">NNIDIGITAL_ATTRIBUTE_I/O_RESOURCE_DESCRIPTOR</a>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Specific-Driver-Information-Attributes#NIDIGITAL_ATTRIBUTE_IO_RESOURCE_DESCRIPTOR">NNIDIGITAL_ATTRIBUTE_IO_RESOURCE_DESCRIPTOR</a>
                                                 </li>
                                         </ul>
                                 </details>
