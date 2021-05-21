@@ -1680,21 +1680,6 @@
                         <li><a
                                 href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_GetSiteResultsSiteNumbers">niDigital_GetSiteResultsSiteNumbers</a>
                         </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortPinResultsBySiteViReal64">niDigital_SortPinResultsBySiteViReal64</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortPinResultsBySiteViInt64">niDigital_SortPinResultsBySiteViInt64</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortPinResultsBySiteViUInt8">niDigital_SortPinResultsBySiteViUInt8</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortSiteResultsViBoolean">niDigital_SortSiteResultsViBoolean</a>
-                        </li>
-                        <li><a
-                                href="NI-DIGITAL-PATTERN-DRIVER-Sort-Results-Functions#niDigital_SortSiteResultsViUInt32Waveform">niDigital_SortSiteResultsViUInt32Waveform</a>
-                        </li>
                     </ul>
                 </details>
                 <details>

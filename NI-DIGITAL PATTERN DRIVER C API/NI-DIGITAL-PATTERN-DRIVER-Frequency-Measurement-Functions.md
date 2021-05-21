@@ -1,5 +1,6 @@
 # Frequency Measurement Functions
-  - [**niDigital\_FrequencyCounter\_ConfigureMeasurementTimeniDigital\_FrequencyCounter\_MeasureFrequency**](#niDigital_FrequencyCounter_ConfigureMeasurementTimeniDigital_FrequencyCounter_MeasureFrequency)
+  - [**niDigital\_FrequencyCounter\_ConfigureMeasurementTime**](#niDigital_FrequencyCounter_ConfigureMeasurementTime)
+  - [**niDigital\_FrequencyCounter\_MeasureFrequency**](#niDigital_FrequencyCounter_MeasureFrequency)
 # **niDigital\_FrequencyCounter\_ConfigureMeasurementTime**
 Frequency Counters Group 
 
