@@ -3,7 +3,6 @@
   - [**niDigital\_ResetDevice**](#niDigital_ResetDevice)
   - [**niDigital\_self\_test**](#niDigital_self_test)
 # **niDigital\_reset**
-Utility Group 
 
 Resets a digital pattern instrument to a known state.
 
@@ -22,9 +21,7 @@ C Function Prototype: ViStatus niDigital\_reset (ViSession vi)
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ResetDevice**
-Utility Group 
 
 Returns a digital pattern instrument to a known state. 
 
@@ -44,9 +41,7 @@ C Function Prototype: ViStatus niDigital\_ResetDevice (ViSession vi)
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_self\_test**
-Utility Group 
 
 Returns self test results from a digital pattern instrument. This test requires several minutes to execute. 
 
@@ -59,5 +54,3 @@ C Function Prototype: ViStatus niDigital\_self\_test (ViSession vi, ViInt16\* te
 |**testMessage**|The returned self test status message. The array must contain at least 256 characters.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

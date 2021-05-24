@@ -3,7 +3,6 @@
   - [**niDigital\_WriteSequencerFlagSynchronized**](#niDigital_WriteSequencerFlagSynchronized)
   - [**niDigital\_ReadSequencerFlag**](#niDigital_ReadSequencerFlag)
 # **niDigital\_WriteSequencerFlag**
-Sequencer Flag Group 
 
 Writes the state of a pattern sequencer flag. Use pattern sequencer flags to coordinate execution between the pattern sequencer and a runtime test program.
 
@@ -20,9 +19,7 @@ C Function Prototype: ViStatus niDigital\_WriteSequencerFlag (ViSession vi, ViCo
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_WriteSequencerFlagSynchronized**
-Sequencer Flag Group 
 
 Writes a Boolean value to the pattern **sequencer flag** for synchronized digital pattern instruments. Use pattern sequencer flags to coordinate execution between the pattern sequencer and a runtime program.
 
@@ -40,9 +37,7 @@ C Function Prototype: ViStatus niDigital\_WriteSequencerFlagSynchronized (ViUInt
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ReadSequencerFlag**
-Sequencer Flag Group 
 
 Reads the state of a pattern sequencer flag. Use pattern sequencer flags to coordinate execution between the pattern sequencer and a runtime test program. 
 
@@ -58,5 +53,3 @@ C Function Prototype: ViStatus niDigital\_ReadSequencerFlag (ViSession vi, ViCon
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

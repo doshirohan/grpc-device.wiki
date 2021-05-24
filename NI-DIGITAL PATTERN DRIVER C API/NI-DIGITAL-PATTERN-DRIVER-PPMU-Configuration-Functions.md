@@ -2,7 +2,6 @@
   - [**niDigital\_PPMU\_ConfigureOutputFunction**](#niDigital_PPMU_ConfigureOutputFunction)
   - [**niDigital\_PPMU\_ConfigureApertureTime**](#niDigital_PPMU_ConfigureApertureTime)
 # **niDigital\_PPMU\_ConfigureOutputFunction**
-PPMU Configuration Group 
 
 Configures to source DC voltage or DC current from the PPMU.
 
@@ -18,15 +17,7 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureOutputFunction (ViSessi
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
-
-**Related reference**
-
-NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL
-
-NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL
 # **niDigital\_PPMU\_ConfigureApertureTime**
-PPMU Configuration Group 
 
 Configures the aperture time for a PPMU measurement on the specified channel(s).
 
@@ -40,5 +31,3 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureApertureTime (ViSession
 |**units**|<p>Units of the measurement aperture time. </p><p>- NIDIGITAL\_VAL\_SECONDS (2100): Specifies the aperture time in seconds.</p>|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

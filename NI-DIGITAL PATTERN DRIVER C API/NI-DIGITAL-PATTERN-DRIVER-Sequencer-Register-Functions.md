@@ -2,7 +2,6 @@
   - [**niDigital\_WriteSequencerRegister**](#niDigital_WriteSequencerRegister)
   - [**niDigital\_ReadSequencerRegister**](#niDigital_ReadSequencerRegister)
 # **niDigital\_WriteSequencerRegister**
-Sequencer Register Group 
 
 Writes a value to a pattern sequencer register. Use pattern sequencer registers to pass numeric values between the pattern sequencer and a runtime test program. 
 
@@ -18,9 +17,7 @@ C Function Prototype: ViStatus niDigital\_WriteSequencerRegister (ViSession vi, 
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ReadSequencerRegister**
-Sequencer Register Group 
 
 Reads the value of a pattern sequencer register. Use pattern sequencer registers to pass numeric values between the pattern sequencer and a runtime test program. For example, you can use this function to read a register modified by the write\_reg opcode during a pattern burst. 
 
@@ -35,5 +32,3 @@ C Function Prototype: ViStatus niDigital\_ReadSequencerRegister (ViSession vi, V
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

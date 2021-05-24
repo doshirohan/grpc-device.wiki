@@ -17,7 +17,7 @@
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|<p>niDigital_ConfigureDigitalEdgeStartTrigger </p><p>niDigital_ConfigureSoftwareEdgeStartTrigger</p><p>niDigital_DisableStartTrigger</p>|
+|**High-level Functions**|<p>[niDigital_ConfigureDigitalEdgeStartTrigger](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger) </p><p>[niDigital_ConfigureSoftwareEdgeStartTrigger](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ConfigureSoftwareEdgeStartTrigger)</p><p>[niDigital_DisableStartTrigger](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_DisableStartTrigger)</p>|
 ## **Description:**
 Specifies the Start trigger type.
 
@@ -28,15 +28,7 @@ The digital pattern instrument waits for this trigger after you call the niDigit
 |NIDIGITAL\_VAL\_NONE (1700)|Disables the Start trigger. Pattern bursting starts immediately after you call the niDigital\_init function or the niDigital\_BurstPattern function.|
 |NIDIGITAL\_VAL\_DIGITAL\_EDGE (1701)|Pattern bursting does not start until the digital pattern instrument detects a digital edge.|
 |NIDIGITAL\_VAL\_SOFTWARE (1702)|Pattern bursting does not start until the digital pattern instrument receives a software Start trigger. Create a software Start trigger by calling the niDigital\_SendSoftwareEdgeTrigger function and selecting start trigger in the **trigger** parameter.Related information: SendSoftwareEdgeTrigger function.|
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 
-**Related reference**
-
-niDigital_BurstPattern
-
-niDigital_Initiate
-
-niDigital_SendSoftwareEdgeTrigger
 # **NIDIGITAL\_ATTRIBUTE\_DIGITAL\_EDGE\_START\_TRIGGER\_SOURCE**
 ## **Specific Attribute:**
 
@@ -46,7 +38,7 @@ niDigital_SendSoftwareEdgeTrigger
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_ConfigureDigitalEdgeStartTrigger|
+|**High-level Functions**|[niDigital_ConfigureDigitalEdgeStartTrigger](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger)|
 ## **Description:**
 Specifies the source terminal for the Start trigger. This property is used when the NIDIGITAL\_ATTRIBUTE\_START\_TRIGGER\_TYPE attribute is set to Digital Edge. 
 
@@ -65,7 +57,6 @@ You can specify source terminals in one of two ways. If the digital pattern inst
 
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_DIGITAL\_EDGE\_START\_TRIGGER\_EDGE**
 ## **Specific Attribute:**
 
@@ -75,7 +66,7 @@ You can specify source terminals in one of two ways. If the digital pattern inst
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_ConfigureDigitalEdgeStartTrigger|
+|**High-level Functions**|[niDigital_ConfigureDigitalEdgeStartTrigger](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ConfigureDigitalEdgeStartTrigger)|
 ## **Description:**
 Specifies the active edge for the Start trigger. This property is used when the NIDIGITAL\_ATTRIBUTE\_START\_TRIGGER\_TYPE attribute is set to Digital Edge.
 
@@ -83,7 +74,6 @@ Specifies the active edge for the Start trigger. This property is used when the 
 | :- | :- |
 |NIDIGITAL\_VAL\_RISING\_EDGE (1800)|Asserts the trigger when the signal transitions from low level to high level.|
 |NIDIGITAL\_VAL\_FALLING\_EDGE (1801)|Asserts the trigger when the signal transitions from high level to low level.|
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_EXPORTED\_START\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute:**
 
@@ -93,7 +83,7 @@ Specifies the active edge for the Start trigger. This property is used when the 
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_ExportSignal|
+|**High-level Functions**|[niDigital_ExportSignal](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ExportSignal)|
 ## **Description:**
 Specifies the destination terminal for exporting the Start trigger.
 
@@ -113,7 +103,6 @@ Terminals can be specified in one of two ways. If the digital pattern instrument
 
 **Note** These defined values are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_CONDITIONAL\_JUMP\_TRIGGER\_TYPE**
 ## **Specific Attribute:**
 
@@ -123,7 +112,7 @@ Terminals can be specified in one of two ways. If the digital pattern instrument
 |**Access**|R/W|
 |**Applies to**|Conditional Jump Trigger instance|
 |**Coercion**|No|
-|**High-level Functions**|<p>niDigital_ConfigureDigitalEdgeConditionalJumpTrigger</p><p>niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger</p><p>niDigital_DisableConditionalJumpTrigger</p>|
+|**High-level Functions**|<p>[niDigital_ConfigureDigitalEdgeConditionalJumpTrigger](NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger)</p><p>[niDigital_ConfigureSoftwareEdgeConditionalJumpTrigger](NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger)</p><p>[niDigital_DisableConditionalJumpTrigger](NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_DisableConditionalJumpTrigger)</p>|
 ## **Description:**
 Disables the conditional jump trigger or configures it for either hardware triggering or software triggering.
 
@@ -138,7 +127,6 @@ Disables the conditional jump trigger or configures it for either hardware trigg
 | :- |
 |NIDIGITAL\_VAL\_NONE (1700)|
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_DIGITAL\_EDGE\_CONDITIONAL\_JUMP\_TRIGGER\_SOURCE**
 ## **Specific Attribute:**
 
@@ -148,7 +136,7 @@ Disables the conditional jump trigger or configures it for either hardware trigg
 |**Access**|R/W|
 |**Applies to**|Conditional Jump Trigger instance|
 |**Coercion**|No|
-|**High-level Functions**|niDigital_ConfigureDigitalEdgeConditionalJumpTrigger|
+|**High-level Functions**|[niDigital_ConfigureDigitalEdgeConditionalJumpTrigger](NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger)|
 ## **Description:**
 Configures the digital trigger source terminal for a conditional jump trigger instance. The PXIe-6570/6571 supports triggering through the PXI trigger bus.
 
@@ -163,7 +151,6 @@ You can specify source terminals in one of two ways. If the digital pattern inst
 | :- | :- |
 |VI\_NULL ("")|Returns an empty string.|
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_DIGITAL\_EDGE\_CONDITIONAL\_JUMP\_TRIGGER\_EDGE**
 ## **Specific Attribute:**
 
@@ -173,7 +160,7 @@ You can specify source terminals in one of two ways. If the digital pattern inst
 |**Access**|R/W|
 |**Applies to**|Conditional Jump Trigger instance|
 |**Coercion**|No|
-|**High-level Functions**|niDigital_ConfigureDigitalEdgeConditionalJumpTrigger|
+|**High-level Functions**|[niDigital_ConfigureDigitalEdgeConditionalJumpTrigger](NI-DIGITAL-PATTERN-DRIVER-Conditional-Jump-Trigger-Functions#niDigital_ConfigureDigitalEdgeConditionalJumpTrigger)|
 ## **Description:**
 Configures the active edge of the incoming trigger signal for the conditional jump trigger instance.
 
@@ -187,7 +174,6 @@ Configures the active edge of the incoming trigger signal for the conditional ju
 | :- |
 |NIDIGITAL\_VAL\_RISING\_EDGE (1800)|
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_EXPORTED\_CONDITIONAL\_JUMP\_TRIGGER\_OUTPUT\_TERMINAL**
 ## **Specific Attribute:**
 
@@ -197,7 +183,7 @@ Configures the active edge of the incoming trigger signal for the conditional ju
 |**Access**|R/W|
 |**Applies to**|Conditional Jump Trigger instance|
 |**Coercion**|No|
-|**High-level Functions**|niDigital_ExportSignal|
+|**High-level Functions**|[niDigital_ExportSignal](NI-DIGITAL-PATTERN-DRIVER-Triggers-And-Events-Functions#niDigital_ExportSignal)|
 ## **Description:**
 Specifies the terminal to output the exported signal of the specified instance of the conditional jump trigger.
 
@@ -218,7 +204,6 @@ Specifies the terminal to output the exported signal of the specified instance o
 | :- |
 |VI\_NULL ("")|
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_CONDITIONAL\_JUMP\_TRIGGER\_TERMINAL\_NAME**
 ## **Specific Attribute:**
 
@@ -231,5 +216,3 @@ Specifies the terminal to output the exported signal of the specified instance o
 |**High-level Functions**|N/A|
 ## **Description:**
 Specifies the terminal name from which the exported conditional jump trigger signal may be routed to other instruments through the PXI trigger bus. You can use this signal to trigger other instruments when the conditional jump trigger instance asserts on the digital pattern instrument.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
