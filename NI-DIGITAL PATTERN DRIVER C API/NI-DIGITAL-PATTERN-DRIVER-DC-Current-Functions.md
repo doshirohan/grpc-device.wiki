@@ -3,7 +3,6 @@
   - [**niDigital\_PPMU\_ConfigureCurrentLevelRange**](#niDigital_PPMU_ConfigureCurrentLevelRange)
   - [**niDigital\_PPMU\_ConfigureVoltageLimits**](#niDigital_PPMU_ConfigureVoltageLimits)
 # **niDigital\_PPMU\_ConfigureCurrentLevel**
-DC Current Group 
 
 Specifies the current level that the PPMU forces to the DUT.
 
@@ -19,9 +18,7 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureCurrentLevel (ViSession
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_PPMU\_ConfigureCurrentLevelRange**
-DC Current Group 
 
 Configures the current level range and defines the valid values that the current level can be set to using the niDigital\_PPMU\_ConfigureCurrentLevel function. The current level range setting is applicable only if the channel is set to the DC Current output function using the niDigital\_PPMU\_ConfigureOutputFunction function.
 
@@ -37,13 +34,7 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureCurrentLevelRange (ViSe
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
-
-**Related reference**
-
-NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LEVEL
 # **niDigital\_PPMU\_ConfigureVoltageLimits**
-DC Current Group 
 
 Specifies the voltage limit high, or high clamp voltage (VCH), and voltage limit low, or low clamp voltage (VCL), for the specified pins when forcing current.
 
@@ -63,5 +54,3 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureVoltageLimits (ViSessio
 |**upperVoltageLimit**|The nominal voltage at the pin at which the high side voltage clamp activates when the PPMU forces current to the DUT.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

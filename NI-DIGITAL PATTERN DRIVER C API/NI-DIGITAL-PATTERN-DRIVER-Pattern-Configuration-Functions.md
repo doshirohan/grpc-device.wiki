@@ -7,7 +7,6 @@
   - [**niDigital\_GetPatternPinList**](#niDigital_GetPatternPinList)
   - [**niDigital\_GetPatternName**](#niDigital_GetPatternName)
 # **niDigital\_LoadPattern**
-Pattern Configuration Group 
 
 Loads the specified pattern file.
 
@@ -20,9 +19,7 @@ C Function Prototype: ViStatus niDigital\_LoadPattern (ViSession vi, ViConstStri
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_UnloadAllPatterns**
-Pattern Configuration Group 
 
 Unloads all patterns, source waveforms, and capture waveforms from a digital pattern instrument.
 
@@ -35,9 +32,7 @@ C Function Prototype: ViStatus niDigital\_UnloadAllPatterns (ViSession vi, ViBoo
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureStartLabel**
-Pattern Configuration Group 
 
 Configures the pattern name or exported label in the loaded patterns from which to start bursting the pattern. If you want to start bursting the pattern from the first vector, specify the pattern name. 
 
@@ -50,9 +45,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureStartLabel (ViSession vi, ViC
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigurePatternBurstSites**
-Pattern Configuration Group 
 
 Configures which sites burst the pattern on the next call to the niDigital\_Initiate function. The pattern burst sites can also be modified through the **siteList** parameter in the niDigital\_BurstPattern function. If a site has been disabled through the niDigital\_DisableSites function, the site does not burst a pattern even if included in the pattern burst sites. 
 
@@ -65,9 +58,7 @@ C Function Prototype: ViStatus niDigital\_ConfigurePatternBurstSites (ViSession 
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetPatternPinIndexes**
-Pattern Configuration Group 
 
 Returns the indexes of the pins included in the pattern you specify. 
 
@@ -78,14 +69,13 @@ C Function Prototype: ViStatus niDigital\_GetPatternPinIndexes (ViSession vi, Vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**startLabel**|The specified pattern name or exported pattern label from which to get the pin names referenced by the pattern.|
 |**pinIndexesBufferSize**|The number of elements in the ViInt32 array you specify for **pinIndexes**. To determine the size of the buffer to allocate for the **pinIndexes** array, pass a value of 0 to the **pinIndexesBufferSize** parameter and a value of VI\_NULL to the **pinIndexes** parameter. In this case, the value returned by the **actualNumPins** parameter is the size of the array necessary to hold the pin indexes.|
+|*Output*||
 |**pinIndexes**|The returned pin indexes referenced by the pattern with the start label. Call niDigital\_GetPinName to get the pin name associated with each pin index.|
 |**actualNumPins**|Number of pin indexes written to the **pinIndexes** array.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetPatternPinList**
-Pattern Configuration Group 
 
 Returns the pattern pin list.
 
@@ -98,13 +88,12 @@ C Function Prototype: ViStatus niDigital\_GetPatternPinList (ViSession vi, ViCon
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**startLabel**|Pattern name or exported pattern label from which to get the pin names that the pattern references. |
 |**pinListBufferSize**|The number of elements in the ViChar array you specify for **pinList**.|
+|*Output*||
 |**pinList**|List of pins referenced by the pattern with the **startLabel**.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetPatternName**
-Pattern Configuration Group 
 
 Gets the name of a pattern from the pattern index. 
 
@@ -117,8 +106,7 @@ C Function Prototype: ViStatus niDigital\_GetPatternName (ViSession vi, ViInt32 
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**patternIndex**|The specified pattern index.|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
+|*Output*||
 |**name**|Returns the pin name at the specified **pinIndex**.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

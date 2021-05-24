@@ -29,7 +29,7 @@ Specifies whether the PPMU forces voltage or current to the DUT.
 | :- | :- |
 |NIDIGITAL\_VAL\_DC\_VOLTAGE (1300)|Specifies the output function to DC Voltage.|
 |NIDIGITAL\_VAL\_DC\_CURRENT (1301)|Specifies the output function to DC Current.|
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
+
 # **NIDIGITAL\_ATTRIBUTE\_PPMU\_VOLTAGE\_LEVEL**
 ## **Specific Attribute:**
 
@@ -43,13 +43,6 @@ Specifies whether the PPMU forces voltage or current to the DUT.
 ## **Description:**
 Specifies the voltage level, in volts, that the PPMU forces to the DUT. This attribute is applicable only when you set the PPMU\_OUTPUT\_FUNCTION attribute to DC Voltage. 
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
-
-**Related reference**
-
-[niDigital_PPMU_ConfigureOutputFunction](#chmtopic70 "PPMU Configuration Group")
-
-[niDigital_PPMU_ConfigureCurrentLimitRange](#chmtopic74 "DC Voltage Group")
 # **NIDIGITAL\_ATTRIBUTE\_PPMU\_CURRENT\_LIMIT**
 ## **Specific Attribute:**
 

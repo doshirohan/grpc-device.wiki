@@ -13,7 +13,6 @@
   - [**niDigital\_SetAttributeViBoolean**](#niDigital_SetAttributeViBoolean)
   - [**niDigital\_ResetAttribute**](#niDigital_ResetAttribute)
 # **niDigital\_GetAttributeViInt32**
-Attributes Group 
 
 Queries the value of a ViInt32 attribute. Use this function to get the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -24,13 +23,12 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViInt32 (ViSession vi, ViC
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The returned current value of the attribute; pass the address of a ViInt32 variable.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetAttributeViInt64**
-Attributes Group 
 
 Queries the value of a ViInt64 attribute. Use this function to get the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -41,13 +39,12 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViInt64 (ViSession vi, ViC
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The returned current value of the attribute; pass the address of a ViInt64 variable.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetAttributeViReal64**
-Attributes Group 
 
 This function queries the value of a ViReal64 attribute. Use this function to get the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -58,13 +55,12 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViReal64 (ViSession vi, Vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The returned current value of the attribute; pass the address of a ViReal64 variable.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetAttributeViString**
-Attributes Group 
 
 Queries the value of a ViString attribute. Use this function to get the values of digital pattern instrument-specific attributes and inherent IVI attributes.
 
@@ -78,13 +74,12 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViString (ViSession vi, Vi
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
 |**bufferSize**|The number of elements in the ViChar array you specify for value.|
+|*Output*||
 |**value**|The buffer in which the function returns the current value of the attribute; the buffer must be of type ViChar and have at least as many bytes as indicated in the **bufferSize**.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetAttributeViSession**
-Attributes Group 
 
 Queries the value of a ViSession attribute. Use this function to get the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -95,13 +90,12 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViSession (ViSession vi, V
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The returned current value of the attribute; pass the address of a ViSession variable.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetAttributeViBoolean**
-Attributes Group 
 
 Queries the value of a ViBoolean attribute. Use this function to get the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -112,13 +106,12 @@ C Function Prototype: ViStatus niDigital\_GetAttributeViBoolean (ViSession vi, V
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The returned current value of the attribute; pass the address of a ViBoolean variable.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SetAttributeViInt32**
-Attributes Group 
 
 Sets the value of a ViInt32 attribute. Use this function to set the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -129,13 +122,12 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViInt32 (ViSession vi, ViC
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SetAttributeViInt64**
-Attributes Group 
 
 Sets the value of a ViInt64 attribute. Use this function to set the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -146,13 +138,12 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViInt64 (ViSession vi, ViC
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SetAttributeViReal64**
-Attributes Group 
 
 Sets the value of a ViIntReal64 attribute. Use this function to set the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -163,13 +154,12 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViReal64 (ViSession vi, Vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SetAttributeViString**
-Attributes Group 
 
 Sets the value of a ViString attribute. Use this function to set the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -180,13 +170,12 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViString (ViSession vi, Vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SetAttributeViSession**
-Attributes Group 
 
 Sets the value of a ViSession attribute. Use this function to set the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -197,13 +186,12 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViSession (ViSession vi, V
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SetAttributeViBoolean**
-Attributes Group 
 
 Sets the value of a ViBoolean attribute. Use this function to set the values of digital pattern instrument-specific attributes and inherent IVI attributes. 
 
@@ -214,13 +202,12 @@ C Function Prototype: ViStatus niDigital\_SetAttributeViBoolean (ViSession vi, V
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**channelList**|<p>List of channel names or list of pins. Do not pass a mix of channel names and pin names. An empty string denotes all digital pattern instrument channels. </p><p>Pin names and pin groups apply to all enabled sites, unless the pin name explicitly specifies the site. You can specify a pin in a specific site using the form site*N*/pinName, where *N* is the site number. This function ignores pins that are not mapped to the digital pattern instrument. </p><p>Specify channel names using the form *PXI1Slot3*/*0*,*2-3* or *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*, where *PXI1Slot3* is the instrument resource name and *0*, *2*, *3* are channel names. To specify channels from multiple instruments, use the form *PXI1Slot3*/*0*,*PXI1Slot3*/*2-3*,*PXI1Slot4*/*2-3*. The instruments must be in the same chassis.</p>|
 |**attribute**|The ID of an attribute.|
+|*Output*||
 |**value**|The value to which you want to set the attribute; some of the values might not be valid depending on the current settings of the instrument session.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ResetAttribute**
-Attributes Group 
 
 Resets the attribute to its default value. 
 
@@ -233,5 +220,3 @@ C Function Prototype: ViStatus niDigital\_ResetAttribute (ViSession vi, ViConstS
 |**attributeId**|Pass the ID of an attribute.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

@@ -12,5 +12,3 @@
 |**High-level Functions**|N/A|
 ## **Description:**
 Returns the serial number of the device.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

@@ -8,7 +8,6 @@
   - [**niDigital\_GetChannelName**](#niDigital_GetChannelName)
   - [**niDigital\_GetChannelNameFromString**](#niDigital_GetChannelNameFromString)
 # **niDigital\_CreatePinMap**
-Low Level Group 
 
 Creates and loads a pin map. Use this function if you are not loading a pin map file using the niDigital\_LoadPinMap function.
 
@@ -22,9 +21,7 @@ C Function Prototype: ViStatus niDigital\_CreatePinMap (ViSession vi, ViConstStr
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_CreatePinGroup**
-Low Level Group 
 
 Creates a pin group, which is an alias for a list of pins.
 
@@ -38,9 +35,7 @@ C Function Prototype: ViStatus niDigital\_CreatePinGroup (ViSession vi, ViConstS
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_CreateChannelMap**
-Low Level Group 
 
 Creates a channel map, which specifies the number of sites and the connections of pins and sites to instrument channels. You must create the pin map using the niDigital\_CreatePinMap function before calling this function. Use this function if you are not loading a pin map file using the niDigital\_LoadPinMap function. 
 
@@ -55,9 +50,7 @@ C Function Prototype: ViSession niDigital\_CreateChannelMap (ViSession vi, ViInt
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_MapPinToChannel**
-Low Level Group 
 
 Maps a pin to a digital pattern instrument channel. You must call the niDigital\_CreateChannelMap function before you call this function and call the niDigital\_EndChannelMap function after creating all connections. For DUT pins, you must call this function multiple times for each pin and once for each site. For system pins, call this function only once per pin because the function ignores the **site** input for system pins. 
 
@@ -72,9 +65,7 @@ C Function Prototype: ViStatus niDigital\_MapPinToChannel (ViSession vi, ViConst
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_EndChannelMap**
-Low Level Group 
 
 Call this function to indicate that the channel map configuration is complete after you create channel map connections using the niDigital\_MapPinToChannel function. 
 
@@ -86,9 +77,7 @@ C Function Prototype: ViStatus niDigital\_EndChannelMap (ViSession vi)
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetPinName**
-Low Level Group 
 
 Returns the name of the pin at the index you specify.
 
@@ -101,13 +90,12 @@ C Function Prototype: ViStatus niDigital\_GetPinName (ViSession vi, ViInt32 pinI
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pinIndex**|Index of pin to query. Pin indexes begin at 0.|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
+|*Output*||
 |**name**|Returns the pin name at the specified **pinIndex**.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetChannelName**
-Low Level Group 
 
 Returns the channel name that corresponds to the index you specify. Channel indexes are one-based.
 
@@ -120,13 +108,12 @@ C Function Prototype: ViStatus niDigital\_GetChannelName (ViSession vi, ViInt32 
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**index**|Specifies a one-based index for the desired channel in the session. Valid values are from one to the total number of channels in the session. |
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
+|*Output*||
 |**name**|The returned channel name(s) at the specified index.|
 
 Return value: Reports the status of the operation. If the buffer size is 0 or too small for the error description, the buffer size needed for the full description is returned.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetChannelNameFromString**
-Low Level Group 
 
 Returns a comma-separated list of channel names from a string index list.
 
@@ -137,8 +124,7 @@ C Function Prototype: ViStatus niDigital\_GetChannelNameFromString (ViSession vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**index**|<p>Index list for the channels in the session. Valid values are from zero to the total number of channels in the session minus one. The index string can be one of the following formats: </p><p>- A comma-separated list—for example, "0,2,3,1" </p><p>- A range using a hyphen—for example, "0-3" </p><p>- A range using a colon—for example, "0:3 " </p><p>You can combine comma-separated lists and ranges that use a hyphen or colon. Both out-of-order and repeated indices are supported ("2,3,0," "1,2,2,3"). White space characters, including spaces, tabs, feeds, and carriage returns, are allowed between characters. Ranges can be incrementing or decrementing. </p>|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
+|*Output*||
 |**name**|The returned channel name(s) at the specified index.|
 
 Return value: Reports the status of the operation. If the buffer size is 0 or too small for the error description, the buffer size needed for the full description is returned.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

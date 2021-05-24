@@ -10,11 +10,10 @@
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_ConfigureStartLabel|
+|**High-level Functions**|[niDigital_ConfigureStartLabel](NI-DIGITAL-PATTERN-DRIVER-Pattern-Configuration-Functions#niDigital_ConfigureStartLabel)|
 ## **Description:**
 Specifies the pattern name or exported pattern label from which to start bursting the pattern.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_MASK\_COMPARE**
 ## **Specific Attribute:**
 
@@ -27,5 +26,3 @@ Specifies the pattern name or exported pattern label from which to start burstin
 |**High-level Functions**|N/A|
 ## **Description:**
 Specifies whether the pattern comparisons are masked or not. When set to VI\_TRUE for a specified pin, failures on that pin will be masked. 
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

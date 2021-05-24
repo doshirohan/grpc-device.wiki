@@ -9,7 +9,7 @@
 |**Access**|R/W|
 |**Applies to**|Channel|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_SelectFunction|
+|**High-level Functions**|[niDigital_SelectFunction](NI-DIGITAL-PATTERN-DRIVER-Pin-Control-Functions#niDigital_SelectFunction)|
 ## **Description:**
 Specifies whether digital pattern instrument channels are controlled by the pattern sequencer or PPMU, disconnected, or off.
 
@@ -23,11 +23,3 @@ Specifies whether digital pattern instrument channels are controlled by the patt
 **Note**   You can make PPMU voltage measurements using the niDigital\_PPMU\_Measure function from within any selected function.
 
 **Caution**   In the Disconnect state, some I/O protection and sensing circuitry remains exposed. Do not subject the instrument to voltage beyond its operating range.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
-
-**Related reference**
-
-niDigital_BurstPattern
-
-niDigital_PPMU_Source
