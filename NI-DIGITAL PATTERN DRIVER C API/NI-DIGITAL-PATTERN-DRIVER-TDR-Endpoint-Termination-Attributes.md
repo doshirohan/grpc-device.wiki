@@ -9,6 +9,6 @@
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_ApplyTDROffsets|
+|**High-level Functions**|[niDigital_ApplyTDROffsets](NI-DIGITAL-PATTERN-DRIVER-TDR-Functions#niDigital_ApplyTDROffsets)|
 ## **Description:**
 Specifies whether TDR Channels are connected to an open circuit or a short to ground.

@@ -13,6 +13,7 @@ C Function Prototype: ViStatus niDigital\_LoadPinMap (ViSession vi, ViConstStrin
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pinMapFilePath**|Absolute file path to a pin map file created with the Digital Pattern Editor or the NI TestStand Semiconductor Module. |
+
 Return value: Reports the status of the operation.
 
 # **niDigital\_EnableSites**
@@ -25,6 +26,7 @@ C Function Prototype: ViStatus niDigital\_EnableSites (ViSession vi, ViConstStri
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**siteList**|Comma-delimited list of strings in the form of site*N*, where *N* is the site number. If you enter an empty string, the function enables all sites.|
+
 Return value: Reports the status of the operation.
 
 # **niDigital\_DisableSites**
@@ -58,4 +60,5 @@ C Function Prototype: ViStatus niDigital\_IsSiteEnabled (ViSession vi, viConstSt
 |**site**|Site specified as a string in the form of *siteN*, where *N* is the site number. The function returns an error if more than one site is specified.|
 |*Output*||
 |**enable**|Boolean value that returns whether the site is enabled or disabled.|
+
 Return value: Reports the status of the operation.

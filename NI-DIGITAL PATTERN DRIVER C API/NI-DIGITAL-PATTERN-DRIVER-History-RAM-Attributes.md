@@ -18,7 +18,7 @@
 |**Access**|R/W|
 |**Applies to**|N/A|
 |**Coercion**|None|
-|**High-level Functions**|<p>[niDigital_ConfigurePatternLabelHistoryRAMTrigger](NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigurePatternLabelHistoryRAMTrigger) </p><p>niDigital_ConfigureCycleNumberHistoryRAMTrigger</p><p>[niDigital_ConfigureFirstFailureHistoryRAMTrigger](NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigureFirstFailureHistoryRAMTrigger)</p>|
+|**High-level Functions**|<p>[niDigital_ConfigurePatternLabelHistoryRAMTrigger](NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigurePatternLabelHistoryRAMTrigger) </p><p>[niDigital_ConfigureCycleNumberHistoryRAMTrigger](NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigureCycleNumberHistoryRAMTrigger)</p><p>[niDigital_ConfigureFirstFailureHistoryRAMTrigger](NI-DIGITAL-PATTERN-DRIVER-History-Ram-Functions#niDigital_ConfigureFirstFailureHistoryRAMTrigger)</p>|
 ## **Description:**
 Specifies the type of trigger condition on which History RAM starts acquiring pattern information. 
 

@@ -970,6 +970,25 @@
                                         </ul>
                                 </details>
                                 <details>
+                                        <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions">Low
+                                                        Level Action Functions</a>
+                                        </summary>
+                                        <ul>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Commit">niDigital_Commit</a>
+                                                </li>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Initiate">niDigital_Initiate</a>
+                                                </li>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_IsDone">niDigital_IsDone</a>
+                                                </li>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_WaitUntilDone">niDigital_WaitUntilDone</a>
+                                                </li>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Abort">niDigital_Abort</a>
+                                                </li>
+                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_AbortKeepAlive">niDigital_AbortKeepAlive</a>
+                                                </li>
+                                        </ul>
+                                </details>
+                                <details>
                                         <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Pin-Control-Functions">Pin
                                                         Control Functions</a></summary>
                                         <ul>
@@ -1135,25 +1154,6 @@
                                                 <li><a href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Action-Functions#niDigital_BurstPattern">niDigital_BurstPattern</a>
                                                 </li>
                                                 <li><a href="NI-DIGITAL-PATTERN-DRIVER-Pattern-Action-Functions#niDigital_BurstPatternSynchronized">niDigital_BurstPatternSynchronized</a>
-                                                </li>
-                                        </ul>
-                                </details>
-                                <details>
-                                        <summary><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions">Low
-                                                        Level Action Functions</a>
-                                        </summary>
-                                        <ul>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Commit">niDigital_Commit</a>
-                                                </li>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Initiate">niDigital_Initiate</a>
-                                                </li>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_IsDone">niDigital_IsDone</a>
-                                                </li>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_WaitUntilDone">niDigital_WaitUntilDone</a>
-                                                </li>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_Abort">niDigital_Abort</a>
-                                                </li>
-                                                <li><a href="NI-DIGITAL-PATTERN-DRIVER-Low-Level-Action-Functions#niDigital_AbortKeepAlive">niDigital_AbortKeepAlive</a>
                                                 </li>
                                         </ul>
                                 </details>
