@@ -1807,8 +1807,6 @@
                                                 </li>
                                                 <li><a href="NI-DMM-Utility-Functions#niDMM_revision_query">niDMM_revision_query</a>
                                                 </li>
-                                                <li><a href="NI-DMM-Utility-Functions#niDMM_FormatMeasAbsolute">niDMM_FormatMeasAbsolute</a>
-                                                </li>
                                                 <li><a href="NI-DMM-Utility-Functions#niDMM_Disable">niDMM_Disable</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Utility-Functions#niDMM_GetChannelName">niDMM_GetChannelName</a>
@@ -1818,8 +1816,6 @@
                                                 <li><a href="NI-DMM-Utility-Functions#niDMM_GetError">niDMM_GetError</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Utility-Functions#niDMM_GetErrorMessage">niDMM_GetErrorMessage</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Utility-Functions#niDMM_error_query">niDMM_error_query</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Utility-Functions#niDMM_LockSession">niDMM_LockSession</a>
                                                 </li>
@@ -1839,6 +1835,10 @@
                                         <summary><a href="NI-DMM-Obsolete-Functions">Obsolete Functions</a></summary>
                                         <ul>
                                                 <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_message">[OBSOLETE]niDMM_error_message</a>
+                                                </li>
+                                                <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_query">[OBSOLETE]niDMM_error_query</a>
+                                                </li>
+                                                <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_FormatMeasAbsolute">[OBSOLETE]niDMM_FormatMeasAbsolute</a>
                                                 </li>
                                         </ul>
                                 </details>
