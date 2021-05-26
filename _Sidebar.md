@@ -1834,11 +1834,11 @@
                                 <details>
                                         <summary><a href="NI-DMM-Obsolete-Functions">Obsolete Functions</a></summary>
                                         <ul>
-                                                <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_message">[OBSOLETE]niDMM_error_message</a>
+                                                <li><a href="NI-DMM-Obsolete-Functions#niDMM_error_message">[OBSOLETE]niDMM_error_message</a>
                                                 </li>
-                                                <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_query">[OBSOLETE]niDMM_error_query</a>
+                                                <li><a href="NI-DMM-Obsolete-Functions#niDMM_error_query">[OBSOLETE]niDMM_error_query</a>
                                                 </li>
-                                                <li><a href="NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_FormatMeasAbsolute">[OBSOLETE]niDMM_FormatMeasAbsolute</a>
+                                                <li><a href="NI-DMM-Obsolete-Functions#niDMM_FormatMeasAbsolute">[OBSOLETE]niDMM_FormatMeasAbsolute</a>
                                                 </li>
                                         </ul>
                                 </details>

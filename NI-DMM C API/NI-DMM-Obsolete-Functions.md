@@ -1,8 +1,8 @@
 # Obsolete Functions
   These functions are obsolete. NI recommends no longer using them.
-  - [**niDMM\_error\_message**](#[OBSOLETE]niDMM_error_message)
-  - [**niDMM\_error\_query**](#[OBSOLETE]niDMM_error_query)
-  - [**niDMM\_FormatMeasAbsolute**](#[OBSOLETE]niDMM_FormatMeasAbsolute)
+  - [**niDMM\_error\_message**](#niDMM_error_message)
+  - [**niDMM\_error\_query**](#niDMM_error_query)
+  - [**niDMM\_FormatMeasAbsolute**](#niDMM_FormatMeasAbsolute)
 
 **Note** Use niDMM_GetErrorMessage to replace niDMM_error_message.
 
