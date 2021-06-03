@@ -18,7 +18,7 @@ A frequency list consists of a list of frequencies and durations. The signal gen
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|waveform|ViInt32|<p>Specifies the standard waveform that you want the signal generator to produce. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_WAVEFORM attribute to this value. </p><p>**Defined Values**</p>|
+|waveform|ViInt32|<p>Specifies the standard waveform that you want the signal generator to produce. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_WAVEFORM attribute to this value. </p><p>**Default Value**: NIFGEN\_VAL\_WFM\_SINE</p><p>**Defined Values**</p>|
 
 |NIFGEN\_VAL\_WFM\_SINE|Specifies that the signal generator produces a sinusoid waveform.|
 | :- | :- |
@@ -30,7 +30,7 @@ A frequency list consists of a list of frequencies and durations. The signal gen
 |NIFGEN\_VAL\_WFM\_NOISE|Specifies that the signal generator produces white noise.|
 |NIFGEN\_VAL\_WFM\_USER|Specifies that the signal generator produces a user-defined waveform as defined with the niFgen_DefineUserStandardWaveform function.|
 
-**Default Value**: NIFGEN\_VAL\_WFM\_SINE
+
 ||||
 | :- | :- | :- |
 |frequencyListLength|ViInt32|<p>Specifies the number of steps in the frequency list you want to create. The value must be between the minimum and maximum frequency list lengths that the signal generator allows. You can obtain the minimum and maximum frequency list lengths from the **minimumFrequencyListLength** and **maximumFrequencyListLength** parameters in the niFgen_QueryFreqListCapabilities function. </p><p>**frequency** and **duration** must each be at least as long as this frequency list length.</p><p>**Default Value**: None</p>|
@@ -59,7 +59,7 @@ Configures the attributes of the signal generator that affect frequency list gen
 
 **Note:**  The signal generator must not be in the Generating state when you call this function.
 
-||You must call the niFgen_ConfigureOutputMode function to set the **outputMode** parameter to NIFGEN\_VAL\_OUTPUT\_FREQ\_LIST before calling this function.
+You must call the niFgen_ConfigureOutputMode function to set the **outputMode** parameter to NIFGEN\_VAL\_OUTPUT\_FREQ\_LIST before calling this function.
 ## **Parameters**
 
 |*Input*|||
@@ -68,22 +68,22 @@ Configures the attributes of the signal generator that affect frequency list gen
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to configure the frequency list. </p><p>**Default Value**: "0"</p>|
 |frequencyListHandle|ViInt32|Specifies the handle of the frequency list that you want the signal generator to produce. NI-FGEN sets the NIFGEN_ATTRIBUTE_FREQ_LIST_HANDLE attribute to this value. You can create a frequency list using the niFgen_CreateFreqList function, which returns a handle that you use to identify the list.<br><br>**Default Value**: None |
-|amplitude|ViReal64|<p>Specifies the amplitude of the standard waveform that you want the signal generator to produce. This value is the amplitude at the output terminal. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_AMPLITUDE attribute to this value. </p><p>For example, to produce a waveform ranging from –5.00 V to +5.00 V, set the amplitude to 10.00 V.</p>|
-
-**Note:**   This parameter does not affect signal generator behavior when you set the **waveform** parameter of the niFgen\_ConfigureStandardWaveform function to NIFGEN\_VAL\_WFM\_DC.
+|amplitude|ViReal64|<p>Specifies the amplitude of the standard waveform that you want the signal generator to produce. This value is the amplitude at the output terminal. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_AMPLITUDE attribute to this value. </p><p>For example, to produce a waveform ranging from –5.00 V to +5.00 V, set the amplitude to 10.00 V.</p><p>**Units**: peak-to-peak voltage</p><p>**Default Value**: None</p><p>**Note:**   This parameter does not affect signal generator behavior when you set the **waveform** parameter of the niFgen\_ConfigureStandardWaveform function to NIFGEN\_VAL\_WFM\_DC.</p>|
 
 
-**Units**: peak-to-peak voltage</p><p>**Default Value**: None
+
+
+
 
 ||||
 | :- | :- | :- |
 |dcOffset|ViReal64|<p>Specifies the DC offset of the standard waveform that you want the signal generator to produce. The value is the offset from ground to the center of the waveform you specify with the **waveform** parameter, observed at the output terminal. For example, to configure a waveform with an amplitude of 10.00 V to range from 0.00 V to +10.00 V, set the **dcOffset** to 5.00 V. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_DC_OFFSET attribute to this value. </p><p>**Units**: volts</p><p>**Default Value**: None</p>|
-|startPhase|ViReal64|Specifies the horizontal offset of the standard waveform you want the signal generator to produce. Specify this attribute in degrees of one waveform cycle. NI-FGEN sets theNIFGEN_ATTRIBUTE_FUNC_START_PHASE attribute to this value. A start phase of 180 degrees means output generation begins halfway through the waveform. A start phase of 360 degrees offsets the output by an entire waveform cycle, which is identical to a start phase of 0 degrees. |
-
-**Note:**   This parameter does not affect signal generator behavior when you set the **waveform** parameter to NIFGEN\_VAL\_WFM\_DC.
+|startPhase|ViReal64|Specifies the horizontal offset of the standard waveform you want the signal generator to produce. Specify this attribute in degrees of one waveform cycle. NI-FGEN sets theNIFGEN_ATTRIBUTE_FUNC_START_PHASE attribute to this value. A start phase of 180 degrees means output generation begins halfway through the waveform. A start phase of 360 degrees offsets the output by an entire waveform cycle, which is identical to a start phase of 0 degrees.<p>**Units**: degrees of one cycle</p><p>**Default Value**: None degrees</p><p>**Note:**   This parameter does not affect signal generator behavior when you set the **waveform** parameter to NIFGEN\_VAL\_WFM\_DC.</p> |
 
 
-**Units**: degrees of one cycle</p><p>**Default Value**: None degrees
+
+
+
 
 ## **Return Value**
 

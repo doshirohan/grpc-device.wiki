@@ -15,16 +15,16 @@ Sends a command to trigger the signal generator. This VI can act as an override 
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|trigger|ViInt32|<p>Specifies the type of trigger to send. </p><p>**Defined Values**</p>|
+|trigger|ViInt32|<p>Specifies the type of trigger to send. </p><p>**Default Value**: NIFGEN\_VAL\_START\_TRIGGER</p><p>**Defined Values**</p>|
 
 |NIFGEN\_VAL\_START\_TRIGGER|Transitions the device from an Idle state to a Generation state where the device can respond to Sample clocks.|
 | :- | :- |
 |NIFGEN\_VAL\_SCRIPT\_TRIGGER|Allows you to create sophisticated generation operations that are determined by the generation script.|
 
-**Default Value**: NIFGEN\_VAL\_START\_TRIGGER
+
 ||||
 | :- | :- | :- |
-|triggerID|ViConstString|<p>Identifies the specific trigger to use. </p><p>**Defined Values**</p>|
+|triggerID|ViConstString|<p>Identifies the specific trigger to use. </p><p>**Default Value**: "None"</p><p>**Defined Values**</p>|
 
 |"None"|None|
 | :- | :- |
@@ -33,7 +33,7 @@ Sends a command to trigger the signal generator. This VI can act as an override 
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-**Default Value**: "None"
+
 
 ## **Return Value**
 

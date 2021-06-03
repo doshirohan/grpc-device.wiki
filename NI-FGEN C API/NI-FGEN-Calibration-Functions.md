@@ -39,7 +39,7 @@ Creates and initializes a special NI-FGEN external calibration session. The ViSe
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|resourceName|ViRsrc|Specifies the resource name of the device to initialize. |
+|resourceName|ViRsrc|Specifies the resource name of the device to initialize.<p>For NI-DAQmx devices, the syntax is just the device name specified in MAX, as shown in Example 1. Typical default names for NI-DAQmx devices in MAX are Dev1 or PXI1Slot1. You can rename an NI-DAQmx device by right-clicking on the name in MAX and entering a new name.</p><p>An alternate syntax for NI-DAQmx devices consists of DAQ::*NI-DAQmx device name*, as shown in Example 2. This naming convention allows for the use of an NI-DAQmx device in an application that was originally designed for a Traditional NI-DAQ device. For example, if the application expects DAQ::1, you can rename the NI-DAQmx device to 1 in MAX and pass in DAQ::1 for the resource name, as shown in Example 3. </p><p>If you use the DAQ::*n* syntax and an NI-DAQmx device name already exists with that same name, the NI-DAQmx device is matched first.</p><p>You can also pass in the name of an IVI logical name or an IVI virtual name configured with the IVI Configuration utility, as shown in Example 4. A logical name identifies a particular virtual instrument. A virtual name identifies a specific device and specifies the initial settings for the session. </p><p>**Caution**  Traditional NI-DAQ and NI-DAQmx device names are not case-sensitive. However, all IVI names, such as logical names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must ensure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters.</p> |
 
 |**Example #**|**Device Type**|**Syntax**|**Variable**|
 | :-: | :-: | :-: | :-: |
@@ -48,9 +48,9 @@ Creates and initializes a special NI-FGEN external calibration session. The ViSe
 |3|NI-DAQmx device|DAQ::2|(2 = device name)|
 |4|IVI logical name or IVI virtual name|myLogicalName|(myLogicalName = name)|
 
-<p>For NI-DAQmx devices, the syntax is just the device name specified in MAX, as shown in Example 1. Typical default names for NI-DAQmx devices in MAX are Dev1 or PXI1Slot1. You can rename an NI-DAQmx device by right-clicking on the name in MAX and entering a new name.</p><p>An alternate syntax for NI-DAQmx devices consists of DAQ::*NI-DAQmx device name*, as shown in Example 2. This naming convention allows for the use of an NI-DAQmx device in an application that was originally designed for a Traditional NI-DAQ device. For example, if the application expects DAQ::1, you can rename the NI-DAQmx device to 1 in MAX and pass in DAQ::1 for the resource name, as shown in Example 3. </p><p>If you use the DAQ::*n* syntax and an NI-DAQmx device name already exists with that same name, the NI-DAQmx device is matched first.</p><p>You can also pass in the name of an IVI logical name or an IVI virtual name configured with the IVI Configuration utility, as shown in Example 4. A logical name identifies a particular virtual instrument. A virtual name identifies a specific device and specifies the initial settings for the session. </p>
 
-**Caution**  Traditional NI-DAQ and NI-DAQmx device names are not case-sensitive. However, all IVI names, such as logical names, are case-sensitive. If you use logical names, driver session names, or virtual names in your program, you must ensure that the name you use matches the name in the IVI Configuration Store file exactly, without any variations in the case of the characters.
+
+
 
 ||||
 | :- | :- | :- |
@@ -70,8 +70,6 @@ Creates and initializes a special NI-FGEN external calibration session. The ViSe
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
 
 # **niFgen\_CloseExtCal**
 ViStatus niFgen\_CloseExtCal (ViSession vi, ViInt32 action);
@@ -83,14 +81,13 @@ Closes an NI-FGEN external calibration session and, if specified, stores the new
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_InitExtCal function and identifies a particular instrument session.|
-|action|ViInt32|<p>Specifies he action to perform upon closing. </p><p>**Defined Values**</p>|
+|action|ViInt32|<p>Specifies he action to perform upon closing. </p><p>**Default Value**: NIFGEN\_VAL\_EXT\_CAL\_ABORT</p><p>**Defined Values**</p>|
 
 |NIFGEN\_VAL\_EXT\_CAL\_ABORT|No changes are made to the calibration constants and data in the EEPROM.|
 | :- | :- |
 |NIFGEN\_VAL\_EXT\_CAL\_COMMIT|The new calibration constants and data determined during the external calibration session are stored in the onboard EEPROM.|
 
-|||**Default Value**: NIFGEN\_VAL\_EXT\_CAL\_ABORT|
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -103,8 +100,7 @@ Closes an NI-FGEN external calibration session and, if specified, stores the new
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
+
 
 # **niFgen\_SelfCal**
 ViStatus niFgen\_SelfCal (ViSession vi);
@@ -151,8 +147,7 @@ Sets up the device to start the analog output calibration.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
+
 
 # **niFgen\_WriteBinary16AnalogStaticValue**
 ViStatus niFgen\_WriteBinary16AnalogStaticValue  (ViSession vi, ViConstString channelName, ViInt16 value);
@@ -434,7 +429,7 @@ Calculates calibration constants pertaining to the gain and offset of the onboar
 |*Input*|||
 | :- | :- | :- |
 |Name|Type|Description|
-|vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or [niFgen_InitializeWithChannels](javascript:LaunchMergedHelp\('SigGenHelp.chm', 'fgencref.chm', 'cvinifgen_InitializeWithChannels.html'\)) functions and identifies a particular instrument session.|
+|vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel being calibrated. </p><p>**Default Value**: "0"</p>|
 |configuration|ViInt32|Specifies the main path configuration.|
 |voltagesMeasuredExternally|ViReal64[]|Specifies an array of analog output voltages measured with an external instrument.|
@@ -451,8 +446,7 @@ Calculates calibration constants pertaining to the gain and offset of the onboar
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
+
 
 # **niFgen\_ReadCalADC**
 ViStatus niFgen\_ReadCalADC (ViSession vi, ViInt32 numberofReadstoAverage, ViBoolean returnCalibratedValue, ViReal64\* calADCValue);
@@ -483,8 +477,6 @@ If the **returnCalibratedValue** parameter is VI\_TRUE, NI-FGEN adjusts the valu
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
 
 # **niFgen\_InitializeFlatnessCalibration**
 ViStatus niFgen\_InitializeFlatnessCalibration (ViSession vi);
@@ -508,8 +500,7 @@ Initializes an external calibration session to calibrate flatness.
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
+
 
 # **niFgen\_CalAdjustFlatness**
 ViStatus niFgen\_CalAdjustFlatness (ViSession vi, ViConstString channelName, ViInt32 configuration, ViReal64 requestedAmplitude, ViReal64[] frequencies, ViReal64[] measuredAmplitudes, ViInt32 numberOfMeasurements);
@@ -539,8 +530,6 @@ During external calibration, the device is configured with the different analog 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
 
 # **niFgen\_GetSelfCalSupported**
 ViStatus niFgen\_GetSelfCalSupported (ViSession vi, ViBoolean\* selfCalSupported);
@@ -637,8 +626,6 @@ Returns the date and time of the last successful external calibration. The time 
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
 
 # **niFgen\_GetSelfCalLastTemp**
 ViStatus niFgen\_GetSelfCalLastTemp (ViSession vi, ViReal64\* temperature);
@@ -768,8 +755,7 @@ Stores user-defined information in the onboard EEPROM. Call the niFgen_GetCalUse
 |Positive Values|Warnings|
 |Negative Values|Errors|
 
-||||
-| :- | :- | :- |
+
 
 # **niFgen\_GetCalUserDefinedInfo**
 ViStatus niFgen\_GetCalUserDefinedInfo (ViSession vi, ViString info);

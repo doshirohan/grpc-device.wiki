@@ -127,6 +127,7 @@ Specifies the units applied to the value of the NIFGEN_ATTRIBUTE_MARKER_EVENT_DE
 |NIFGEN\_VAL\_SECONDS|The delay is specified in seconds and then coerced up by NI-FGEN to the nearest Sample clock period.|
 | :- | :- |
 |NIFGEN\_VAL\_SAMPLE\_CLOCK\_PERIODS|The delay is specified in Sample clock periods and then coerced up by NI-FGEN to the nearest Sample clock period.|
+
 **Default Value**: NIFGEN\_VAL\_SECONDS
 # **NIFGEN\_ATTRIBUTE\_MARKER\_EVENT\_DELAY**
 ## **Specific Attribute** 
@@ -372,6 +373,7 @@ Specifies the units used for the NIFGEN_ATTRIBUTE_STARTED_EVENT_DELAY attribute.
 |NIFGEN\_VAL\_SECONDS|Delay is specified in seconds and then coerced up by NI-FGEN to the nearest Sample clock period.|
 | :- | :- |
 |NIFGEN\_VAL\_SAMPLE\_CLOCK\_PERIODS|Delay is specified in Sample clock periods and then coerced up by NI-FGEN to the nearest Sample clock period.|
+
 **Default Value**: NIFGEN\_VAL\_SECONDS
 # **NIFGEN\_ATTRIBUTE\_STARTED\_EVENT\_LATCHED\_STATUS**
 ## **Specific Attribute** 
@@ -492,6 +494,7 @@ Specifies the units applied to the value of the NIFGEN_ATTRIBUTE_DONE_EVENT_DELA
 |NIFGEN\_VAL\_SECONDS|The delay is specified in seconds and then coerced up by NI-FGEN to the nearest Sample clock period.|
 | :- | :- |
 |NIFGEN\_VAL\_SAMPLE\_CLOCK\_PERIODS|The delay is specified in Sample clock periods and then coerced up by NI-FGEN to the nearest Sample clock period.|
+
 **Default Value**: NIFGEN\_VAL\_SECONDS
 # **NIFGEN\_ATTRIBUTE\_DONE\_EVENT\_LATCHED\_STATUS**
 ## **Specific Attribute** 

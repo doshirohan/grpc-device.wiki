@@ -22,7 +22,7 @@ Configures the Start Trigger for digital edge triggering.
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|source|ViConstString|<p>Specifies which trigger source the signal generator uses. </p><p>**Defined Values**</p>|
+|source|ViConstString|<p>Specifies which trigger source the signal generator uses. </p><p>**Default Value**: "PFI0"</p><p>**Defined Values:**</p>|
 
 |"PFI0"|PFI 0|
 | :- | :- |
@@ -43,16 +43,15 @@ Configures the Start Trigger for digital edge triggering.
 |"PXI\_Trig7"|PXI trigger line 7 or RTSI line 7|
 |"PXI\_Star"|PXI star trigger line|
 
-**Default Value**: "PFI0"
 ||||
 | :- | :- | :- |
-|edge|ViInt32|<p>Specifies the edge to detect. </p><p>**Defined Values**</p>|
+|edge|ViInt32|<p>Specifies the edge to detect. </p><p>**Default Value:** NIFGEN\_VAL\_RISING\_EDGE</p><p>**Defined Values:**</p>|
 
 |NIFGEN\_VAL\_RISING\_EDGE|Occurs when the signal transitions from low level to high level.|
 | :- | :- |
 |NIFGEN\_VAL\_FALLING\_EDGE|Occurs when the signal transitions from high level to low level.|
 
-**Default Value:** NIFGEN\_VAL\_RISING\_EDGE
+
 
 ## **Return Value**
 
@@ -152,7 +151,7 @@ Configures the specified Script Trigger for digital edge triggering.
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Defined Values**</p>|
+|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Default Value**: "ScriptTrigger0"</p><p>**Defined Values:**</p>|
 
 |"ScriptTrigger0"|Script Trigger 0|
 | :- | :- |
@@ -160,10 +159,9 @@ Configures the specified Script Trigger for digital edge triggering.
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-**Default Value**: "ScriptTrigger0"
 ||||
 | :- | :- | :- |
-|source|ViConstString|<p>Specifies which trigger source the signal generator uses. </p><p>**Defined Values**</p>|
+|source|ViConstString|<p>Specifies which trigger source the signal generator uses</p><p>**Default Value**: "PFI0"</p><p>**Defined Values:**</p>|
 
 |"PFI0"|PFI 0|
 | :- | :- |
@@ -184,15 +182,15 @@ Configures the specified Script Trigger for digital edge triggering.
 |"PXI\_Trig7"|PXI trigger line 7 or RTSI line 7|
 |"PXI\_Star"|PXI star trigger line|
 
-|||**Default Value**: "PFI0"|
+||||
 | :- | :- | :- |
-|edge|ViInt32|<p>Specifies the edge to detect. </p><p>**Defined Values**</p>|
+|edge|ViInt32|<p>Specifies the edge to detect. </p><p>**Default Value:** NIFGEN\_VAL\_RISING\_EDGE</p><p>**Defined Values:**</p>|
 
 |NIFGEN\_VAL\_RISING\_EDGE|Occurs when the signal transitions from low level to high level.|
 | :- | :- |
 |NIFGEN\_VAL\_FALLING\_EDGE|Occurs when the signal transitions from high level to low level.|
 
-**Default Value:** NIFGEN\_VAL\_RISING\_EDGE
+
 
 ## **Return Value**
 
@@ -218,7 +216,7 @@ Configures the specified Script Trigger for digital level triggering.
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Defined Values**</p>|
+|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Default Value**: "ScriptTrigger0"</p><p>**Defined Values**</p>|
 
 |"ScriptTrigger0"|Script Trigger 0|
 | :- | :- |
@@ -226,10 +224,10 @@ Configures the specified Script Trigger for digital level triggering.
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-**Default Value**: "ScriptTrigger0"
+
 ||||
 | :- | :- | :- |
-|source|ViConstString|<p>Specifies which trigger source the signal generator uses. </p><p>**Defined Values**</p>|
+|source|ViConstString|<p>Specifies which trigger source the signal generator uses. </p><p>**Default Value**: "PFI0"</p><p>**Defined Values**</p>|
 
 |"PFI0"|PFI 0|
 | :- | :- |
@@ -250,15 +248,15 @@ Configures the specified Script Trigger for digital level triggering.
 |"PXI\_Trig7"|PXI trigger line 7 or RTSI line 7|
 |"PXI\_Star"|PXI star trigger line|
 
-|||**Default Value**: "PFI0"|
+||||
 | :- | :- | :- |
-|triggerWhen|ViInt32|<p>Specifies whether the Script Trigger asserts on a high or low digital level. </p><p>**Defined Values**</p>|
+|triggerWhen|ViInt32|<p>Specifies whether the Script Trigger asserts on a high or low digital level. </p><p>**Default Value**: "HighLevel"</p><p>**Defined Values**</p>|
 
 |"HighLevel"|Script Trigger asserts on a high digital level.|
 | :- | :- |
 |"LowLevel"|Script Trigger asserts on a low digital level.|
 
-**Default Value**: "HighLevel"
+
 
 ## **Return Value**
 
@@ -283,7 +281,7 @@ Configures the specified Script Trigger for software edge triggering.
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Defined Values**</p>|
+|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Default Value**: "ScriptTrigger0"</p><p>**Defined Values**</p>|
 
 |"ScriptTrigger0"|Script Trigger 0|
 | :- | :- |
@@ -291,7 +289,7 @@ Configures the specified Script Trigger for software edge triggering.
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-**Default Value**: "ScriptTrigger0"
+
 
 ## **Return Value**
 
@@ -317,7 +315,7 @@ Disables the specified Script Trigger.
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Defined Values**</p>|
+|triggerID|ViConstString|<p>Specifies the Script Trigger used for triggering. </p><p>**Default Value**: "ScriptTrigger0"</p><p>**Defined Values**</p>|
 
 |"ScriptTrigger0"|Script Trigger 0|
 | :- | :- |
@@ -325,7 +323,6 @@ Disables the specified Script Trigger.
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-**Default Value**: "ScriptTrigger0"
 
 ## **Return Value**
 
@@ -355,7 +352,7 @@ Sets the trigger mode for your device. Refer to the *Trigger Modes* topic for yo
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to configure the trigger mode. </p><p>**Default Value**: "0"</p>|
-|triggerMode|ViInt32|<p>Specifies the trigger mode. </p><p>**Defined Values**</p>|
+|triggerMode|ViInt32|<p>Specifies the trigger mode. </p><p>**Default Value**: NIFGEN\_VAL\_CONTINUOUS</p><p>**Defined Values**</p>|
 
 |NIFGEN\_VAL\_SINGLE|The waveform that you describe in the sequence list generates only once by going through the entire staging list. Only one trigger is required to start the waveform generation. You can use Single trigger mode in any output mode. After a trigger is received, the waveform generation starts from the first stage and continues through to the last stage.|
 | :- | :- |
@@ -363,7 +360,7 @@ Sets the trigger mode for your device. Refer to the *Trigger Modes* topic for yo
 |NIFGEN\_VAL\_STEPPED|After a Start Trigger is received, the waveform described by the first stage generates. Then, the device waits for the next trigger signal. On the next trigger, the waveform described by the second stage generates, and so on. After the staging list is exhausted, the waveform generation returns to the first stage and continues to repeat the cycle.|
 |NIFGEN\_VAL\_BURST|After a Start Trigger is received, the waveform described by the first stage generates until another trigger is received. At the next trigger, the buffer of the previous stage completes, then the waveform described by the second stage generates. After the staging list is exhausted, the waveform generation returns to the first stage and continues to repeat the cycle. In Frequency List mode, the duration instruction is ignored, and the trigger switches the frequency to the next frequency in the list.|
 
-**Default Value**: NIFGEN\_VAL\_CONTINUOUS
+
 
 ## **Return Value**
 
@@ -392,15 +389,15 @@ Sends a command to trigger the signal generator. This VI can act as an override 
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|trigger|ViInt32|<p>Specifies the type of trigger to send. </p><p>**Defined Values**</p>|
+|trigger|ViInt32|<p>Specifies the type of trigger to send. </p><p>**Default Value**: NIFGEN\_VAL\_START\_TRIGGER</p><p>**Defined Values**</p>|
 
 |NIFGEN\_VAL\_START\_TRIGGER|Transitions the device from an Idle state to a Generation state where the device can respond to Sample clocks.|
 | :- | :- |
 |NIFGEN\_VAL\_SCRIPT\_TRIGGER|Allows you to create sophisticated generation operations that are determined by the generation script.|
 
-|||**Default Value**: NIFGEN\_VAL\_START\_TRIGGER|
+||||
 | :- | :- | :- |
-|triggerID|ViConstString|<p>Identifies the specific trigger to use. </p><p>**Defined Values**</p>|
+|triggerID|ViConstString|<p>Identifies the specific trigger to use. </p><p>**Default Value**: "None"</p><p>**Defined Values**</p>|
 
 |"None"|None|
 | :- | :- |
@@ -409,7 +406,7 @@ Sends a command to trigger the signal generator. This VI can act as an override 
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-**Default Value**: "None"
+
 
 ## **Return Value**
 
@@ -439,7 +436,7 @@ Sets the signal generator to receive a synchronization signal to synchronize two
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to configure the synchronization signal. </p><p>**Default Value**: "0"</p>|
-|synchronizationSource|ViInt32|<p>Specify the source of the synchronization signal you want to use. </p><p>**Defined Values**</p>|
+|synchronizationSource|ViInt32|<p>Specify the source of the synchronization signal you want to use. </p><p>**Default Value**: NIFGEN\_VAL\_NONE</p><p>**Defined Values**</p>|
 
 |NIFGEN\_VAL\_NONE  |Specifies that no synchronization source is used.|
 | :- | :- |
@@ -458,8 +455,7 @@ Sets the signal generator to receive a synchronization signal to synchronize two
 |NIFGEN\_VAL\_TTL5  |Specifies that TTL 5 is used as the synchronization source.|
 |NIFGEN\_VAL\_TTL6  |Specifies that TTL 6 is used as the synchronization source.|
 
-|||**Default Value**: NIFGEN\_VAL\_NONE|
-| :- | :- | :- |
+
 ## **Return Value**
 
 |Name|Type|Description|
@@ -507,11 +503,11 @@ If you export a signal with this function and commit the session, the signal is 
 
 ||||
 | :- | :- | :- |
-|signalIdentifier|ViConstString|Specifies which instance of the selected signal to export|
-<br><br>**Defined Values** 
+|signalIdentifier|ViConstString|Specifies which instance of the selected signal to export.<p>**Defined Values** </p>|
+
 
 |"" (empty string)|Default (for non instance-based signals)|
-| :- | :- |
+| :-              | :-                                     |
 |"ScriptTrigger0"|Script Trigger 0|
 |"ScriptTrigger1"|Script Trigger 1|
 |"ScriptTrigger2"|Script Trigger 2|
@@ -524,17 +520,12 @@ If you export a signal with this function and commit the session, the signal is 
 |"DataMarker1"|Data Marker 1\*|
 |"DataMarker2"|Data Marker 2\*|
 |"DataMarker3"|Data Marker 3\*|
-|\* These Data Marker values apply only to single-channel devices or to multichannel devices that are configured for single-channel operation. When using a device that is configured for multichannel operation, specify the channel number along with the signal identifier. For example, to export Data Marker 0 on channel 1 of a device configured for multichannel operation, use the value "1/ DataMarker0." If you do not specify a channel when using a device configured for multichannel generation, DataMarker0 generates on all channels.||
+
+\* These Data Marker values apply only to single-channel devices or to multichannel devices that are configured for single-channel operation. When using a device that is configured for multichannel operation, specify the channel number along with the signal identifier. For example, to export Data Marker 0 on channel 1 of a device configured for multichannel operation, use the value "1/ DataMarker0." If you do not specify a channel when using a device configured for multichannel generation, DataMarker0 generates on all channels.
 
 ||||
 | :- | :- | :- |
-|outputTerminal|ViConstString|Specifies the output terminal to export the signal. |
-
-**Note:**   The following **Defined Values** are examples of possible output terminals. For a complete list of the output terminals available on your device, refer to the Routes topic for your device or the **Device Routes** tab in MAX.
-
-
-<br>**Defined Values** 
-
+|outputTerminal|ViConstString|Specifies the output terminal to export the signal.<p></p><p>**Note:**   The following **Defined Values** are examples of possible output terminals. For a complete list of the output terminals available on your device, refer to the Routes topic for your device or the **Device Routes** tab in MAX.</p><p>**Defined Values:** </p> |
 
 |"" (empty string)|Do not export signal|
 | :- | :- |

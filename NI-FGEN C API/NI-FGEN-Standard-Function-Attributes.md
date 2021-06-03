@@ -39,6 +39,7 @@ Use this attribute only when the NIFGEN_ATTRIBUTE_OUTPUT_MODE attribute is set t
 |NIFGEN\_VAL\_WFM\_DC|Constant voltage|
 |NIFGEN\_VAL\_WFM\_NOISE|White noise|
 |NIFGEN\_VAL\_WFM\_USER|User-defined waveform as defined with the niFgen_DefineUserStandardWaveform function|
+  
 **Default Value**: NIFGEN\_VAL\_WFM\_SINE
 # **NIFGEN\_ATTR\_FUNC\_AMPLITUDE**
 ## **IviFgenStdFunc Attribute** 
@@ -62,7 +63,7 @@ For example, to produce a waveform ranging from –5.00 V to +5.00 V, set this
 |**Numeric Value**|**Data Type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1250103|ViReal64|R/W|Channel|None|[niFgen\_ConfigureStandardWaveform](NI-FGEN-Standard-Output-Functions#niFgen_ConfigureStandardWaveform)
-  - [niFgen\_DefineUserStandardWaveform]|
+  
 ## **Description**
 Controls the DC offset of the standard waveform that the signal generator produces. This value is the offset at the output terminal. The value is the offset from ground to the center of the waveform that you specify with the **waveform** parameter of the niFgen_ConfigureStandardWaveform function.
 
@@ -77,7 +78,7 @@ For example, to configure a waveform with an amplitude of 10.00 V to range from
 |**Numeric Value**|**Data Type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1250105|ViReal64|R/W|Channel|None|[niFgen\_ConfigureStandardWaveform](NI-FGEN-Standard-Output-Functions#niFgen_ConfigureStandardWaveform)
-  - [niFgen\_DefineUserStandardWaveform]|
+ 
 ## **Description**
 Controls horizontal offset of the standard waveform the signal generator produces. Specify this attribute in degrees of one waveform cycle.
 
@@ -128,7 +129,7 @@ Specifies the terminal to export the SYNC OUT signal. For a list of the terminal
 |**Numeric Value**|**Data Type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
 | :- | :- | :- | :- | :- | :- |
 |1250104|ViReal64|R/W|Channel|None|[niFgen\_ConfigureStandardWaveform](NI-FGEN-Standard-Output-Functions#niFgen_ConfigureStandardWaveform)
-  - [niFgen\_DefineUserStandardWaveform]|
+
 ## **Description**
 Controls the frequency of the standard waveform that the signal generator produces.
 

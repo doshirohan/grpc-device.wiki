@@ -83,6 +83,6 @@ Specifies the amount of post-amplifier attenuation to apply to the signal.
 ## **Description**
 Specifies the amount of preamplifier attenuation to apply to the signal.
 
-**Note:**  You cannot change this attribute while the device is generating a waveform. If you want to change the device configuration, call the niFgen_AbortGeneration function or wait for the generation to complete.|
-| :- | :- |
+**Note:**  You cannot change this attribute while the device is generating a waveform. If you want to change the device configuration, call the niFgen_AbortGeneration function or wait for the generation to complete.
+
 **Units:** decibels

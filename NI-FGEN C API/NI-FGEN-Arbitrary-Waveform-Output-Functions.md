@@ -214,20 +214,13 @@ You must call the niFgen_ConfigureOutputMode function to set the **outputMode** 
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to create the waveform. </p><p>**Default Value**: "0"</p>|
 |fileName|ViConstString|The full path and name of the file where the waveform data resides.|
-|byteOrder|ViInt32|Specifies the byte order of the data in the file. |
+|byteOrder|ViInt32|Specifies the byte order of the data in the file.<p></p> <p>**Note:**  Data written by most applications in Windows (including LabWindows™/CVI™) is in Little Endian format. Data written to a file from LabVIEW is in Big Endian format by default on all platforms. Big Endian and Little Endian refer to the way data is stored in memory, which can differ on different processors.</p><p>**Default Value:** NIFGEN\_VAL\_LITTLE\_ENDIAN</p><p>**Defined Values:**</p> |
 
-**Note:**  Data written by most applications in Windows (including LabWindows™/CVI™) is in Little Endian format. Data written to a file from LabVIEW is in Big Endian format by default on all platforms. Big Endian and Little Endian refer to the way data is stored in memory, which can differ on different processors.
-
-
-**Defined Values**
-||||
-| :- | :- | :- |
 
 |NIFGEN\_VAL\_LITTLE\_ENDIAN|Little Endian Data—The least significant bit is stored at the lowest address, followed by the other bits, in order of increasing significance.|
 | :- | :- |
 |NIFGEN\_VAL\_BIG\_ENDIAN|Big Endian Data—The most significant bit is stored at the lowest address, followed by the other bits, in order of decreasing significance.|
 
-<br><br>**Default Value:** NIFGEN\_VAL\_LITTLE\_ENDIAN
 ||||
 | :- | :- | :- |
 |*Output*|||
@@ -261,11 +254,11 @@ You must call the niFgen_ConfigureOutputMode function to set the **outputMode** 
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to create the waveform. </p><p>**Defined Value**: "0"</p><p>**Default Value**: "0"</p>|
 |fileName|ViConstString|The full path and name of the file where the waveform data resides.|
-|byteOrder|ViInt32|Specifies the byte order of the data in the file. |
+|byteOrder|ViInt32|Specifies the byte order of the data in the file.<p></p><p>**Note:**  Data written by most applications in Windows (including LabWindows™/CVI™) is in Little Endian format. Data written to a file from LabVIEW is in Big Endian format by default on all platforms. Big Endian and Little Endian refer to the way data is stored in memory, which can differ on different processors.</p><p>**Default Value:** NIFGEN\_VAL\_LITTLE\_ENDIAN</p><p>**Defined Values**</p> |
 
-**Note:**  Data written by most applications in Windows (including LabWindows™/CVI™) is in Little Endian format. Data written to a file from LabVIEW is in Big Endian format by default on all platforms. Big Endian and Little Endian refer to the way data is stored in memory, which can differ on different processors.
 
-**Defined Values**
+
+
 
 
 
@@ -273,7 +266,6 @@ You must call the niFgen_ConfigureOutputMode function to set the **outputMode** 
 | :- | :- |
 |NIFGEN\_VAL\_BIG\_ENDIAN|Big Endian Data—The most significant bit is stored at the lowest address, followed by the other bits, in order of decreasing significance.|
 
-<br><br>**Default Value:** NIFGEN\_VAL\_LITTLE\_ENDIAN
 ||||
 | :- | :- | :- |
 |*Output*|||
@@ -311,23 +303,22 @@ HWS files may contain I16 or DBL data, depending on how it was saved. This funct
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to create the waveform. </p><p>**Defined Value**: "0"</p><p>**Default Value**: "0"</p>|
 |fileName|ViConstString|The full path and name of the file where the waveform data resides.|
-|useRateFromWaveform|ViBoolean|<p>If you set this parameter input to VI\_TRUE and if onboard signal processing (OSP) is enabled, the rate from the waveform is interpreted as the data rate, and FGEN sets the data rate attribute for you. In all other cases, it is interpreted as the sample rate, and FGEN sets the sample rate attribute for you.</p>|
-**Defined Values**|
+|useRateFromWaveform|ViBoolean|<p>If you set this parameter input to VI\_TRUE and if onboard signal processing (OSP) is enabled, the rate from the waveform is interpreted as the data rate, and FGEN sets the data rate attribute for you. In all other cases, it is interpreted as the sample rate, and FGEN sets the sample rate attribute for you.</p><p>**Default Value:** VI\_TRUE</p><p>**Defined Values**</p>|
+
 
 |VI\_TRUE|Use rate from waveform.|
 | :- | :- |
 |VI\_FALSE|Do not use rate from waveform.|
 
-<br><br>**Default Value:** VI\_TRUE
+<br><br>
 ||||
 | :- | :- | :- |
-|useGain&OffsetFromWaveform|ViBoolean|<p>If this input is set to VI\_TRUE, NI-FGEN retrieves the gain and offset values from the specified HWS file and applies them to the NI-FGEN driver. </p><p>**Defined Values**</p>|
+|useGain&OffsetFromWaveform|ViBoolean|<p>If this input is set to VI\_TRUE, NI-FGEN retrieves the gain and offset values from the specified HWS file and applies them to the NI-FGEN driver. </p><p>**Default Value:** VI\_TRUE</p><p>**Defined Values:**</p>|
 
 |VI\_TRUE|Use gain and offset from waveform.|
 | :- | :- |
 |VI\_FALSE|Do not use gain and offset from waveform. |
 
-<br>**Default Value:** VI\_TRUE
 ||||
 | :- | :- | :- |
 |*Output*|||

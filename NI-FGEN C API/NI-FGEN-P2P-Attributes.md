@@ -30,6 +30,7 @@ Specifies whether the signal generator reads data from the peer-to-peer endpoint
 |VI\_TRUE|Peer-to-peer data streaming is enabled.|
 | :- | :- |
 |VI\_FALSE|Peer-to-peer data streaming is disabled.|
+
 **Default Value**: VI\_FALSE
 # **NIFGEN\_ATTRIBUTE\_P2P\_DESTINATION\_CHANNELS**
 ## **Specific Attribute** 
@@ -129,6 +130,7 @@ Specifies the type of address for the NIFGEN_ATTRIBUTE_P2P_DATA_TRANSFER_PERMISS
 |NIFGEN\_VAL\_PHYSICAL|Specifies a physical memory address.|
 | :- | :- |
 |NIFGEN\_VAL\_VIRTUAL|Specifies a virtual memory address. |
+
 **Default Value**: NIFGEN\_VAL\_VIRTUAL
 # **NIFGEN\_ATTRIBUTE\_P2P\_ENDPOINT\_WINDOW\_ADDRESS**
 ## **Specific Attribute**
@@ -158,6 +160,7 @@ Specifies the type of the NIFGEN_ATTRIBUTE_P2P_ENDPOINT_WINDOW_ADDRESS attribute
 |NIFGEN\_VAL\_PHYSICAL|Specifies a physical memory address.|
 | :- | :- |
 |NIFGEN\_VAL\_VIRTUAL|Specifies a virtual memory address.|
+
 **Default Value**: NIFGEN\_VAL\_VIRTUAL
 # **NIFGEN\_ATTRIBUTE\_P2P\_ENDPOINT\_WINDOW\_SIZE**
 ## **Specific Attribute**
@@ -199,6 +202,7 @@ Specifies the address type of the NIFGEN_ATTRIBUTE_P2P_DONE_NOTIFICATION_ADDRESS
 |NIFGEN\_VAL\_PHYSICAL|Specifies a physical memory address.|
 | :- | :- |
 |NIFGEN\_VAL\_VIRTUAL|Specifies a virtual memory address.|
+
 **Default Value**: NIFGEN\_VAL\_VIRTUAL
 # **NIFGEN\_ATTRIBUTE\_P2P\_DONE\_NOTIFICATION\_VALUE**
 ## **Specific Attribute**
