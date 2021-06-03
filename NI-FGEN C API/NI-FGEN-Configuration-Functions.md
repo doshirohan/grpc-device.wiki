@@ -48,7 +48,7 @@ Configures the output mode of the signal generator. The output mode determines h
 | :- | :- | :- |
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
-|outputMode|ViInt32|Specifies the output mode that you want the signal generator to use. The value you specify determines which functions and attributes you can use to configure the waveform the signal generator produces.<br><br>Refer to the NIFGEN_ATTRIBUTE_OUTPUT_MODE attribute for more information about setting this parameter.<br><br>**Defined Values**<br>|
+|outputMode|ViInt32|Specifies the output mode that you want the signal generator to use. The value you specify determines which functions and attributes you can use to configure the waveform the signal generator produces.<br><br>Refer to the NIFGEN_ATTRIBUTE_OUTPUT_MODE attribute for more information about setting this parameter.<br><br>**Default Value**: NIFGEN\_VAL\_OUTPUT\_FUNC<br><br>**Defined Values**<br>|
 
 
 |NIFGEN\_VAL\_OUTPUT\_FUNC|**Standard Function mode**—Generates standard function waveforms such as sine, square, triangle, and so on.|
@@ -58,7 +58,6 @@ Configures the output mode of the signal generator. The output mode determines h
 |NIFGEN\_VAL\_OUTPUT\_SEQ|**Arbitrary sequence mode**—Generates downloaded waveforms in an order your specify.|
 |NIFGEN\_VAL\_OUTPUT\_SCRIPT|**Script mode**—Allows you to use scripting to link and loop multiple waveforms in complex combinations.|
 
-<br><br>**Default Value**: NIFGEN\_VAL\_OUTPUT\_FUNC
 
 
 ## **Return Value**
@@ -110,13 +109,13 @@ Configures the signal generator to generate a signal at the channel output conne
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to enable the output. </p><p>**Default Value**: "0"</p>|
-|enabled|ViBoolean|<p>Specifies whether you want to enable or disable the output. NI-FGEN uses this value to set the NIFGEN_ATTRIBUTE_OUTPUT_ENABLED attribute. </p><p>**Defined Values**</p>|
+|enabled|ViBoolean|<p>Specifies whether you want to enable or disable the output. NI-FGEN uses this value to set the NIFGEN_ATTRIBUTE_OUTPUT_ENABLED attribute. </p><p>**Default Value**: VI\_TRUE</p><p>**Defined Values**</p>|
 
 |VI\_TRUE|Enable the output.|
 | :- | :- |
 |VI\_FALSE|Disable the output.|
 
-**Default Value**: VI\_TRUE
+
 
 ## **Return Value**
 
@@ -142,14 +141,14 @@ Configures the output impedance for the channel you specify.
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to set the output impedance. </p><p>**Default Value**: "0"</p>|
-|impedance|ViReal64|<p>Specifies the impedance value that you want the signal generator to use. NI-FGEN sets the NIFGEN_ATTRIBUTE_OUTPUT_IMPEDANCE attribute to this value. </p><p>**Units**: Ω (ohms)</p><p>**Defined Values**:</p>|
+|impedance|ViReal64|<p>Specifies the impedance value that you want the signal generator to use. NI-FGEN sets the NIFGEN_ATTRIBUTE_OUTPUT_IMPEDANCE attribute to this value. </p><p>**Units**: Ω (ohms)</p><p>**Default Value**: NIFGEN\_VAL\_50\_OHMS</p><p>**Defined Values**:</p>|
 
 |NIFGEN\_VAL\_50\_OHMS|Specifies that 50 Ω of impedance is used|
 | :- | :- |
 |NIFGEN\_VAL\_75\_OHMS|Specifies that 75 Ω of impedance is used|
 
 
-**Default Value**: NIFGEN\_VAL\_50\_OHMS
+
 
 ## **Return Value**
 
