@@ -23,7 +23,6 @@
   - [**niDigital\_GetTimeSetDriveFormat**](#niDigital_GetTimeSetDriveFormat)
   - [**niDigital\_GetTimeSetName**](#niDigital_GetTimeSetName)
 # **niDigital\_LoadSpecifications**
-Levels and Timing Configuration Group 
 
 Loads a specifications sheet from a specified file. 
 
@@ -36,9 +35,7 @@ C Function Prototype: ViStatus niDigital\_LoadSpecifications (ViSession vi, ViCo
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **niDigital\_UnloadSpecifications**
-Levels and Timing Configuration Group 
 
 Unloads the given specifications sheet present in the previously loaded specifications file that you select.
 
@@ -53,9 +50,7 @@ C Function Prototype: ViStatus niDigital\_UnloadSpecifications (ViSession vi, vi
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **niDigital\_LoadLevels**
-Levels and Timing Configuration Group 
 
 Loads a levels sheet from a specified file. 
 
@@ -68,9 +63,7 @@ C Function Prototype: ViStatus niDigital\_LoadLevels (ViSession vi, ViConstStrin
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **niDigital\_LoadTiming**
-Levels and Timing Configuration Group 
 
 Loads a timing sheet from a specified file. 
 
@@ -83,9 +76,7 @@ C Function Prototype: ViStatus niDigital\_LoadTiming (ViSession vi, ViConstStrin
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **niDigital\_ApplyLevelsAndTiming**
-Levels and Timing Configuration Group 
 
 Applies digital levels and timing values defined in previously loaded levels and timing sheets. 
 
@@ -105,9 +96,7 @@ C Function Prototype: ViStatus niDigital\_ApplyLevelsAndTiming (ViSession vi, Vi
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **niDigital\_ConfigureVoltageLevels**
-Levels and Timing Configuration Group 
 
 Configures voltage levels for the pins you specify. 
 
@@ -125,9 +114,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureVoltageLevels (ViSession vi, 
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** [NI-Digital Pattern Driver C Function Reference](#chmtopic1)
 # **niDigital\_ConfigureActiveLoadLevels**
-Levels and Timing Configuration Group 
 
 Configures IOL, IOH, and VCOM levels for the active load on the pins you specify. 
 
@@ -145,9 +132,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureActiveLoadLevels (ViSession v
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTerminationMode**
-Levels and Timing Configuration Group 
 
 Specifies the behavior of the pin when the pin driver is in a non-drive pin state (L, H, X, V, M, E). 
 
@@ -161,9 +146,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTerminationMode (ViSession vi
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_CreateTimeSet**
-Levels and Timing Configuration Group 
 
 Creates a time set with the name that you specify. Use this function when you want to create time sets programmatically rather than with a timing sheet. 
 
@@ -176,9 +159,7 @@ C Function Prototype: ViStatus niDigital\_CreateTimeSet (ViSession vi, ViConstSt
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetPeriod**
-Levels and Timing Configuration Group 
 
 Configures the period of a time set. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -192,9 +173,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetPeriod (ViSession vi, 
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetDriveEdges**
-Levels and Timing Configuration Group 
 
 Configures the drive format and drive edge placement for the specified pins. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -213,9 +192,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetDriveEdges (ViSession 
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetCompareEdgesStrobe**
-Levels and Timing Configuration Group 
 
 Configures the strobe edge time for the specified pins. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -230,9 +207,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetCompareEdgesStrobe (Vi
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetDriveFormat**
-Low Level Configuration Group 
 
 Configures the drive format for the pins not specified in the **pinList**. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -247,9 +222,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetDriveFormat (ViSession
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_DeleteAllTimeSets**
-Levels and Timing Configuration Group 
 
 Deletes all time sets from instrument memory.
 
@@ -261,9 +234,7 @@ C Function Prototype: ViStatus niDigital\_DeleteAllTimeSets (ViSession vi)
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetEdgeMultiplier**
-Levels and Timing Configuration Group 
 
 Configures the edge multiplier of the pins in the time set. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -278,9 +249,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetEdgeMultiplier (ViSess
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetDriveEdges2x**
-Levels and Timing Configuration Group 
 
 Configures the drive edges of the pins in the time set, including 2x edges. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -301,9 +270,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetDriveEdges2x (ViSessio
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetCompareEdgesStrobe2x**
-Levels and Timing Configuration Group 
 
 Configures the compare strobes for the specified pins in the time set, including the 2x strobe. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -319,9 +286,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetCompareEdgesStrobe2x (
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureTimeSetEdge**
-Low Level Configuration Group 
 
 Configures the edge placement for the pins specified in the pin list. Use this function to modify time set values after applying a timing sheet with the niDigital\_ApplyLevelsAndTiming function, or to create time sets programmatically without the use of timing sheets. This function does not modify the timing sheet file or the timing sheet contents that will be used in future calls to niDigital\_ApplyLevelsAndTiming; it only affects the values of the current timing context. 
 
@@ -337,9 +302,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureTimeSetEdge (ViSession vi, Vi
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetTimeSetPeriod**
-Low Level Configuration Group 
 
 Returns the period of the specified time set. 
 
@@ -349,13 +312,12 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetPeriod (ViSession vi, ViCons
 | :- | :- |
 |**vi**|The specified digital pattern instrument handle|
 |**timeSet**|The specified time set name.|
+|*Output*||
 |**period**|Returned period, in seconds, that the edge is configured to.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetTimeSetEdge**
-Low Level Configuration Group 
 
 Returns the edge time of a pin in the specified time set. 
 
@@ -367,13 +329,12 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetEdge (ViSession vi, ViConstS
 |**pin**|Name of the specified pin.|
 |**timeSet**|The specified time set name.|
 |**edge**|<p>Name of the edge. </p><p>- NIDIGITAL\_VAL\_DRIVE\_ON (2800)</p><p>- NIDIGITAL\_VAL\_DRIVE\_DATA (2801)</p><p>- NIDIGITAL\_VAL\_DRIVE\_RETURN (2802)</p><p>- NIDIGITAL\_VAL\_DRIVE\_OFF (2803)</p><p>- NIDIGITAL\_VAL\_COMPARE\_STROBE (2804)</p><p>- NIDIGITAL\_VAL\_DRIVE\_DATA\_2 (2805)</p><p>- NIDIGITAL\_VAL\_DRIVE\_RETURN\_2 (2806)</p><p>- NIDIGITAL\_VAL\_COMPARE\_STROBE\_2 (2807)</p>|
+|*Output*||
 |**time**|Time from the beginning of the vector period in which to place the edge.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetTimeSetEdgeMultiplier**
-Low Level Configuration Group 
 
 Returns the edge multiplier of the specified time set. 
 
@@ -384,13 +345,12 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetEdgeMultiplier (ViSession vi
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**pin**|Name of the specified pin.|
 |**timeSet**|The specified time set name.|
+|*Output*||
 |**edgeMultiplier**|Returned edge multiplier of the time set for the specified pin.|
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetTimeSetDriveFormat**
-Low Level Configuration Group 
 
 Returns the drive format of a pin in the specified time set. 
 
@@ -401,13 +361,12 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetDriveFormat (ViSession vi, V
 |**vi**|The specified digital pattern instrument handle|
 |**pin**|Name of the specified pin.|
 |**timeSet**|The specified time set name.|
+|*Output*||
 |**format**|Returned drive format of the time set for the specified pin. |
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_GetTimeSetName**
-Levels and Timing Configuration Group 
 
 Gets the name of a time set from the time set index. 
 
@@ -420,8 +379,7 @@ C Function Prototype: ViStatus niDigital\_GetTimeSetName (ViSession vi, ViInt32 
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
 |**timeSetIndex**|The specified time set index.|
 |**nameBufferSize**|The number of elements in the ViChar array you specify for name.|
+|*Output*||
 |**name**|The returned time set name at the specified **timeSetIndex**.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

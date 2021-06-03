@@ -3,7 +3,6 @@
   - [**niDigital\_PPMU\_ConfigureCurrentLimit**](#niDigital_PPMU_ConfigureCurrentLimit)
   - [**niDigital\_PPMU\_ConfigureCurrentLimitRange**](#niDigital_PPMU_ConfigureCurrentLimitRange)
 # **niDigital\_PPMU\_ConfigureVoltageLevel**
-DC Voltage Group 
 
 Configures the voltage level the PPMU outputs to the DUT. You must call the niDigital\_PPMU\_Source function for changes to the PPMU configuration to take effect, even if the PPMU is already sourcing. 
 
@@ -17,13 +16,7 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureVoltageLevel (ViSession
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
-
-**Related reference**
-
-NIDIGITAL_ATTRIBUTE_PPMU_CURRENT_LIMIT_RANGE
 # **niDigital\_PPMU\_ConfigureCurrentLimit**
-DC Voltage Group 
 
 Specifies the current limit for the specified pins when forcing voltage.
 
@@ -44,9 +37,7 @@ C Function Prototype: ViStatus niDigital\_PPMU\_ConfigureCurrentLimit (ViSession
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_PPMU\_ConfigureCurrentLimitRange**
-DC Voltage Group 
 
 Specifies the current limit range for the specified pins when forcing voltage.
 
@@ -65,9 +56,3 @@ C Function Prototype: ViStatus niDigital\_ConfigureCurrentLimitRange (ViSession 
 |**range**|Current range, in amps, to use when forcing a voltage from the PPMU to a DUT.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
-
-**Related reference**
-
-NIDIGITAL_ATTRIBUTE_PPMU_VOLTAGE_LEVEL

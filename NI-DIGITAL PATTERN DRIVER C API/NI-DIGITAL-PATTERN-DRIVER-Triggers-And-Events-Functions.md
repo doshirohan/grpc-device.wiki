@@ -5,7 +5,6 @@
   - [**niDigital\_DisableStartTrigger**](#niDigital_DisableStartTrigger)
   - [**niDigital\_SendSoftwareEdgeTrigger**](#niDigital_SendSoftwareEdgeTrigger)
 # **niDigital\_ExportSignal**
-Triggers and Events Group 
 
 Routes trigger and event signals to the **outputTerminal** you specify.
 
@@ -22,9 +21,7 @@ C Function Prototype: ViStatus niDigital\_ExportSignal (ViSession vi, ViInt32 si
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureDigitalEdgeStartTrigger**
-Triggers and Events Group 
 
 Configures the Start trigger for digital edge triggering. The digital pattern instrument responds to the trigger on a physical PXI chassis backplane trigger line and waits for this trigger after you call the niDigital\_Initiate function or the niDigital\_BurstPattern function. The pattern does not burst until it receives this trigger. 
 
@@ -38,9 +35,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureDigitalEdgeStartTrigger (ViSe
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ConfigureSoftwareEdgeStartTrigger**
-Triggers and Events Group 
 
 Configures the Start trigger for software triggering. The digital pattern instrument waits for this trigger after you call niDigital\_Initiate function or niDigital\_BurstPattern function and does not burst a pattern until it receives this trigger. Use the niDigital\_SendSoftwareEdgeTrigger function to send the software trigger to the digital pattern instrument.
 
@@ -52,9 +47,7 @@ C Function Prototype: ViStatus niDigital\_ConfigureSoftwareEdgeStartTrigger (ViS
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_DisableStartTrigger**
-Triggers and Events Group 
 
 Disables a previously configured Start trigger. The digital pattern instrument does not wait for a Start trigger after you call the niDigital\_Initiate function or the niDigital\_BurstPattern function before bursting a pattern.
 
@@ -66,9 +59,7 @@ C Function Prototype: ViStatus niDigital\_DisableStartTrigger (ViSession vi)
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_SendSoftwareEdgeTrigger**
-Triggers and Events Group 
 
 Forces a particular edge-based trigger to occur regardless of how the specified trigger is configured. You can use this function as a software override. 
 
@@ -83,9 +74,3 @@ C Function Prototype: ViStatus niDigital\_SendSoftwareEdgeTrigger (ViSession vi,
 **Note** These defined values for **triggerIdentifier** are currently not supported for gRPC, instead pass the raw values specified alongside, directly.
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
-
-**Related reference**
-
-NIDIGITAL_ATTRIBUTE_START_TRIGGER_TYPE

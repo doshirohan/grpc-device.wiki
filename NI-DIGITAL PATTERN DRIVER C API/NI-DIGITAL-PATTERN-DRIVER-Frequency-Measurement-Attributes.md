@@ -9,8 +9,6 @@
 |**Access**|R/W|
 |**Applies to**|Channel|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_FrequencyCounter_ConfigureMeasurementTime|
+|**High-level Functions**|[niDigital_FrequencyCounter_ConfigureMeasurementTime](NI-DIGITAL-PATTERN-DRIVER-Frequency-Measurement-Functions#niDigital_FrequencyCounter_ConfigureMeasurementTime)|
 ## **Description:**
 Specifies the measurement time for the frequency counter. 
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

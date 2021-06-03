@@ -10,11 +10,10 @@
 |**Access**|R/W|
 |**Applies to**|Channel|
 |**Coercion**|Yes|
-|**High-level Functions**|niDigital_ClockGenerator_GenerateClock|
+|**High-level Functions**|[niDigital_ClockGenerator_GenerateClock](NI-DIGITAL-PATTERN-DRIVER-Clock-Generator-Functions#niDigital_ClockGenerator_GenerateClock)|
 ## **Description:**
 Specifies the frequency for the clock generator. 
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_CLOCK\_GENERATOR\_IS\_RUNNING**
 ## **Specific Attribute:**
 
@@ -27,5 +26,3 @@ Specifies the frequency for the clock generator.
 |**High-level Functions**|N/A|
 ## **Description:**
 Indicates whether the clock generator is running. 
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

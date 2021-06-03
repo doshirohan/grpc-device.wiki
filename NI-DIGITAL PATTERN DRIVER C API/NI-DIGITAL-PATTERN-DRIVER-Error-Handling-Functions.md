@@ -3,7 +3,6 @@
   - [**niDigital\_ClearError**](#niDigital_ClearError)
   - [**niDigital\_error\_message**](#niDigital_error_message)
 # **niDigital\_GetError**
-Error Handling Group 
 
 Returns the error information associated with the digital pattern instrument handle. This function retrieves and then clears the error information for the session. If **vi** is VI\_NULL, this function retrieves and then clears the error information for the current thread.
 
@@ -14,15 +13,14 @@ C Function Prototype: ViStatus niDigital\_GetError (ViSession vi, ViStatus\* err
 |**Parameter** |**Description**|
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns.|
+|*Output*||
 |**errorCode**|The returned error code for the session or execution thread.|
 |**errorDescriptionBufferSize**|The number of elements in the ViChar array you specify for **errorDescription**.|
 |**errorDescription**|<p>The returned error description for the IVI session or execution thread. </p><p>If there is no description, the function returns an empty string. The buffer must contain at least as many elements as the value you specify with the buffer size parameter. </p><p>If you pass 0 for **errorDescriptionBufferSize**, you can pass VI\_NULL for this parameter. </p>|
 
 Return value: Reports the status of the operation. If the buffer size is 0 or too small for the error description, the buffer size needed for the full description is returned.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_ClearError**
-Error Handling Group 
 
 Clears the error information for the current execution thread and the IVI session you specify. If you pass VI\_NULL for the **vi** parameter, this function clears the error information only for the current execution thread.
 
@@ -34,9 +32,7 @@ C Function Prototype: ViStatus niDigital\_ClearError (ViSession vi)
 
 Return value: Reports the status of the operation.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **niDigital\_error\_message**
-Error Handling Group 
 
 Takes the error code returned by the digital pattern instrument driver functions, interprets it, and returns it as a user readable string.
 
@@ -46,8 +42,7 @@ C Function Prototype: ViStatus niDigital\_error\_message (ViSession vi, ViStatus
 | :- | :- |
 |**vi**|The specified instrument session the niDigital\_init or niDigital\_InitWithOptions function returns. You may also specify VI\_NULL as the instrument session to retrieve the error message even when the niDigital\_init function or the niDigital\_InitWithOptions function fails.|
 |**errorCode**|The specified error code.|
+|*Output*||
 |**errorMessage**|The error information formatted as a string. The array must contain at least 256 characters.|
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

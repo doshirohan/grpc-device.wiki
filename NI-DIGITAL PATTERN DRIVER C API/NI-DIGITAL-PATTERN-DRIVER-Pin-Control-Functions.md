@@ -1,7 +1,6 @@
 # Pin Control Functions
   - [**niDigital\_SelectFunction**](#niDigital_SelectFunction)
 # **niDigital\_SelectFunction**
-Pin Control Group 
 
 Specifies whether digital pattern instrument channels are controlled by the PPMU, Digital, disconnected, or off. Changes take effect immediately.
 
@@ -20,5 +19,3 @@ C Function Prototype: ViStatus niDigital\_SelectFunction (ViSession vi, ViConstS
 **Caution**   In the Disconnect state, some I/O protection and sensing circuitry remains exposed. Do not subject the instrument to voltage beyond its operating range.
 
 Return value: Reports the status of the operation.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

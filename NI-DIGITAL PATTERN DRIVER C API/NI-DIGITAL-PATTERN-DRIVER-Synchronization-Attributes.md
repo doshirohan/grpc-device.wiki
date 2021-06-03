@@ -17,7 +17,6 @@ Specifies the terminal name for the output trigger signal of the Start trigger.
 
 You can use this terminal name as an input signal source for another trigger. 
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_SEQUENCER\_FLAG\_TERMINAL\_NAME**
 ## **Specific Attribute:**
 
@@ -33,7 +32,6 @@ Specifies the terminal name for the output trigger signal of the Sequencer Flags
 
 You can use this terminal name as an input signal source for another trigger. 
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_PATTERN\_OPCODE\_EVENT\_TERMINAL\_NAME**
 ## **Specific Attribute:**
 
@@ -48,5 +46,3 @@ You can use this terminal name as an input signal source for another trigger.
 Specifies the terminal name for the output trigger signal of the specified instance of a Pattern Opcode Event. 
 
 You can use this terminal name as an input signal source for another trigger. 
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

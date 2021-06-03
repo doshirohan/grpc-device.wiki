@@ -23,7 +23,6 @@
 ## **Description:**
 Returns a string that contains a brief description of the NI-Digital Pattern driver.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_PREFIX**
 ## **Specific Attribute:**
 
@@ -37,7 +36,6 @@ Returns a string that contains a brief description of the NI-Digital Pattern dri
 ## **Description:**
 Returns a string that contains the prefix for the NI-Digital Pattern driver.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_VENDOR**
 ## **Specific Attribute:**
 
@@ -51,7 +49,6 @@ Returns a string that contains the prefix for the NI-Digital Pattern driver.
 ## **Description:**
 Returns a string ("National Instruments") that contains the name of the vendor that supplies the NI-Digital Pattern Driver.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_REVISION**
 ## **Specific Attribute:**
 
@@ -65,7 +62,6 @@ Returns a string ("National Instruments") that contains the name of the vendor t
 ## **Description:**
 Returns a string that contains additional version information about the NI-Digital Pattern Driver. For example, the driver can return Driver: NI-Digital 16.0 as the value of this attribute.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_CHANNEL\_COUNT**
 ## **Specific Attribute:**
 
@@ -79,7 +75,6 @@ Returns a string that contains additional version information about the NI-Digit
 ## **Description:**
 Returns the number of channels that the specific digital pattern instrument driver supports.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_INSTRUMENT\_MANUFACTURER**
 ## **Specific Attribute:**
 
@@ -93,7 +88,6 @@ Returns the number of channels that the specific digital pattern instrument driv
 ## **Description:**
 Returns a string ("National Instruments") that contains the name of the manufacturer of the digital pattern instrument.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_INSTRUMENT\_MODEL**
 ## **Specific Attribute:**
 
@@ -107,7 +101,6 @@ Returns a string ("National Instruments") that contains the name of the manufact
 ## **Description:**
 Returns a string that contains the model number or name of the digital pattern instrument.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_INSTRUMENT\_FIRMWARE\_REVISION**
 ## **Specific Attribute:**
 
@@ -121,7 +114,6 @@ Returns a string that contains the model number or name of the digital pattern i
 ## **Description:**
 Returns a string that contains the firmware revision information for the digital pattern instrument.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MAJOR\_VERSION**
 ## **Specific Attribute:**
 
@@ -135,7 +127,6 @@ Returns a string that contains the firmware revision information for the digital
 ## **Description:**
 Returns the major version number of the class specification with which NI-Digital is compliant. This attribute is not supported.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_SPECIFIC\_DRIVER\_CLASS\_SPEC\_MINOR\_VERSION**
 ## **Specific Attribute:**
 
@@ -150,7 +141,6 @@ Returns the major version number of the class specification with which NI-Digita
 ## **Description:**
 Returns the minor version number of the class specification with which NI-Digital is compliant. This attribute is not supported.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_IO\_RESOURCE\_DESCRIPTOR**
 ## **Specific Attribute:**
 
@@ -164,5 +154,3 @@ Returns the minor version number of the class specification with which NI-Digita
 
 ## **Description:**
 Returns a string that contains the resource descriptor that the NI-Digital Pattern Driver uses to identify the digital pattern instrument.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

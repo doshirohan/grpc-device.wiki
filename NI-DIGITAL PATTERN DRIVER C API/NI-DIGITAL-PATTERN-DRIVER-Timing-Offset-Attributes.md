@@ -11,11 +11,10 @@
 |**Access**|R/W|
 |**Applies to**|Channel|
 |**Coercion**|None|
-|**High-level Functions**|niDigital_ApplyTDROffsets|
+|**High-level Functions**|[niDigital_ApplyTDROffsets](NI-DIGITAL-PATTERN-DRIVER-TDR-Functions#niDigital_ApplyTDROffsets)|
 ## **Description:**
 Specifies the TDR Offset.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_TIMING\_ABSOLUTE\_DELAY\_ENABLED**
 ## **Specific Attribute:**
 
@@ -33,7 +32,6 @@ Do not use this feature with digital pattern instruments in a Semiconductor Test
 
 When set to VI\_TRUE, the digital pattern instrument automatically adjusts the timing absolute delay to correct the instrument timing reference relative to other instruments in the system for better timing alignment among synchronized instruments.
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_TIMING\_ABSOLUTE\_DELAY**
 ## **Specific Attribute:**
 
@@ -50,5 +48,3 @@ Specifies a timing delay, measured in seconds, and applies the delay to the digi
 If the TIMING\_ABSOLUTE\_DELAY\_ENABLED attribute is set to VI\_TRUE, this value is the intermodule skew measured by NI-TClk. You can modify this value to override the timing delay and align the I/O timing of this instrument with another instrument that shares the same reference clock.
 
 If the TIMING\_ABSOLUTE\_DELAY\_ENABLED attribute is VI\_FALSE, this attribute will return 0.0. Changing the TIMING\_ABSOLUTE\_DELAY\_ENABLED attribute from VI\_FALSE to VI\_TRUE will set the TIMING\_ABSOLUTE\_DELAY value back to your previously set value.
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference

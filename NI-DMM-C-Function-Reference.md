@@ -97,13 +97,11 @@
   - [niDMM\_ResetWithDefaults](NI-DMM-Utility-Functions#niDMM_ResetWithDefaults)
   - [niDMM\_self_test](NI-DMM-Utility-Functions#niDMM_self_test)
   - [niDMM\_revision_query](NI-DMM-Utility-Functions#niDMM_revision_query)
-  - [niDMM\_FormatMeasAbsolute](NI-DMM-Utility-Functions#niDMM_FormatMeasAbsolute)
   - [niDMM\_Disable](NI-DMM-Utility-Functions#niDMM_Disable)
   - [niDMM\_GetChannelName](NI-DMM-Utility-Functions#niDMM_GetChannelName)
   - [niDMM\_ClearError](NI-DMM-Utility-Functions#niDMM_ClearError)
   - [niDMM\_GetError](NI-DMM-Utility-Functions#niDMM_GetError)
   - [niDMM\_GetErrorMessage](NI-DMM-Utility-Functions#niDMM_GetErrorMessage)
-  - [niDMM\_error_query](NI-DMM-Utility-Functions#niDMM_error_query)
   - [niDMM\_LockSession](NI-DMM-Utility-Functions#niDMM_LockSession)
   - [niDMM\_UnlockSession](NI-DMM-Utility-Functions#niDMM_UnlockSession)
   - [niDMM\_GetNextInterchangeWarning](NI-DMM-Utility-Functions#niDMM_GetNextInterchangeWarning)
@@ -112,6 +110,8 @@
   - [niDMM\_GetNextCoercionRecord](NI-DMM-Utility-Functions#niDMM_GetNextCoercionRecord)
 - [Obsolete Functions](NI-DMM-Obsolete-Functions)
   - [niDMM\[OBSOLETE\]niDMM_error_message](NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_message)
+  - [niDMM\[OBSOLETE\]niDMM\_error_query](NI-DMM-Obsolete-Functions#niDMM_error_query)
+  - [niDMM\[OBSOLETE\]niDMM\_FormatMeasAbsolute](NI-DMM-Obsolete-Functions#niDMM_FormatMeasAbsolute)
 ## gRPC API Attributes
 **Note** C API attributes that used '\_ATTR\_' in their names have been updated in this gRPC release to use '\_ATTRIBUTE\_'.
 - [Configuration Attributes](NI-DMM-Configuration-Attributes)          

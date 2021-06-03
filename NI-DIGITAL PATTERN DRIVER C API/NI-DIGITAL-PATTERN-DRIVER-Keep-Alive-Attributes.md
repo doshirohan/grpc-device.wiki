@@ -14,7 +14,6 @@
 ## **Description:**
 Specifies whether keep\_alive opcodes should behave like halt opcodes. 
 
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
 # **NIDIGITAL\_ATTRIBUTE\_IS\_KEEP\_ALIVE\_ACTIVE**
 ## **Specific Attribute:**
 
@@ -27,5 +26,3 @@ Specifies whether keep\_alive opcodes should behave like halt opcodes.
 |**High-level Functions**|N/A|
 ## **Description:**
 Returns VI\_TRUE if the digital pattern instrument is driving the keep alive pattern. 
-
-**Parent topic:** NI-Digital Pattern Driver C Function Reference
