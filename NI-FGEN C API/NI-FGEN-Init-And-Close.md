@@ -36,22 +36,22 @@ Performs the following initialization actions:
 
 ||||
 | :- | :- | :- |
-|idQuery|ViBoolean|<p>Specifies whether you want NI-FGEN to perform an ID query. </p><p>When you set this parameter to VI\_TRUE, NI-FGEN verifies that the device that you initialize is supported.</p><p>Circumstances can arise where sending an ID query to the device is undesirable. When you set this parameter to VI\_FALSE, the function initializes the device without performing an ID query.</p><p>**Defined Values**</p>|
+|idQuery|ViBoolean|<p>Specifies whether you want NI-FGEN to perform an ID query. </p><p>When you set this parameter to VI\_TRUE, NI-FGEN verifies that the device that you initialize is supported.</p><p>Circumstances can arise where sending an ID query to the device is undesirable. When you set this parameter to VI\_FALSE, the function initializes the device without performing an ID query.</p><p></p>**Default Value**: VI\_TRUE<p>**Defined Values**</p>|
 
 |VI\_TRUE|Perform ID query|
 | :- | :- |
 |VI\_FALSE|Skip ID query|
 
-**Default Value**: VI\_TRUE
+
 ||||
 | :- | :- | :- |
-|resetDevice|ViBoolean|<p>Specifies whether you want to reset the device during the initialization procedure. VI\_TRUE specifies that the device is reset and performs the same function as the niFgen_reset function. </p><p>**Defined Values**</p>|
+|resetDevice|ViBoolean|<p>Specifies whether you want to reset the device during the initialization procedure. VI\_TRUE specifies that the device is reset and performs the same function as the niFgen_reset function. </p><p>**Default Value**: VI\_TRUE</p><p>**Defined Values**</p>|
 
 |VI\_TRUE|Reset device|
 | :- | :- |
 |VI\_FALSE|Do not reset device|
 
-**Default Value**: VI\_TRUE
+
 ||||
 | :- | :- | :- |
 |*Output*|||
@@ -97,16 +97,16 @@ Creates and returns a new NI-FGEN session to the specified channel of a waveform
 ||||
 | :- | :- | :- |
 |channelName|ViConstString|<p>Specifies the channel that this VI uses. </p><p>**Default Value**: "0"</p>|
-|resetDevice|ViBoolean|<p>Specifies whether you want to reset the device during the initialization procedure. VI\_TRUE specifies that the device is reset and performs the same function as the niFgen_reset function. </p><p>**Defined Values**</p>|
+|resetDevice|ViBoolean|<p>Specifies whether you want to reset the device during the initialization procedure. VI\_TRUE specifies that the device is reset and performs the same function as the niFgen_reset function. </p><p>**Default Value**: VI\_FALSE</p><p>**Defined Values**</p>|
 
 |VI\_TRUE|Reset device|
 | :- | :- |
 |VI\_FALSE|Do not reset device|
 
-**Default Value**: VI\_FALSE
+
 ||||
 | :- | :- | :- |
-|optionString|ViConstString|<p>Sets the initial value of certain session attributes. </p><p>The syntax for **optionString** is</p><p><*attributeName*> = <*value*></p><p>where</p><p>*attributeName* is the name of the attribute and *value* is the value to which the attribute is set</p><p>To set multiple attributes, separate them with a comma.</p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for these attributes. You can override the default values by assigning a value explicitly in a string that you pass for this parameter.</p><p>You do not have to specify all of the attributes and may leave any of them out. However, if you do not specify one of the attributes, its default value is used.</p><p>If simulation is enabled (Simulate=1), you may specify the device that you want to simulate. To specify a device, enter the following syntax in **optionString**.</p><p>DriverSetup=Model:<*driver model number*>;Channels:<*channel names*>;BoardType:<*module type*>;MemorySize:<*size of onboard memory in bytes*></p><p>**Syntax Examples**</p>|
+|optionString|ViConstString|<p>Sets the initial value of certain session attributes. </p><p>The syntax for **optionString** is</p><p><*attributeName*> = <*value*></p><p>where</p><p>*attributeName* is the name of the attribute and *value* is the value to which the attribute is set</p><p>To set multiple attributes, separate them with a comma.</p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for these attributes. You can override the default values by assigning a value explicitly in a string that you pass for this parameter.</p><p>You do not have to specify all of the attributes and may leave any of them out. However, if you do not specify one of the attributes, its default value is used.</p><p>If simulation is enabled (Simulate=1), you may specify the device that you want to simulate. To specify a device, enter the following syntax in **optionString**.</p><p>DriverSetup=Model:<*driver model number*>;Channels:<*channel names*>;BoardType:<*module type*>;MemorySize:<*size of onboard memory in bytes*><p>**Default Values**: "Simulate=0,RangeCheck=1,QueryInstrStatus=1,Cache=1"</p></p><p>**Syntax Examples**</p>|
 
 |**Device**|**optionString Syntax**|
 | :-: | :-: |
@@ -115,7 +115,7 @@ Creates and returns a new NI-FGEN session to the specified channel of a waveform
 |NI PXIe-5450|DriverSetup=Model:5450;Channels:0-1;BoardType:PXIe;MemorySize:8000000|
 
 **Attributes and Defined Values**
-||||
+
 
 
 |**Attribute Name**|**Attribute**|**Values**|
@@ -125,7 +125,7 @@ Creates and returns a new NI-FGEN session to the specified channel of a waveform
 |Cache|NIFGEN\_ATTR\_CACHE|VI\_TRUE, VI\_FALSE|
 |Simulate|NIFGEN\_ATTR\_SIMULATE|VI\_TRUE, VI\_FALSE|
 
-**Default Values**: "Simulate=0,RangeCheck=1,QueryInstrStatus=1,Cache=1"
+
 ||||
 | :- | :- | :- |
 |*Output*|||
@@ -177,25 +177,25 @@ Performs the following initialization actions:
 
 ||||
 | :- | :- | :- |
-|idQuery|ViBoolean|<p>Specifies whether you want NI-FGEN to perform an ID query. </p><p>When you set this parameter to VI\_TRUE, NI-FGEN verifies that the device that you initialize is a type that it supports.</p><p>Circumstances can arise where sending an ID query to the device is undesirable. When you set this parameter to VI\_FALSE, the function initializes the device without performing an ID query.</p><p>**Defined Values**</p>|
+|idQuery|ViBoolean|<p>Specifies whether you want NI-FGEN to perform an ID query. </p><p>When you set this parameter to VI\_TRUE, NI-FGEN verifies that the device that you initialize is a type that it supports.</p><p>Circumstances can arise where sending an ID query to the device is undesirable. When you set this parameter to VI\_FALSE, the function initializes the device without performing an ID query.</p><p>**Default Value**: VI\_TRUE</p><p>**Defined Values**</p>|
 
 |VI\_TRUE|Perform ID query|
 | :- | :- |
 |VI\_FALSE|Skip ID query|
 
-**Default Value**: VI\_TRUE
+
 ||||
 | :- | :- | :- |
-|resetDevice|ViBoolean|<p>Specifies whether you want to reset the device during the initialization procedure. VI\_TRUE specifies that the device is reset and performs the same function as the niFgen_reset function. </p><p>**Defined Values**</p>|
+|resetDevice|ViBoolean|<p>Specifies whether you want to reset the device during the initialization procedure. VI\_TRUE specifies that the device is reset and performs the same function as the niFgen_reset function. </p><p>**Default Value**: VI\_TRUE</p><p>**Defined Values**</p>|
 
 |VI\_TRUE|Reset device|
 | :- | :- |
 |VI\_FALSE|Do not reset device|
 
-**Default Value**: VI\_TRUE
+
 ||||
 | :- | :- | :- |
-|optionString|ViString|<p>Sets the initial value of certain session attributes. </p><p>The syntax for **optionString** is</p><p><*attributeName*> = <*value*></p><p>where</p><p>*attributeName* is the name of the attribute and *value* is the value to which the attribute is set</p><p>To set multiple attributes, separate them with a comma.</p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for these attributes. You can override the default values by assigning a value explicitly in a string that you pass for this parameter.</p><p>You do not have to specify all of the attributes and may leave any of them out. However, if you do not specify one of the attributes, its default value is used.</p><p>If simulation is enabled (Simulate=1), you may specify the device that you want to simulate. To specify a device, enter the following syntax in **optionString**.</p><p>DriverSetup=Model:<*driver model number*>;Channels:<*channel names*>;BoardType:<*module type*>;MemorySize:<*size of onboard memory in bytes*></p><p>**Syntax Examples**</p>|
+|optionString|ViString|<p>Sets the initial value of certain session attributes. </p><p>The syntax for **optionString** is</p><p><*attributeName*> = <*value*></p><p>where</p><p>*attributeName* is the name of the attribute and *value* is the value to which the attribute is set</p><p>To set multiple attributes, separate them with a comma.</p><p>If you pass NULL or an empty string for this parameter, the session uses the default values for these attributes. You can override the default values by assigning a value explicitly in a string that you pass for this parameter.</p><p>You do not have to specify all of the attributes and may leave any of them out. However, if you do not specify one of the attributes, its default value is used.</p><p>If simulation is enabled (Simulate=1), you may specify the device that you want to simulate. To specify a device, enter the following syntax in **optionString**.</p><p>DriverSetup=Model:<*driver model number*>;Channels:<*channel names*>;BoardType:<*module type*>;MemorySize:<*size of onboard memory in bytes*></p><p>**Default Values**: "Simulate=0,RangeCheck=1,QueryInstrStatus=1,Cache=1"</p><p>**Syntax Examples**</p>|
 
 |**Device**|**optionString Syntax**|
 | :-: | :-: |
@@ -213,7 +213,7 @@ Performs the following initialization actions:
 |Cache|NIFGEN\_ATTR\_CACHE|VI\_TRUE, VI\_FALSE|
 |Simulate|NIFGEN\_ATTR\_SIMULATE|VI\_TRUE, VI\_FALSE|
 
-**Default Values**: "Simulate=0,RangeCheck=1,QueryInstrStatus=1,Cache=1"
+
 ||||
 | :- | :- | :- |
 |*Output*|||
