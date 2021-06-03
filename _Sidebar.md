@@ -2010,6 +2010,553 @@
                                 </details>
                         </blockquote>
                 </details>
+                <!--  --------------NI-FGEN details block------------------- -->
+                <details>
+                        <summary><a href="NI-FGEN-C-Function-Reference">NI-FGEN</a></summary>
+                        <blockquote>
+                                <details>
+                                        <summary><a href="NI-FGEN-Init-And-Close">Init And Close</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Init-And-Close#niFgen_init">niFgen_init</a></li>
+                                                <li><a href="NI-FGEN-Init-And-Close#niFgen_InitializeWithChannels">niFgen_InitializeWithChannels</a></li>
+                                                <li><a href="NI-FGEN-Init-And-Close#niFgen_InitWithOptions">niFgen_InitWithOptions</a></li>
+                                                <li><a href="NI-FGEN-Init-And-Close#niFgen_close">niFgen_close</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Configuration-Functions">Configuration Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_ConfigureOperationMode">niFgen_ConfigureOperationMode</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_ConfigureOutputMode">niFgen_ConfigureOutputMode</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_ConfigureChannels">niFgen_ConfigureChannels</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_ConfigureOutputEnabled">niFgen_ConfigureOutputEnabled</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_ConfigureOutputImpedance">niFgen_ConfigureOutputImpedance</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_EnableAnalogFilter">niFgen_EnableAnalogFilter</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_DisableAnalogFilter">niFgen_DisableAnalogFilter</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_EnableDigitalFilter">niFgen_EnableDigitalFilter</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_DisableDigitalFilter">niFgen_DisableDigitalFilter</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_EnableDigitalPatterning">niFgen_EnableDigitalPatterning</a></li>
+                                                <li><a href="NI-FGEN-Configuration-Functions#niFgen_DisableDigitalPatterning">niFgen_DisableDigitalPatterning</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Standard-Output-Functions">Standard Output Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Standard-Output-Functions#niFgen_ConfigureStandardWaveform">niFgen_ConfigureStandardWaveform</a></li>
+                                                <li><a href="NI-FGEN-Standard-Output-Functions#niFgen_DefineUserStandardWaveform">niFgen_DefineUserStandardWaveform</a></li>
+                                                <li><a href="NI-FGEN-Standard-Output-Functions#niFgen_ClearUserStandardWaveform">niFgen_ClearUserStandardWaveform</a></li>
+                                                <li><a href="NI-FGEN-Standard-Output-Functions#niFgen_ConfigureFrequency">niFgen_ConfigureFrequency</a></li>
+                                                <li><a href="NI-FGEN-Standard-Output-Functions#niFgen_ConfigureAmplitude">niFgen_ConfigureAmplitude</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Frequency-List-Output-Functions">Frequency List Output Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Frequency-List-Output-Functions#niFgen_CreateFreqList">niFgen_CreateFreqList</a></li>
+                                                <li><a href="NI-FGEN-Frequency-List-Output-Functions#niFgen_ConfigureFreqList">niFgen_ConfigureFreqList</a></li>
+                                                <li><a href="NI-FGEN-Frequency-List-Output-Functions#niFgen_ClearFreqList">niFgen_ClearFreqList</a></li>
+                                                <li><a href="NI-FGEN-Frequency-List-Output-Functions#niFgen_QueryFreqListCapabilities">niFgen_QueryFreqListCapabilities</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions">Arbitrary Waveform Output Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_ConfigureGain">niFgen_ConfigureGain</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_ConfigureSampleRate">niFgen_ConfigureSampleRate</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_QueryArbWfmCapabilities">niFgen_QueryArbWfmCapabilities</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_CreateWaveformF64">niFgen_CreateWaveformF64</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_CreateWaveformI16">niFgen_CreateWaveformI16</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_CreateWaveformComplexF64">niFgen_CreateWaveformComplexF64</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_CreateWaveformFromFileI16">niFgen_CreateWaveformFromFileI16</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_CreateWaveformFromFileF64">niFgen_CreateWaveformFromFileF64</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_CreateWaveformFromFileHWS">niFgen_CreateWaveformFromFileHWS</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_ConfigureArbWaveform">niFgen_ConfigureArbWaveform</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Output-Functions#niFgen_ClearArbWaveform">niFgen_ClearArbWaveform</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions">Arbitrary Sequence Output Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions#niFgen_QueryArbSeqCapabilities">niFgen_QueryArbSeqCapabilities</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions#niFgen_CreateArbSequence">niFgen_CreateArbSequence</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions#niFgen_CreateAdvancedArbSequence">niFgen_CreateAdvancedArbSequence</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions#niFgen_ConfigureArbSequence">niFgen_ConfigureArbSequence</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions#niFgen_ClearArbSequence">niFgen_ClearArbSequence</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Sequence-Output-Functions#niFgen_ClearArbMemory">niFgen_ClearArbMemory</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Incremental-Waveform-Write-Functions">Incremental Waveform Write Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Incremental-Waveform-Write-Functions#niFgen_AllocateWaveform">niFgen_AllocateWaveform</a></li>
+                                                <li><a href="NI-FGEN-Incremental-Waveform-Write-Functions#niFgen_SetWaveformNextWritePosition">niFgen_SetWaveformNextWritePosition</a></li>
+                                                <li><a href="NI-FGEN-Incremental-Waveform-Write-Functions#niFgen_WriteWaveform">niFgen_WriteWaveform</a></li>
+                                                <li><a href="NI-FGEN-Incremental-Waveform-Write-Functions#niFgen_WriteWaveformComplexF64">niFgen_WriteWaveformComplexF64</a></li>
+                                                <li><a href="NI-FGEN-Incremental-Waveform-Write-Functions#niFgen_WriteBinary16Waveform">niFgen_WriteBinary16Waveform</a></li>
+                                                <li><a href="NI-FGEN-Incremental-Waveform-Write-Functions#niFgen_WriteComplexBinary16Waveform">niFgen_WriteComplexBinary16Waveform</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Configure-Clock-Functions">Configure Clock Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Configure-Clock-Functions#niFgen_ConfigureReferenceClock">niFgen_ConfigureReferenceClock</a></li>
+                                                <li><a href="NI-FGEN-Configure-Clock-Functions#niFgen_ConfigureSampleClockSource">niFgen_ConfigureSampleClockSource</a></li>
+                                                <li><a href="NI-FGEN-Configure-Clock-Functions#niFgen_ConfigureClockMode">niFgen_ConfigureClockMode</a></li>
+                                                <li><a href="NI-FGEN-Configure-Clock-Functions#niFgen_AdjustSampleClockRelativeDelay">niFgen_AdjustSampleClockRelativeDelay</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Trigger-And-Syncronizations-Functions">Trigger And Syncronizations Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureDigitalEdgeStartTrigger">niFgen_ConfigureDigitalEdgeStartTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureP2PEndpointFullnessStartTrigger">niFgen_ConfigureP2PEndpointFullnessStartTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureSoftwareEdgeStartTrigger">niFgen_ConfigureSoftwareEdgeStartTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_DisableStartTrigger">niFgen_DisableStartTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureDigitalEdgeScriptTrigger">niFgen_ConfigureDigitalEdgeScriptTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureDigitalLevelScriptTrigger">niFgen_ConfigureDigitalLevelScriptTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureSoftwareEdgeScriptTrigger">niFgen_ConfigureSoftwareEdgeScriptTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_DisableScriptTrigger">niFgen_DisableScriptTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureTriggerMode">niFgen_ConfigureTriggerMode</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_SendSoftwareEdgeTrigger">niFgen_SendSoftwareEdgeTrigger</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ConfigureSynchronization">niFgen_ConfigureSynchronization</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_ExportSignal">niFgen_ExportSignal</a></li>
+                                                <li><a href="NI-FGEN-Trigger-And-Syncronizations-Functions#niFgen_RouteSignalOut">niFgen_RouteSignalOut</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Script-Output-Functions">Script Output Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_AllocateNamedWaveform">niFgen_AllocateNamedWaveform</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_SetNamedWaveformNextWritePosition">niFgen_SetNamedWaveformNextWritePosition</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_WriteNamedWaveformF64">niFgen_WriteNamedWaveformF64</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_WriteNamedWaveformI16">niFgen_WriteNamedWaveformI16</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_WriteNamedWaveformComplexF64">niFgen_WriteNamedWaveformComplexF64</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_WriteNamedComplexWaveformI16">niFgen_WriteNamedComplexWaveformI16</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_DeleteNamedWaveform">niFgen_DeleteNamedWaveform</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_WriteScript">niFgen_WriteScript</a></li>
+                                                <li><a href="NI-FGEN-Script-Output-Functions#niFgen_DeleteScript">niFgen_DeleteScript</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Configure-Onboard-Signal-Processing-Functions">Configure Onboard Signal Processing Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Configure-Onboard-Signal-Processing-Functions#niFgen_ConfigureCustomFIRFilterCoefficients">niFgen_ConfigureCustomFIRFilterCoefficients</a></li>
+                                                <li><a href="NI-FGEN-Configure-Onboard-Signal-Processing-Functions#niFgen_GetFIRFilterCoefficients">niFgen_GetFIRFilterCoefficients</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Configure-P2P-Functions">Configure P2P Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Configure-P2P-Functions#niFgen_ManualEnableP2PStream">niFgen_ManualEnableP2PStream</a></li>
+                                                <li><a href="NI-FGEN-Configure-P2P-Functions#niFgen_WriteP2PEndpointI16">niFgen_WriteP2PEndpointI16</a></li>
+                                                <li><a href="NI-FGEN-Configure-P2P-Functions#niFgen_GetStreamEndpointHandle">niFgen_GetStreamEndpointHandle</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Attribute-Functions">Attribute Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_SetAttributeViInt32">niFgen_SetAttributeViInt32</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_SetAttributeViInt64">niFgen_SetAttributeViInt64</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_SetAttributeViReal64">niFgen_SetAttributeViReal64</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_SetAttributeViString">niFgen_SetAttributeViString</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_SetAttributeViBoolean">niFgen_SetAttributeViBoolean</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_SetAttributeViSession">niFgen_SetAttributeViSession</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_GetAttributeViInt32">niFgen_GetAttributeViInt32</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_GetAttributeViInt64">niFgen_GetAttributeViInt64</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_GetAttributeViReal64">niFgen_GetAttributeViReal64</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_GetAttributeViString">niFgen_GetAttributeViString</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_GetAttributeViBoolean">niFgen_GetAttributeViBoolean</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_GetAttributeViSession">niFgen_GetAttributeViSession</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_CheckAttributeViInt32">niFgen_CheckAttributeViInt32</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_CheckAttributeViInt64">niFgen_CheckAttributeViInt64</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_CheckAttributeViReal64">niFgen_CheckAttributeViReal64</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_CheckAttributeViString">niFgen_CheckAttributeViString</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_CheckAttributeViBoolean">niFgen_CheckAttributeViBoolean</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_CheckAttributeViSession">niFgen_CheckAttributeViSession</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_ResetAttribute">niFgen_ResetAttribute</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_ImportAttributeConfigurationFile">niFgen_ImportAttributeConfigurationFile</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_ExportAttributeConfigurationFile">niFgen_ExportAttributeConfigurationFile</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_ImportAttributeConfigurationBuffer">niFgen_ImportAttributeConfigurationBuffer</a></li>
+                                                <li><a href="NI-FGEN-Attribute-Functions#niFgen_ExportAttributeConfigurationFile">niFgen_ExportAttributeConfigurationFile</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Waveform-Control-Functions">Waveform Control Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Waveform-Control-Functions#niFgen_InitiateGeneration">niFgen_InitiateGeneration</a></li>
+                                                <li><a href="NI-FGEN-Waveform-Control-Functions#niFgen_AbortGeneration">niFgen_AbortGeneration</a></li>
+                                                <li><a href="NI-FGEN-Waveform-Control-Functions#niFgen_SendSoftwareEdgeTrigger">niFgen_SendSoftwareEdgeTrigger</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Utility-Functions">Utility Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_GetHardwareState">niFgen_GetHardwareState</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_WaitUntilDone">niFgen_WaitUntilDone</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_IsDone">niFgen_IsDone</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_ResetWithDefaults">niFgen_ResetWithDefaults</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_ResetDevice">niFgen_ResetDevice</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_Disable">niFgen_Disable</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_self_test">niFgen_self_test</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_revision_query">niFgen_revision_query</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_GetNextCoercionRecord">niFgen_GetNextCoercionRecord</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_LockSession">niFgen_LockSession</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_UnlockSession">niFgen_UnlockSession</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_Commit">niFgen_Commit</a></li>
+                                                <li><a href="NI-FGEN-Utility-Functions#niFgen_reset">niFgen_reset</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Error-Functions">Error Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Error-Functions#niFgen_error_query">niFgen_error_query</a></li>
+                                                <li><a href="NI-FGEN-Error-Functions#niFgen_ErrorHandler">niFgen_ErrorHandler</a></li>
+                                                <li><a href="NI-FGEN-Error-Functions#niFgen_error_message">niFgen_error_message</a></li>
+                                                <li><a href="NI-FGEN-Error-Functions#niFgen_GetError">niFgen_GetError</a></li>
+                                                <li><a href="NI-FGEN-Error-Functions#niFgen_ClearError">niFgen_ClearError</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Interchangeability-Info-Functions">Interchangeability Info Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Interchangeability-Info-Functions#niFgen_GetNextInterchangeWarning">niFgen_GetNextInterchangeWarning</a></li>
+                                                <li><a href="NI-FGEN-Interchangeability-Info-Functions#niFgen_ClearInterchangeWarnings">niFgen_ClearInterchangeWarnings</a></li>
+                                                <li><a href="NI-FGEN-Interchangeability-Info-Functions#niFgen_ResetInterchangeCheck">niFgen_ResetInterchangeCheck</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Calibration-Functions">Calibration Functions</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitExtCal">niFgen_InitExtCal</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CloseExtCal">niFgen_CloseExtCal</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_SelfCal">niFgen_SelfCal</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeAnalogOutputCalibration">niFgen_InitializeAnalogOutputCalibration</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_WriteBinary16AnalogStaticValue">niFgen_WriteBinary16AnalogStaticValue</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathPreAmpOffset">niFgen_CalAdjustMainPathPreAmpOffset</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathPreAmpGain">niFgen_CalAdjustMainPathPreAmpGain</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathPostAmpGainAndOffset">niFgen_CalAdjustMainPathPostAmpGainAndOffset</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustDirectPathGain">niFgen_CalAdjustDirectPathGain</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathOutputImpedance">niFgen_CalAdjustMainPathOutputImpedance</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustDirectPathOutputImpedance">niFgen_CalAdjustDirectPathOutputImpedance</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeOscillatorFrequencyCalibration">niFgen_InitializeOscillatorFrequencyCalibration</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustOscillatorFrequency">niFgen_CalAdjustOscillatorFrequency</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeCalADCCalibration">niFgen_InitializeCalADCCalibration</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_WriteBinary16AnalogStaticValue">niFgen_WriteBinary16AnalogStaticValue</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustADC">niFgen_CalAdjustADC</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_ReadCalADC">niFgen_ReadCalADC</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeFlatnessCalibration">niFgen_InitializeFlatnessCalibration</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustFlatness">niFgen_CalAdjustFlatness</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetSelfCalSupported">niFgen_GetSelfCalSupported</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetSelfCalLastDateAndTime">niFgen_GetSelfCalLastDateAndTime</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetExtCalLastDateAndTime">niFgen_GetExtCalLastDateAndTime</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetSelfCalLastTemp">niFgen_GetSelfCalLastTemp</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetExtCalLastTemp">niFgen_GetExtCalLastTemp</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetExtCalRecommendedInterval">niFgen_GetExtCalRecommendedInterval</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_ChangeExtCalPassword">niFgen_ChangeExtCalPassword</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_SetCalUserDefinedInfo">niFgen_SetCalUserDefinedInfo</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetCalUserDefinedInfo">niFgen_GetCalUserDefinedInfo</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetCalUserDefinedInfoMaxSize">niFgen_GetCalUserDefinedInfoMaxSize</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_ReadCurrentTemperature">niFgen_ReadCurrentTemperature</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_RestoreLastExtCalConstants">niFgen_RestoreLastExtCalConstants</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Output-Attributes">Output Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_OUTPUT_MODE">NIFGEN_ATTR_OUTPUT_MODE</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_OUTPUT_ENABLED">NIFGEN_ATTR_OUTPUT_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_DIGITAL_GAIN">NIFGEN_ATTR_DIGITAL_GAIN</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_ANALOG_PATH">NIFGEN_ATTR_ANALOG_PATH</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_LOAD_IMPEDANCE">NIFGEN_ATTR_LOAD_IMPEDANCE</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_OUTPUT_IMPEDANCE">NIFGEN_ATTR_OUTPUT_IMPEDANCE</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_TERMINAL_CONFIGURATION">NIFGEN_ATTR_TERMINAL_CONFIGURATION</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_COMMON_MODE_OFFSET">NIFGEN_ATTR_COMMON_MODE_OFFSET</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_CHANNEL_DELAY">NIFGEN_ATTR_CHANNEL_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_ABSOLUTE_DELAY">NIFGEN_ATTR_ABSOLUTE_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_ANALOG_FILTER_ENABLED">NIFGEN_ATTR_ANALOG_FILTER_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_DIGITAL_FILTER_ENABLED">NIFGEN_ATTR_DIGITAL_FILTER_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_DIGITAL_FILTER_INTERPOLATION_FACTOR">NIFGEN_ATTR_DIGITAL_FILTER_INTERPOLATION_FACTOR</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_FLATNESS_CORRECTION_ENABLED">NIFGEN_ATTR_FLATNESS_CORRECTION_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_ANALOG_DATA_MASK">NIFGEN_ATTR_ANALOG_DATA_MASK</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_ANALOG_STATIC_VALUE">NIFGEN_ATTR_ANALOG_STATIC_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_DIGITAL_DATA_MASK">NIFGEN_ATTR_DIGITAL_DATA_MASK</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_DIGITAL_STATIC_VALUE">NIFGEN_ATTR_DIGITAL_STATIC_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_AUX_POWER_ENABLED">NIFGEN_ATTR_AUX_POWER_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_DIGITAL_PATTERN_ENABLED">NIFGEN_ATTR_DIGITAL_PATTERN_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_IDLE_BEHAVIOR">NIFGEN_ATTR_IDLE_BEHAVIOR</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_IDLE_VALUE">NIFGEN_ATTR_IDLE_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_WAIT_BEHAVIOR">NIFGEN_ATTR_WAIT_BEHAVIOR</a></li>
+                                                <li><a href="NI-FGEN-Output-Attributes#NIFGEN_ATTR_WAIT_VALUE">NIFGEN_ATTR_WAIT_VALUE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Arbitrary-Waveform-Attributes">Arbitrary Waveform Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_ARB_GAIN">NIFGEN_ATTR_ARB_GAIN</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_ARB_OFFSET">NIFGEN_ATTR_ARB_OFFSET</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_ARB_WAVEFORM_HANDLE">NIFGEN_ATTR_ARB_WAVEFORM_HANDLE</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_ARB_MARKER_POSITION">NIFGEN_ATTR_ARB_MARKER_POSITION</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_ARB_REPEAT_COUNT">NIFGEN_ATTR_ARB_REPEAT_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_ARB_SEQUENCE_HANDLE">NIFGEN_ATTR_ARB_SEQUENCE_HANDLE</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MAX_NUM_SEQUENCES">NIFGEN_ATTR_MAX_NUM_SEQUENCES</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MAX_SEQUENCE_LENGTH">NIFGEN_ATTR_MAX_SEQUENCE_LENGTH</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MIN_SEQUENCE_LENGTH">NIFGEN_ATTR_MIN_SEQUENCE_LENGTH</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MAX_LOOP_COUNT">NIFGEN_ATTR_MAX_LOOP_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_SCRIPT_TO_GENERATE">NIFGEN_ATTR_SCRIPT_TO_GENERATE</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_WAVEFORM_QUANTUM">NIFGEN_ATTR_WAVEFORM_QUANTUM</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MAX_NUM_WAVEFORMS">NIFGEN_ATTR_MAX_NUM_WAVEFORMS</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MIN_WAVEFORM_SIZE">NIFGEN_ATTR_MIN_WAVEFORM_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Arbitrary-Waveform-Attributes#NIFGEN_ATTR_MAX_WAVEFORM_SIZE">NIFGEN_ATTR_MAX_WAVEFORM_SIZE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Data-Transfer-Attributes">Data Transfer Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DATA_TRANSFER_BLOCK_SIZE">NIFGEN_ATTR_DATA_TRANSFER_BLOCK_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_FILE_TRANSFER_BLOCK_SIZE">NIFGEN_ATTR_FILE_TRANSFER_BLOCK_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DATA_TRANSFER_MAXIMUM_BANDWIDTH">NIFGEN_ATTR_DATA_TRANSFER_MAXIMUM_BANDWIDTH</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DIRECT_DMA_ENABLED">NIFGEN_ATTR_DIRECT_DMA_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DIRECT_DMA_WINDOW_ADDRESS">NIFGEN_ATTR_DIRECT_DMA_WINDOW_ADDRESS</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DIRECT_DMA_WINDOW_SIZE">NIFGEN_ATTR_DIRECT_DMA_WINDOW_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_STREAMING_WAVEFORM_NAME">NIFGEN_ATTR_STREAMING_WAVEFORM_NAME</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_STREAMING_WAVEFORM_HANDLE">NIFGEN_ATTR_STREAMING_WAVEFORM_HANDLE</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_STREAMING_SPACE_AVAILABLE_IN_WAVEFORM">NIFGEN_ATTR_STREAMING_SPACE_AVAILABLE_IN_WAVEFORM</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_STREAMING_WRITE_TIMEOUT">NIFGEN_ATTR_STREAMING_WRITE_TIMEOUT</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DATA_TRANSFER_MAXIMUM_IN_FLIGHT_READS">NIFGEN_ATTR_DATA_TRANSFER_MAXIMUM_IN_FLIGHT_READS</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_PCI_DMA_OPTIMIZATIONS_ENABLED">NIFGEN_ATTR_PCI_DMA_OPTIMIZATIONS_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Data-Transfer-Attributes#NIFGEN_ATTR_DATA_TRANSFER_PREFERRED_PACKET_SIZE">NIFGEN_ATTR_DATA_TRANSFER_PREFERRED_PACKET_SIZE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Signal-Processing-Attributes">Signal Processing Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_ENABLED">NIFGEN_ATTR_OSP_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_IQ_RATE">NIFGEN_ATTR_OSP_IQ_RATE</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_DATA_PROCESSING_MODE">NIFGEN_ATTR_OSP_DATA_PROCESSING_MODE</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_MODE">NIFGEN_ATTR_OSP_MODE</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CARRIER_ENABLED">NIFGEN_ATTR_OSP_CARRIER_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CARRIER_FREQUENCY">NIFGEN_ATTR_OSP_CARRIER_FREQUENCY</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FREQUENCY_SHIFT">NIFGEN_ATTR_OSP_FREQUENCY_SHIFT</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_TYPE">NIFGEN_ATTR_OSP_FIR_FILTER_TYPE</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_FLAT_PASSBAND">NIFGEN_ATTR_OSP_FIR_FILTER_FLAT_PASSBAND</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_RAISED_COSINE_ALPHA">NIFGEN_ATTR_OSP_FIR_FILTER_RAISED_COSINE_ALPHA</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_ROOT_RAISED_COSINE_ALPHA">NIFGEN_ATTR_OSP_FIR_FILTER_ROOT_RAISED_COSINE_ALPHA</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_GAUSSIAN_BT">NIFGEN_ATTR_OSP_FIR_FILTER_GAUSSIAN_BT</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CARRIER_PHASE_I">NIFGEN_ATTR_OSP_CARRIER_PHASE_I</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CARRIER_PHASE_Q">NIFGEN_ATTR_OSP_CARRIER_PHASE_Q</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_PRE_FILTER_GAIN_I">NIFGEN_ATTR_OSP_PRE_FILTER_GAIN_I</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_PRE_FILTER_GAIN_Q">NIFGEN_ATTR_OSP_PRE_FILTER_GAIN_Q</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_PRE_FILTER_OFFSET_I">NIFGEN_ATTR_OSP_PRE_FILTER_OFFSET_I</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_PRE_FILTER_OFFSET_Q">NIFGEN_ATTR_OSP_PRE_FILTER_OFFSET_Q</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_ENABLED">NIFGEN_ATTR_OSP_FIR_FILTER_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_FIR_FILTER_INTERPOLATION">NIFGEN_ATTR_OSP_FIR_FILTER_INTERPOLATION</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CIC_FILTER_ENABLED">NIFGEN_ATTR_OSP_CIC_FILTER_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CIC_FILTER_GAIN">NIFGEN_ATTR_OSP_CIC_FILTER_GAIN</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_CIC_FILTER_INTERPOLATION">NIFGEN_ATTR_OSP_CIC_FILTER_INTERPOLATION</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_COMPENSATE_FOR_FILTER_GROUP_DELAY">NIFGEN_ATTR_OSP_COMPENSATE_FOR_FILTER_GROUP_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_OVERFLOW_ERROR_REPORTING">NIFGEN_ATTR_OSP_OVERFLOW_ERROR_REPORTING</a></li>
+                                                <li><a href="NI-FGEN-Signal-Processing-Attributes#NIFGEN_ATTR_OSP_OVERFLOW_STATUS">NIFGEN_ATTR_OSP_OVERFLOW_STATUS</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-P2P-Attributes">P2P Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_ENABLED">NIFGEN_ATTR_P2P_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DESTINATION_CHANNELS">NIFGEN_ATTR_P2P_DESTINATION_CHANNELS</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_ENDPOINT_SIZE">NIFGEN_ATTR_P2P_ENDPOINT_SIZE</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_SPACE_AVAILABLE_IN_ENDPOINT">NIFGEN_ATTR_P2P_SPACE_AVAILABLE_IN_ENDPOINT</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_MOST_SPACE_AVAILABLE_IN_ENDPOINT">NIFGEN_ATTR_P2P_MOST_SPACE_AVAILABLE_IN_ENDPOINT</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_ENDPOINT_COUNT">NIFGEN_ATTR_P2P_ENDPOINT_COUNT</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_INTERVAL">NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_INTERVAL</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_INITIAL_CREDITS">NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_INITIAL_CREDITS</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_MANUAL_CONFIGURATION_ENABLED">NIFGEN_ATTR_P2P_MANUAL_CONFIGURATION_ENABLED</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_ADDRESS">NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_ADDRESS</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_ADDRESS_TYPE">NIFGEN_ATTR_P2P_DATA_TRANSFER_PERMISSION_ADDRESS_TYPE</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_ENDPOINT_WINDOW_ADDRESS">NIFGEN_ATTR_P2P_ENDPOINT_WINDOW_ADDRESS</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_ENDPOINT_WINDOW_ADDRESS_TYPE">NIFGEN_ATTR_P2P_ENDPOINT_WINDOW_ADDRESS_TYPE</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_ENDPOINT_WINDOW_SIZE">NIFGEN_ATTR_P2P_ENDPOINT_WINDOW_SIZE</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DONE_NOTIFICATION_ADDRESS">NIFGEN_ATTR_P2P_DONE_NOTIFICATION_ADDRESS</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DONE_NOTIFICATION_ADDRESS_TYPE">NIFGEN_ATTR_P2P_DONE_NOTIFICATION_ADDRESS_TYPE</a></li>
+                                                <li><a href="NI-FGEN-P2P-Attributes#NIFGEN_ATTR_P2P_DONE_NOTIFICATION_VALUE">NIFGEN_ATTR_P2P_DONE_NOTIFICATION_VALUE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Standard-Function-Attributes">Standard Function Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_WAVEFORM">NIFGEN_ATTR_FUNC_WAVEFORM</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_AMPLITUDE">NIFGEN_ATTR_FUNC_AMPLITUDE</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_DC_OFFSET">NIFGEN_ATTR_FUNC_DC_OFFSET</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_START_PHASE">NIFGEN_ATTR_FUNC_START_PHASE</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_DUTY_CYCLE_HIGH">NIFGEN_ATTR_FUNC_DUTY_CYCLE_HIGH</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_SYNC_DUTY_CYCLE_HIGH">NIFGEN_ATTR_SYNC_DUTY_CYCLE_HIGH</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_SYNC_OUT_OUTPUT_TERMINAL">NIFGEN_ATTR_SYNC_OUT_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_FREQUENCY">NIFGEN_ATTR_FUNC_FREQUENCY</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_MAX_BUFFER_SIZE">NIFGEN_ATTR_FUNC_MAX_BUFFER_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FUNC_BUFFER_SIZE">NIFGEN_ATTR_FUNC_BUFFER_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FREQ_LIST_HANDLE">NIFGEN_ATTR_FREQ_LIST_HANDLE</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_MAX_NUM_FREQ_LISTS">NIFGEN_ATTR_MAX_NUM_FREQ_LISTS</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_MAX_FREQ_LIST_LENGTH">NIFGEN_ATTR_MAX_FREQ_LIST_LENGTH</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_MIN_FREQ_LIST_LENGTH">NIFGEN_ATTR_MIN_FREQ_LIST_LENGTH</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_FREQ_LIST_DURATION_QUANTUM">NIFGEN_ATTR_FREQ_LIST_DURATION_QUANTUM</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_MAX_FREQ_LIST_DURATION">NIFGEN_ATTR_MAX_FREQ_LIST_DURATION</a></li>
+                                                <li><a href="NI-FGEN-Standard-Function-Attributes#NIFGEN_ATTR_MIN_FREQ_LIST_DURATION">NIFGEN_ATTR_MIN_FREQ_LIST_DURATION</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Clock-Attributes">Clock Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_REF_CLOCK_FREQUENCY">NIFGEN_ATTR_REF_CLOCK_FREQUENCY</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_REFERENCE_CLOCK_SOURCENIFGEN_ATTR_EXPORTED_REFERENCE_CLOCK_OUTPUT_TERMINAL">NIFGEN_ATTR_REFERENCE_CLOCK_SOURCENIFGEN_ATTR_EXPORTED_REFERENCE_CLOCK_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXPORTED_ONBOARD_REFERENCE_CLOCK_OUTPUT_TERMINAL">NIFGEN_ATTR_EXPORTED_ONBOARD_REFERENCE_CLOCK_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_ARB_SAMPLE_RATE">NIFGEN_ATTR_ARB_SAMPLE_RATE</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_CLOCK_MODE">NIFGEN_ATTR_CLOCK_MODE</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_SAMPLE_CLOCK_SOURCE">NIFGEN_ATTR_SAMPLE_CLOCK_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_OUTPUT_TERMINAL">NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_DIVISOR">NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_DIVISOR</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_SAMPLE_CLOCK_TIMEBASE_RATE">NIFGEN_ATTR_SAMPLE_CLOCK_TIMEBASE_RATE</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_SAMPLE_CLOCK_TIMEBASE_SOURCE">NIFGEN_ATTR_SAMPLE_CLOCK_TIMEBASE_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_TIMEBASE_OUTPUT_TERMINAL">NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_TIMEBASE_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_TIMEBASE_DIVISOR">NIFGEN_ATTR_EXPORTED_SAMPLE_CLOCK_TIMEBASE_DIVISOR</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXTERNAL_SAMPLE_CLOCK_MULTIPLIER">NIFGEN_ATTR_EXTERNAL_SAMPLE_CLOCK_MULTIPLIER</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_SAMPLE_CLOCK_ABSOLUTE_DELAY">NIFGEN_ATTR_SAMPLE_CLOCK_ABSOLUTE_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_EXTERNAL_CLOCK_DELAY_BINARY_VALUE">NIFGEN_ATTR_EXTERNAL_CLOCK_DELAY_BINARY_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Clock-Attributes#NIFGEN_ATTR_OSCILLATOR_PHASE_DAC_VALUE">NIFGEN_ATTR_OSCILLATOR_PHASE_DAC_VALUE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Event-Attributes">Event Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_OUTPUT_TERMINAL">NIFGEN_ATTR_MARKER_EVENT_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_OUTPUT_BEHAVIOR">NIFGEN_ATTR_MARKER_EVENT_OUTPUT_BEHAVIOR</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_PULSE_POLARITY">NIFGEN_ATTR_MARKER_EVENT_PULSE_POLARITY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_PULSE_WIDTH_UNITS">NIFGEN_ATTR_MARKER_EVENT_PULSE_WIDTH_UNITS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_PULSE_WIDTH">NIFGEN_ATTR_MARKER_EVENT_PULSE_WIDTH</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_TOGGLE_INITIAL_STATE">NIFGEN_ATTR_MARKER_EVENT_TOGGLE_INITIAL_STATE</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_DELAY_UNITS">NIFGEN_ATTR_MARKER_EVENT_DELAY_UNITS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_DELAY">NIFGEN_ATTR_MARKER_EVENT_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_LATCHED_STATUS">NIFGEN_ATTR_MARKER_EVENT_LATCHED_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_ALL_MARKER_EVENTS_LATCHED_STATUS">NIFGEN_ATTR_ALL_MARKER_EVENTS_LATCHED_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_MARKER_EVENT_LIVE_STATUS">NIFGEN_ATTR_MARKER_EVENT_LIVE_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_ALL_MARKER_EVENTS_LIVE_STATUS">NIFGEN_ATTR_ALL_MARKER_EVENTS_LIVE_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DATA_MARKER_EVENT_OUTPUT_TERMINAL">NIFGEN_ATTR_DATA_MARKER_EVENT_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DATA_MARKER_EVENT_DATA_BIT_NUMBER">NIFGEN_ATTR_DATA_MARKER_EVENT_DATA_BIT_NUMBER</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DATA_MARKER_EVENT_LEVEL_POLARITY">NIFGEN_ATTR_DATA_MARKER_EVENT_LEVEL_POLARITY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_READY_FOR_START_EVENT_OUTPUT_TERMINAL">NIFGEN_ATTR_READY_FOR_START_EVENT_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_READY_FOR_START_EVENT_LEVEL_ACTIVE_LEVEL">NIFGEN_ATTR_READY_FOR_START_EVENT_LEVEL_ACTIVE_LEVEL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_READY_FOR_START_EVENT_LIVE_STATUS">NIFGEN_ATTR_READY_FOR_START_EVENT_LIVE_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_OUTPUT_TERMINAL">NIFGEN_ATTR_STARTED_EVENT_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_OUTPUT_BEHAVIOR">NIFGEN_ATTR_STARTED_EVENT_OUTPUT_BEHAVIOR</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_PULSE_POLARITY">NIFGEN_ATTR_STARTED_EVENT_PULSE_POLARITY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_PULSE_WIDTH_UNITS">NIFGEN_ATTR_STARTED_EVENT_PULSE_WIDTH_UNITS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_PULSE_WIDTH">NIFGEN_ATTR_STARTED_EVENT_PULSE_WIDTH</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_LEVEL_ACTIVE_LEVEL">NIFGEN_ATTR_STARTED_EVENT_LEVEL_ACTIVE_LEVEL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_DELAY">NIFGEN_ATTR_STARTED_EVENT_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_DELAY_UNITS">NIFGEN_ATTR_STARTED_EVENT_DELAY_UNITS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_STARTED_EVENT_LATCHED_STATUS">NIFGEN_ATTR_STARTED_EVENT_LATCHED_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_OUTPUT_BEHAVIOR">NIFGEN_ATTR_DONE_EVENT_OUTPUT_BEHAVIOR</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_OUTPUT_TERMINAL">NIFGEN_ATTR_DONE_EVENT_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_PULSE_POLARITY">NIFGEN_ATTR_DONE_EVENT_PULSE_POLARITY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_PULSE_WIDTH_UNITS">NIFGEN_ATTR_DONE_EVENT_PULSE_WIDTH_UNITS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_PULSE_WIDTH">NIFGEN_ATTR_DONE_EVENT_PULSE_WIDTH</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_LEVEL_ACTIVE_LEVEL">NIFGEN_ATTR_DONE_EVENT_LEVEL_ACTIVE_LEVEL</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_DELAY">NIFGEN_ATTR_DONE_EVENT_DELAY</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_DELAY_UNITS">NIFGEN_ATTR_DONE_EVENT_DELAY_UNITS</a></li>
+                                                <li><a href="NI-FGEN-Event-Attributes#NIFGEN_ATTR_DONE_EVENT_LATCHED_STATUS">NIFGEN_ATTR_DONE_EVENT_LATCHED_STATUS</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Triggering-Attributes">Triggering Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_TRIGGER_MODE">NIFGEN_ATTR_TRIGGER_MODE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_START_TRIGGER_TYPE">NIFGEN_ATTR_START_TRIGGER_TYPE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL">NIFGEN_ATTR_EXPORTED_START_TRIGGER_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_DIGITAL_EDGE_START_TRIGGER_SOURCE">NIFGEN_ATTR_DIGITAL_EDGE_START_TRIGGER_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_DIGITAL_EDGE_START_TRIGGER_EDGE">NIFGEN_ATTR_DIGITAL_EDGE_START_TRIGGER_EDGE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_P2P_ENDPOINT_FULLNESS_START_TRIGGER_LEVEL">NIFGEN_ATTR_P2P_ENDPOINT_FULLNESS_START_TRIGGER_LEVEL</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_SCRIPT_TRIGGER_TYPE">NIFGEN_ATTR_SCRIPT_TRIGGER_TYPE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_EXPORTED_SCRIPT_TRIGGER_OUTPUT_TERMINAL">NIFGEN_ATTR_EXPORTED_SCRIPT_TRIGGER_OUTPUT_TERMINAL</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_DIGITAL_EDGE_SCRIPT_TRIGGER_SOURCE">NIFGEN_ATTR_DIGITAL_EDGE_SCRIPT_TRIGGER_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_DIGITAL_EDGE_SCRIPT_TRIGGER_EDGE">NIFGEN_ATTR_DIGITAL_EDGE_SCRIPT_TRIGGER_EDGE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_DIGITAL_LEVEL_SCRIPT_TRIGGER_SOURCE">NIFGEN_ATTR_DIGITAL_LEVEL_SCRIPT_TRIGGER_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Triggering-Attributes#NIFGEN_ATTR_DIGITAL_LEVEL_SCRIPT_TRIGGER_ACTIVE_LEVEL">NIFGEN_ATTR_DIGITAL_LEVEL_SCRIPT_TRIGGER_ACTIVE_LEVEL</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Instrument-Specific-Attributes">Instrument Specific Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NIFGEN_ATTR_BUS_TYPE">NIFGEN_ATTR_BUS_TYPE</a></li>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NIFGEN_ATTR_MEMORY_SIZE">NIFGEN_ATTR_MEMORY_SIZE</a></li>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NIFGEN_ATTR_SERIAL_NUMBER">NIFGEN_ATTR_SERIAL_NUMBER</a></li>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NIFGEN_ATTR_MARKER_EVENTS_COUNT">NIFGEN_ATTR_MARKER_EVENTS_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NIFGEN_ATTR_DATA_MARKER_EVENTS_COUNT">NIFGEN_ATTR_DATA_MARKER_EVENTS_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NNIFGEN_ATTR_SCRIPT_TRIGGERS_COUNT">NNIFGEN_ATTR_SCRIPT_TRIGGERS_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Instrument-Specific-Attributes#NIFGEN_ATTR_FPGA_BITFILE_PATH">NIFGEN_ATTR_FPGA_BITFILE_PATH</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Calibration-Attributes">Calibration Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTR_CAL_ADC_INPUT">NIFGEN_ATTR_CAL_ADC_INPUT</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTR_GAIN_DAC_VALUE">NIFGEN_ATTR_GAIN_DAC_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTR_OFFSET_DAC_VALUE">NIFGEN_ATTR_OFFSET_DAC_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTR_OSCILLATOR_FREQ_DAC_VALUE">NIFGEN_ATTR_OSCILLATOR_FREQ_DAC_VALUE</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTR_POST_AMPLIFIER_ATTENUATION">NIFGEN_ATTR_POST_AMPLIFIER_ATTENUATION</a></li>
+                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTR_PRE_AMPLIFIER_ATTENUATION">NIFGEN_ATTR_PRE_AMPLIFIER_ATTENUATION</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Inherent-Ivi-Attributes">Inherent Ivi Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_DRIVER_SETUP">NIFGEN_ATTR_DRIVER_SETUP</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_LOGICAL_NAME">NIFGEN_ATTR_LOGICAL_NAME</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_IO_RESOURCE_DESCRIPTOR">NIFGEN_ATTR_IO_RESOURCE_DESCRIPTOR</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_CHANNEL_COUNT">NIFGEN_ATTR_CHANNEL_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_GROUP_CAPABILITIES">NIFGEN_ATTR_GROUP_CAPABILITIES</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SUPPORTED_INSTRUMENT_MODELS">NIFGEN_ATTR_SUPPORTED_INSTRUMENT_MODELS</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NIFGEN_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NIFGEN_ATTR_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SPECIFIC_DRIVER_DESCRIPTION">NIFGEN_ATTR_SPECIFIC_DRIVER_DESCRIPTION</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SPECIFIC_DRIVER_PREFIX">NIFGEN_ATTR_SPECIFIC_DRIVER_PREFIX</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SPECIFIC_DRIVER_VENDOR">NIFGEN_ATTR_SPECIFIC_DRIVER_VENDOR</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_SPECIFIC_DRIVER_REVISION">NIFGEN_ATTR_SPECIFIC_DRIVER_REVISION</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_INSTRUMENT_MANUFACTURER">NIFGEN_ATTR_INSTRUMENT_MANUFACTURER</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_INSTRUMENT_MODEL">NIFGEN_ATTR_INSTRUMENT_MODEL</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_INSTRUMENT_FIRMWARE_REVISION">NIFGEN_ATTR_INSTRUMENT_FIRMWARE_REVISION</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_MODULE_REVISION">NIFGEN_ATTR_MODULE_REVISION</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_CACHE">NIFGEN_ATTR_CACHE</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_INTERCHANGE_CHECK">NIFGEN_ATTR_INTERCHANGE_CHECK</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_QUERY_INSTRUMENT_STATUS">NIFGEN_ATTR_QUERY_INSTRUMENT_STATUS</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_RANGE_CHECK">NIFGEN_ATTR_RANGE_CHECK</a></li>
+                                                <li><a href="NI-FGEN-Inherent-Ivi-Attributes#NIFGEN_ATTR_RECORD_COERCIONSNIFGEN_ATTR_SIMULATE">NIFGEN_ATTR_RECORD_COERCIONSNIFGEN_ATTR_SIMULATE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-5401-5411-5431">5401 5411 5431</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-5401-5411-5431#NIFGEN_ATTR_FILTER_CORRECTION_FREQUENCY">NIFGEN_ATTR_FILTER_CORRECTION_FREQUENCY</a></li>
+                                                <li><a href="NI-FGEN-5401-5411-5431#NIFGEN_ATTR_TRIGGER_SOURCE">NIFGEN_ATTR_TRIGGER_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-5401-5411-5431#NIFGEN_ATTR_SYNCHRONIZATION">NIFGEN_ATTR_SYNCHRONIZATION</a></li>
+                                                <li><a href="NI-FGEN-5401-5411-5431#NIFGEN_ATTR_VIDEO_WAVEFORM_TYPE">NIFGEN_ATTR_VIDEO_WAVEFORM_TYPE</a></li>
+                                        </ul>
+                                </details>
+                                <details>
+                                        <summary><a href="NI-FGEN-Obsolete-Attributes">Obsolete Attributes</a></summary>
+                                        <ul>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_ERROR_ELABORATION">NIFGEN_ATTR_ERROR_ELABORATION</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_PRIMARY_ERROR">NIFGEN_ATTR_PRIMARY_ERROR</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_SECONDARY_ERROR">NIFGEN_ATTR_SECONDARY_ERROR</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_OPERATION_MODE">NIFGEN_ATTR_OPERATION_MODE</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_REF_CLOCK_SOURCE">NIFGEN_ATTR_REF_CLOCK_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_UPDATE_CLOCK_SOURCE">NIFGEN_ATTR_UPDATE_CLOCK_SOURCE</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_CYCLE_COUNT">NIFGEN_ATTR_CYCLE_COUNT</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_IO_SESSION">NIFGEN_ATTR_IO_SESSION</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_NUM_CHANNELS">NIFGEN_ATTR_NUM_CHANNELS</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_ACTUAL_ARB_SAMPLE_RATE">NIFGEN_ATTR_ACTUAL_ARB_SAMPLE_RATE</a></li>
+                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTR_DAQMX_TASK">NIFGEN_ATTR_DAQMX_TASK</a></li>
+                                        </ul>
+                                </details>
+                        </blockquote>
+                </details>
                 <!--  --------------NI-SCOPE details block------------------- -->
                 <details>
                         <summary><a href="NI-SCOPE-C-Function-Reference">NI-SCOPE</a></summary>

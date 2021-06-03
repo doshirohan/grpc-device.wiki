@@ -24,6 +24,7 @@ Additional benefits of this client/server architecture are:
 | NI-DCPOWER | 20.6.0 |20.1.0|20.7.0|
 | NI-DIGITAL PATTERN DRIVER| 20.6.0 | Not Supported| Not Supported|
 | NI-DMM | 20.0.0 |20.1.0|20.5.0|
+| NI-FGEN | 20.0.0 | Not Supported| Not Supported|
 | NI-SCOPE | 20.7.0 |20.1.0|20.7.0|
 | NI-SWITCH | 20.0.0 |20.1.0|20.5.0|
 | NI-TCLK | 20.7.0 |20.0.0|20.7.0|
