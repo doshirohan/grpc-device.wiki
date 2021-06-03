@@ -63,12 +63,14 @@ Configures the following attributes of the signal generator that affect standard
 
 |Name|Type|Description|
 | :- | :- | :- |
-|status|ViStatus|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. You can examine the status code from each call to an NI-FGEN function to determine if an error occurred. To obtain a text description of the status code, call the niFgen_error_message function. To obtain additional information about the error condition, call the niFgen_GetError function. To clear the error information from NI-FGEN, call the niFgen_ClearError function. <br><br>The general meaning of the status code is as follows:
+|status|ViStatus|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. You can examine the status code from each call to an NI-FGEN function to determine if an error occurred. To obtain a text description of the status code, call the niFgen_error_message function. To obtain additional information about the error condition, call the niFgen_GetError function. To clear the error information from NI-FGEN, call the niFgen_ClearError function. <br><br>The general meaning of the status code is as follows:|
+
 |**Value**|**Meaning**|
+| :- | :- |
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
-|
+
 
 # **niFgen\_DefineUserStandardWaveform**
 ViStatus niFgen\_DefineUserStandardWaveform (ViSession vi, ViConstString channelName, ViInt32 waveformSize, ViReal64[] waveformDataArray);
@@ -139,11 +141,11 @@ Configures the frequency of the standard waveform that you want the signal gener
 |Name|Type|Description|
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from theniFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the channel name for which you want to configure a standard waveform. </p><p>**Default Value**: "0"</p>|
-|frequency|ViReal64|Specifies the frequency of the standard waveform that you want the signal generator to produce. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_FREQUENCY attribute to this value.<p>**Units**: hertz</p><p>**Default Value**: None</p>|
+|frequency|ViReal64|Specifies the frequency of the standard waveform that you want the signal generator to produce. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_FREQUENCY attribute to this value.<p>**Units**: hertz</p><p>**Default Value**: None</p><p>**Note:**  This parameter does not affect signal generator behavior when you set the **waveform** parameter of the niFgen\_ConfigureStandardWaveform function to NIFGEN\_VAL\_WFM\_DC.</p><p>Frequency ranges vary from device to device. For information about the frequencies supported on your device, refer to the *Features Supported* topic for your device in the *NI Signal Generators Help*.</p>|
 
-**Note:**  This parameter does not affect signal generator behavior when you set the **waveform** parameter of the niFgen\_ConfigureStandardWaveform function to NIFGEN\_VAL\_WFM\_DC.
 
-Frequency ranges vary from device to device. For information about the frequencies supported on your device, refer to the *Features Supported* topic for your device in the *NI Signal Generators Help*.
+
+
 
 
 

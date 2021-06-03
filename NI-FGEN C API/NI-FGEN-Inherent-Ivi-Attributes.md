@@ -170,6 +170,7 @@ NI-FGEN can choose to always cache or to never cache particular attributes regar
 |VI\_TRUE|Caching is enabled.|
 | :- | :- |
 |VI\_FALSE|Caching is disabled.|
+
 **Default Value**: VI\_TRUE
 # **NIFGEN\_ATTRIBUTE\_INTERCHANGE\_CHECK**
 ## **Specific Attribute** 
@@ -189,6 +190,7 @@ Interchangeability checking examines the attributes in a capability group only i
 |VI\_TRUE|The signal generator performs interchangeability checking.|
 | :- | :- |
 |VI\_FALSE|The signal generators does not perform interchangeability checking.|
+
 **Default Value**: VI\_FALSE
 # **NIFGEN\_ATTRIBUTE\_QUERY\_INSTRUMENT\_STATUS**
 ## **Specific Attribute** 
@@ -208,6 +210,7 @@ Use the niFgen_InitWithOptions function to override the default value.
 |VI\_TRUE|Enables NI-FGEN device status queries.|
 | :- | :- |
 |VI\_FALSE|Disables NI-FGEN device status queries.|
+
 **Default Value**: VI\_TRUE
 # **NIFGEN\_ATTRIBUTE\_RANGE\_CHECK**
 ## **Specific Attribute** 
@@ -225,4 +228,5 @@ Use the niFgen_InitWithOptions function to override the default value.
 |VI\_TRUE|Enables range checking.|
 | :- | :- |
 |VI\_FALSE|Disables range checking.|
+
 **Default Value**: VI\_TRUE

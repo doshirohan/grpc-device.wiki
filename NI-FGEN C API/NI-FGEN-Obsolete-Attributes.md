@@ -97,6 +97,7 @@ Specifies the update clock source.
 |NIFGEN\_VAL\_RTSI\_5|RTSI 5 or PXI\_Trig 5|
 |NIFGEN\_VAL\_RTSI\_6|RTSI 6 or PXI\_Trig 6|
 |NIFGEN\_VAL\_RTSI\_7|RTSI 7 or PXI\_Trig 7|
+
 **Default Value**: NIFGEN\_VAL\_INTERNAL
 # **NIFGEN\_ATTRIBUTE\_CYCLE\_COUNT**
 ## **Specific Attribute** 

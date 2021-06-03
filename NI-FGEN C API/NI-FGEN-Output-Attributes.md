@@ -231,6 +231,7 @@ If the NIFGEN_ATTRIBUTE_LOAD_IMPEDANCE attribute value matches the output impeda
 |NIFGEN\_VAL\_50\_OHMS|The signal generator uses 50.0 Ω of output impedance.|
 | :- | :- |
 |NIFGEN VAL\_75\_OHMS|The signal generator uses 75.0 Ω of output impedance.|
+
 **Default Value**: 50.0
 # **NIFGEN\_ATTRIBUTE\_TERMINAL\_CONFIGURATION**
 ## **Specific Attribute** 
@@ -304,6 +305,7 @@ Specifies whether the signal generator applies an analog filter to the output si
 |VI\_TRUE|NI-FGEN applies an analog filter.|
 | :- | :- |
 |VI\_FALSE|NI-FGEN does not apply an analog filter.|
+
 **Default Value**: VI\_FALSE
 # **NIFGEN\_ATTRIBUTE\_DIGITAL\_FILTER\_ENABLED**
 ## **Specific Attribute** 
@@ -319,6 +321,7 @@ Controls whether the signal generator applies a digital filter to the output sig
 |VI\_TRUE|NI-FGEN applies a digital filter.|
 | :- | :- |
 |VI\_FALSE|NI-FGEN does not apply a digital filter.|
+
 **Default Value**: VI\_FALSE
 # **NIFGEN\_ATTRIBUTE\_DIGITAL\_FILTER\_INTERPOLATION\_FACTOR**
 ## **Specific Attribute** 
@@ -395,6 +398,7 @@ Controls the specified auxiliary power pin.
 |VI\_TRUE|Energizes the auxiliary power when the session is committed.|
 | :- | :- |
 |VI\_FALSE|The power pin of the connector outputs no power.|
+
 **Default Value**: VI\_FALSE
 # **NIFGEN\_ATTRIBUTE\_DIGITAL\_PATTERN\_ENABLED**
 ## **Specific Attribute** 

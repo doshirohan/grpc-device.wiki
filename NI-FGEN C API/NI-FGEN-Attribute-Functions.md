@@ -43,12 +43,8 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or "" (empty string). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViInt32|Specifies the value to which you want to set the attribute. |
+|attributeValue|ViInt32|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
 
 ## **Return Value**
 
@@ -84,11 +80,9 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or "" (empty string). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViInt64|Specifies the value to which you want to set the attribute. |
+|attributeValue|ViInt64|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
 
-**Default Value**: None
 ## **Return Value**
 
 |Name|Type|Description|
@@ -123,12 +117,7 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or "" (empty string). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViReal64|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViReal64|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -164,12 +153,12 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or "" (empty string). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViString|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
+|attributeValue|ViString|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 
-**Default Value**: None
+
+
+
 
 ## **Return Value**
 
@@ -205,12 +194,11 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or "" (empty string). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViBoolean|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
+|attributeValue|ViBoolean|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 
-**Default Value**: None
+
+
 
 ## **Return Value**
 
@@ -246,12 +234,7 @@ Also, when state caching is enabled, the high-level functions that configure mul
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViSession|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViSession|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -395,7 +378,7 @@ If you want the function to fill in the buffer regardless of the number of bytes
 
 |Name|Type|Description|
 | :- | :- | :- |
-|Status|ViStatus|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. You can examine the status code from each call to an NI-FGEN function to determine if an error occurred. To obtain a text description of the status code, call [niFgen_error_message](javascript:LaunchHelp\('fgencref.chm::/cviniFgen_error_message.html'\)). To obtain additional information about the error condition, call [niFgen_GetError](javascript:LaunchHelp\('fgencref.chm::/cviniFgen_GetError.html'\)). To clear the error information from NI-FGEN, call [niFgen_ClearError](javascript:LaunchHelp\('fgencref.chm::/cviniFgen_ClearError.html'\)). <br><br>The general meaning of the status code is as follows:|
+|Status|ViStatus|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. You can examine the status code from each call to an NI-FGEN function to determine if an error occurred. To obtain a text description of the status code, call niFgen_error_message. To obtain additional information about the error condition, call niFgen_GetError. To clear the error information from NI-FGEN, call niFgen_ClearError. <br><br>The general meaning of the status code is as follows:|
 
 |**Value**|**Meaning**|
 | :-: | :-: |
@@ -483,12 +466,7 @@ Checks the validity of a value you specify for a ViInt32 attribute.
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViInt32|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViInt32|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -515,12 +493,7 @@ Checks the validity of a value you specify for a ViInt64 attribute.
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViInt64|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViInt64|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -547,12 +520,7 @@ Checks the validity of a value you specify for a ViReal64 attribute.
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViReal64|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViReal64|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -580,12 +548,7 @@ Checks the validity of a value you specify for a ViString attribute.
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViConstString|Specifies the value which you want to verify as a valid value for the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViConstString|Specifies the value which you want to verify as a valid value for the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -613,12 +576,7 @@ Checks the validity of a value you specify for a ViBoolean attribute.
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViBoolean|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViBoolean|Specifies the value to which you want to set the attribute.<p><</p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
@@ -646,12 +604,7 @@ Checks the validity of a value you specify for a ViSession attribute.
 |vi|ViSession|Identifies your instrument session. **vi** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
 |channelName|ViConstString|<p>Specifies the name of the channel on which to check the attribute value if the attribute is channel-based. If the attribute is not channel-based, then pass VI\_NULL or an empty string (""). </p><p>**Default Value**: "" (empty string) </p>|
 |attributeID|ViAttr|Specifies the ID of an attribute. |
-|attributeValue|ViSession|Specifies the value to which you want to set the attribute. |
-
-**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.
-
-
-**Default Value**: None
+|attributeValue|ViSession|Specifies the value to which you want to set the attribute.<p></p><p>**Note:**   Some of the values might not be valid depending on the current settings of the instrument session.</p><p>**Default Value**: None</p> |
 
 ## **Return Value**
 
