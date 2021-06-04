@@ -1,4 +1,4 @@
-# Init And Close
+# Setup Functions
   - [**niFgen\_init**](#niFgen_init)
   - [**niFgen\_InitializeWithChannels**](#niFgen_InitializeWithChannels)
   - [**niFgen\_InitWithOptions**](#niFgen_InitWithOptions)
