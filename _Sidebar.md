@@ -2545,22 +2545,6 @@
                                                 <li><a href="NI-FGEN-5401-5411-5431#NIFGEN_ATTRIBUTE_VIDEO_WAVEFORM_TYPE">NIFGEN_ATTRIBUTE_VIDEO_WAVEFORM_TYPE</a></li>
                                         </ul>
                                 </details>
-                                <details>
-                                        <summary><a href="NI-FGEN-Obsolete-Attributes">Obsolete Attributes</a></summary>
-                                        <ul>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_ERROR_ELABORATION">NIFGEN_ATTRIBUTE_ERROR_ELABORATION</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_PRIMARY_ERROR">NIFGEN_ATTRIBUTE_PRIMARY_ERROR</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_SECONDARY_ERROR">NIFGEN_ATTRIBUTE_SECONDARY_ERROR</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_OPERATION_MODE">NIFGEN_ATTRIBUTE_OPERATION_MODE</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_REF_CLOCK_SOURCE">NIFGEN_ATTRIBUTE_REF_CLOCK_SOURCE</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_UPDATE_CLOCK_SOURCE">NIFGEN_ATTRIBUTE_UPDATE_CLOCK_SOURCE</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_CYCLE_COUNT">NIFGEN_ATTRIBUTE_CYCLE_COUNT</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_IO_SESSION">NIFGEN_ATTRIBUTE_IO_SESSION</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_NUM_CHANNELS">NIFGEN_ATTRIBUTE_NUM_CHANNELS</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_ACTUAL_ARB_SAMPLE_RATE">NIFGEN_ATTRIBUTE_ACTUAL_ARB_SAMPLE_RATE</a></li>
-                                                <li><a href="NI-FGEN-Obsolete-Attributes#NIFGEN_ATTRIBUTE_DAQMX_TASK">NIFGEN_ATTRIBUTE_DAQMX_TASK</a></li>
-                                        </ul>
-                                </details>
                         </blockquote>
                 </details>
                 <!--  --------------NI-SCOPE details block------------------- -->
