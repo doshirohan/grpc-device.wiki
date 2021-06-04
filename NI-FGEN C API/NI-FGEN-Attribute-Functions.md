@@ -21,7 +21,7 @@
   - [**niFgen\_ImportAttributeConfigurationFile**](#niFgen_ImportAttributeConfigurationFile)
   - [**niFgen\_ExportAttributeConfigurationFile**](#niFgen_ExportAttributeConfigurationFile)
   - [**niFgen\_ImportAttributeConfigurationBuffer**](#niFgen_ImportAttributeConfigurationBuffer)
-  - [**niFgen\_ExportAttributeConfigurationFile**](#niFgen_ExportAttributeConfigurationFile)
+  - [**niFgen\_ExportAttributeConfigurationBuffer**](#niFgen_ExportAttributeConfigurationBuffer)
 # **niFgen\_SetAttributeViInt32**
 ViStatus niFgen\_SetAttributeViInt32 (ViSession vi, ViConstString channelName, ViAttr attributeID, ViInt32 attributeValue);
 ## **Purpose**
@@ -656,7 +656,7 @@ You can export and import supported configurations only between NIFGEN devices 
 
 **Supported Configurations**
 
-You can export and import the following between NIFGEN sessions:
+You can export and import the following between NI-FGEN sessions:
 
 - Attribute configurations
 - Arbitrary waveforms
@@ -728,7 +728,7 @@ You can set the device mode with the niFgen_ConfigureOutputModefunction. For mor
 
 **Channel Mapping Behavior**
 
-When exporting and importing configurations between NIFGEN sessions that were initialized with different channels using the niFgen_InitializeWithChannels function, the configuration of the exporting channel is mapped to the importing channel.
+When exporting and importing configurations between NI-FGEN sessions that were initialized with different channels using the niFgen_InitializeWithChannels function, the configuration of the exporting channel is mapped to the importing channel.
 
 For example, if your entry for **channelName** is 0 for the exporting session and 1 for the importing session, the configuration exported from channel 0 is imported into channel 1.
 
@@ -760,7 +760,62 @@ ViStatus niFgen\_ImportAttributeConfigurationBuffer (ViSession Instrument\_Handl
 ## **Purpose**
 Imports a configuration to the session from the specified buffer.
 
-You can export and import supported configurations only betwen NIFGEN devices with identical bus types, model numbers, and channel counts, as well as the same number of initialized channels.
+You can export and import supported configurations only betwen NI-FGEN devices with identical bus types, model numbers, and channel counts, as well as the same number of initialized channels.
+
+**Note**  You cannot call this function while the session is in the Running/Generating state.
+
+**Supported Configurations**
+
+You can export and import the following between NIFGEN sessions:
+
+- Attribute configurations
+- Arbitrary waveforms
+
+**Requirements for Exporting and Importing Arbitrary Waveforms**
+
+Arbitrary waveforms you export and import between sessions using this function must meet the following criteria:
+
+- All waveforms in the exporting session are created from files, other than HWS files, using the niFgen_CreateWaveformFromFileI16 or niFgen_CreateWaveformFromFileF64 functions
+- The full file path of the file containing the arbitrary waveform still exists upon import
+- All waveforms are defined using handles rather than names
+- All waveforms are complete—none are streamed or incrementally written
+
+You can set the device mode with the niFgen_ConfigureOutputMode function. For more information on arbitrary waveform mode, refer to Arbitrary Waveform Output Mode) and Configure Arbitrary Waveform Mode.
+
+**Channel Mapping Behavior**
+
+When exporting and importing configurations between NIFGEN sessions that were initialized with different channels using the niFgen_InitializeWithChannels function, the configuration of the exporting channel is mapped to the importing channel.
+
+For example, if your entry for **channelName** is 0 for the exporting session and 1 for the importing session, the configuration exported from channel 0 is imported into channel 1.
+
+**Note:**  This function will return an error if the total number of channels initialized for the exporting session is not equal to the total number of channels initialized for the importing session.
+
+## **Parameters**
+
+|*Input*|||
+| :- | :- | :- |
+|Name|Type|Description|
+|Instrument\_Handle|ViSession|Identifies your instrument session. **Instrument\_Handle** is obtained from the niFgen_init, niFgen_InitWithOptions, or niFgen_InitializeWithChannels functions and identifies a particular instrument session.|
+|size|ViInt32|<p>Specifies the number of samples to load into the waveform. </p><p>**Default Value**: 0</p>|
+|Configuration|ViAddr|Specifies the byte array buffer that contains the configuration to import.|
+## **Return Value**
+
+|Name|Type|Description|
+| :- | :- | :- |
+|status|ViStatus|Returns the status code of this operation. The status code either indicates success or describes an error or warning condition. You can examine the status code from each call to an NI-FGEN function to determine if an error occurred. To obtain a text description of the status code, call the niFgen_error_message function. To obtain additional information about the error condition, call the niFgen_GetError function. To clear the error information from NI-FGEN, call the niFgen_ClearError function. <br><br>The general meaning of the status code is as follows:|
+
+|**Value**|**Meaning**|
+| :-: | :-: |
+|0|Success|
+|Positive Values|Warnings|
+|Negative Values|Errors|
+
+# **niFgen\_ExportAttributeConfigurationBuffer**
+ViStatus niFgen\_ExportAttributeConfigurationBuffer (ViSession Instrument\_Handle, ViInt32 Size, ViAddr Configuration);
+## **Purpose**
+Exports a session configuration to a buffer.
+
+You can export and import supported configurations only betwen NI-FGEN devices with identical bus types, model numbers, and channel counts, as well as the same number of initialized channels.
 
 **Note**  You cannot call this function while the session is in the Running/Generating state.
 
