@@ -19,7 +19,7 @@ Additional benefits of this client/server architecture are:
 
 ## Supported NI drivers
 
-|NI Driver|Minimum Version Tested (Windows)|Minimum Version Tested (Linux)|Minimum Version Tested (Linux RT)|
+|NI Driver|Minimum Version Tested (Windows)|Minimum Version Tested (Linux) &nbsp;|Minimum Version Tested (Linux RT)|
 | :------------------------ | :------| :------------ | :------------ |
 | NI-DCPOWER                | 20.6.0 | 20.1.0        | 20.7.0        |
 | NI-DIGITAL PATTERN DRIVER | 20.6.0 | Not Supported | Not Supported |
