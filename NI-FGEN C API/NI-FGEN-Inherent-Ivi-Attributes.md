@@ -19,7 +19,9 @@
   - [**NIFGEN\_ATTRIBUTE\_INTERCHANGE\_CHECK**](#NIFGEN_ATTRIBUTE_INTERCHANGE_CHECK)
   - [**NIFGEN\_ATTRIBUTE\_QUERY\_INSTRUMENT\_STATUS**](#NIFGEN_ATTRIBUTE_QUERY_INSTRUMENT_STATUS)
   - [**NIFGEN\_ATTRIBUTE\_RANGE\_CHECK**](#NIFGEN_ATTRIBUTE_RANGE_CHECK)
-  - [**NIFGEN\_ATTRIBUTE\_RECORD\_COERCIONSNIFGEN\_ATTRIBUTE\_SIMULATE**](#NIFGEN_ATTRIBUTE_RECORD_COERCIONSNIFGEN_ATTRIBUTE_SIMULATE)
+  - [**NIFGEN\_ATTRIBUTE\_RECORD\_COERCIONS**](#NIFGEN_ATTRIBUTE_RECORD_COERCIONS)  
+  - [**NIFGEN\_ATTRIBUTE\_SIMULATE**](#NIFGEN_ATTRIBUTE_SIMULATE)
+
 # **NIFGEN\_ATTRIBUTE\_DRIVER\_SETUP**
 ## **Specific Attribute** 
 
@@ -230,3 +232,41 @@ Use the niFgen_InitWithOptions function to override the default value.
 |VI\_FALSE|Disables range checking.|
 
 **Default Value**: VI\_TRUE
+
+# **NIFGEN\_ATTRIBUTE\_RECORD\_COERCIONS**
+## **Specific Attribute** 
+
+|**Numeric Value**|**Data Type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1050006|ViBoolean|R/W|N/A|None|None|
+## **Description**
+Specifies whether the IVI Engine keeps a list of the value coercions it makes for ViInt32 and ViReal64 attributes. Call the niFgen_GetNextCoercionRecord function to extract and delete the oldest coercion record from the list.
+
+Use the niFgen_InitWithOptions function to override the default value.
+
+**Defined Values**
+
+|VI\_TRUE|The IVI Engine keeps a list of value coercions.|
+| :- | :- |
+|VI\_FALSE|The IVI Engine does not keep a list of value coercions.|
+
+**Default Value**: VI\_FALSE
+
+# **NIFGEN\_ATTRIBUTE\_SIMULATE**
+## **Specific Attribute** 
+
+|**Numeric Value**|**Data Type**|**Access**|**Applies to**|**Coercion**|**High-Level Functions**|
+| :- | :- | :- | :- | :- | :- |
+|1050005|ViBoolean|R/W|N/A|None|None|
+## **Description**
+Specifies whether to simulate NI-FGEN I/O operations. If simulation is enabled, NI-FGEN functions perform range checking and call Get Attribute and Set Attribute functions, but they do not perform device I/O. For output parameters that represent device data, NI-FGEN functions return calculated values.
+
+Use the niFgen_InitWithOptions function to override the default value.
+
+**Defined Values**
+
+|VI\_TRUE|NI-FGEN simulates I/O operations.|
+| :- | :- |
+|VI\_FALSE|NI-FGEN does not simulate I/O operations.|
+
+**Default Value**: VI\_FALSE

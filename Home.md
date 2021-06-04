@@ -20,11 +20,11 @@ Additional benefits of this client/server architecture are:
 ## Supported NI drivers
 
 |NI Driver|Minimum Version Tested (Windows)|Minimum Version Tested (Linux)|Minimum Version Tested (Linux RT)|
-| :- | :- | :- | :- |
-| NI-DCPOWER | 20.6.0 |20.1.0|20.7.0|
-| NI-DIGITAL PATTERN DRIVER| 20.6.0 | Not Supported| Not Supported|
-| NI-DMM | 20.0.0 |20.1.0|20.5.0|
-| NI-FGEN | 20.0.0 | Not Supported| Not Supported|
-| NI-SCOPE | 20.7.0 |20.1.0|20.7.0|
-| NI-SWITCH | 20.0.0 |20.1.0|20.5.0|
-| NI-TCLK | 20.7.0 |20.0.0|20.7.0|
+| :------------------------ | :------| :------------ | :------------ |
+| NI-DCPOWER                | 20.6.0 | 20.1.0        | 20.7.0        |
+| NI-DIGITAL PATTERN DRIVER | 20.6.0 | Not Supported | Not Supported |
+| NI-DMM                    | 20.0.0 | 20.1.0        | 20.5.0        |
+| NI-FGEN                   | 20.0.0 | Not Supported | Not Supported |
+| NI-SCOPE                  | 20.7.0 | 20.1.0        | 20.7.0        |
+| NI-SWITCH                 | 20.0.0 | 20.1.0        | 20.5.0        |
+| NI-TCLK                   | 20.7.0 | 20.0.0        | 20.7.0        |
