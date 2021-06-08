@@ -42,7 +42,7 @@ Configures the Start Trigger for digital edge triggering.
 |"PXI\_Trig7"|PXI trigger line 7 or RTSI line 7|
 |"PXI\_Star"|PXI star trigger line|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |edge|ViInt32|<p>Specifies the edge to detect. </p><p>**Default Value:** NIFGEN\_VAL\_RISING\_EDGE</p><p>**Defined Values:**</p>|
 
@@ -158,7 +158,7 @@ Configures the specified Script Trigger for digital edge triggering.
 |"ScriptTrigger2"|Script Trigger 2|
 |"ScriptTrigger3"|Script Trigger 3|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |source|ViConstString|<p>Specifies which trigger source the signal generator uses</p><p>**Default Value**: "PFI0"</p><p>**Defined Values:**</p>|
 
@@ -181,7 +181,7 @@ Configures the specified Script Trigger for digital edge triggering.
 |"PXI\_Trig7"|PXI trigger line 7 or RTSI line 7|
 |"PXI\_Star"|PXI star trigger line|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |edge|ViInt32|<p>Specifies the edge to detect. </p><p>**Default Value:** NIFGEN\_VAL\_RISING\_EDGE</p><p>**Defined Values:**</p>|
 
@@ -224,7 +224,7 @@ Configures the specified Script Trigger for digital level triggering.
 |"ScriptTrigger3"|Script Trigger 3|
 
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |source|ViConstString|<p>Specifies which trigger source the signal generator uses. </p><p>**Default Value**: "PFI0"</p><p>**Defined Values**</p>|
 
@@ -247,7 +247,7 @@ Configures the specified Script Trigger for digital level triggering.
 |"PXI\_Trig7"|PXI trigger line 7 or RTSI line 7|
 |"PXI\_Star"|PXI star trigger line|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |triggerWhen|ViInt32|<p>Specifies whether the Script Trigger asserts on a high or low digital level. </p><p>**Default Value**: "HighLevel"</p><p>**Defined Values**</p>|
 
@@ -394,7 +394,7 @@ Sends a command to trigger the signal generator. This VI can act as an override 
 | :- | :- |
 |NIFGEN\_VAL\_SCRIPT\_TRIGGER|Allows you to create sophisticated generation operations that are determined by the generation script.|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |triggerID|ViConstString|<p>Identifies the specific trigger to use. </p><p>**Default Value**: "None"</p><p>**Defined Values**</p>|
 
@@ -500,7 +500,7 @@ If you export a signal with this function and commit the session, the signal is 
 |NIFGEN\_VAL\_DONE\_EVENT|Done Event|
 |NIFGEN\_VAL\_DATA\_MARKER\_EVENT|Data Marker Event|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |signalIdentifier|ViConstString|Specifies which instance of the selected signal to export.<p>**Defined Values** </p>|
 
@@ -522,7 +522,7 @@ If you export a signal with this function and commit the session, the signal is 
 
 \* These Data Marker values apply only to single-channel devices or to multichannel devices that are configured for single-channel operation. When using a device that is configured for multichannel operation, specify the channel number along with the signal identifier. For example, to export Data Marker 0 on channel 1 of a device configured for multichannel operation, use the value "1/ DataMarker0." If you do not specify a channel when using a device configured for multichannel generation, DataMarker0 generates on all channels.
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |outputTerminal|ViConstString|Specifies the output terminal to export the signal.<p></p><p>**Note:**   The following **Defined Values** are examples of possible output terminals. For a complete list of the output terminals available on your device, refer to the Routes topic for your device or the **Device Routes** tab in MAX.</p><p>**Defined Values:** </p> |
 

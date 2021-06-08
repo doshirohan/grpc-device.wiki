@@ -59,7 +59,7 @@ Sets the position in the waveform to which data is written at the next write. Th
 | :- | :- |
 |NIFGEN\_VAL\_WAVEFORM\_POSITION\_CURRENT (1)|Use the current position within the waveform as the reference position.|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |offset|ViInt32|Specifies the offset from the **relativeTo** parameter at which to start loading the data into the waveform. |
 ## **Return Value**
