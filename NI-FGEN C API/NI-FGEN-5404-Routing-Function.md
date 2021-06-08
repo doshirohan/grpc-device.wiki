@@ -48,7 +48,7 @@ You can clear a previously routed signal by routing NIFGEN\_VAL\_NONE to the des
 |NIFGEN\_VAL\_UPDATE\_CLOCK|Sample Clock|
 |NIFGEN\_VAL\_PLL\_REF\_SOURCE|PLL Reference Clock|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |routeSignalTo|ViInt32|<p>The possible RTSI lines to which you can route a signal. </p><p>**Defined Values**</p>|
 

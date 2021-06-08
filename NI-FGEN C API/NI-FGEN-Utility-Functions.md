@@ -259,7 +259,7 @@ Runs the instrument self-test routine and returns the test result(s).
 |0|Passed self-test|
 |1|Self-test failed|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |selfTestMessage|ViChar[]|<p>Returns the self-test response string from the instrument. </p><p>You must pass a ViChar array with at least 256 bytes.</p>|
 ## **Return Value**

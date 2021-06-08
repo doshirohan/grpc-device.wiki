@@ -131,7 +131,6 @@ Creates an onboard waveform from binary F64 (floating point double) data for use
 |0|Success|
 |Positive Values|Warnings|
 |Negative Values|Errors|
- |
 
 # **niFgen\_CreateWaveformI16**
 ViStatus niFgen\_CreateWaveformI16 (ViSession vi, ViConstString channelName, ViInt32 waveformSize, ViInt16[] waveformDataArray, ViInt32\* waveformHandle);
@@ -221,9 +220,8 @@ You must call the niFgen_ConfigureOutputMode function to set the **outputMode** 
 | :- | :- |
 |NIFGEN\_VAL\_BIG\_ENDIAN|Big Endian Data—The most significant bit is stored at the lowest address, followed by the other bits, in order of decreasing significance.|
 
-||||
-| :- | :- | :- |
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |waveformHandle|ViInt32\*|The handle that identifies the new waveform. This handle is used later when referring to this waveform.|
 ## **Return Value**
@@ -257,18 +255,13 @@ You must call the niFgen_ConfigureOutputMode function to set the **outputMode** 
 |byteOrder|ViInt32|Specifies the byte order of the data in the file.<p></p><p>**Note:**  Data written by most applications in Windows (including LabWindows™/CVI™) is in Little Endian format. Data written to a file from LabVIEW is in Big Endian format by default on all platforms. Big Endian and Little Endian refer to the way data is stored in memory, which can differ on different processors.</p><p>**Default Value:** NIFGEN\_VAL\_LITTLE\_ENDIAN</p><p>**Defined Values**</p> |
 
 
-
-
-
-
-
 |NIFGEN\_VAL\_LITTLE\_ENDIAN|Little Endian Data—The least significant bit is stored at the lowest address, followed by the other bits, in order of increasing significance.|
 | :- | :- |
 |NIFGEN\_VAL\_BIG\_ENDIAN|Big Endian Data—The most significant bit is stored at the lowest address, followed by the other bits, in order of decreasing significance.|
 
-||||
-| :- | :- | :- |
+
 |*Output*|||
+| :- | :- | :- |
 |Name|Type|Description|
 |waveformHandle|ViInt32\*|The handle that identifies the new waveform. This handle is used later when referring to this waveform.|
 ## **Return Value**
@@ -311,7 +304,7 @@ HWS files may contain I16 or DBL data, depending on how it was saved. This funct
 |VI\_FALSE|Do not use rate from waveform.|
 
 <br><br>
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |useGain&OffsetFromWaveform|ViBoolean|<p>If this input is set to VI\_TRUE, NI-FGEN retrieves the gain and offset values from the specified HWS file and applies them to the NI-FGEN driver. </p><p>**Default Value:** VI\_TRUE</p><p>**Defined Values:**</p>|
 

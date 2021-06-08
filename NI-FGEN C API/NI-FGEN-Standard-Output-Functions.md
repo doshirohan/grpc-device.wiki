@@ -37,21 +37,11 @@ Configures the following attributes of the signal generator that affect standard
 |NIFGEN\_VAL\_WFM\_USER|Specifies that the signal generator produces a user-defined waveform as defined with the niFgen_DefineUserStandardWaveform function.|
 
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |amplitude|ViReal64|<p>Specifies the amplitude of the standard waveform that you want the signal generator to produce. This value is the amplitude at the output terminal. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_AMPLITUDE attribute to this value. </p><p>For example, to produce a waveform ranging from –5.00 V to +5.00 V, set the amplitude to 10.00 V.</p><p>**Units**: peak-to-peak voltage</p><p>**Default Value**: None</p><p>**Note:**   This parameter does not affect signal generator behavior when you set the **waveform** parameter of the niFgen\_ConfigureStandardWaveform function to NIFGEN\_VAL\_WFM\_DC.</p>|
-
-
-
-||||
-| :- | :- | :- |
 |dcOffset|ViReal64|<p>Specifies the DC offset of the standard waveform that you want the signal generator to produce. The value is the offset from ground to the center of the waveform you specify with the **waveform** parameter, observed at the output terminal. For example, to configure a waveform with an amplitude of 10.00 V to range from 0.00 V to +10.00 V, set the **dcOffset** to 5.00 V. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_DC_OFFSETattribute to this value. </p><p>**Units**: volts</p><p>**Default Value**: None</p>|
 |frequency|ViReal64|Specifies the frequency of the standard waveform that you want the signal generator to produce. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_FREQUENCY attribute to this value.<p>**Units**: hertz</p><p>**Default Value**: None</p><p>**Note:**  This parameter does not affect signal generator behavior when you set the **waveform** parameter of the niFgen\_ConfigureStandardWaveform function to NIFGEN\_VAL\_WFM\_DC.</p><p>Frequency ranges vary from device to device. For information about the frequencies supported on your device, refer to the *Features Supported* topic for your device in the *NI Signal Generators Help*.</p>|
-
-
-
-||||
-| :- | :- | :- |
 |startPhase|ViReal64|Specifies the horizontal offset of the standard waveform that you want the signal generator to produce. Specify this parameter in degrees of one waveform cycle. NI-FGEN sets the NIFGEN_ATTRIBUTE_FUNC_START_PHASE attribute to this value. A start phase of 180 degrees means output generation begins halfway through the waveform. A start phase of 360 degrees offsets the output by an entire waveform cycle, which is identical to a start phase of 0 degrees.<p>**Units**: degrees of one cycle</p><p>**Default Value**: 0.00</p><p>**Note:**   This parameter does not affect signal generator behavior when you set the **waveform** parameter to NIFGEN\_VAL\_WFM\_DC.</p> |
 
 

@@ -17,9 +17,6 @@ Configures the signal generator Reference Clock source and frequency. The signal
 
 
 
-
-<br>
-
 |"None"|No Reference Clock|
 | :- | :- |
 |"PXI\_Clk"|10 MHz backplane Reference Clock|
@@ -28,7 +25,7 @@ Configures the signal generator Reference Clock source and frequency. The signal
 |"RTSI7"|RTSI line 7|
 |"RefIn"|REF IN front panel connector|
 
-||||
+|Name|Type|Description|
 | :- | :- | :- |
 |referenceClockFrequency|ViReal64|<p>The Reference Clock frequency in hertz. </p><p>**Default Value**: 10000000</p>|
 ## **Return Value**
