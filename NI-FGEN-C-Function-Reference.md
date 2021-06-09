@@ -176,7 +176,7 @@
   - [niFgen\_RestoreLastExtCalConstants](NI-FGEN-Calibration-Functions#niFgen_RestoreLastExtCalConstants)
 
 # gRPC API Attributes
-**Note**  C API attributes that used '_ATTRIBUTE_' in their names have been updated in this gRPC release to use '_ATTRIBUTE_'.
+**Note**  C API attributes that used '_ATTR_' in their names have been updated in this gRPC release to use '_ATTRIBUTE_'.
 - [Output Attributes](NI-FGEN-Output-Attributes)
   - [NIFGEN\_ATTRIBUTE\_OUTPUT\_MODE](NI-FGEN-Output-Attributes#NIFGEN_ATTRIBUTE_OUTPUT_MODE)
   - [NIFGEN\_ATTRIBUTE\_OUTPUT\_ENABLED](NI-FGEN-Output-Attributes#NIFGEN_ATTRIBUTE_OUTPUT_ENABLED)
