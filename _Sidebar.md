@@ -2262,25 +2262,7 @@
                                 <details>
                                         <summary><a href="NI-FGEN-Calibration-Functions">Calibration Functions</a></summary>
                                         <ul>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitExtCal">niFgen_InitExtCal</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CloseExtCal">niFgen_CloseExtCal</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_SelfCal">niFgen_SelfCal</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeAnalogOutputCalibration">niFgen_InitializeAnalogOutputCalibration</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_WriteBinary16AnalogStaticValue">niFgen_WriteBinary16AnalogStaticValue</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathPreAmpOffset">niFgen_CalAdjustMainPathPreAmpOffset</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathPreAmpGain">niFgen_CalAdjustMainPathPreAmpGain</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathPostAmpGainAndOffset">niFgen_CalAdjustMainPathPostAmpGainAndOffset</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustDirectPathGain">niFgen_CalAdjustDirectPathGain</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustMainPathOutputImpedance">niFgen_CalAdjustMainPathOutputImpedance</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustDirectPathOutputImpedance">niFgen_CalAdjustDirectPathOutputImpedance</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeOscillatorFrequencyCalibration">niFgen_InitializeOscillatorFrequencyCalibration</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustOscillatorFrequency">niFgen_CalAdjustOscillatorFrequency</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeCalADCCalibration">niFgen_InitializeCalADCCalibration</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_WriteBinary16AnalogStaticValue">niFgen_WriteBinary16AnalogStaticValue</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustADC">niFgen_CalAdjustADC</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_ReadCalADC">niFgen_ReadCalADC</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_InitializeFlatnessCalibration">niFgen_InitializeFlatnessCalibration</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_CalAdjustFlatness">niFgen_CalAdjustFlatness</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetSelfCalSupported">niFgen_GetSelfCalSupported</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetSelfCalLastDateAndTime">niFgen_GetSelfCalLastDateAndTime</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetExtCalLastDateAndTime">niFgen_GetExtCalLastDateAndTime</a></li>
