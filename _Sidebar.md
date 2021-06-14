@@ -366,18 +366,6 @@
                                         </ul>
                                 </details>
                                 <details>
-                                        <summary><a href="NI-DCPOWER-Obsolete-Functions">Obsolete Functions</a>
-                                        </summary>
-                                        <ul>
-                                                <li><a href="NI-DCPOWER-Obsolete-Functions#niDCPower_init(Obsolete)">niDCPower_init(Obsolete)</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Obsolete-Functions#niDCPower_InitWithOptions(Obsolete)">niDCPower_InitWithOptions(Obsolete)</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Setup-Functions#niDCPower_ConfigureOutputRange(Obsolete)">niDCPower_ConfigureOutputRange(Obsolete)</a>
-                                                </li>
-                                        </ul>
-                                </details>
-                                <details>
                                         <summary><a href="NI-DCPOWER-Supported-Device-Functions">Supported Device
                                                         Functions</a></summary>
                                         <ul>
@@ -1832,17 +1820,6 @@
                                         </ul>
                                 </details>
                                 <details>
-                                        <summary><a href="NI-DMM-Obsolete-Functions">Obsolete Functions</a></summary>
-                                        <ul>
-                                                <li><a href="NI-DMM-Obsolete-Functions#niDMM_error_message">[OBSOLETE]niDMM_error_message</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Obsolete-Functions#niDMM_error_query">[OBSOLETE]niDMM_error_query</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Obsolete-Functions#niDMM_FormatMeasAbsolute">[OBSOLETE]niDMM_FormatMeasAbsolute</a>
-                                                </li>
-                                        </ul>
-                                </details>
-                                <details>
                                         <summary><a href="NI-DMM-Configuration-Attributes">Configuration Attributes</a>
                                         </summary>
                                         <ul>
@@ -2028,13 +2005,6 @@
                                                 <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTRIBUTE_WAVEFORM_POINTS">NIDMM_ATTRIBUTE_WAVEFORM_POINTS</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTRIBUTE_WAVEFORM_RATE">NIDMM_ATTRIBUTE_WAVEFORM_RATE</a>
-                                                </li>
-                                        </ul>
-                                </details>
-                                <details>
-                                        <summary><a href="NI-DMM-Obsolete-Attributes">Obsolete Attributes</a></summary>
-                                        <ul>
-                                                <li><a href="NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision(Obsolete)">niDMM_GetDigitsOfPrecision(Obsolete)</a>
                                                 </li>
                                         </ul>
                                 </details>
@@ -2301,60 +2271,6 @@
                                                 <li><a href="NI-SCOPE-Error-Handling-Functions#niScope_GetError">niScope_GetError</a>
                                                 </li>
                                                 <li><a href="NI-SCOPE-Error-Handling-Functions#niScope_GetErrorMessage">niScope_GetErrorMessage</a>
-                                                </li>
-                                        </ul>
-                                </details>
-                                <details>
-                                        <summary><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions">IVI Compliance
-                                                        Or Obsolete
-                                                        Functions</a>
-                                        </summary>
-                                        <ul>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ClearError">niScope_ClearError</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ClearInterchangeWarnings">niScope_ClearInterchangeWarnings</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureAcquisitionRecord">niScope_ConfigureAcquisitionRecord</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureChannel">niScope_ConfigureChannel</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureEdgeTriggerSource">niScope_ConfigureEdgeTriggerSource</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureRefLevels">niScope_ConfigureRefLevels</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTrigger">niScope_ConfigureTrigger</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTriggerCoupling">niScope_ConfigureTriggerCoupling</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTriggerOutput">niScope_ConfigureTriggerOutput</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTVTriggerLineNumber">niScope_ConfigureTVTriggerLineNumber</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ConfigureTVTriggerSource">niScope_ConfigureTVTriggerSource</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_error_message">niScope_error_message</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_error_query">niScope_error_query</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_FetchWaveform">niScope_FetchWaveform</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_FetchWaveformMeasurement">niScope_FetchWaveformMeasurement</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_GetChannelName">niScope_GetChannelName</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_GetNextCoercionRecord">niScope_GetNextCoercionRecord</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_GetNextInterchangeWarning">niScope_GetNextInterchangeWarning</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_IsInvalidWfmElement">niScope_IsInvalidWfmElement</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ReadWaveform">niScope_ReadWaveform</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ReadWaveformMeasurement">niScope_ReadWaveformMeasurement</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_ResetInterchangeCheck">niScope_ResetInterchangeCheck</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Compliance-Or-Obsolete-Functions#niScope_SendSWTrigger">niScope_SendSWTrigger</a>
                                                 </li>
                                         </ul>
                                 </details>
@@ -2779,68 +2695,6 @@
                                                 <li><a href="NI-SCOPE-Device-Attributes#NISCOPE_ATTRIBUTE_CABLE_SENSE_MODE">NISCOPE_ATTRIBUTE_CABLE_SENSE_MODE</a>
                                                 </li>
                                                 <li><a href="NI-SCOPE-Device-Attributes#NISCOPE_ATTRIBUTE_CABLE_SENSE_VOLTAGE">NISCOPE_ATTRIBUTE_CABLE_SENSE_VOLTAGE</a>
-                                                </li>
-                                        </ul>
-                                </details>
-                                <details>
-                                        <summary><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes">IVI Or Obsolete
-                                                        Attributes</a></summary>
-                                        <ul>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_BANDWIDTH">NISCOPE_ATTRIBUTE_BANDWIDTH</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_CACHE">NISCOPE_ATTRIBUTE_CACHE</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_CHANNEL_COUNT">NISCOPE_ATTRIBUTE_CHANNEL_COUNT</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_DRIVER_SETUP">NISCOPE_ATTRIBUTE_DRIVER_SETUP</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_GROUP_CAPABILITIES">NISCOPE_ATTRIBUTE_GROUP_CAPABILITIES</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION">NISCOPE_ATTRIBUTE_INSTRUMENT_FIRMWARE_REVISION</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_INSTRUMENT_MANUFACTURER">NISCOPE_ATTRIBUTE_INSTRUMENT_MANUFACTURER</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_INSTRUMENT_MODEL">NISCOPE_ATTRIBUTE_INSTRUMENT_MODEL</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_INTERCHANGE_CHECK">NISCOPE_ATTRIBUTE_INTERCHANGE_CHECK</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_LOGICAL_NAME">NISCOPE_ATTRIBUTE_LOGICAL_NAME</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_MEAS_HIGH_REF">NISCOPE_ATTRIBUTE_MEAS_HIGH_REF</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_MEAS_LOW_REF">NISCOPE_ATTRIBUTE_MEAS_LOW_REF</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_MEAS_MID_REF">NISCOPE_ATTRIBUTE_MEAS_MID_REF</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_MEAS_PERCENTAGE_METHOD">NISCOPE_ATTRIBUTE_MEAS_PERCENTAGE_METHOD</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_MEAS_REF_LEVEL_UNITS">NISCOPE_ATTRIBUTE_MEAS_REF_LEVEL_UNITS</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_NUM_CHANNELS">NISCOPE_ATTRIBUTE_NUM_CHANNELS</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_QUERY_INSTRUMENT_STATUS">NISCOPE_ATTRIBUTE_QUERY_INSTRUMENT_STATUS</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_RANGE_CHECK">NISCOPE_ATTRIBUTE_RANGE_CHECK</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_RECORD_COERCIONS">NISCOPE_ATTRIBUTE_RECORD_COERCIONS</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_RESOURCE_DESCRIPTOR">NISCOPE_ATTRIBUTE_RESOURCE_DESCRIPTOR</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SIMULATE">NISCOPE_ATTRIBUTE_SIMULATE</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION">NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MAJOR_VERSION</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION">NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_CLASS_SPEC_MINOR_VERSION</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION">NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_DESCRIPTION</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX">NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_PREFIX</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_REVISION">NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_REVISION</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR">NISCOPE_ATTRIBUTE_SPECIFIC_DRIVER_VENDOR</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-IVI-Or-Obsolete-Attributes#NISCOPE_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS">NISCOPE_ATTRIBUTE_SUPPORTED_INSTRUMENT_MODELS</a>
                                                 </li>
                                         </ul>
                                 </details>

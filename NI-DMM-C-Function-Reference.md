@@ -108,10 +108,6 @@
   - [niDMM\_ClearInterchangeWarnings](NI-DMM-Utility-Functions#niDMM_ClearInterchangeWarnings)
   - [niDMM\_ResetInterchangeCheck](NI-DMM-Utility-Functions#niDMM_ResetInterchangeCheck)
   - [niDMM\_GetNextCoercionRecord](NI-DMM-Utility-Functions#niDMM_GetNextCoercionRecord)
-- [Obsolete Functions](NI-DMM-Obsolete-Functions)
-  - [niDMM\[OBSOLETE\]niDMM_error_message](NI-DMM-Obsolete-Functions#[OBSOLETE]niDMM_error_message)
-  - [niDMM\[OBSOLETE\]niDMM\_error_query](NI-DMM-Obsolete-Functions#niDMM_error_query)
-  - [niDMM\[OBSOLETE\]niDMM\_FormatMeasAbsolute](NI-DMM-Obsolete-Functions#niDMM_FormatMeasAbsolute)
 ## gRPC API Attributes
 **Note** C API attributes that used '\_ATTR\_' in their names have been updated in this gRPC release to use '\_ATTRIBUTE\_'.
 - [Configuration Attributes](NI-DMM-Configuration-Attributes)          
@@ -201,5 +197,3 @@
   - [NIDMM\_ATTRIBUTE_WAVEFORM_COUPLING](NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTRIBUTE_WAVEFORM_COUPLING)
   - [NIDMM\_ATTRIBUTE_WAVEFORM_POINTS](NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTRIBUTE_WAVEFORM_POINTS)
   - [NIDMM\_ATTRIBUTE_WAVEFORM_RATE](NI-DMM-Multi-Point-Acquisition-Attributes#NIDMM_ATTRIBUTE_WAVEFORM_RATE)
-- [Obsolete Attributes](NI-DMM-Obsolete-Attributes)        
-  - [niDMM\_GetDigitsOfPrecision](NI-DMM-Obsolete-Attributes#niDMM_GetDigitsOfPrecision)
