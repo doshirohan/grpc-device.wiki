@@ -2482,17 +2482,6 @@
                                         </ul>
                                 </details>
                                 <details>
-                                        <summary><a href="NI-FGEN-Calibration-Attributes">Calibration Attributes</a></summary>
-                                        <ul>
-                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTRIBUTE_CAL_ADC_INPUT">NIFGEN_ATTRIBUTE_CAL_ADC_INPUT</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTRIBUTE_GAIN_DAC_VALUE">NIFGEN_ATTRIBUTE_GAIN_DAC_VALUE</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTRIBUTE_OFFSET_DAC_VALUE">NIFGEN_ATTRIBUTE_OFFSET_DAC_VALUE</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTRIBUTE_OSCILLATOR_FREQ_DAC_VALUE">NIFGEN_ATTRIBUTE_OSCILLATOR_FREQ_DAC_VALUE</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTRIBUTE_POST_AMPLIFIER_ATTENUATION">NIFGEN_ATTRIBUTE_POST_AMPLIFIER_ATTENUATION</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Attributes#NIFGEN_ATTRIBUTE_PRE_AMPLIFIER_ATTENUATION">NIFGEN_ATTRIBUTE_PRE_AMPLIFIER_ATTENUATION</a></li>
-                                        </ul>
-                                </details>
-                                <details>
                                         <summary><a href="NI-FGEN-Inherent-IVI-Attributes">Inherent IVI Attributes</a></summary>
                                         <ul>
                                                 <li><a href="NI-FGEN-Inherent-IVI-Attributes#NIFGEN_ATTRIBUTE_DRIVER_SETUP">NIFGEN_ATTRIBUTE_DRIVER_SETUP</a></li>
