@@ -3194,31 +3194,31 @@
                                         </ul>
                                 </details>
                                 <details>
-                                        <summary><a href="NI-TCLK-Tclk-Attributes">Tclk Attributes</a></summary>
+                                        <summary><a href="NI-TCLK-Attributes">TClk Attributes</a></summary>
                                         <ul>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL">NITCLK_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL">NITCLK_ATTRIBUTE_EXPORTED_SYNC_PULSE_OUTPUT_TERMINAL</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL">NITCLK_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL">NITCLK_ATTRIBUTE_EXPORTED_TCLK_OUTPUT_TERMINAL</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_PAUSE_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_PAUSE_TRIGGER_MASTER_SESSION</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_PAUSE_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_PAUSE_TRIGGER_MASTER_SESSION</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_REF_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_REF_TRIGGER_MASTER_SESSION</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_REF_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_REF_TRIGGER_MASTER_SESSION</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_SAMPLE_CLOCK_DELAY">NITCLK_ATTRIBUTE_SAMPLE_CLOCK_DELAY</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_SAMPLE_CLOCK_DELAY">NITCLK_ATTRIBUTE_SAMPLE_CLOCK_DELAY</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_SCRIPT_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_SCRIPT_TRIGGER_MASTER_SESSION</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_SCRIPT_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_SCRIPT_TRIGGER_MASTER_SESSION</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_START_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_START_TRIGGER_MASTER_SESSION</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_START_TRIGGER_MASTER_SESSION">NITCLK_ATTRIBUTE_START_TRIGGER_MASTER_SESSION</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_SEQUENCER_FLAG_MASTER_SESSION">NITCLK_ATTRIBUTE_SEQUENCER_FLAG_MASTER_SESSION</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_SEQUENCER_FLAG_MASTER_SESSION">NITCLK_ATTRIBUTE_SEQUENCER_FLAG_MASTER_SESSION</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_SYNC_PULSE_CLOCK_SOURCE">NITCLK_ATTRIBUTE_SYNC_PULSE_CLOCK_SOURCE</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_SYNC_PULSE_CLOCK_SOURCE">NITCLK_ATTRIBUTE_SYNC_PULSE_CLOCK_SOURCE</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_SYNC_PULSE_SENDER_SYNC_PULSE_SOURCE">NITCLK_ATTRIBUTE_SYNC_PULSE_SENDER_SYNC_PULSE_SOURCE</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_SYNC_PULSE_SENDER_SYNC_PULSE_SOURCE">NITCLK_ATTRIBUTE_SYNC_PULSE_SENDER_SYNC_PULSE_SOURCE</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_SYNC_PULSE_SOURCE">NITCLK_ATTRIBUTE_SYNC_PULSE_SOURCE</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_SYNC_PULSE_SOURCE">NITCLK_ATTRIBUTE_SYNC_PULSE_SOURCE</a>
                                                 </li>
-                                                <li><a href="NI-TCLK-Tclk-Attributes#NITCLK_ATTRIBUTE_TCLK_ACTUAL_PERIOD">NITCLK_ATTRIBUTE_TCLK_ACTUAL_PERIOD</a>
+                                                <li><a href="NI-TCLK-Attributes#NITCLK_ATTRIBUTE_TCLK_ACTUAL_PERIOD">NITCLK_ATTRIBUTE_TCLK_ACTUAL_PERIOD</a>
                                                 </li>
                                         </ul>
                                 </details>
