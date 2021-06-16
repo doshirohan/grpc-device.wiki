@@ -149,7 +149,7 @@
   - [niFgen\_GetExtCalLastDateAndTime](NI-FGEN-Calibration-Functions#niFgen_GetExtCalLastDateAndTime)
   - [niFgen\_GetSelfCalLastTemp](NI-FGEN-Calibration-Functions#niFgen_GetSelfCalLastTemp)
   - [niFgen\_GetExtCalLastTemp](NI-FGEN-Calibration-Functions#niFgen_GetExtCalLastTemp)
-  - [niFgen\_GetExtCalRecommendedInterval](NI-FGEN-Calibration-Functions#niFgen_GetExtCalRecommendedInterval)(NI-FGEN-Calibration-Functions#niFgen_GetCalUserDefinedInfoMaxSize)
+  - [niFgen\_GetExtCalRecommendedInterval](NI-FGEN-Calibration-Functions#niFgen_GetExtCalRecommendedInterval)
   - [niFgen\_ReadCurrentTemperature](NI-FGEN-Calibration-Functions#niFgen_ReadCurrentTemperature)
 
 # gRPC API Attributes
