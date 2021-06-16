@@ -272,41 +272,11 @@
                                         <ul>
                                                 <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalSelfCalibrate">niDCPower_CalSelfCalibrate</a>
                                                 </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_InitExtCal">niDCPower_InitExtCal</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CloseExtCal">niDCPower_CloseExtCal</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustVoltageLevel">niDCPower_CalAdjustVoltageLevel</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustVoltageMeasurement">niDCPower_CalAdjustVoltageMeasurement</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustCurrentLimit">niDCPower_CalAdjustCurrentLimit</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustCurrentMeasurement">niDCPower_CalAdjustCurrentMeasurement</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustOutputResistance">niDCPower_CalAdjustOutputResistance</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustResidualVoltageOffset">niDCPower_CalAdjustResidualVoltageOffset</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustResidualCurrentOffset">niDCPower_CalAdjustResidualCurrentOffset</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_ConnectInternalReference">niDCPower_ConnectInternalReference</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_CalAdjustInternalReference">niDCPower_CalAdjustInternalReference</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_ChangeExtCalPassword">niDCPower_ChangeExtCalPassword</a>
-                                                </li>
                                                 <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_GetExtCalRecommendedInterval">niDCPower_GetExtCalRecommendedInterval</a>
                                                 </li>
                                                 <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_GetExtCalLastDateAndTime">niDCPower_GetExtCalLastDateAndTime</a>
                                                 </li>
                                                 <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_GetSelfCalLastDateAndTime">niDCPower_GetSelfCalLastDateAndTime</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_GetCalUserDefinedInfoMaxSize">niDCPower_GetCalUserDefinedInfoMaxSize</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_SetCalUserDefinedInfo">niDCPower_SetCalUserDefinedInfo</a>
-                                                </li>
-                                                <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_GetCalUserDefinedInfo">niDCPower_GetCalUserDefinedInfo</a>
                                                 </li>
                                                 <li><a href="NI-DCPOWER-Calibration-Functions#niDCPower_ReadCurrentTemperature">niDCPower_ReadCurrentTemperature</a>
                                                 </li>
@@ -1745,43 +1715,15 @@
                                         <ul>
                                                 <li><a href="NI-DMM-Calibration-Functions#niDMM_SelfCal">niDMM_SelfCal</a>
                                                 </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_InitExtCal">niDMM_InitExtCal</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustLinearization">niDMM_CalAdjustLinearization</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustGain">niDMM_CalAdjustGain</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustOffset">niDMM_CalAdjustOffset</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustMisc">niDMM_CalAdjustMisc</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustLC">niDMM_CalAdjustLC</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CalAdjustACFilter">niDMM_CalAdjustACFilter</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_CloseExtCal">niDMM_CloseExtCal</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalCount">niDMM_GetCalCount</a>
-                                                </li>
                                                 <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalDateAndTime">niDMM_GetCalDateAndTime</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Calibration-Functions#niDMM_GetDevTemp">niDMM_GetDevTemp</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Calibration-Functions#niDMM_GetLastCalTemp">niDMM_GetLastCalTemp</a>
                                                 </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalUserDefinedInfoMaxSize">niDMM_GetCalUserDefinedInfoMaxSize</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_GetCalUserDefinedInfo">niDMM_GetCalUserDefinedInfo</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_SetCalUserDefinedInfo">niDMM_SetCalUserDefinedInfo</a>
-                                                </li>
                                                 <li><a href="NI-DMM-Calibration-Functions#niDMM_GetExtCalRecommendedInterval">niDMM_GetExtCalRecommendedInterval</a>
                                                 </li>
                                                 <li><a href="NI-DMM-Calibration-Functions#niDMM_GetSelfCalSupported">niDMM_GetSelfCalSupported</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_RestoreLastExtCalConstants">niDMM_RestoreLastExtCalConstants</a>
-                                                </li>
-                                                <li><a href="NI-DMM-Calibration-Functions#niDMM_SetCalPassword">niDMM_SetCalPassword</a>
                                                 </li>
                                         </ul>
                                 </details>
@@ -2239,12 +2181,7 @@
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetSelfCalLastTemp">niFgen_GetSelfCalLastTemp</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetExtCalLastTemp">niFgen_GetExtCalLastTemp</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetExtCalRecommendedInterval">niFgen_GetExtCalRecommendedInterval</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_ChangeExtCalPassword">niFgen_ChangeExtCalPassword</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_SetCalUserDefinedInfo">niFgen_SetCalUserDefinedInfo</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetCalUserDefinedInfo">niFgen_GetCalUserDefinedInfo</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_GetCalUserDefinedInfoMaxSize">niFgen_GetCalUserDefinedInfoMaxSize</a></li>
                                                 <li><a href="NI-FGEN-Calibration-Functions#niFgen_ReadCurrentTemperature">niFgen_ReadCurrentTemperature</a></li>
-                                                <li><a href="NI-FGEN-Calibration-Functions#niFgen_RestoreLastExtCalConstants">niFgen_RestoreLastExtCalConstants</a></li>
                                         </ul>
                                 </details>
                                 <details>
@@ -2715,40 +2652,6 @@
                                         </summary>
                                         <ul>
                                                 <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalSelfCalibrate">niScope_CalSelfCalibrate</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustAccessoryGainAndOffset">niScope_CalAdjustAccessoryGainAndOffset</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustCompensationAttenuator">niScope_CalAdjustCompensationAttenuator</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustDCM">niScope_CalAdjustDCM</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustFrequencyResponse">niScope_CalAdjustFrequencyResponse</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustOffsetRange">niScope_CalAdjustOffsetRange</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustRange">niScope_CalAdjustRange</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalAdjustVCXO">niScope_CalAdjustVCXO</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalChangePassword">niScope_CalChangePassword</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalEnd">niScope_CalEnd</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalFetchCount">niScope_CalFetchCount</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalFetchDate">niScope_CalFetchDate</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalFetchMiscInfo">niScope_CalFetchMiscInfo</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalFetchTemperature">niScope_CalFetchTemperature</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalMeasureRISDistribution">niScope_CalMeasureRISDistribution</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalSetAccessorySource">niScope_CalSetAccessorySource</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalStart">niScope_CalStart</a>
-                                                </li>
-                                                <li><a href="NI-SCOPE-Calibrate-Functions#niScope_CalStoreMiscInfo">niScope_CalStoreMiscInfo</a>
                                                 </li>
                                         </ul>
                                 </details>
