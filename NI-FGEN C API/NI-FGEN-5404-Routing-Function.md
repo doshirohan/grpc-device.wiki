@@ -32,7 +32,6 @@ You can clear a previously routed signal by routing NIFGEN\_VAL\_NONE to the des
 |NIFGEN\_VAL\_SOFTWARE\_TRIG|Software trigger|
 |NIFGEN\_VAL\_OUT\_UPDATE|—|
 |NIFGEN\_VAL\_REF\_OUT|Reference Clock out front panel connector|
-|NIFGEN\_VAL\_PXI\_CLK10|PXI 10 MHz backplane Reference Clock|
 |NIFGEN\_VAL\_PXI\_STAR|PXI star trigger line|
 |NIFGEN\_VAL\_PFI\_0|PFI 0|
 |NIFGEN\_VAL\_RTSI\_0|RTSI 0 or PXI\_Trig 0|
@@ -43,10 +42,7 @@ You can clear a previously routed signal by routing NIFGEN\_VAL\_NONE to the des
 |NIFGEN\_VAL\_RTSI\_5|RTSI 5 or PXI\_Trig 5|
 |NIFGEN\_VAL\_RTSI\_6|RTSI 6 or PXI\_Trig 6|
 |NIFGEN\_VAL\_RTSI\_7|RTSI 7 or PXI\_Trig 7|
-|NIFGEN\_VAL\_REF\_CLOCK\_RTSI\_CLOCK|RTSI clock|
 |NIFGEN\_VAL\_ONBOARD\_REFERENCE\_CLOCK|Onboard Reference Clock|
-|NIFGEN\_VAL\_UPDATE\_CLOCK|Sample Clock|
-|NIFGEN\_VAL\_PLL\_REF\_SOURCE|PLL Reference Clock|
 
 |Name|Type|Description|
 | :- | :- | :- |

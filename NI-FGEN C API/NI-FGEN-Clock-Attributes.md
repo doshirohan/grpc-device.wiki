@@ -66,6 +66,8 @@ The following defined values are examples of possible Reference Clock sources. F
 
 **Default Value:** None
 
+**Note** : These defined values are currently not supported for gRPC, instead pass the raw values directly.
+
 # **NIFGEN\_ATTRIBUTE\_EXPORTED\_REFERENCE\_CLOCK\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
@@ -147,6 +149,9 @@ The following defined values are examples of possible Sample clock sources. For 
 |DDC\_ClkIn|Specifies that the Sample clock from DDC connector is used as the Sample clock source.|
 
 **Default Value**: OnboardClock
+
+**Note** : These defined values are currently not supported for gRPC, instead pass the raw values directly.
+
 # **NIFGEN\_ATTRIBUTE\_EXPORTED\_SAMPLE\_CLOCK\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
 
@@ -205,6 +210,8 @@ The following defined values are examples of possible Sample clock timebase sour
 |OnboardClk (Default)|Specifies that the onboard Sample clock timebase is used as the source.|
 | :- | :- |
 |ClkIn|Specifies that the external signal on the CLK IN front panel connector is used as the source.|
+
+**Note** : These defined values are currently not supported for gRPC, instead pass the raw values directly.
 
 # **NIFGEN\_ATTRIBUTE\_EXPORTED\_SAMPLE\_CLOCK\_TIMEBASE\_OUTPUT\_TERMINAL**
 ## **Specific Attribute** 
